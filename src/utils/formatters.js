@@ -34,3 +34,6 @@ export function escapeHtml(str) {
     .replace(/"/g, '&quot;')
     .replace(/'/g, '&#39;');
 }
+
+export function formatDuration(totalSeconds) { return formatTime(totalSeconds); }
+export function formatDateTime(isoString) { return formatDateId(isoString); }
