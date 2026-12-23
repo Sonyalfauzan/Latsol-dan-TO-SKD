@@ -1,0 +1,215 @@
+{
+  "packageId": "LAT-TKP-pelayanan-publik-P05",
+  "answers": [
+    {
+      "id": "LAT-TKP-PEL-P05-01",
+      "scores": [
+        3,
+        5,
+        1,
+        2,
+        4
+      ],
+      "bestIndex": 1,
+      "bestLetter": "B",
+      "explanation": "Pilih tindakan yang paling solutif, profesional, dan sesuai indikator Pelayanan Publik menurut kisi-kisi SKD CPNS.",
+      "optionExplanations": [
+        "Terlihat resmi, tetapi memberi harapan bahwa data itu bisa dibuka.",
+        "Data terlindungi, dan tujuan warga tetap bisa tercapai.",
+        "Membuka data pribadi tanpa hak.",
+        "Tetap membocorkan sebagian data pribadi.",
+        "Data terlindungi, tetapi warga tidak mendapat jalan keluar."
+      ],
+      "tip": "Data pribadi orang lain tidak diberikan, tetapi bantu dengan cara yang tidak membuka data."
+    },
+    {
+      "id": "LAT-TKP-PEL-P05-02",
+      "scores": [
+        5,
+        3,
+        2,
+        1,
+        4
+      ],
+      "bestIndex": 0,
+      "bestLetter": "A",
+      "explanation": "Pilih tindakan yang paling solutif, profesional, dan sesuai indikator Pelayanan Publik menurut kisi-kisi SKD CPNS.",
+      "optionExplanations": [
+        "Kakek itu sampai di tujuan, dan laporan tetap selesai.",
+        "Akan diantar, tetapi kakek itu dibiarkan menunggu lama.",
+        "Kakek yang bingung dibiarkan mencari sendiri.",
+        "Pelayanan dilempar kepada orang yang tidak bertugas.",
+        "Arahnya jelas, tetapi kakek yang bingung belum tentu sampai."
+      ],
+      "tip": "Pastikan warga sampai di tujuan: antar sendiri atau minta rekan yang luang mengantar."
+    },
+    {
+      "id": "LAT-TKP-PEL-P05-03",
+      "scores": [
+        4,
+        3,
+        2,
+        5,
+        1
+      ],
+      "bestIndex": 3,
+      "bestLetter": "D",
+      "explanation": "Pilih tindakan yang paling solutif, profesional, dan sesuai indikator Pelayanan Publik menurut kisi-kisi SKD CPNS.",
+      "optionExplanations": [
+        "Mungkin membantu, tetapi menebak penyebab tanpa melihat data.",
+        "Penyebabnya ditemukan dari data, sehingga perbaikannya tepat.",
+        "Beban keterlambatan dipindahkan kepada warga.",
+        "Langkah baik, tetapi belum memakai data yang tersedia dan belum sampai perbaikan.",
+        "Menyalahkan petugas sebelum penyebabnya diketahui."
+      ],
+      "tip": "Masalah layanan yang berulang: cari penyebabnya dari data, lalu perbaiki jadwal dan rutenya."
+    },
+    {
+      "id": "LAT-TKP-PEL-P05-04",
+      "scores": [
+        2,
+        4,
+        1,
+        3,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Pilih tindakan yang paling solutif, profesional, dan sesuai indikator Pelayanan Publik menurut kisi-kisi SKD CPNS.",
+      "optionExplanations": [
+        "Mahasiswa itu pulang tanpa hasil dan harus datang lagi.",
+        "Formulir terisi, tetapi tanpa pembacaan ulang sehingga salah tulis bisa lolos.",
+        "Hambatan dibebankan kepada warga, tanpa kepastian kapan versi itu ada.",
+        "Melempar ke orang lain, padahal Wening sendiri bisa melayaninya.",
+        "Hambatan ditembus, dan mahasiswa itu tetap bisa memastikan data atas namanya benar."
+      ],
+      "tip": "Hambatannya penglihatan: bacakan isiannya, tuliskan jawabannya, lalu bacakan ulang agar warga bisa mengecek."
+    },
+    {
+      "id": "LAT-TKP-PEL-P05-05",
+      "scores": [
+        1,
+        5,
+        4,
+        3,
+        2
+      ],
+      "bestIndex": 1,
+      "bestLetter": "B",
+      "explanation": "Pilih tindakan yang paling solutif, profesional, dan sesuai indikator Pelayanan Publik menurut kisi-kisi SKD CPNS.",
+      "optionExplanations": [
+        "Menolak tanpa membantu sedikit pun.",
+        "Tidak melanggar sistem, dan besok pedagang itu cukup datang sekali dengan berkas yang siap.",
+        "Jujur dan jelas, tetapi tidak memakai kesempatan untuk memeriksa berkasnya.",
+        "Meminta izin untuk hal yang jawabannya sudah jelas: sistem sudah terkunci.",
+        "Terlihat membantu, tetapi berkas diterima di luar sistem resmi tanpa tanda terima."
+      ],
+      "tip": "Sesudah loket tutup: jangan memproses di luar sistem, tetapi bantu yang sah agar besok warga cukup datang sekali."
+    },
+    {
+      "id": "LAT-TKP-PEL-P05-06",
+      "scores": [
+        2,
+        1,
+        4,
+        5,
+        3
+      ],
+      "bestIndex": 3,
+      "bestLetter": "D",
+      "explanation": "Pilih tindakan yang paling solutif, profesional, dan sesuai indikator Pelayanan Publik menurut kisi-kisi SKD CPNS.",
+      "optionExplanations": [
+        "Terlihat cepat, tetapi melewatkan pencocokan data yang diwajibkan.",
+        "Menolak dengan alasan keliru, padahal aturan menyediakan jalan pengganti.",
+        "Sah, tetapi bapak itu harus menunggu padahal bisa dicairkan hari itu.",
+        "Jalan resmi dipakai, dan bantuan diterima tanpa harus datang lagi.",
+        "Melempar ke orang lain, padahal Ratih sendiri berwenang mencairkan."
+      ],
+      "tip": "Bila aturan sudah menyediakan jalan pengganti, pakai jalan itu dan selesaikan urusan warga hari itu."
+    },
+    {
+      "id": "LAT-TKP-PEL-P05-07",
+      "scores": [
+        3,
+        5,
+        4,
+        2,
+        1
+      ],
+      "bestIndex": 1,
+      "bestLetter": "B",
+      "explanation": "Pilih tindakan yang paling solutif, profesional, dan sesuai indikator Pelayanan Publik menurut kisi-kisi SKD CPNS.",
+      "optionExplanations": [
+        "Melempar, padahal unit pengaduan memang tempatnya melapor.",
+        "Laporan bisa diperiksa, pelapor aman, dan ia bisa memantau tindak lanjutnya.",
+        "Arahnya benar, tetapi kerahasiaan pelapor tidak ditegaskan dan ia tidak punya cara memantau.",
+        "Terlihat tegas, tetapi bisa membocorkan pelapor sebelum ada pemeriksaan resmi.",
+        "Mengabaikan laporan dan menekan pelapor."
+      ],
+      "tip": "Laporan tuduhan: catat yang bisa diperiksa, jaga identitas pelapor, dan beri nomor laporan agar bisa dipantau."
+    },
+    {
+      "id": "LAT-TKP-PEL-P05-08",
+      "scores": [
+        2,
+        4,
+        1,
+        3,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Pilih tindakan yang paling solutif, profesional, dan sesuai indikator Pelayanan Publik menurut kisi-kisi SKD CPNS.",
+      "optionExplanations": [
+        "Menyalahkan warga tanpa membantu.",
+        "Sesuai aturan, tetapi membuatnya mengantre lagi dari awal.",
+        "Warga sampai di layanan yang tepat tanpa kehilangan waktu lagi.",
+        "Terlihat melayani, tetapi tidak menjawab kebutuhannya.",
+        "Benar, tetapi belum dipastikan bapak itu diterima di sana."
+      ],
+      "tip": "Warga salah tempat: antar ke loket yang benar dan pastikan ia diterima, bila tugasmu memungkinkan."
+    },
+    {
+      "id": "LAT-TKP-PEL-P05-09",
+      "scores": [
+        3,
+        2,
+        5,
+        4,
+        1
+      ],
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Pilih tindakan yang paling solutif, profesional, dan sesuai indikator Pelayanan Publik menurut kisi-kisi SKD CPNS.",
+      "optionExplanations": [
+        "Berguna untuk jangka panjang, tetapi lansia tetap berdiri hari ini.",
+        "Sopan, tetapi tidak mengubah apa pun.",
+        "Penyebabnya diatasi langsung, dan lansia bisa menunggu dengan duduk.",
+        "Peduli, tetapi tidak menambah tempat duduk dan merepotkan warga lain.",
+        "Abai, padahal sarananya ada di tangannya."
+      ],
+      "tip": "Bila penyebab masalah bisa kamu atasi sendiri dengan sarana yang ada, atasi saat itu juga."
+    },
+    {
+      "id": "LAT-TKP-PEL-P05-10",
+      "scores": [
+        5,
+        4,
+        1,
+        3,
+        2
+      ],
+      "bestIndex": 0,
+      "bestLetter": "A",
+      "explanation": "Pilih tindakan yang paling solutif, profesional, dan sesuai indikator Pelayanan Publik menurut kisi-kisi SKD CPNS.",
+      "optionExplanations": [
+        "Kesalahan kantor diakui, dan urusan ibu itu selesai hari itu.",
+        "Urusannya selesai, tetapi kerugian warga akibat kesalahan kantor tidak diakui.",
+        "Melempar tanggung jawab dan tidak melayani.",
+        "Sesuai urutan, tetapi warga menanggung akibat kesalahan kantor.",
+        "Menyalahkan rekan di depan warga."
+      ],
+      "tip": "Kesalahan rekan tetap tanggung jawab kantor: minta maaf, lalu langsung selesaikan urusan warga."
+    }
+  ]
+}

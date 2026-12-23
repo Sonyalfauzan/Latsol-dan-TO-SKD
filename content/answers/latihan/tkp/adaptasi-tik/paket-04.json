@@ -1,0 +1,215 @@
+{
+  "packageId": "LAT-TKP-adaptasi-tik-P04",
+  "answers": [
+    {
+      "id": "LAT-TKP-ADA-P04-01",
+      "scores": [
+        3,
+        5,
+        2,
+        1,
+        4
+      ],
+      "bestIndex": 1,
+      "bestLetter": "B",
+      "explanation": "Pesan mencurigakan menyasar banyak pegawai. Yang diuji: memastikan lewat kanal resmi dan melindungi rekan, bukan sekadar menghindar.",
+      "optionExplanations": [
+        "Bertanya kepada pengirim yang belum jelas, bukan kanal resmi.",
+        "Verifikasi lewat kanal resmi dan melindungi rekan.",
+        "Membuka tautan berbahaya tetap berisiko.",
+        "Menyerahkan data kepada pihak yang belum jelas.",
+        "Aman untuk diri sendiri, tetapi rekan tetap berisiko."
+      ],
+      "tip": "Pesan aneh minta data: jangan klik, pastikan ke kanal resmi, dan ingatkan rekan yang ikut menerima."
+    },
+    {
+      "id": "LAT-TKP-ADA-P04-02",
+      "scores": [
+        3,
+        2,
+        5,
+        1,
+        4
+      ],
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Ada data pribadi dan permintaan berbagi ke grup yang berisi pihak luar. Yang diuji: memenuhi kebutuhan rekan tanpa membuka data yang tidak perlu.",
+      "optionExplanations": [
+        "Data aman, tetapi kebutuhan rapat diabaikan.",
+        "Masih membuka data pribadi kepada pihak luar.",
+        "Kebutuhan rapat terpenuhi dan data pribadi terlindungi.",
+        "Membocorkan data pribadi kepada pihak luar.",
+        "Lebih aman, tetapi data pribadi tetap ikut terkirim."
+      ],
+      "tip": "Data pribadi diminta: berikan hanya yang dibutuhkan, tanpa membuka data pribadi."
+    },
+    {
+      "id": "LAT-TKP-ADA-P04-03",
+      "scores": [
+        5,
+        1,
+        3,
+        4,
+        2
+      ],
+      "bestIndex": 0,
+      "bestLetter": "A",
+      "explanation": "Hasil AI memuat kesalahan dan akan dibagikan ke publik. Yang diuji: tetap memanfaatkan AI tetapi memeriksa hasilnya dengan sumber asli.",
+      "optionExplanations": [
+        "Satu kesalahan diperbaiki, tetapi bagian lain belum dicek.",
+        "Memakai AI sebagai bantuan dan memastikan isinya benar.",
+        "Kesalahan dibiarkan, hanya diberi peringatan.",
+        "Menyebarkan informasi keliru kepada publik.",
+        "Aman, tetapi menolak manfaat teknologi."
+      ],
+      "tip": "Hasil AI keliru: pakai sebagai bahan awal, periksa seluruhnya dengan sumber asli sebelum dibagikan."
+    },
+    {
+      "id": "LAT-TKP-ADA-P04-04",
+      "scores": [
+        5,
+        2,
+        4,
+        3,
+        1
+      ],
+      "bestIndex": 0,
+      "bestLetter": "A",
+      "explanation": "Ada godaan memakai konten tanpa lisensi, padahal ada jalur resmi. Yang diuji: memakai yang sah lewat prosedur yang benar.",
+      "optionExplanations": [
+        "Sah dan tugas tetap selesai sesuai rencana.",
+        "Tetap melanggar lisensi, hanya disamarkan.",
+        "Sah, tetapi hasil kurang maksimal padahal ada jalur resmi.",
+        "Aman, tetapi menghindari masalah, bukan menyelesaikannya.",
+        "Memakai konten ilegal untuk kegiatan instansi."
+      ],
+      "tip": "Konten berbayar: ajukan lewat anggaran resmi, jangan pakai yang ilegal."
+    },
+    {
+      "id": "LAT-TKP-ADA-P04-05",
+      "scores": [
+        2,
+        4,
+        5,
+        3,
+        1
+      ],
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Ada kabar keliru yang bisa merugikan warga. Yang diuji: memastikan ke sumber resmi lalu meluruskan, bukan diam atau sekadar mengingatkan.",
+      "optionExplanations": [
+        "Membiarkan kabar keliru merugikan warga.",
+        "Mencegah kerugian, tetapi tidak meluruskan informasinya.",
+        "Cek dulu, lalu luruskan dengan sumber resmi.",
+        "Hanya melindungi sebagian kecil warga.",
+        "Ikut menyebarkan kabar keliru."
+      ],
+      "tip": "Kabar keliru di grup: pastikan ke sumber resmi, lalu luruskan dengan menyertakan sumbernya."
+    },
+    {
+      "id": "LAT-TKP-ADA-P04-06",
+      "scores": [
+        1,
+        3,
+        2,
+        5,
+        4
+      ],
+      "bestIndex": 3,
+      "bestLetter": "D",
+      "explanation": "Masalahnya: jadwal tidak terlihat oleh semua unit. Yang diuji: memilih solusi teknologi yang menyentuh akar masalah.",
+      "optionExplanations": [
+        "Mengabaikan masalah yang berulang.",
+        "Masih bergantung pada satu petugas dan buku.",
+        "Imbauan tanpa menyelesaikan masalah.",
+        "Solusi digital yang menyentuh akar masalah.",
+        "Membantu, tetapi jadwal bisa berubah setelah dikirim."
+      ],
+      "tip": "Jadwal bentrok karena tidak terlihat: buat sistem pemesanan daring yang bisa dilihat semua unit."
+    },
+    {
+      "id": "LAT-TKP-ADA-P04-07",
+      "scores": [
+        1,
+        4,
+        2,
+        3,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Layanan digital ada, tetapi sebagian warga belum mampu memakainya. Yang diuji: memudahkan warga sambil tetap menjalankan layanan digital.",
+      "optionExplanations": [
+        "Warga kehilangan hak menyampaikan aduan.",
+        "Membantu, tetapi warga lansia tetap bisa kesulitan.",
+        "Warga dibiarkan tanpa bantuan.",
+        "Aduan tertunda dan beban dilempar ke keluarga.",
+        "Aduan tersampaikan dan warga ikut belajar."
+      ],
+      "tip": "Warga belum melek digital: dampingi langsung dan beri panduan sederhana, layanan digital tetap jalan."
+    },
+    {
+      "id": "LAT-TKP-ADA-P04-08",
+      "scores": [
+        5,
+        2,
+        4,
+        3,
+        1
+      ],
+      "bestIndex": 0,
+      "bestLetter": "A",
+      "explanation": "Dua sumber data berbeda dan laporan akan dipakai kantor pusat. Yang diuji: menelusuri perbedaan sebelum melapor.",
+      "optionExplanations": [
+        "Melaporkan data tanpa memastikan kebenarannya.",
+        "Jujur, tetapi penyebab selisih belum dicari.",
+        "Melempar keputusan tanpa menelusuri data.",
+        "Ditelusuri dulu, laporan akurat.",
+        "Memilih satu sumber tanpa memeriksa."
+      ],
+      "tip": "Data berbeda antarsumber: bandingkan dan telusuri penyebabnya sebelum menyusun laporan."
+    },
+    {
+      "id": "LAT-TKP-ADA-P04-09",
+      "scores": [
+        4,
+        2,
+        3,
+        1,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Rekaman berisi informasi terbatas diminta dibagikan luas. Yang diuji: mengatur akses sesuai kebutuhan tanpa menghalangi yang berhak.",
+      "optionExplanations": [
+        "Aman, tetapi solusi terbatas.",
+        "Data kantor keluar dari penyimpanan resmi.",
+        "Masih membuka informasi terbatas ke banyak orang.",
+        "Membocorkan informasi terbatas.",
+        "Akses dibatasi dan yang berhak tetap terlayani."
+      ],
+      "tip": "Rekaman terbatas: beri akses hanya kepada yang berhak, bukan ke grup umum."
+    },
+    {
+      "id": "LAT-TKP-ADA-P04-10",
+      "scores": [
+        4,
+        2,
+        5,
+        1,
+        3
+      ],
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Akun yang dibiarkan terbuka membahayakan data warga. Yang diuji: menjaga keamanan akun sekaligus memperbaiki kebiasaan tim.",
+      "optionExplanations": [
+        "Aman, tetapi kebiasaan tidak berubah.",
+        "Akun tetap terbuka dan berisiko.",
+        "Data aman dan kebiasaan tim diperbaiki.",
+        "Menyalahgunakan akun orang lain.",
+        "Melempar ke atasan tanpa menyelesaikan langsung."
+      ],
+      "tip": "Akun dibiarkan terbuka: keluarkan akun itu dan sepakati kebiasaan aman bersama rekan."
+    }
+  ]
+}

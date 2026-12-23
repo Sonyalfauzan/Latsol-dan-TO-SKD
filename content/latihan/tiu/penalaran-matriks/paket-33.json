@@ -1,0 +1,1149 @@
+{
+  "packageId": "LAT-TIU-PMAT-P33",
+  "subtest": "TIU",
+  "materi": "Penalaran Matriks",
+  "difficulty": "Menengah",
+  "questionCount": 10,
+  "questions": [
+    {
+      "id": "LAT-TIU-PMAT-P33-01",
+      "subtest": "TIU",
+      "materi": "Penalaran Matriks",
+      "topic": "Kemampuan Figural — Penalaran Matriks",
+      "difficulty": "Menengah",
+      "question": "Matriks penalaran 3×3 (LAT-TIU-PMAT-P33-01): Pilih gambar yang tepat untuk mengisi kotak bertanda tanya.",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/LAT-TIU-PMAT-P33-01.svg",
+        "type": "matrix",
+        "frames": [
+          {
+            "s": "triangle",
+            "r": 330,
+            "f": "solid",
+            "d": 1,
+            "c": "#0369a1"
+          },
+          {
+            "s": "triangle",
+            "r": 105,
+            "f": "hatch",
+            "d": 2,
+            "c": "#0369a1"
+          },
+          {
+            "s": "triangle",
+            "r": 240,
+            "f": "outline",
+            "d": 3,
+            "c": "#0369a1"
+          },
+          {
+            "s": "pentagon",
+            "r": 15,
+            "f": "hatch",
+            "d": 2,
+            "c": "#0369a1"
+          },
+          {
+            "s": "pentagon",
+            "r": 150,
+            "f": "outline",
+            "d": 3,
+            "c": "#0369a1"
+          },
+          {
+            "s": "pentagon",
+            "r": 285,
+            "f": "solid",
+            "d": 4,
+            "c": "#0369a1"
+          },
+          {
+            "s": "pentagon",
+            "r": 60,
+            "f": "outline",
+            "d": 3,
+            "c": "#0f766e"
+          },
+          {
+            "s": "pentagon",
+            "r": 195,
+            "f": "solid",
+            "d": 4,
+            "c": "#0f766e"
+          }
+        ],
+        "opts": [
+          {
+            "s": "square",
+            "r": 330,
+            "f": "hatch",
+            "d": 5,
+            "c": "#0f766e"
+          },
+          {
+            "s": "pentagon",
+            "r": 330,
+            "f": "solid",
+            "d": 5,
+            "c": "#0f766e"
+          },
+          {
+            "s": "pentagon",
+            "r": 330,
+            "f": "hatch",
+            "d": 4,
+            "c": "#0f766e"
+          },
+          {
+            "s": "pentagon",
+            "r": 60,
+            "f": "hatch",
+            "d": 5,
+            "c": "#0f766e"
+          },
+          {
+            "s": "pentagon",
+            "r": 330,
+            "f": "hatch",
+            "d": 5,
+            "c": "#0f766e"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LAT-TIU-PMAT-P33-02",
+      "subtest": "TIU",
+      "materi": "Penalaran Matriks",
+      "topic": "Kemampuan Figural — Penalaran Matriks",
+      "difficulty": "Menengah",
+      "question": "Matriks penalaran 3×3 (LAT-TIU-PMAT-P33-02): Pilih gambar yang tepat untuk mengisi kotak bertanda tanya.",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/LAT-TIU-PMAT-P33-02.svg",
+        "type": "matrix",
+        "frames": [
+          {
+            "s": "diamond",
+            "r": 300,
+            "f": "solid",
+            "d": 1,
+            "c": "#1e40af"
+          },
+          {
+            "s": "diamond",
+            "r": 15,
+            "f": "hatch",
+            "d": 2,
+            "c": "#1e40af"
+          },
+          {
+            "s": "diamond",
+            "r": 90,
+            "f": "outline",
+            "d": 3,
+            "c": "#1e40af"
+          },
+          {
+            "s": "square",
+            "r": 0,
+            "f": "hatch",
+            "d": 2,
+            "c": "#4338ca"
+          },
+          {
+            "s": "square",
+            "r": 75,
+            "f": "outline",
+            "d": 3,
+            "c": "#4338ca"
+          },
+          {
+            "s": "square",
+            "r": 150,
+            "f": "solid",
+            "d": 4,
+            "c": "#4338ca"
+          },
+          {
+            "s": "square",
+            "r": 60,
+            "f": "outline",
+            "d": 3,
+            "c": "#0f766e"
+          },
+          {
+            "s": "square",
+            "r": 135,
+            "f": "solid",
+            "d": 4,
+            "c": "#0f766e"
+          }
+        ],
+        "opts": [
+          {
+            "s": "square",
+            "r": 300,
+            "f": "hatch",
+            "d": 5,
+            "c": "#0f766e"
+          },
+          {
+            "s": "square",
+            "r": 210,
+            "f": "hatch",
+            "d": 4,
+            "c": "#0f766e"
+          },
+          {
+            "s": "diamond",
+            "r": 210,
+            "f": "hatch",
+            "d": 5,
+            "c": "#0f766e"
+          },
+          {
+            "s": "square",
+            "r": 210,
+            "f": "hatch",
+            "d": 5,
+            "c": "#0f766e"
+          },
+          {
+            "s": "square",
+            "r": 210,
+            "f": "solid",
+            "d": 5,
+            "c": "#0f766e"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LAT-TIU-PMAT-P33-03",
+      "subtest": "TIU",
+      "materi": "Penalaran Matriks",
+      "topic": "Kemampuan Figural — Penalaran Matriks",
+      "difficulty": "Menengah",
+      "question": "Matriks penalaran 3×3 (LAT-TIU-PMAT-P33-03): Pilih gambar yang tepat untuk mengisi kotak bertanda tanya.",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/LAT-TIU-PMAT-P33-03.svg",
+        "type": "matrix",
+        "frames": [
+          {
+            "s": "hexagon",
+            "r": 45,
+            "f": "hatch",
+            "d": 1,
+            "c": "#be123c"
+          },
+          {
+            "s": "hexagon",
+            "r": 90,
+            "f": "outline",
+            "d": 2,
+            "c": "#be123c"
+          },
+          {
+            "s": "hexagon",
+            "r": 135,
+            "f": "solid",
+            "d": 3,
+            "c": "#be123c"
+          },
+          {
+            "s": "circle",
+            "r": 60,
+            "f": "outline",
+            "d": 2,
+            "c": "#0369a1"
+          },
+          {
+            "s": "circle",
+            "r": 105,
+            "f": "solid",
+            "d": 3,
+            "c": "#0369a1"
+          },
+          {
+            "s": "circle",
+            "r": 150,
+            "f": "hatch",
+            "d": 4,
+            "c": "#0369a1"
+          },
+          {
+            "s": "square",
+            "r": 75,
+            "f": "solid",
+            "d": 3,
+            "c": "#1e40af"
+          },
+          {
+            "s": "square",
+            "r": 120,
+            "f": "hatch",
+            "d": 4,
+            "c": "#1e40af"
+          }
+        ],
+        "opts": [
+          {
+            "s": "diamond",
+            "r": 165,
+            "f": "outline",
+            "d": 5,
+            "c": "#1e40af"
+          },
+          {
+            "s": "square",
+            "r": 255,
+            "f": "outline",
+            "d": 5,
+            "c": "#1e40af"
+          },
+          {
+            "s": "square",
+            "r": 165,
+            "f": "outline",
+            "d": 4,
+            "c": "#1e40af"
+          },
+          {
+            "s": "square",
+            "r": 165,
+            "f": "solid",
+            "d": 5,
+            "c": "#1e40af"
+          },
+          {
+            "s": "square",
+            "r": 165,
+            "f": "outline",
+            "d": 5,
+            "c": "#1e40af"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LAT-TIU-PMAT-P33-04",
+      "subtest": "TIU",
+      "materi": "Penalaran Matriks",
+      "topic": "Kemampuan Figural — Penalaran Matriks",
+      "difficulty": "Menengah",
+      "question": "Matriks penalaran 3×3 (LAT-TIU-PMAT-P33-04): Pilih gambar yang tepat untuk mengisi kotak bertanda tanya.",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/LAT-TIU-PMAT-P33-04.svg",
+        "type": "matrix",
+        "frames": [
+          {
+            "s": "square",
+            "r": 240,
+            "f": "outline",
+            "d": 0,
+            "c": "#0369a1"
+          },
+          {
+            "s": "square",
+            "r": 45,
+            "f": "solid",
+            "d": 1,
+            "c": "#0369a1"
+          },
+          {
+            "s": "square",
+            "r": 210,
+            "f": "hatch",
+            "d": 2,
+            "c": "#0369a1"
+          },
+          {
+            "s": "diamond",
+            "r": 255,
+            "f": "solid",
+            "d": 1,
+            "c": "#1e40af"
+          },
+          {
+            "s": "diamond",
+            "r": 60,
+            "f": "hatch",
+            "d": 2,
+            "c": "#1e40af"
+          },
+          {
+            "s": "diamond",
+            "r": 225,
+            "f": "outline",
+            "d": 3,
+            "c": "#1e40af"
+          },
+          {
+            "s": "square",
+            "r": 270,
+            "f": "hatch",
+            "d": 2,
+            "c": "#4338ca"
+          },
+          {
+            "s": "square",
+            "r": 75,
+            "f": "outline",
+            "d": 3,
+            "c": "#4338ca"
+          }
+        ],
+        "opts": [
+          {
+            "s": "diamond",
+            "r": 240,
+            "f": "solid",
+            "d": 4,
+            "c": "#4338ca"
+          },
+          {
+            "s": "square",
+            "r": 330,
+            "f": "solid",
+            "d": 4,
+            "c": "#4338ca"
+          },
+          {
+            "s": "square",
+            "r": 240,
+            "f": "solid",
+            "d": 3,
+            "c": "#4338ca"
+          },
+          {
+            "s": "square",
+            "r": 240,
+            "f": "solid",
+            "d": 4,
+            "c": "#4338ca"
+          },
+          {
+            "s": "square",
+            "r": 240,
+            "f": "hatch",
+            "d": 4,
+            "c": "#4338ca"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LAT-TIU-PMAT-P33-05",
+      "subtest": "TIU",
+      "materi": "Penalaran Matriks",
+      "topic": "Kemampuan Figural — Penalaran Matriks",
+      "difficulty": "Menengah",
+      "question": "Matriks penalaran 3×3 (LAT-TIU-PMAT-P33-05): Pilih gambar yang tepat untuk mengisi kotak bertanda tanya.",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/LAT-TIU-PMAT-P33-05.svg",
+        "type": "matrix",
+        "frames": [
+          {
+            "s": "diamond",
+            "r": 60,
+            "f": "outline",
+            "d": 0,
+            "c": "#0369a1"
+          },
+          {
+            "s": "diamond",
+            "r": 150,
+            "f": "solid",
+            "d": 1,
+            "c": "#0369a1"
+          },
+          {
+            "s": "diamond",
+            "r": 240,
+            "f": "hatch",
+            "d": 2,
+            "c": "#0369a1"
+          },
+          {
+            "s": "diamond",
+            "r": 75,
+            "f": "solid",
+            "d": 1,
+            "c": "#4338ca"
+          },
+          {
+            "s": "diamond",
+            "r": 165,
+            "f": "hatch",
+            "d": 2,
+            "c": "#4338ca"
+          },
+          {
+            "s": "diamond",
+            "r": 255,
+            "f": "outline",
+            "d": 3,
+            "c": "#4338ca"
+          },
+          {
+            "s": "circle",
+            "r": 90,
+            "f": "hatch",
+            "d": 2,
+            "c": "#b45309"
+          },
+          {
+            "s": "circle",
+            "r": 180,
+            "f": "outline",
+            "d": 3,
+            "c": "#b45309"
+          }
+        ],
+        "opts": [
+          {
+            "s": "circle",
+            "r": 270,
+            "f": "solid",
+            "d": 3,
+            "c": "#b45309"
+          },
+          {
+            "s": "circle",
+            "r": 270,
+            "f": "solid",
+            "d": 4,
+            "c": "#b45309"
+          },
+          {
+            "s": "square",
+            "r": 270,
+            "f": "solid",
+            "d": 4,
+            "c": "#b45309"
+          },
+          {
+            "s": "circle",
+            "r": 0,
+            "f": "solid",
+            "d": 4,
+            "c": "#b45309"
+          },
+          {
+            "s": "circle",
+            "r": 270,
+            "f": "hatch",
+            "d": 4,
+            "c": "#b45309"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LAT-TIU-PMAT-P33-06",
+      "subtest": "TIU",
+      "materi": "Penalaran Matriks",
+      "topic": "Kemampuan Figural — Penalaran Matriks",
+      "difficulty": "Menengah",
+      "question": "Matriks penalaran 3×3 (LAT-TIU-PMAT-P33-06): Pilih gambar yang tepat untuk mengisi kotak bertanda tanya.",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/LAT-TIU-PMAT-P33-06.svg",
+        "type": "matrix",
+        "frames": [
+          {
+            "s": "diamond",
+            "r": 180,
+            "f": "solid",
+            "d": 1,
+            "c": "#be123c"
+          },
+          {
+            "s": "diamond",
+            "r": 195,
+            "f": "hatch",
+            "d": 2,
+            "c": "#be123c"
+          },
+          {
+            "s": "diamond",
+            "r": 210,
+            "f": "outline",
+            "d": 3,
+            "c": "#be123c"
+          },
+          {
+            "s": "triangle",
+            "r": 240,
+            "f": "hatch",
+            "d": 2,
+            "c": "#0f766e"
+          },
+          {
+            "s": "triangle",
+            "r": 255,
+            "f": "outline",
+            "d": 3,
+            "c": "#0f766e"
+          },
+          {
+            "s": "triangle",
+            "r": 270,
+            "f": "solid",
+            "d": 4,
+            "c": "#0f766e"
+          },
+          {
+            "s": "circle",
+            "r": 300,
+            "f": "outline",
+            "d": 3,
+            "c": "#be123c"
+          },
+          {
+            "s": "circle",
+            "r": 315,
+            "f": "solid",
+            "d": 4,
+            "c": "#be123c"
+          }
+        ],
+        "opts": [
+          {
+            "s": "circle",
+            "r": 330,
+            "f": "hatch",
+            "d": 4,
+            "c": "#be123c"
+          },
+          {
+            "s": "circle",
+            "r": 330,
+            "f": "hatch",
+            "d": 5,
+            "c": "#be123c"
+          },
+          {
+            "s": "circle",
+            "r": 330,
+            "f": "solid",
+            "d": 5,
+            "c": "#be123c"
+          },
+          {
+            "s": "square",
+            "r": 330,
+            "f": "hatch",
+            "d": 5,
+            "c": "#be123c"
+          },
+          {
+            "s": "circle",
+            "r": 60,
+            "f": "hatch",
+            "d": 5,
+            "c": "#be123c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LAT-TIU-PMAT-P33-07",
+      "subtest": "TIU",
+      "materi": "Penalaran Matriks",
+      "topic": "Kemampuan Figural — Penalaran Matriks",
+      "difficulty": "Menengah",
+      "question": "Matriks penalaran 3×3 (LAT-TIU-PMAT-P33-07): Pilih gambar yang tepat untuk mengisi kotak bertanda tanya.",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/LAT-TIU-PMAT-P33-07.svg",
+        "type": "matrix",
+        "frames": [
+          {
+            "s": "square",
+            "r": 0,
+            "f": "solid",
+            "d": 1,
+            "c": "#1e40af"
+          },
+          {
+            "s": "square",
+            "r": 120,
+            "f": "hatch",
+            "d": 2,
+            "c": "#1e40af"
+          },
+          {
+            "s": "square",
+            "r": 240,
+            "f": "outline",
+            "d": 3,
+            "c": "#1e40af"
+          },
+          {
+            "s": "diamond",
+            "r": 15,
+            "f": "hatch",
+            "d": 2,
+            "c": "#0f766e"
+          },
+          {
+            "s": "diamond",
+            "r": 135,
+            "f": "outline",
+            "d": 3,
+            "c": "#0f766e"
+          },
+          {
+            "s": "diamond",
+            "r": 255,
+            "f": "solid",
+            "d": 4,
+            "c": "#0f766e"
+          },
+          {
+            "s": "triangle",
+            "r": 30,
+            "f": "outline",
+            "d": 3,
+            "c": "#4338ca"
+          },
+          {
+            "s": "triangle",
+            "r": 150,
+            "f": "solid",
+            "d": 4,
+            "c": "#4338ca"
+          }
+        ],
+        "opts": [
+          {
+            "s": "triangle",
+            "r": 270,
+            "f": "solid",
+            "d": 5,
+            "c": "#4338ca"
+          },
+          {
+            "s": "triangle",
+            "r": 270,
+            "f": "hatch",
+            "d": 4,
+            "c": "#4338ca"
+          },
+          {
+            "s": "triangle",
+            "r": 270,
+            "f": "hatch",
+            "d": 5,
+            "c": "#4338ca"
+          },
+          {
+            "s": "square",
+            "r": 270,
+            "f": "hatch",
+            "d": 5,
+            "c": "#4338ca"
+          },
+          {
+            "s": "triangle",
+            "r": 0,
+            "f": "hatch",
+            "d": 5,
+            "c": "#4338ca"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LAT-TIU-PMAT-P33-08",
+      "subtest": "TIU",
+      "materi": "Penalaran Matriks",
+      "topic": "Kemampuan Figural — Penalaran Matriks",
+      "difficulty": "Menengah",
+      "question": "Matriks penalaran 3×3 (LAT-TIU-PMAT-P33-08): Pilih gambar yang tepat untuk mengisi kotak bertanda tanya.",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/LAT-TIU-PMAT-P33-08.svg",
+        "type": "matrix",
+        "frames": [
+          {
+            "s": "pentagon",
+            "r": 30,
+            "f": "hatch",
+            "d": 1,
+            "c": "#be123c"
+          },
+          {
+            "s": "pentagon",
+            "r": 150,
+            "f": "outline",
+            "d": 2,
+            "c": "#be123c"
+          },
+          {
+            "s": "pentagon",
+            "r": 270,
+            "f": "solid",
+            "d": 3,
+            "c": "#be123c"
+          },
+          {
+            "s": "pentagon",
+            "r": 45,
+            "f": "outline",
+            "d": 2,
+            "c": "#be123c"
+          },
+          {
+            "s": "pentagon",
+            "r": 165,
+            "f": "solid",
+            "d": 3,
+            "c": "#be123c"
+          },
+          {
+            "s": "pentagon",
+            "r": 285,
+            "f": "hatch",
+            "d": 4,
+            "c": "#be123c"
+          },
+          {
+            "s": "square",
+            "r": 60,
+            "f": "solid",
+            "d": 3,
+            "c": "#b45309"
+          },
+          {
+            "s": "square",
+            "r": 180,
+            "f": "hatch",
+            "d": 4,
+            "c": "#b45309"
+          }
+        ],
+        "opts": [
+          {
+            "s": "square",
+            "r": 300,
+            "f": "solid",
+            "d": 5,
+            "c": "#b45309"
+          },
+          {
+            "s": "square",
+            "r": 300,
+            "f": "outline",
+            "d": 4,
+            "c": "#b45309"
+          },
+          {
+            "s": "square",
+            "r": 30,
+            "f": "outline",
+            "d": 5,
+            "c": "#b45309"
+          },
+          {
+            "s": "diamond",
+            "r": 300,
+            "f": "outline",
+            "d": 5,
+            "c": "#b45309"
+          },
+          {
+            "s": "square",
+            "r": 300,
+            "f": "outline",
+            "d": 5,
+            "c": "#b45309"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LAT-TIU-PMAT-P33-09",
+      "subtest": "TIU",
+      "materi": "Penalaran Matriks",
+      "topic": "Kemampuan Figural — Penalaran Matriks",
+      "difficulty": "Menengah",
+      "question": "Matriks penalaran 3×3 (LAT-TIU-PMAT-P33-09): Pilih gambar yang tepat untuk mengisi kotak bertanda tanya.",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/LAT-TIU-PMAT-P33-09.svg",
+        "type": "matrix",
+        "frames": [
+          {
+            "s": "hexagon",
+            "r": 0,
+            "f": "hatch",
+            "d": 1,
+            "c": "#be123c"
+          },
+          {
+            "s": "hexagon",
+            "r": 30,
+            "f": "outline",
+            "d": 2,
+            "c": "#be123c"
+          },
+          {
+            "s": "hexagon",
+            "r": 60,
+            "f": "solid",
+            "d": 3,
+            "c": "#be123c"
+          },
+          {
+            "s": "circle",
+            "r": 15,
+            "f": "outline",
+            "d": 2,
+            "c": "#0369a1"
+          },
+          {
+            "s": "circle",
+            "r": 45,
+            "f": "solid",
+            "d": 3,
+            "c": "#0369a1"
+          },
+          {
+            "s": "circle",
+            "r": 75,
+            "f": "hatch",
+            "d": 4,
+            "c": "#0369a1"
+          },
+          {
+            "s": "square",
+            "r": 30,
+            "f": "solid",
+            "d": 3,
+            "c": "#1e40af"
+          },
+          {
+            "s": "square",
+            "r": 60,
+            "f": "hatch",
+            "d": 4,
+            "c": "#1e40af"
+          }
+        ],
+        "opts": [
+          {
+            "s": "square",
+            "r": 90,
+            "f": "solid",
+            "d": 5,
+            "c": "#1e40af"
+          },
+          {
+            "s": "square",
+            "r": 90,
+            "f": "outline",
+            "d": 5,
+            "c": "#1e40af"
+          },
+          {
+            "s": "square",
+            "r": 90,
+            "f": "outline",
+            "d": 4,
+            "c": "#1e40af"
+          },
+          {
+            "s": "square",
+            "r": 180,
+            "f": "outline",
+            "d": 5,
+            "c": "#1e40af"
+          },
+          {
+            "s": "diamond",
+            "r": 90,
+            "f": "outline",
+            "d": 5,
+            "c": "#1e40af"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LAT-TIU-PMAT-P33-10",
+      "subtest": "TIU",
+      "materi": "Penalaran Matriks",
+      "topic": "Kemampuan Figural — Penalaran Matriks",
+      "difficulty": "Menengah",
+      "question": "Matriks penalaran 3×3 (LAT-TIU-PMAT-P33-10): Pilih gambar yang tepat untuk mengisi kotak bertanda tanya.",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/LAT-TIU-PMAT-P33-10.svg",
+        "type": "matrix",
+        "frames": [
+          {
+            "s": "hexagon",
+            "r": 75,
+            "f": "hatch",
+            "d": 1,
+            "c": "#b45309"
+          },
+          {
+            "s": "hexagon",
+            "r": 150,
+            "f": "outline",
+            "d": 2,
+            "c": "#b45309"
+          },
+          {
+            "s": "hexagon",
+            "r": 225,
+            "f": "solid",
+            "d": 3,
+            "c": "#b45309"
+          },
+          {
+            "s": "pentagon",
+            "r": 90,
+            "f": "outline",
+            "d": 2,
+            "c": "#4338ca"
+          },
+          {
+            "s": "pentagon",
+            "r": 165,
+            "f": "solid",
+            "d": 3,
+            "c": "#4338ca"
+          },
+          {
+            "s": "pentagon",
+            "r": 240,
+            "f": "hatch",
+            "d": 4,
+            "c": "#4338ca"
+          },
+          {
+            "s": "pentagon",
+            "r": 105,
+            "f": "solid",
+            "d": 3,
+            "c": "#b45309"
+          },
+          {
+            "s": "pentagon",
+            "r": 180,
+            "f": "hatch",
+            "d": 4,
+            "c": "#b45309"
+          }
+        ],
+        "opts": [
+          {
+            "s": "pentagon",
+            "r": 255,
+            "f": "outline",
+            "d": 4,
+            "c": "#b45309"
+          },
+          {
+            "s": "pentagon",
+            "r": 345,
+            "f": "outline",
+            "d": 5,
+            "c": "#b45309"
+          },
+          {
+            "s": "square",
+            "r": 255,
+            "f": "outline",
+            "d": 5,
+            "c": "#b45309"
+          },
+          {
+            "s": "pentagon",
+            "r": 255,
+            "f": "outline",
+            "d": 5,
+            "c": "#b45309"
+          },
+          {
+            "s": "pentagon",
+            "r": 255,
+            "f": "solid",
+            "d": 5,
+            "c": "#b45309"
+          }
+        ]
+      }
+    }
+  ]
+}

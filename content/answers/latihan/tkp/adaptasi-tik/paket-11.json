@@ -1,0 +1,215 @@
+{
+  "packageId": "LAT-TKP-adaptasi-tik-P11",
+  "answers": [
+    {
+      "id": "LAT-TKP-ADA-P11-01",
+      "scores": [
+        3,
+        5,
+        4,
+        2,
+        1
+      ],
+      "bestIndex": 1,
+      "bestLetter": "B",
+      "explanation": "Masukan pengguna digital perlu diolah dan diteruskan. Yang diuji: mengumpulkan pola keluhan, meneruskannya ke pengembang, dan menanggapi pengguna.",
+      "optionExplanations": [
+        "Menanggapi tanpa meneruskan masalah.",
+        "Diteruskan dengan data dan pengguna ditanggapi.",
+        "Diteruskan, pengguna belum ditanggapi.",
+        "Membebankan kepada pengguna.",
+        "Lepas tangan."
+      ],
+      "tip": "Ulasan buruk dengan keluhan sama: rangkum polanya untuk pengembang dan tanggapi pengguna."
+    },
+    {
+      "id": "LAT-TKP-ADA-P11-02",
+      "scores": [
+        5,
+        3,
+        2,
+        1,
+        4
+      ],
+      "bestIndex": 0,
+      "bestLetter": "A",
+      "explanation": "Teknologi harus menyesuaikan kondisi pengguna. Yang diuji: memilih cara yang tetap menjangkau peserta dengan sarana yang ada.",
+      "optionExplanations": [
+        "Menjangkau peserta dengan sarana yang ada.",
+        "Membebankan kepada peserta.",
+        "Tidak ada interaksi langsung.",
+        "Program tidak tersampaikan.",
+        "Membantu, tetapi rapatnya tetap bermasalah."
+      ],
+      "tip": "Peserta berinternet lemah: pakai jalur yang ringan dan kirim materi berukuran kecil lebih dulu."
+    },
+    {
+      "id": "LAT-TKP-ADA-P11-03",
+      "scores": [
+        2,
+        3,
+        4,
+        5,
+        1
+      ],
+      "bestIndex": 3,
+      "bestLetter": "D",
+      "explanation": "Konten bajakan beredar di ruang digital yang dikelola. Yang diuji: menghentikan peredaran dan menawarkan alternatif yang sah.",
+      "optionExplanations": [
+        "Ikut melanggar hak cipta.",
+        "Dihentikan, tetapi kebutuhan anggota tidak dijawab.",
+        "Peredaran dihentikan dan ada alternatif sah.",
+        "Lebih lambat padahal ia berwenang.",
+        "Membenarkan pelanggaran."
+      ],
+      "tip": "Buku bajakan beredar di grup: hapus, jelaskan, dan tawarkan sumber legal yang tersedia."
+    },
+    {
+      "id": "LAT-TKP-ADA-P11-04",
+      "scores": [
+        1,
+        4,
+        5,
+        3,
+        2
+      ],
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Teknologi membantu, tetapi hasilnya bisa keliru. Yang diuji: tetap memakai alat bantu, sambil memeriksa ulang setiap angka sebelum dipakai pimpinan.",
+      "optionExplanations": [
+        "Percaya buta pada aplikasi.",
+        "Aman, tetapi ringkasan kehilangan data yang mungkin penting.",
+        "Alat bantu tetap dipakai, dan hasilnya terjamin benar.",
+        "Melempar tugas memeriksa kepada pimpinan.",
+        "Menolak teknologi, padahal yang perlu hanya pengecekan."
+      ],
+      "tip": "Alat bantu bisa keliru: tetap dipakai, tetapi cek ulang setiap angka dengan data asli."
+    },
+    {
+      "id": "LAT-TKP-ADA-P11-05",
+      "scores": [
+        1,
+        2,
+        4,
+        5,
+        3
+      ],
+      "bestIndex": 3,
+      "bestLetter": "D",
+      "explanation": "Ada permintaan mengirim dokumen rahasia lewat saluran yang kurang aman. Yang diuji: tetap mengirim tepat waktu lewat saluran yang aman, dan memberi tahu atasan.",
+      "optionExplanations": [
+        "Dokumen rahasia berisiko tersebar.",
+        "Menunda pekerjaan yang dibutuhkan malam ini.",
+        "Aman, tetapi atasan bisa menunggu di aplikasi pesan.",
+        "Tepat waktu, aman, dan atasan tahu di mana mencarinya.",
+        "Dilempar ke orang lain."
+      ],
+      "tip": "Dokumen rahasia: kirim tepat waktu lewat saluran aman, dan kabari atasan."
+    },
+    {
+      "id": "LAT-TKP-ADA-P11-06",
+      "scores": [
+        5,
+        1,
+        3,
+        2,
+        4
+      ],
+      "bestIndex": 0,
+      "bestLetter": "A",
+      "explanation": "Ada kebiasaan yang membahayakan keamanan akun di kantor. Yang diuji: mengingatkan rekan dan membantu mereka menjalankan pengamanan yang diwajibkan.",
+      "optionExplanations": [
+        "Celah ditutup, dan aturan pengamanan dijalankan bersama.",
+        "Mengabaikan risiko keamanan.",
+        "Dilempar ke bagian lain.",
+        "Aman untuk diri sendiri saja.",
+        "Celah ditutup, tetapi akun tetap belum terlindungi verifikasi dua langkah."
+      ],
+      "tip": "Kebiasaan tidak aman di kantor: ingatkan, dan bantu rekan menjalankan pengamanan yang diwajibkan."
+    },
+    {
+      "id": "LAT-TKP-ADA-P11-07",
+      "scores": [
+        3,
+        2,
+        1,
+        4,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Ada godaan mengumpulkan data pribadi yang tidak diperlukan. Yang diuji: hanya meminta data yang benar-benar dibutuhkan dan menjelaskan pemakaiannya kepada warga.",
+      "optionExplanations": [
+        "Setengah, data yang tidak perlu tetap dikumpulkan.",
+        "Menunda keputusan yang sudah jelas.",
+        "Mengumpulkan data pribadi tanpa keperluan.",
+        "Benar, tetapi formulirnya belum dilengkapi penjelasan pemakaian data.",
+        "Data pribadi terlindungi, dan warga tahu datanya dipakai untuk apa."
+      ],
+      "tip": "Formulir daring: minta data seperlunya saja, dan jelaskan pemakaiannya kepada warga."
+    },
+    {
+      "id": "LAT-TKP-ADA-P11-08",
+      "scores": [
+        1,
+        4,
+        5,
+        3,
+        2
+      ],
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Ada pembaruan keamanan yang ditunda, padahal ancaman nyata sudah dekat. Yang diuji: menjalankan pembaruan dengan aman dan mengajak rekan melakukan hal yang sama.",
+      "optionExplanations": [
+        "Menunggu sampai terlambat.",
+        "Komputernya aman, dan rekan-rekannya ikut terlindungi.",
+        "Komputernya aman, tetapi komputer rekan-rekan tetap rawan.",
+        "Dilempar ke bagian lain.",
+        "Menolak pengamanan."
+      ],
+      "tip": "Pembaruan keamanan ditunda: cadangkan data, perbarui, dan ajak rekan melakukan hal sama."
+    },
+    {
+      "id": "LAT-TKP-ADA-P11-09",
+      "scores": [
+        1,
+        2,
+        5,
+        4,
+        3
+      ],
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Rapat daring disusupi karena tautannya bocor. Yang diuji: segera mengamankan rapat dan mencegah penyusupan terulang dengan fitur yang tersedia.",
+      "optionExplanations": [
+        "Mempermalukan orang tanpa menyelesaikan masalah.",
+        "Rapat batal, dan celahnya tetap ada.",
+        "Rapat aman sekarang, dan penyusupan tidak terulang.",
+        "Gangguan berhenti, tetapi tautan lama masih bisa dipakai penyusup lain.",
+        "Membiarkan gangguan berlangsung."
+      ],
+      "tip": "Rapat daring disusupi: keluarkan penyusup, aktifkan pengaman, kirim tautan baru hanya ke peserta."
+    },
+    {
+      "id": "LAT-TKP-ADA-P11-10",
+      "scores": [
+        3,
+        1,
+        2,
+        5,
+        4
+      ],
+      "bestIndex": 3,
+      "bestLetter": "D",
+      "explanation": "Ada kebiasaan lama yang membahayakan data warga. Yang diuji: beralih ke sarana resmi yang lebih aman dan memastikan salinan lama tidak tertinggal.",
+      "optionExplanations": [
+        "Setengah aman, data tetap di media pribadi.",
+        "Menolak sarana resmi yang lebih aman.",
+        "Menunda.",
+        "Data aman di sarana resmi, dan tidak ada salinan yang tertinggal.",
+        "Beralih, tetapi salinan data warga masih tersimpan di flashdisk."
+      ],
+      "tip": "Data di media pribadi: pindahkan ke penyimpanan resmi, dan hapus salinan lamanya."
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "packageId": "LAT-TKP-pelayanan-publik-P01",
+  "answers": [
+    {
+      "id": "LAT-TKP-PEL-P01-01",
+      "scores": [
+        1,
+        2,
+        3,
+        5,
+        4
+      ],
+      "bestIndex": 3,
+      "bestLetter": "D",
+      "explanation": "Sikap ramah diuji saat warga datang dengan marah. Yang diuji: tetap tenang, mendengarkan, menjelaskan alasan dengan jelas, lalu menawarkan pilihan yang masih mungkin.",
+      "optionExplanations": [
+        "Membalas kemarahan dengan teguran.",
+        "Melempar tanggung jawab tanpa penjelasan.",
+        "Membantu, tetapi kekecewaannya hari ini dibiarkan.",
+        "Kecewanya dihargai, alasan dipahami, dan ada pilihan pengganti.",
+        "Sopan dan jelas, tetapi tidak menawarkan pilihan lain."
+      ],
+      "tip": "Ramah: dengarkan, jelaskan alasan keselamatan dengan tenang, tawarkan pilihan yang ada."
+    },
+    {
+      "id": "LAT-TKP-PEL-P01-02",
+      "scores": [
+        5,
+        1,
+        4,
+        2,
+        3
+      ],
+      "bestIndex": 0,
+      "bestLetter": "A",
+      "explanation": "Sikap ramah berarti menjelaskan dengan bahasa yang mudah dipahami warga, walau harus berulang. Yang diuji: sabar dan membantu sampai warga benar- benar bisa menyelesaikan urusannya.",
+      "optionExplanations": [
+        "Sabar, dan warga benar-benar terbantu sampai selesai.",
+        "Tidak ramah kepada warga yang membutuhkan bantuan.",
+        "Sabar, tetapi kakek itu masih harus mengisi sendiri.",
+        "Membantu setengah hati tanpa memastikan ia paham.",
+        "Menunda, padahal salinan dibutuhkan lusa."
+      ],
+      "tip": "Ramah: dampingi langkah demi langkah dengan bahasa sederhana sampai warga paham."
+    },
+    {
+      "id": "LAT-TKP-PEL-P01-03",
+      "scores": [
+        3,
+        1,
+        2,
+        5,
+        4
+      ],
+      "bestIndex": 3,
+      "bestLetter": "D",
+      "explanation": "Respons cekatan berarti urusan genting ditangani saat itu juga. Yang diuji: menggerakkan pihak yang bisa memperbaiki dan mengamankan lokasi, bukan sekadar mencatat.",
+      "optionExplanations": [
+        "Tercatat, tetapi terlalu lambat untuk keadaan bahaya.",
+        "Membiarkan bahaya berlangsung.",
+        "Melempar ke warga, padahal radio tersedia.",
+        "Perbaikan dan pengamanan bergerak bersamaan.",
+        "Cepat, tetapi simpang dibiarkan tanpa pengaturan selama menunggu."
+      ],
+      "tip": "Cekatan: tangani bahaya sekarang, gerakkan perbaikan dan pengamanan sekaligus."
+    },
+    {
+      "id": "LAT-TKP-PEL-P01-04",
+      "scores": [
+        4,
+        1,
+        5,
+        2,
+        3
+      ],
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Respons cekatan berarti segera bertindak saat ada warga dalam bahaya. Yang diuji: memanggil pertolongan yang tepat sambil menjaga warga, bukan menunggu atau sekadar melihat.",
+      "optionExplanations": [
+        "Pertolongan datang cepat dan korban terjaga.",
+        "Mengabaikan warga yang membutuhkan pertolongan.",
+        "Menjaga, tetapi pertolongan medis tidak dipanggil.",
+        "Cepat, tetapi korban ditinggal tanpa penjagaan.",
+        "Mengurus administrasi saat ada warga dalam bahaya."
+      ],
+      "tip": "Cekatan: panggil pertolongan medis segera dan jaga korban sampai ditangani."
+    },
+    {
+      "id": "LAT-TKP-PEL-P01-05",
+      "scores": [
+        3,
+        4,
+        1,
+        2,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Respons cekatan berarti bertindak saat itu juga untuk mencegah kerugian yang lebih besar. Yang diuji: mengirim pertolongan yang tepat sekaligus mencegah penyebaran, bukan sekadar mencatat.",
+      "optionExplanations": [
+        "Mencegah sebagian, tetapi sapi tidak diperiksa ahlinya.",
+        "Cepat, tetapi penularan tidak dicegah selama menunggu.",
+        "Membiarkan risiko penularan demi keramaian pasar.",
+        "Terlalu lambat untuk penyakit menular.",
+        "Pemeriksaan segera dan penularan dicegah sejak awal."
+      ],
+      "tip": "Cekatan: kirim ahlinya sekarang dan cegah penyebaran sambil menunggu."
+    },
+    {
+      "id": "LAT-TKP-PEL-P01-06",
+      "scores": [
+        3,
+        1,
+        5,
+        2,
+        4
+      ],
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Pelayanan tanpa pamrih berarti melayani dengan tulus, tanpa menagih balasan apa pun, termasuk pujian atau nilai survei. Yang diuji: melayani sebaik mungkin dan membiarkan warga menilai dengan jujur.",
+      "optionExplanations": [
+        "Survei menjadi tidak jujur.",
+        "Menjadikan layanan bersyarat dengan imbalan nilai.",
+        "Tulus melayani, dan warga bebas memberi penilaian jujur.",
+        "Pelayanan dijadikan alat menagih balasan.",
+        "Tidak berpamrih, tetapi warga tidak tahu ada saluran masukan."
+      ],
+      "tip": "Tanpa pamrih: layani sebaik mungkin, biarkan warga menilai dengan bebas dan jujur."
+    },
+    {
+      "id": "LAT-TKP-PEL-P01-07",
+      "scores": [
+        3,
+        5,
+        2,
+        4,
+        1
+      ],
+      "bestIndex": 1,
+      "bestLetter": "B",
+      "explanation": "Pelayanan tanpa pamrih juga berarti tidak membeda-bedakan warga karena kedekatan atau jabatan. Yang diuji: tetap melayani sesuai urutan dengan sopan, tanpa takut dan tanpa merendahkan.",
+      "optionExplanations": [
+        "Membuka peluang perlakuan istimewa.",
+        "Adil bagi semua, dan pemohon tetap dihormati.",
+        "Mendahulukan orang tertentu secara tersembunyi.",
+        "Adil, tetapi pemohon tidak diberi penjelasan.",
+        "Membeda-bedakan warga karena takut."
+      ],
+      "tip": "Tanpa pamrih: layani sesuai urutan, jelaskan dengan sopan, tanpa membeda-bedakan."
+    },
+    {
+      "id": "LAT-TKP-PEL-P01-08",
+      "scores": [
+        4,
+        1,
+        5,
+        2,
+        3
+      ],
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Pelayanan tanpa pamrih berarti semua warga dilayani sama baiknya tanpa imbalan. Yang diuji: menolak imbalan, tetapi tetap menanggapi kebutuhan nyata penghuni lewat jalur resmi.",
+      "optionExplanations": [
+        "Menolak dengan benar, tetapi kebutuhan ibunya belum ditanggapi.",
+        "Menerima imbalan dan membeda-bedakan penghuni.",
+        "Menolak imbalan, dan kebutuhan penghuni tetap ditanggapi.",
+        "Tetap menerima imbalan, walau dipakai untuk bersama.",
+        "Melempar kebutuhan penghuni ke luar panti."
+      ],
+      "tip": "Tanpa pamrih: tolak imbalan, catat kebutuhan nyata dalam rencana perawatan resmi."
+    },
+    {
+      "id": "LAT-TKP-PEL-P01-09",
+      "scores": [
+        3,
+        4,
+        1,
+        2,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Perbaikan berkelanjutan berarti masalah yang berulang dicari sumbernya lalu diperbaiki untuk semua. Yang diuji: memperbaiki penyebab, bukan hanya mengulang uji satu per satu.",
+      "optionExplanations": [
+        "Sumber masalah diperbaiki untuk semua petani.",
+        "Membantu, tetapi petani lain akan mengulang kesalahan yang sama.",
+        "Ada data, tetapi perbaikannya ditunda lama.",
+        "Mempersulit petani, bukan memperbaiki sumbernya.",
+        "Membiarkan masalah berulang."
+      ],
+      "tip": "Perbaikan: cari sumber masalah, buat panduan, sebarkan lewat jalur yang sudah ada."
+    },
+    {
+      "id": "LAT-TKP-PEL-P01-10",
+      "scores": [
+        1,
+        2,
+        3,
+        5,
+        4
+      ],
+      "bestIndex": 3,
+      "bestLetter": "D",
+      "explanation": "Perbaikan berkelanjutan berarti memakai data pelayanan untuk memperbaiki alur kerja. Yang diuji: mengusulkan perbaikan alur berdasarkan data, bukan hanya meneruskan pengaduan seperti biasa.",
+      "optionExplanations": [
+        "Tidak peduli pada perbaikan layanan.",
+        "Membela alur yang lambat.",
+        "Usaha kecil yang tidak mengubah alur.",
+        "Alur diperbaiki berdasarkan data, untuk semua pengaduan berikutnya.",
+        "Lebih cepat, tetapi hanya cara pribadi, belum menjadi alur kantor."
+      ],
+      "tip": "Perbaikan: pakai data, usulkan alur yang lebih cepat, uji, dan pantau hasilnya."
+    }
+  ]
+}

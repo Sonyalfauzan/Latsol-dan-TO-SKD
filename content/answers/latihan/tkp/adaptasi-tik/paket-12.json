@@ -1,0 +1,215 @@
+{
+  "packageId": "LAT-TKP-adaptasi-tik-P12",
+  "answers": [
+    {
+      "id": "LAT-TKP-ADA-P12-01",
+      "scores": [
+        5,
+        2,
+        4,
+        1,
+        3
+      ],
+      "bestIndex": 0,
+      "bestLetter": "A",
+      "explanation": "Ada video palsu buatan teknologi yang menipu warga. Yang diuji: meluruskan lewat kanal resmi dengan cepat dan melayani warga yang sudah terlanjur datang.",
+      "optionExplanations": [
+        "Kabar palsu diluruskan, data warga dilindungi, dan warga dilayani.",
+        "Menunda, sementara warga terus tertipu.",
+        "Diluruskan, tetapi bahaya tautannya dan warga yang datang tidak disentuh.",
+        "Ikut menyebarkan kabar palsu.",
+        "Dilempar ke petugas lain."
+      ],
+      "tip": "Video palsu menipu warga: umumkan klarifikasi resmi, peringatkan soal tautan, layani warga yang datang."
+    },
+    {
+      "id": "LAT-TKP-ADA-P12-02",
+      "scores": [
+        4,
+        3,
+        1,
+        2,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Ada dokumen digital yang tampak diubah. Yang diuji: memeriksa keasliannya lewat sarana resmi sebelum memutuskan, tanpa langsung menuduh.",
+      "optionExplanations": [
+        "Hati-hati, tetapi sarana pengecekan yang tersedia tidak dipakai.",
+        "Dilempar ke atasan.",
+        "Mengabaikan tanda pemalsuan.",
+        "Menuduh tanpa memeriksa.",
+        "Diperiksa dengan sah, dan keputusan berdasarkan bukti."
+      ],
+      "tip": "Dokumen digital mencurigakan: cek keasliannya lewat layanan resmi, baru putuskan."
+    },
+    {
+      "id": "LAT-TKP-ADA-P12-03",
+      "scores": [
+        1,
+        2,
+        5,
+        4,
+        3
+      ],
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Layanan daring berhenti di saat paling penting. Yang diuji: memulihkan sistem bersama penyedia, memberi kabar kepada warga, dan mengusulkan perpanjangan kepada pimpinan.",
+      "optionExplanations": [
+        "Menyalahkan warga.",
+        "Sistem dipulihkan, tetapi warga tanpa kabar dan waktu tetap habis.",
+        "Lepas tangan.",
+        "Dilempar ke bagian lain.",
+        "Sistem dipulihkan, warga mendapat kabar, dan haknya terjaga."
+      ],
+      "tip": "Layanan daring mati: pulihkan bersama penyedia, kabari warga, usulkan perpanjangan."
+    },
+    {
+      "id": "LAT-TKP-ADA-P12-04",
+      "scores": [
+        4,
+        5,
+        3,
+        2,
+        1
+      ],
+      "bestIndex": 1,
+      "bestLetter": "B",
+      "explanation": "Perangkat lama akan berpindah tangan dengan data warga di dalamnya. Yang diuji: memastikan data dihapus permanen sebelum perangkat keluar dari kantor.",
+      "optionExplanations": [
+        "Bermaksud baik, tetapi data yang dihapus biasa masih bisa dipulihkan.",
+        "Data warga terlindungi sebelum perangkat berpindah tangan.",
+        "Dilempar ke pihak lain.",
+        "Mengandalkan janji pihak luar.",
+        "Mengabaikan risiko data warga tersebar."
+      ],
+      "tip": "Perangkat lama akan dilelang: hapus data permanen bersama bagian TI sebelum perangkat keluar."
+    },
+    {
+      "id": "LAT-TKP-ADA-P12-05",
+      "scores": [
+        2,
+        4,
+        3,
+        5,
+        1
+      ],
+      "bestIndex": 3,
+      "bestLetter": "D",
+      "explanation": "Ada jalan pintas memakai aplikasi tidak resmi yang berisiko. Yang diuji: memakai kanal resmi yang aman dan tetap menyelesaikan tugas hari itu.",
+      "optionExplanations": [
+        "Tidak efisien dan memakai sarana pribadi.",
+        "Tugas selesai dengan aman, tetapi rekan tidak diingatkan.",
+        "Dilempar ke atasan.",
+        "Tugas selesai dengan aman, dan rekan ikut paham risikonya.",
+        "Membuka risiko data bocor."
+      ],
+      "tip": "Tergoda aplikasi tidak resmi: pakai kanal resmi, selesaikan hari itu, dan jelaskan alasannya kepada rekan."
+    },
+    {
+      "id": "LAT-TKP-ADA-P12-06",
+      "scores": [
+        1,
+        3,
+        5,
+        2,
+        4
+      ],
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Rekaman pengawas dipakai untuk mempermalukan warga. Yang diuji: menghentikan penyebaran, meluruskan rekan, dan memastikan akses rekaman diperketat.",
+      "optionExplanations": [
+        "Ikut melanggar privasi warga.",
+        "Menghindar saja.",
+        "Penyebaran berhenti, rekan diluruskan, dan celahnya ditutup.",
+        "cara.",
+        "Penyebaran berhenti, tetapi akses rekaman tetap longgar."
+      ],
+      "tip": "Rekaman pengawas disalahgunakan: minta dihapus, ingatkan rekan, minta akses rekaman dibatasi."
+    },
+    {
+      "id": "LAT-TKP-ADA-P12-07",
+      "scores": [
+        2,
+        5,
+        3,
+        4,
+        1
+      ],
+      "bestIndex": 1,
+      "bestLetter": "B",
+      "explanation": "Ada data yang tidak akurat karena cara memasukkan data. Yang diuji: membersihkan data dengan fitur yang tersedia dan mencegah kesalahan terulang bersama tim.",
+      "optionExplanations": [
+        "Menutupi masalah tanpa memperbaikinya.",
+        "Data bersih sekarang, dan kesalahan tidak terulang.",
+        "Dilempar kembali tanpa alat yang tepat.",
+        "Data bersih sekarang, tetapi cara input yang salah tetap berjalan.",
+        "Membiarkan data yang tidak akurat."
+      ],
+      "tip": "Data ganda: bersihkan dengan fitur yang ada, dan pasang aturan isian bersama tim agar tidak terulang."
+    },
+    {
+      "id": "LAT-TKP-ADA-P12-08",
+      "scores": [
+        4,
+        5,
+        3,
+        2,
+        1
+      ],
+      "bestIndex": 1,
+      "bestLetter": "B",
+      "explanation": "Teknologi membuat sebagian siswa tertinggal. Yang diuji: tetap memakai pembelajaran daring sambil memastikan siswa yang terhambat bisa ikut dengan sarana yang ada.",
+      "optionExplanations": [
+        "Siswa tetap ikut kelas daring dengan sarana yang tersedia.",
+        "Menghukum siswa yang terhambat.",
+        "Menunda, hambatannya tetap ada.",
+        "Dilempar ke orang lain.",
+        "Siswa terbantu, tetapi tetap tertinggal dari kelas daring."
+      ],
+      "tip": "Siswa terhambat teknologi: sediakan akses lewat sarana sekolah, dan pastikan mereka tetap ikut."
+    },
+    {
+      "id": "LAT-TKP-ADA-P12-09",
+      "scores": [
+        5,
+        4,
+        2,
+        1,
+        3
+      ],
+      "bestIndex": 0,
+      "bestLetter": "A",
+      "explanation": "Penerimaan TIK berarti terbuka terhadap teknologi baru meski terasa asing. Yang diuji: menerima tawaran belajar dan mulai memakai papan interaktif dalam mengajar.",
+      "optionExplanations": [
+        "Terbuka, belajar, dan langsung menerapkannya.",
+        "Terbuka, tetapi penerapannya ditunda.",
+        "Menerima secara formal, tetapi tidak memakainya.",
+        "Menolak teknologi baru.",
+        "Papan terpakai, tetapi ia sendiri tidak menguasainya."
+      ],
+      "tip": "Penerimaan: terbuka pada teknologi baru, terima bantuan untuk menguasainya."
+    },
+    {
+      "id": "LAT-TKP-ADA-P12-10",
+      "scores": [
+        2,
+        1,
+        5,
+        4,
+        3
+      ],
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Memanfaatkan TIK secara bijak berarti mempertimbangkan dampak setiap tindakan di ruang digital. Yang diuji: membalas dengan sopan di publik, sekaligus memindahkan urusan data pribadi ke pesan langsung.",
+      "optionExplanations": [
+        "Keluhan dan data warga dibiarkan.",
+        "Menyalahkan warga di depan publik.",
+        "Sopan di publik, data warga dilindungi, keluhan tetap ditangani.",
+        "Sopan, tetapi data pribadi warga dibiarkan terbuka.",
+        "Data hilang, tetapi keluhan warga terkesan dibungkam."
+      ],
+      "tip": "Bijak: balas sopan di publik, urusan data pindah ke kanal pribadi."
+    }
+  ]
+}

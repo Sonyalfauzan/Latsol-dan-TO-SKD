@@ -1,0 +1,215 @@
+{
+  "packageId": "LAT-TKP-adaptasi-tik-P08",
+  "answers": [
+    {
+      "id": "LAT-TKP-ADA-P08-01",
+      "scores": [
+        5,
+        4,
+        3,
+        1,
+        2
+      ],
+      "bestIndex": 0,
+      "bestLetter": "A",
+      "explanation": "Data otomatis tampak janggal sebelum dipakai mengambil keputusan. Yang diuji: memeriksa sumber data sebelum dipaparkan.",
+      "optionExplanations": [
+        "Data dicek dan pimpinan tidak tersesat.",
+        "Lebih aman, tetapi penyebab belum dicari.",
+        "Benar, tetapi bahan rapat hari ini tetap bermasalah.",
+        "Memanfaatkan data keliru.",
+        "Memercayai sistem tanpa memeriksa."
+      ],
+      "tip": "Angka grafik janggal: telusuri sumbernya sebelum dipaparkan, beri catatan bila belum selesai."
+    },
+    {
+      "id": "LAT-TKP-ADA-P08-02",
+      "scores": [
+        3,
+        2,
+        4,
+        5,
+        1
+      ],
+      "bestIndex": 3,
+      "bestLetter": "D",
+      "explanation": "Akun resmi diretas dan dipakai menipu. Yang diuji: memulihkan lewat jalur resmi sambil memperingatkan publik lewat kanal lain.",
+      "optionExplanations": [
+        "Terlalu lambat untuk penipuan yang berjalan.",
+        "Akun resmi bisa hilang permanen.",
+        "Benar, tetapi warga belum diperingatkan.",
+        "Akun dipulihkan dan warga diperingatkan.",
+        "Warga tetap berisiko tertipu."
+      ],
+      "tip": "Akun resmi diretas: pulihkan lewat jalur resmi platform dan peringatkan publik lewat kanal lain."
+    },
+    {
+      "id": "LAT-TKP-ADA-P08-03",
+      "scores": [
+        1,
+        5,
+        2,
+        4,
+        3
+      ],
+      "bestIndex": 1,
+      "bestLetter": "B",
+      "explanation": "Gangguan teknis di tengah ujian. Yang diuji: menangani lewat prosedur agar peserta tidak dirugikan.",
+      "optionExplanations": [
+        "Ditangani dan hak peserta terlindungi.",
+        "Ditangani, tetapi tidak tercatat.",
+        "Mengabaikan laporan peserta.",
+        "Belum tentu menyelesaikan.",
+        "Merugikan waktu peserta."
+      ],
+      "tip": "Soal tidak muncul saat ujian: panggil petugas teknis dan catat di berita acara agar peserta tidak dirugikan."
+    },
+    {
+      "id": "LAT-TKP-ADA-P08-04",
+      "scores": [
+        3,
+        5,
+        1,
+        2,
+        4
+      ],
+      "bestIndex": 1,
+      "bestLetter": "B",
+      "explanation": "Dokumen publik memuat data pribadi yang tidak perlu. Yang diuji: tetap mengumumkan tepat waktu tanpa membuka data pribadi.",
+      "optionExplanations": [
+        "Data sudah terlanjur terbuka.",
+        "Data terlindungi dan tugas selesai tepat waktu.",
+        "Membuka data pribadi ke publik.",
+        "Data pribadi tetap terlihat.",
+        "Aman, tetapi pengumuman terlambat."
+      ],
+      "tip": "Pengumuman publik berisi data pribadi: hapus kolom yang tidak perlu, lalu unggah tepat waktu."
+    },
+    {
+      "id": "LAT-TKP-ADA-P08-05",
+      "scores": [
+        2,
+        3,
+        4,
+        5,
+        1
+      ],
+      "bestIndex": 3,
+      "bestLetter": "D",
+      "explanation": "Dokumen rahasia bocor lewat perangkat bersama. Yang diuji: memakai fitur keamanan yang ada untuk menutup celah.",
+      "optionExplanations": [
+        "Mahal, padahal fitur sudah ada.",
+        "Imbauan tanpa menutup celah.",
+        "Celah ditutup, tetapi pegawai belum dikenalkan.",
+        "Celah ditutup dan pegawai bisa memakainya.",
+        "Membiarkan dokumen rahasia terbaca."
+      ],
+      "tip": "Dokumen rahasia tertinggal di printer: aktifkan cetak ber-PIN dan kenalkan cara memakainya."
+    },
+    {
+      "id": "LAT-TKP-ADA-P08-06",
+      "scores": [
+        5,
+        2,
+        4,
+        1,
+        3
+      ],
+      "bestIndex": 0,
+      "bestLetter": "A",
+      "explanation": "Masalah teknis rapat sebelumnya bisa terulang. Yang diuji: menyiapkan dan menguji perangkat sebelum rapat dimulai.",
+      "optionExplanations": [
+        "Dipersiapkan dan diuji sebelum mulai.",
+        "Bergantung pada suara yang tetap buruk.",
+        "Dipasang, tetapi belum diuji.",
+        "Mengulang masalah yang sudah diketahui.",
+        "Tambal yang tidak andal."
+      ],
+      "tip": "Suara rapat hibrida bermasalah: pasang mikrofon konferensi dan uji dengan peserta daring sebelum mulai."
+    },
+    {
+      "id": "LAT-TKP-ADA-P08-07",
+      "scores": [
+        1,
+        4,
+        5,
+        2,
+        3
+      ],
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Memilih teknologi berdasarkan kebutuhan, bukan kecanggihan. Yang diuji: membandingkan pilihan secara objektif.",
+      "optionExplanations": [
+        "Menolak teknologi.",
+        "Objektif, tetapi keputusan tidak berpijak pada kebutuhan.",
+        "Objektif, hemat, dan sah.",
+        "Bukan berdasarkan kebutuhan.",
+        "Tergoda kecanggihan."
+      ],
+      "tip": "Memilih aplikasi: cocokkan fitur dengan kebutuhan nyata, utamakan yang resmi dan memadai."
+    },
+    {
+      "id": "LAT-TKP-ADA-P08-08",
+      "scores": [
+        3,
+        5,
+        1,
+        2,
+        4
+      ],
+      "bestIndex": 1,
+      "bestLetter": "B",
+      "explanation": "Konten digital tidak efektif. Yang diuji: memperbaiki berdasarkan data penonton.",
+      "optionExplanations": [
+        "Membantu sebagian.",
+        "Mengabaikan data penonton.",
+        "Membantu, tetapi video tetap terlalu panjang.",
+        "Memperbaiki sesuai data dan kebutuhan warga.",
+        "Tidak menyentuh masalah durasi."
+      ],
+      "tip": "Video terlalu panjang dan ditinggal penonton: pecah menjadi video pendek per langkah."
+    },
+    {
+      "id": "LAT-TKP-ADA-P08-09",
+      "scores": [
+        3,
+        1,
+        4,
+        2,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Perangkat kantor terinfeksi aplikasi tidak resmi. Yang diuji: mengamankan jaringan dan menyerahkan penanganan ke yang berwenang.",
+      "optionExplanations": [
+        "Sumber dihapus, tetapi infeksi belum tentu hilang.",
+        "Membiarkan risiko menyebar.",
+        "Benar, tetapi jaringan masih terhubung.",
+        "Menambah aplikasi tidak resmi.",
+        "Penyebaran dicegah dan ditangani yang berwenang."
+      ],
+      "tip": "Komputer terinfeksi aplikasi tidak resmi: putuskan dari jaringan, lalu serahkan ke tim TI."
+    },
+    {
+      "id": "LAT-TKP-ADA-P08-10",
+      "scores": [
+        3,
+        2,
+        1,
+        5,
+        4
+      ],
+      "bestIndex": 3,
+      "bestLetter": "D",
+      "explanation": "Godaan memakai jaringan yang tidak aman untuk sistem penting. Yang diuji: memilih koneksi yang aman agar tugas tetap selesai.",
+      "optionExplanations": [
+        "Melempar tugas kepada orang lain.",
+        "Tetap memakai jaringan tidak aman.",
+        "Membuka sistem keuangan ke jaringan tidak aman.",
+        "Aman dan laporan tetap selesai.",
+        "Cukup aman, tetapi tanpa VPN kantor."
+      ],
+      "tip": "Internet putus saat kerja jarak jauh: pakai data ponsel sendiri ditambah VPN kantor."
+    }
+  ]
+}

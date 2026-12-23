@@ -1,0 +1,215 @@
+{
+  "packageId": "LAT-TKP-adaptasi-tik-P07",
+  "answers": [
+    {
+      "id": "LAT-TKP-ADA-P07-01",
+      "scores": [
+        4,
+        2,
+        5,
+        3,
+        1
+      ],
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Warga tidak tahu jam layanan. Yang diuji: memanfaatkan fitur yang ada agar warga mendapat kepastian dan pesan tertangani.",
+      "optionExplanations": [
+        "Warga tahu, tetapi antrean pagi belum diatur.",
+        "Tidak berkelanjutan dan memakai perangkat pribadi.",
+        "Warga mendapat kepastian dan pesan tertangani.",
+        "Informasi ada, tetapi tidak semua membaca.",
+        "Mengabaikan keluhan warga."
+      ],
+      "tip": "Pesan malam tidak terjawab: pasang balasan otomatis jam layanan dan tandai untuk dibalas pagi."
+    },
+    {
+      "id": "LAT-TKP-ADA-P07-02",
+      "scores": [
+        3,
+        2,
+        4,
+        5,
+        1
+      ],
+      "bestIndex": 3,
+      "bestLetter": "D",
+      "explanation": "Kebiasaan menyimpan kata sandi yang berbahaya. Yang diuji: memperbaiki kebiasaan tim dengan alat resmi, bukan sekadar menegur.",
+      "optionExplanations": [
+        "Menutup sementara, kata sandi tetap sudah terlihat.",
+        "Melempar tanpa memperbaiki.",
+        "Arah benar, tetapi kata sandi yang terbuka belum diganti.",
+        "Risiko dihentikan dan kebiasaan diperbaiki.",
+        "Membiarkan risiko data bocor."
+      ],
+      "tip": "Kata sandi ditempel di monitor: minta diganti, lalu dampingi pakai pengelola kata sandi resmi."
+    },
+    {
+      "id": "LAT-TKP-ADA-P07-03",
+      "scores": [
+        3,
+        5,
+        1,
+        2,
+        4
+      ],
+      "bestIndex": 1,
+      "bestLetter": "B",
+      "explanation": "Data hilang karena pencadangan tidak rutin. Yang diuji: memulihkan data sekaligus mencegah terulang.",
+      "optionExplanations": [
+        "Tidak menyentuh pencadangan data.",
+        "Lepas tangan.",
+        "Data dipulihkan dan masalah tidak terulang.",
+        "Belum memulihkan dan belum mencegah.",
+        "Lebih baik, tetapi masih bergantung pada ingatan."
+      ],
+      "tip": "Data hilang karena backup jarang: pulihkan, lalu jadwalkan pencadangan otomatis rutin."
+    },
+    {
+      "id": "LAT-TKP-ADA-P07-04",
+      "scores": [
+        5,
+        2,
+        3,
+        4,
+        1
+      ],
+      "bestIndex": 0,
+      "bestLetter": "A",
+      "explanation": "Informasi keliru sudah terlanjur menyebar. Yang diuji: segera meralat secara terbuka agar warga tidak salah datang.",
+      "optionExplanations": [
+        "Ralat terbuka dan warga yang terlanjur melihat tahu.",
+        "Membiarkan informasi keliru.",
+        "Ralat mudah terlewat.",
+        "Diperbaiki, tetapi yang melihat versi lama tidak tahu ada ralat.",
+        "Menutupi kesalahan."
+      ],
+      "tip": "Unggahan keliru sudah menyebar: unggah ralat yang jelas dan tandai kesalahan sebelumnya."
+    },
+    {
+      "id": "LAT-TKP-ADA-P07-05",
+      "scores": [
+        4,
+        3,
+        2,
+        5,
+        1
+      ],
+      "bestIndex": 3,
+      "bestLetter": "D",
+      "explanation": "Memakai konten orang lain tanpa izin, apalagi menampilkan anak-anak. Yang diuji: menempuh cara yang sah tanpa menggagalkan tugas.",
+      "optionExplanations": [
+        "Arah benar, tetapi belum menyelesaikan.",
+        "Tetap memakai karya orang tanpa izin.",
+        "Mencantumkan sumber bukan berarti berizin.",
+        "Sah dan tugas tetap selesai.",
+        "Melanggar hak dan privasi."
+      ],
+      "tip": "Foto orang lain tanpa izin: minta izin dulu, atau pakai foto milik instansi sendiri."
+    },
+    {
+      "id": "LAT-TKP-ADA-P07-06",
+      "scores": [
+        1,
+        3,
+        2,
+        4,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Kanal resmi dipakai untuk urusan pribadi. Yang diuji: menegakkan aturan pemakaian kanal resmi sebagai koordinator.",
+      "optionExplanations": [
+        "Membiarkan penyalahgunaan kanal resmi.",
+        "Melempar padahal ia berwenang.",
+        "Tidak berkelanjutan.",
+        "Dihentikan, tetapi aturan dan warga belum dibenahi.",
+        "Masalah dihentikan dan dicegah terulang."
+      ],
+      "tip": "Kanal resmi dipakai jualan: tegur langsung, buat aturan pemakaian, dan minta maaf kepada warga."
+    },
+    {
+      "id": "LAT-TKP-ADA-P07-07",
+      "scores": [
+        2,
+        4,
+        1,
+        3,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Ketakutan menghambat pemakaian teknologi. Yang diuji: memberi solusi aman yang tersedia dan membimbing pemakaiannya.",
+      "optionExplanations": [
+        "Menghambat penjualan daring.",
+        "Benar, tetapi belum dipraktikkan.",
+        "Menyerah pada ketakutan.",
+        "Membantu, tetapi tidak memakai fitur aman.",
+        "Ketakutan dijawab dengan praktik langsung."
+      ],
+      "tip": "Takut tertipu saat jualan daring: ajarkan fitur pembayaran aman yang tersedia lewat praktik langsung."
+    },
+    {
+      "id": "LAT-TKP-ADA-P07-08",
+      "scores": [
+        5,
+        2,
+        3,
+        4,
+        1
+      ],
+      "bestIndex": 0,
+      "bestLetter": "A",
+      "explanation": "Pengetahuan dan berkas kerja berisiko hilang. Yang diuji: memastikan serah terima lewat penyimpanan resmi sebelum terlambat.",
+      "optionExplanations": [
+        "Benar, tetapi kelengkapan tidak diperiksa.",
+        "Tim tetap bergantung pada orang yang pindah.",
+        "Serah terima tuntas dan dicek.",
+        "Berkas tetap di luar penyimpanan resmi.",
+        "Membuang hasil kerja setahun."
+      ],
+      "tip": "Rekan pindah dan berkas hanya di laptop pribadi: minta dipindahkan ke penyimpanan resmi hari ini."
+    },
+    {
+      "id": "LAT-TKP-ADA-P07-09",
+      "scores": [
+        1,
+        5,
+        2,
+        4,
+        3
+      ],
+      "bestIndex": 1,
+      "bestLetter": "B",
+      "explanation": "Permintaan data yang menyangkut privasi banyak orang. Yang diuji: melayani lewat prosedur resmi tanpa membocorkan data.",
+      "optionExplanations": [
+        "Membocorkan data pribadi warga.",
+        "Jalur resmi dipakai dan wartawan terlayani.",
+        "Tetap membuka data warga.",
+        "Aman, tetapi kurang membantu.",
+        "Melempar tanpa jalur yang jelas."
+      ],
+      "tip": "Rekaman CCTV diminta pihak luar: arahkan ke prosedur informasi publik, jangan diberikan langsung."
+    },
+    {
+      "id": "LAT-TKP-ADA-P07-10",
+      "scores": [
+        1,
+        3,
+        4,
+        2,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Aplikasi meminta izin melebihi kebutuhan. Yang diuji: menguji dengan kritis dan melapor sebelum diterapkan luas.",
+      "optionExplanations": [
+        "Tidak menjalankan tugas menguji.",
+        "Data sempat terbuka.",
+        "Aman bagi dirinya, tetapi temuan tidak dilaporkan.",
+        "Membebankan solusi kepada pegawai.",
+        "Data terlindungi dan temuan diteruskan."
+      ],
+      "tip": "Aplikasi minta izin berlebihan: berikan izin seperlunya dan laporkan temuan sebelum diterapkan."
+    }
+  ]
+}

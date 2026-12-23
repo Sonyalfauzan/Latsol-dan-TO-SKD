@@ -1,0 +1,215 @@
+{
+  "packageId": "LAT-TKP-profesionalisme-P16",
+  "answers": [
+    {
+      "id": "LAT-TKP-PRO-P16-01",
+      "scores": [
+        1,
+        5,
+        3,
+        4,
+        2
+      ],
+      "bestIndex": 1,
+      "bestLetter": "B",
+      "explanation": "Ada warga yang berhak dilayani lebih dulu, tetapi petugas jalurnya sedang tidak ada. Yang diuji: memakai kewenangan yang sudah diberikan.",
+      "optionExplanations": [
+        "Menolak warga yang seharusnya didahulukan.",
+        "Warga yang berhak didahulukan langsung terlayani, memakai kewenangan yang memang ada.",
+        "Jalurnya benar, tetapi lansia itu dibiarkan menunggu padahal Joko boleh melayani.",
+        "Lansia didahulukan, tetapi warga lain di loket biasa bisa merasa diserobot tanpa penjelasan.",
+        "Hak prioritas diabaikan."
+      ],
+      "tip": "Kalau kewenangan sudah diberikan, pakai. Layani yang berhak didahulukan."
+    },
+    {
+      "id": "LAT-TKP-PRO-P16-02",
+      "scores": [
+        2,
+        5,
+        1,
+        3,
+        4
+      ],
+      "bestIndex": 1,
+      "bestLetter": "B",
+      "explanation": "Elsa hadir mewakili, tetapi tidak memegang wewenang anggaran. Yang diuji: tahu batas wewenang dan memastikan keputusan sampai ke yang berwenang.",
+      "optionExplanations": [
+        "Tetap memutuskan anggaran yang bukan wewenangnya.",
+        "Batas wewenang dijaga, dan rapat tetap mendapat jawaban tepat waktu.",
+        "Melampaui wewenang.",
+        "Tidak melampaui wewenang, tetapi tugas mewakilinya dilempar ke ketua rapat.",
+        "Wewenang dijaga, tetapi tidak ada janji kapan jawaban sampai ke rapat."
+      ],
+      "tip": "Hadir mewakili belum tentu boleh memutuskan. Catat usulnya, bawa ke yang berwenang, kabari hasilnya."
+    },
+    {
+      "id": "LAT-TKP-PRO-P16-03",
+      "scores": [
+        4,
+        2,
+        3,
+        1,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Penjelasan kegagalan harus jujur, termasuk bagian yang menjadi kesalahan Pandu sendiri.",
+      "optionExplanations": [
+        "Tidak menutupi, tetapi tugas menyusun penjelasan dibagi-bagi ke anggota tim.",
+        "Jujur, tetapi belum ada rencana perbaikan untuk triwulan depan.",
+        "Menutupi kesalahan sendiri.",
+        "Tidak berbohong, tetapi menggiring pembaca menjauh dari kesalahannya.",
+        "Penjelasan jujur dan langsung disertai jalan keluar."
+      ],
+      "tip": "Jelaskan semua penyebab apa adanya, termasuk bagianmu sendiri, dan bawa rencana perbaikannya."
+    },
+    {
+      "id": "LAT-TKP-PRO-P16-04",
+      "scores": [
+        1,
+        3,
+        2,
+        5,
+        4
+      ],
+      "bestIndex": 3,
+      "bestLetter": "D",
+      "explanation": "Bertukar piket boleh, tetapi daftar jaga resmi harus ikut berubah.",
+      "optionExplanations": [
+        "Melanggar aturan karena merasa tidak akan diperiksa.",
+        "Tidak salah, tetapi Agus tidak mengambil bagian apa pun dalam pertukaran yang ia setujui.",
+        "Tidak melanggar, tetapi menolak membantu dengan alasan yang lemah.",
+        "Rekan terbantu dan daftar jaga resmi ikut diperbarui.",
+        "Rekan terbantu, tetapi laporan bergantung pada orang lain dan belum tentu sampai."
+      ],
+      "tip": "Tukar jadwal boleh, asal orang yang mengatur jadwal tahu."
+    },
+    {
+      "id": "LAT-TKP-PRO-P16-05",
+      "scores": [
+        4,
+        3,
+        1,
+        2,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Catatan kehadiran Bella keliru karena kelalaiannya sendiri. Yang harus beres: catatan diperbaiki lewat jalur resmi, dengan bukti.",
+      "optionExplanations": [
+        "Jalurnya benar, tetapi tanpa bukti koreksinya bisa ditolak.",
+        "Urusan pribadi yang bisa ia tempuh sendiri dioper ke atasan.",
+        "Mengubah catatan resmi lewat orang dalam.",
+        "Tidak melanggar, tetapi catatan yang salah dibiarkan tetap salah.",
+        "Jalur resmi ditempuh dan buktinya lengkap."
+      ],
+      "tip": "Catatan keliru diperbaiki lewat jalur resmi, lengkap dengan buktinya."
+    },
+    {
+      "id": "LAT-TKP-PRO-P16-06",
+      "scores": [
+        5,
+        1,
+        2,
+        4,
+        3
+      ],
+      "bestIndex": 0,
+      "bestLetter": "A",
+      "explanation": "Ada obat yang akan terbuang karena urutan pengambilannya salah. Yang harus beres: obat lama terpakai lebih dulu, dan pengambilnya tahu.",
+      "optionExplanations": [
+        "Obat lama terpakai lebih dulu, dan pengambilnya tahu alasannya.",
+        "Lepas tangan sehingga obat terbuang.",
+        "Bersiap membuang obat yang sebenarnya masih bisa dipakai.",
+        "Susunannya sudah benar, tetapi petugas apotek tidak tahu dan bisa saja mengambil dari tempat lain.",
+        "Atasan tahu, tetapi tindakan sederhana yang menjadi tugasnya dioper ke atasan."
+      ],
+      "tip": "Yang lebih cepat kedaluwarsa dipakai lebih dulu, dan orang yang mengambil diberi tahu."
+    },
+    {
+      "id": "LAT-TKP-PRO-P16-07",
+      "scores": [
+        2,
+        4,
+        5,
+        1,
+        3
+      ],
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Dian punya data yang bisa mengubah keputusan, dan keputusannya belum diambil.",
+      "optionExplanations": [
+        "Menyimpan data penting demi rasa aman.",
+        "Datanya tersampaikan tepat waktu, tetapi rapat tidak diberi pilihan pengganti.",
+        "Data sampai sebelum keputusan diambil, lengkap dengan jalan keluarnya.",
+        "Diam di forum, lalu mengeluh di belakang.",
+        "Datanya sampai, tetapi keputusan sudah telanjur diambil."
+      ],
+      "tip": "Punya data yang penting? Sampaikan sebelum keputusan diambil, dan bawa usulan."
+    },
+    {
+      "id": "LAT-TKP-PRO-P16-08",
+      "scores": [
+        1,
+        3,
+        2,
+        5,
+        4
+      ],
+      "bestIndex": 3,
+      "bestLetter": "D",
+      "explanation": "Pekerjaan Evi bergantung pada data unit lain yang terlambat. Yang diuji: aktif memastikan data datang, bukan menunggu lalu menyalahkan.",
+      "optionExplanations": [
+        "Ada usaha, tetapi belum ada kepastian kapan data datang.",
+        "Urusan yang bisa ia selesaikan sendiri dinaikkan ke atasan.",
+        "Ada kepastian tanggal, dan masih ada waktu menyusun laporan.",
+        "Diam lalu menyalahkan orang lain.",
+        "Laporan berisi data yang bukan untuk triwulan ini."
+      ],
+      "tip": "Bergantung pada orang lain? Hubungi langsung hari ini dan sepakati tanggal pastinya."
+    },
+    {
+      "id": "LAT-TKP-PRO-P16-09",
+      "scores": [
+        3,
+        5,
+        1,
+        4,
+        2
+      ],
+      "bestIndex": 1,
+      "bestLetter": "B",
+      "explanation": "Kabar keliru menyebar dan membuat orang cemas, padahal Fadli memegang sumber resminya.",
+      "optionExplanations": [
+        "Tidak salah, tetapi kecemasan dibiarkan lebih lama padahal ia bisa meluruskan sendiri.",
+        "Diluruskan di tempat kabar beredar, dengan bukti yang bisa dicek semua orang.",
+        "Membiarkan kabar keliru padahal ia tahu kebenarannya.",
+        "Diluruskan, tetapi tanpa bukti sebagian rekan tetap ragu.",
+        "Sebagian besar rekan tetap memegang kabar yang salah."
+      ],
+      "tip": "Kabar keliru diluruskan di tempat ia beredar, dengan sumber resmi."
+    },
+    {
+      "id": "LAT-TKP-PRO-P16-10",
+      "scores": [
+        1,
+        3,
+        4,
+        2,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Gita ditawari fasilitas oleh pihak yang sedang ia nilai. Ini soal integritas dan benturan kepentingan.",
+      "optionExplanations": [
+        "Menerima fasilitas dari pihak yang sedang dinilai.",
+        "Belum menerima, tetapi masih mencari celah untuk hal yang jelas jawabannya.",
+        "Integritas terjaga, tetapi upaya pendekatan dari peserta tidak tercatat.",
+        "Fasilitas tidak diterima, tetapi kedekatan dengan peserta tetap terbangun.",
+        "Integritas terjaga, dan kantor tercatat tahu ada upaya pendekatan."
+      ],
+      "tip": "Fasilitas dari pihak yang sedang dinilai: tolak, dan laporkan."
+    }
+  ]
+}

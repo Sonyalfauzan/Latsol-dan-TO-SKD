@@ -1,0 +1,145 @@
+{
+  "packageId": "LAT-TIU-deret-angka-P17",
+  "answers": [
+    {
+      "id": "LAT-TIU-DERE-P17-01",
+      "answerIndex": 4,
+      "answerLetter": "E",
+      "explanation": "Pola n² + 9 mulai n=12. Suku berikutnya: 17² + 9 = 298. Cek ulang pada opsi E (298) — seluruh opsi pengecoh meleset dari hasil akhir.",
+      "optionExplanations": [
+        "Opsi A (268) meleset -30 dari hasil yang tepat (298).",
+        "Opsi B (313) meleset +15 dari hasil yang tepat (298).",
+        "Opsi C (283) meleset -15 dari hasil yang tepat (298).",
+        "Opsi D (253) meleset -45 dari hasil yang tepat (298).",
+        "Opsi E (298) benar — cocok dengan hasil perhitungan/pola pada pembahasan."
+      ],
+      "tip": "Trik cepat deret: cek selisih berurutan dulu; jika naik-turun, langsung pisahkan suku ganjil (1,3,5) dan suku genap (2,4,6)."
+    },
+    {
+      "id": "LAT-TIU-DERE-P17-02",
+      "answerIndex": 2,
+      "answerLetter": "C",
+      "explanation": "Deret aritmetika beda +9. Suku berikutnya: 70 + 9 = 79. Cek ulang pada opsi C (79) — seluruh opsi pengecoh meleset dari hasil akhir.",
+      "optionExplanations": [
+        "Opsi A (95) meleset +16 dari hasil yang tepat (79).",
+        "Opsi B (99) meleset +20 dari hasil yang tepat (79).",
+        "Opsi C (79) benar — cocok dengan hasil perhitungan/pola pada pembahasan.",
+        "Opsi D (71) meleset -8 dari hasil yang tepat (79).",
+        "Opsi E (87) meleset +8 dari hasil yang tepat (79)."
+      ],
+      "tip": "Trik cepat deret: cek selisih berurutan dulu; jika naik-turun, langsung pisahkan suku ganjil (1,3,5) dan suku genap (2,4,6)."
+    },
+    {
+      "id": "LAT-TIU-DERE-P17-03",
+      "answerIndex": 4,
+      "answerLetter": "E",
+      "explanation": "Beda bertingkat mulai +7 dengan kenaikan +1. Suku berikutnya: 48 + 12 = 60. Cek ulang pada opsi E (60) — seluruh opsi pengecoh meleset dari hasil akhir.",
+      "optionExplanations": [
+        "Opsi A (40) meleset -20 dari hasil yang tepat (60).",
+        "Opsi B (80) meleset +20 dari hasil yang tepat (60).",
+        "Opsi C (50) meleset -10 dari hasil yang tepat (60).",
+        "Opsi D (75) meleset +15 dari hasil yang tepat (60).",
+        "Opsi E (60) benar — cocok dengan hasil perhitungan/pola pada pembahasan."
+      ],
+      "tip": "Trik cepat deret: cek selisih berurutan dulu; jika naik-turun, langsung pisahkan suku ganjil (1,3,5) dan suku genap (2,4,6)."
+    },
+    {
+      "id": "LAT-TIU-DERE-P17-04",
+      "answerIndex": 3,
+      "answerLetter": "D",
+      "explanation": "Pola selang-seling +13, −4. Suku berikutnya: 105. Cek ulang pada opsi D (105) — seluruh opsi pengecoh meleset dari hasil akhir.",
+      "optionExplanations": [
+        "Opsi A (87) meleset -18 dari hasil yang tepat (105).",
+        "Opsi B (111) meleset +6 dari hasil yang tepat (105).",
+        "Opsi C (81) meleset -24 dari hasil yang tepat (105).",
+        "Opsi D (105) benar — cocok dengan hasil perhitungan/pola pada pembahasan.",
+        "Opsi E (129) meleset +24 dari hasil yang tepat (105)."
+      ],
+      "tip": "Trik cepat deret: cek selisih berurutan dulu; jika naik-turun, langsung pisahkan suku ganjil (1,3,5) dan suku genap (2,4,6)."
+    },
+    {
+      "id": "LAT-TIU-DERE-P17-05",
+      "answerIndex": 4,
+      "answerLetter": "E",
+      "explanation": "Pola n² + 5 mulai n=2. Suku berikutnya: 7² + 5 = 54. Cek ulang pada opsi E (54) — seluruh opsi pengecoh meleset dari hasil akhir.",
+      "optionExplanations": [
+        "Opsi A (34) meleset -20 dari hasil yang tepat (54).",
+        "Opsi B (39) meleset -15 dari hasil yang tepat (54).",
+        "Opsi C (64) meleset +10 dari hasil yang tepat (54).",
+        "Opsi D (69) meleset +15 dari hasil yang tepat (54).",
+        "Opsi E (54) benar — cocok dengan hasil perhitungan/pola pada pembahasan."
+      ],
+      "tip": "Trik cepat deret: cek selisih berurutan dulu; jika naik-turun, langsung pisahkan suku ganjil (1,3,5) dan suku genap (2,4,6)."
+    },
+    {
+      "id": "LAT-TIU-DERE-P17-06",
+      "answerIndex": 2,
+      "answerLetter": "C",
+      "explanation": "Deret aritmetika beda +14. Suku berikutnya: 83 + 14 = 97. Cek ulang pada opsi C (97) — seluruh opsi pengecoh meleset dari hasil akhir.",
+      "optionExplanations": [
+        "Opsi A (83) meleset -14 dari hasil yang tepat (97).",
+        "Opsi B (111) meleset +14 dari hasil yang tepat (97).",
+        "Opsi C (97) benar — cocok dengan hasil perhitungan/pola pada pembahasan.",
+        "Opsi D (118) meleset +21 dari hasil yang tepat (97).",
+        "Opsi E (104) meleset +7 dari hasil yang tepat (97)."
+      ],
+      "tip": "Trik cepat deret: cek selisih berurutan dulu; jika naik-turun, langsung pisahkan suku ganjil (1,3,5) dan suku genap (2,4,6)."
+    },
+    {
+      "id": "LAT-TIU-DERE-P17-07",
+      "answerIndex": 2,
+      "answerLetter": "C",
+      "explanation": "Beda bertingkat mulai +4 dengan kenaikan +2. Suku berikutnya: 59 + 14 = 73. Cek ulang pada opsi C (73) — seluruh opsi pengecoh meleset dari hasil akhir.",
+      "optionExplanations": [
+        "Opsi A (91) meleset +18 dari hasil yang tepat (73).",
+        "Opsi B (85) meleset +12 dari hasil yang tepat (73).",
+        "Opsi C (73) benar — cocok dengan hasil perhitungan/pola pada pembahasan.",
+        "Opsi D (79) meleset +6 dari hasil yang tepat (73).",
+        "Opsi E (67) meleset -6 dari hasil yang tepat (73)."
+      ],
+      "tip": "Trik cepat deret: cek selisih berurutan dulu; jika naik-turun, langsung pisahkan suku ganjil (1,3,5) dan suku genap (2,4,6)."
+    },
+    {
+      "id": "LAT-TIU-DERE-P17-08",
+      "answerIndex": 0,
+      "answerLetter": "A",
+      "explanation": "Pola selang-seling +12, −5. Suku berikutnya: 91. Cek ulang pada opsi A (91) — seluruh opsi pengecoh meleset dari hasil akhir.",
+      "optionExplanations": [
+        "Opsi A (91) benar — cocok dengan hasil perhitungan/pola pada pembahasan.",
+        "Opsi B (67) meleset -24 dari hasil yang tepat (91).",
+        "Opsi C (97) meleset +6 dari hasil yang tepat (91).",
+        "Opsi D (109) meleset +18 dari hasil yang tepat (91).",
+        "Opsi E (73) meleset -18 dari hasil yang tepat (91)."
+      ],
+      "tip": "Trik cepat deret: cek selisih berurutan dulu; jika naik-turun, langsung pisahkan suku ganjil (1,3,5) dan suku genap (2,4,6)."
+    },
+    {
+      "id": "LAT-TIU-DERE-P17-09",
+      "answerIndex": 4,
+      "answerLetter": "E",
+      "explanation": "Deret aritmetika beda +16. Suku berikutnya: 119 + 16 = 135. Cek ulang pada opsi E (135) — seluruh opsi pengecoh meleset dari hasil akhir.",
+      "optionExplanations": [
+        "Opsi A (143) meleset +8 dari hasil yang tepat (135).",
+        "Opsi B (119) meleset -16 dari hasil yang tepat (135).",
+        "Opsi C (175) meleset +40 dari hasil yang tepat (135).",
+        "Opsi D (151) meleset +16 dari hasil yang tepat (135).",
+        "Opsi E (135) benar — cocok dengan hasil perhitungan/pola pada pembahasan."
+      ],
+      "tip": "Trik cepat deret: cek selisih berurutan dulu; jika naik-turun, langsung pisahkan suku ganjil (1,3,5) dan suku genap (2,4,6)."
+    },
+    {
+      "id": "LAT-TIU-DERE-P17-10",
+      "answerIndex": 0,
+      "answerLetter": "A",
+      "explanation": "Beda bertingkat mulai +7 dengan kenaikan +2. Suku berikutnya: 90 + 17 = 107. Cek ulang pada opsi A (107) — seluruh opsi pengecoh meleset dari hasil akhir.",
+      "optionExplanations": [
+        "Opsi A (107) benar — cocok dengan hasil perhitungan/pola pada pembahasan.",
+        "Opsi B (93) meleset -14 dari hasil yang tepat (107).",
+        "Opsi C (128) meleset +21 dari hasil yang tepat (107).",
+        "Opsi D (121) meleset +14 dari hasil yang tepat (107).",
+        "Opsi E (100) meleset -7 dari hasil yang tepat (107)."
+      ],
+      "tip": "Trik cepat deret: cek selisih berurutan dulu; jika naik-turun, langsung pisahkan suku ganjil (1,3,5) dan suku genap (2,4,6)."
+    }
+  ]
+}

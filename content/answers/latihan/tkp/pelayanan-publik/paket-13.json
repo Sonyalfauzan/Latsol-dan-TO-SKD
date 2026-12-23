@@ -1,0 +1,215 @@
+{
+  "packageId": "LAT-TKP-pelayanan-publik-P13",
+  "answers": [
+    {
+      "id": "LAT-TKP-PEL-P13-01",
+      "scores": [
+        1,
+        4,
+        2,
+        5,
+        3
+      ],
+      "bestIndex": 3,
+      "bestLetter": "D",
+      "explanation": "Perbaikan berkelanjutan berarti mencari penyebab keluhan yang berulang dan memperbaiki sistemnya. Yang diuji: membenahi informasi persyaratan agar pemohon berikutnya tidak mengalami hal yang sama.",
+      "optionExplanations": [
+        "Menyalahkan warga dan tidak memperbaiki apa pun.",
+        "Pemohon tertolong, tetapi informasi yang keliru masih dibiarkan.",
+        "Hanya terbaca oleh yang sudah datang; sumber masalahnya tetap.",
+        "Sumber keluhan diperbaiki untuk semua pemohon berikutnya.",
+        "Ramah, tetapi hanya menambal satu per satu."
+      ],
+      "tip": "Perbaikan: benahi sumber keluhan, bukan hanya melayani satu per satu."
+    },
+    {
+      "id": "LAT-TKP-PEL-P13-02",
+      "scores": [
+        5,
+        4,
+        3,
+        1,
+        2
+      ],
+      "bestIndex": 0,
+      "bestLetter": "A",
+      "explanation": "Pelayanan sesuai tugas berarti tidak melampaui kewenangan, tetapi juga tidak membiarkan warga pulang tanpa arah. Yang diuji: memberi petunjuk yang jelas dan lengkap ke kantor yang berwenang.",
+      "optionExplanations": [
+        "Arahnya benar, tetapi syarat yang perlu dibawa tidak disampaikan.",
+        "Warga dilempar ke tempat lain tanpa kepastian.",
+        "Tidak melampaui wewenang, dan warga tahu persis langkahnya.",
+        "Melampaui kewenangan; suratnya bisa tidak sah.",
+        "soal wewenang, tetapi warga pulang tanpa arah."
+      ],
+      "tip": "Sesuai tugas: jangan melampaui wewenang, tetapi beri arah yang jelas dan lengkap."
+    },
+    {
+      "id": "LAT-TKP-PEL-P13-03",
+      "scores": [
+        3,
+        5,
+        1,
+        2,
+        4
+      ],
+      "bestIndex": 1,
+      "bestLetter": "B",
+      "explanation": "Respons cekatan berarti tidak memakai batas waktu paling lama sebagai alasan menunda bila ada bahaya. Yang diuji: segera menggerakkan tim, sambil mengabari pelapor.",
+      "optionExplanations": [
+        "Melempar keputusan yang bisa diambil sendiri.",
+        "Bahaya ditangani hari ini, dan pelapor tahu perkembangannya.",
+        "Mencari-cari alasan untuk tidak melayani.",
+        "Patuh batas waktu, tetapi membiarkan bahaya.",
+        "Bahaya dikurangi, tetapi perbaikannya ditunda padahal tim tersedia."
+      ],
+      "tip": "Cekatan: ada bahaya dan tim tersedia, tangani hari ini juga."
+    },
+    {
+      "id": "LAT-TKP-PEL-P13-04",
+      "scores": [
+        4,
+        2,
+        3,
+        1,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Pelayanan tanpa pamrih juga berarti tidak membeda-bedakan warga karena imbalan. Yang diuji: menolak tawaran dengan sopan dan tetap melayani sesuai urutan, sambil memberi kepastian waktu.",
+      "optionExplanations": [
+        "Adil, tetapi warga tidak diberi kepastian kapan hasilnya keluar.",
+        "Imbalan ditolak, tetapi tetap membeda-bedakan warga.",
+        "Melempar keputusan yang aturannya sudah jelas.",
+        "Menerima imbalan dan merugikan warga lain.",
+        "Imbalan ditolak, layanan adil, dan warga mendapat kepastian."
+      ],
+      "tip": "Tanpa pamrih: tolak imbalan, layani sesuai urutan, beri kepastian waktu."
+    },
+    {
+      "id": "LAT-TKP-PEL-P13-05",
+      "scores": [
+        5,
+        1,
+        4,
+        3,
+        2
+      ],
+      "bestIndex": 0,
+      "bestLetter": "A",
+      "explanation": "Perbaikan berkelanjutan berarti memakai hasil survei untuk membenahi layanan. Yang diuji: mengusulkan perbaikan yang menghapus penyebab lamanya waktu tunggu.",
+      "optionExplanations": [
+        "Penyebab waktu tunggu dihapus untuk semua pemohon.",
+        "Mengabaikan masukan warga.",
+        "Membantu, tetapi penyebab utamanya tetap ada.",
+        "Dilaporkan, tetapi tidak ada sumbangan solusi.",
+        "Beban dipindahkan kepada warga."
+      ],
+      "tip": "Perbaikan: pakai temuan survei, hapus penyebab lambatnya layanan."
+    },
+    {
+      "id": "LAT-TKP-PEL-P13-06",
+      "scores": [
+        3,
+        4,
+        2,
+        5,
+        1
+      ],
+      "bestIndex": 3,
+      "bestLetter": "D",
+      "explanation": "Pelayanan sesuai tugas berarti tidak menjelaskan hal di luar kewenangan, tetapi tetap membantu sejauh tugasnya. Yang diuji: menenangkan keluarga dan memastikan pertanyaan mereka dijawab oleh dokter.",
+      "optionExplanations": [
+        "Dilempar ke bagian lain, padahal dokternya sudah dijadwalkan.",
+        "dan jelas, tetapi kecemasan keluarga tidak ditangani.",
+        "Keluarga dibiarkan menafsirkan sendiri dari sumber yang tidak pasti.",
+        "Tetap dalam wewenang, keluarga tenang, dan pertanyaannya pasti dijawab.",
+        "Melampaui kewenangan dan bisa menyesatkan."
+      ],
+      "tip": "Sesuai tugas: jangan menafsirkan di luar wewenang, pastikan bertemu yang berwenang."
+    },
+    {
+      "id": "LAT-TKP-PEL-P13-07",
+      "scores": [
+        3,
+        5,
+        1,
+        2,
+        4
+      ],
+      "bestIndex": 1,
+      "bestLetter": "B",
+      "explanation": "Sikap ramah berarti menyesuaikan cara melayani dengan kebutuhan warga. Yang diuji: memakai bahasa yang dipahami nenek dengan sabar, sambil tetap menjaga antrean berjalan.",
+      "optionExplanations": [
+        "Ramah dan membantu, tetapi antrean yang memanjang tidak diperhatikan.",
+        "Nenek terbantu dengan bahasanya sendiri, antrean tetap berjalan.",
+        "Niatnya baik, tetapi tugasnya diserahkan kepada warga lain.",
+        "Membiarkan warga yang jelas butuh bantuan.",
+        "Nenek harus datang lagi padahal bisa dibantu hari ini."
+      ],
+      "tip": "Ramah: pakai cara yang dipahami warga, sabar, antrean tetap dijaga."
+    },
+    {
+      "id": "LAT-TKP-PEL-P13-08",
+      "scores": [
+        3,
+        2,
+        4,
+        1,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Respons cekatan dalam keadaan darurat berarti segera menggerakkan bantuan dan menuntun pelapor. Yang diuji: mengirim tim penyelamat saat itu juga sambil tetap memberi arahan kepada pelapor.",
+      "optionExplanations": [
+        "Langkah tambahan baik, tetapi pengiriman tim ditunda.",
+        "Prosedur didahulukan, nyawa dipertaruhkan.",
+        "Bantuan dikirim, tetapi pelapor tidak dituntun selama menunggu.",
+        "Menolak menangani keadaan darurat.",
+        "Bantuan segera bergerak dan pelapor tidak dibiarkan sendiri."
+      ],
+      "tip": "Cekatan: kirim bantuan sekarang, tuntun pelapor sampai tim tiba."
+    },
+    {
+      "id": "LAT-TKP-PEL-P13-09",
+      "scores": [
+        2,
+        5,
+        1,
+        3,
+        4
+      ],
+      "bestIndex": 1,
+      "bestLetter": "B",
+      "explanation": "Pelayanan tanpa pamrih berarti warga tidak dibebani pungutan untuk layanan yang sudah dibiayai negara. Yang diuji: menghentikan pungutan itu sebelum terjadi dan memastikan warga tahu layanannya gratis.",
+      "optionExplanations": [
+        "Pungutan tanpa dasar tetap dibiarkan.",
+        "Pungutan dihentikan sebelum terjadi, dan warga tahu haknya.",
+        "Menikmati pungutan liar.",
+        "Langkah benar, tetapi masalah yang bisa dibereskan sendiri dilempar ke atasan.",
+        "Benar, tetapi pengumuman yang keliru dibiarkan sampai hari pelayanan."
+      ],
+      "tip": "Tanpa pamrih: hentikan pungutan, pastikan warga tahu layanannya gratis."
+    },
+    {
+      "id": "LAT-TKP-PEL-P13-10",
+      "scores": [
+        1,
+        3,
+        5,
+        4,
+        2
+      ],
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Perbaikan berkelanjutan berarti menutup sumber masalah yang membuat warga kecewa berulang kali. Yang diuji: memastikan pengumuman berikutnya memuat jadwal tiap desa, dengan data warga yang salah hari sebagai dasarnya.",
+      "optionExplanations": [
+        "Menyalahkan warga, padahal pengumumannya yang kurang jelas.",
+        "Sopan, tetapi hanya menambal satu per satu.",
+        "Sumber kebingungan ditutup untuk semua warga, dengan data sebagai dasar.",
+        "Warga tertolong, tetapi pengumuman yang membingungkan tetap terbit.",
+        "Masalah dilempar kepada pihak lain."
+      ],
+      "tip": "Perbaikan: sumber masalah ditutup sebelum pengumuman berikutnya terbit."
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "packageId": "LAT-TKP-pelayanan-publik-P03",
+  "answers": [
+    {
+      "id": "LAT-TKP-PEL-P03-01",
+      "scores": [
+        2,
+        5,
+        1,
+        4,
+        3
+      ],
+      "bestIndex": 1,
+      "bestLetter": "B",
+      "explanation": "Pelayanan tanpa pamrih juga berarti tidak membeda-bedakan warga karena uang atau kedudukan. Yang diuji: menolak tawaran dan tetap melayani sesuai urutan.",
+      "optionExplanations": [
+        "Membiarkan uang menentukan hak warga.",
+        "Tidak tergiur, adil, dan pengusaha tetap terlayani.",
+        "Menjual layanan dan merampas hak warga lain.",
+        "Adil, tetapi penolakan atas tawaran tidak disampaikan dengan jelas.",
+        "Tidak menerima sendiri, tetapi membuka peluang perlakuan istimewa."
+      ],
+      "tip": "Tanpa pamrih: tolak tawaran, layani sesuai urutan, hak warga lain dijaga."
+    },
+    {
+      "id": "LAT-TKP-PEL-P03-02",
+      "scores": [
+        3,
+        5,
+        4,
+        2,
+        1
+      ],
+      "bestIndex": 1,
+      "bestLetter": "B",
+      "explanation": "Pelayanan tanpa pamrih berarti memperlakukan semua pemohon sama, termasuk keluarga sendiri. Yang diuji: menyatakan hasil uji apa adanya dan menjelaskannya dengan baik.",
+      "optionExplanations": [
+        "Menghindari konflik, tetapi tanggung jawabnya dialihkan.",
+        "Adil tanpa pilih kasih dan tetap menjaga hubungan baik.",
+        "Hasil uji jujur, tetapi tidak ada penjelasan yang menyadarkan.",
+        "Memberi keistimewaan yang tidak ada dalam aturan.",
+        "Pilih kasih dan membahayakan penumpang."
+      ],
+      "tip": "Tanpa pamrih: hasil uji apa adanya, keluarga tidak diistimewakan."
+    },
+    {
+      "id": "LAT-TKP-PEL-P03-03",
+      "scores": [
+        4,
+        3,
+        5,
+        1,
+        2
+      ],
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Perbaikan berkelanjutan berarti mencari sumber masalah yang berulang lalu memperbaikinya untuk semua. Yang diuji: mengusulkan perbaikan sumber masalah sebelum gelombang berikutnya.",
+      "optionExplanations": [
+        "Sumber masalah diperbaiki untuk semua pendaftar.",
+        "Peduli, tetapi sumber masalahnya tetap dibiarkan.",
+        "Menyalahkan warga dan merusak citra layanan.",
+        "Taat aturan, tetapi tidak ada upaya perbaikan.",
+        "Membantu, tetapi hanya menjangkau yang datang langsung."
+      ],
+      "tip": "Perbaikan: temukan sumber masalah, perbaiki untuk semua pendaftar berikutnya."
+    },
+    {
+      "id": "LAT-TKP-PEL-P03-04",
+      "scores": [
+        5,
+        1,
+        3,
+        4,
+        2
+      ],
+      "bestIndex": 0,
+      "bestLetter": "A",
+      "explanation": "Perbaikan berkelanjutan berarti mengubah pola masalah, bukan sekadar bekerja lebih keras. Yang diuji: mengusulkan cara yang menyebarkan kedatangan warga.",
+      "optionExplanations": [
+        "Sumber masalah diatasi lewat jalur yang benar.",
+        "Merugikan warga tanpa memperbaiki apa pun.",
+        "Mengurangi antrean, tetapi hanya menambal gejalanya.",
+        "Langkah berguna, tetapi belum menjadi sistem yang tetap.",
+        "Rajin, tetapi tidak ada perbaikan."
+      ],
+      "tip": "Perbaikan: ubah polanya lewat usulan resmi, bukan sekadar kerja lebih cepat."
+    },
+    {
+      "id": "LAT-TKP-PEL-P03-05",
+      "scores": [
+        3,
+        5,
+        4,
+        1,
+        2
+      ],
+      "bestIndex": 1,
+      "bestLetter": "B",
+      "explanation": "Perbaikan berkelanjutan berarti hasil survei dipakai untuk memperbaiki layanan. Yang diuji: memasukkan kebutuhan anak ke dalam rencana pengadaan.",
+      "optionExplanations": [
+        "Berusaha melayani, tetapi kebutuhan anak tetap tidak terpenuhi.",
+        "Keluhan berulang diperbaiki pada sumbernya.",
+        "Solusi cepat yang baik, tetapi hanya sementara.",
+        "Mengurangi layanan alih-alih memperbaikinya.",
+        "Mengulang kebiasaan lama tanpa perbaikan."
+      ],
+      "tip": "Perbaikan: pakai hasil survei, masukkan ke rencana berikutnya."
+    },
+    {
+      "id": "LAT-TKP-PEL-P03-06",
+      "scores": [
+        5,
+        3,
+        2,
+        1,
+        4
+      ],
+      "bestIndex": 0,
+      "bestLetter": "A",
+      "explanation": "Pelayanan sesuai tugas berarti tidak melampaui wewenang, tetapi warga tetap diberi arah yang jelas. Yang diuji: menyelesaikan tugas sendiri dan menunjukkan instansi yang berwenang.",
+      "optionExplanations": [
+        "Tugas selesai dan warga tahu persis harus ke mana.",
+        "Ramah, tetapi menjanjikan hal di luar jalur yang berwenang.",
+        "Sesuai tugas, tetapi warga dibiarkan tanpa arah.",
+        "Melampaui wewenang dan bisa memperkeruh sengketa.",
+        "Tidak melampaui wewenang, tetapi arahnya kurang jelas."
+      ],
+      "tip": "Sesuai tugas: tuntaskan layananmu, arahkan sisanya ke instansi yang berwenang."
+    },
+    {
+      "id": "LAT-TKP-PEL-P03-07",
+      "scores": [
+        2,
+        4,
+        1,
+        3,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Pelayanan sesuai tugas berarti tidak mengambil wewenang orang lain, tetapi memastikan warga sampai ke petugas yang tepat. Yang diuji: mengantar penumpang ke petugas keamanan dengan cepat.",
+      "optionExplanations": [
+        "Sesuai tugas, tetapi warga dibiarkan bingung.",
+        "Arahnya tepat, tetapi kurang mendampingi saat waktunya mendesak.",
+        "Melampaui wewenang dan melanggar aturan keamanan.",
+        "Tidak melanggar, tetapi membuang waktu penumpang.",
+        "Tidak melampaui wewenang dan penumpang benar- benar terbantu."
+      ],
+      "tip": "Sesuai tugas: antar ke yang berwenang, pastikan ditangani."
+    },
+    {
+      "id": "LAT-TKP-PEL-P03-08",
+      "scores": [
+        5,
+        1,
+        3,
+        4,
+        2
+      ],
+      "bestIndex": 0,
+      "bestLetter": "A",
+      "explanation": "Pelayanan sesuai tugas berarti menolak yang bukan wewenang sambil memberi jalan keluar yang lengkap. Yang diuji: menjelaskan prosedur perbaikan di sekolah penerbit beserta dokumennya.",
+      "optionExplanations": [
+        "Arahnya benar, tetapi tanpa rincian dokumen yang dibutuhkan.",
+        "Menolak tanpa memberi arah.",
+        "Sesuai wewenang dan lulusan mendapat jalan keluar yang lengkap.",
+        "Melampaui wewenang dan merusak dokumen resmi.",
+        "Tidak melanggar, tetapi masalah utama lulusan tidak terselesaikan."
+      ],
+      "tip": "Sesuai tugas: jangan ubah sendiri, beri prosedur dan dokumen yang lengkap."
+    },
+    {
+      "id": "LAT-TKP-PEL-P03-09",
+      "scores": [
+        4,
+        1,
+        2,
+        3,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Pilih tindakan yang paling solutif, profesional, dan sesuai indikator Pelayanan Publik menurut kisi-kisi SKD CPNS.",
+      "optionExplanations": [
+        "Urusannya selesai, tetapi keinginan nenek mengisi sendiri diabaikan dan ia tidak ikut memeriksa data atas namanya.",
+        "Hambatan dibebankan kepada warga, padahal petugas mampu menembusnya.",
+        "Nenek itu pulang tanpa hasil dan harus datang lagi.",
+        "Arahnya benar, tetapi nenek itu dibiarkan menunggu padahal Lestari bisa membantu.",
+        "Hambatan bahasa ditembus, dan urusan nenek itu selesai hari itu."
+      ],
+      "tip": "Hambatannya bahasa, dan petugas mampu menembusnya: layani dengan bahasa yang dipahami warga."
+    },
+    {
+      "id": "LAT-TKP-PEL-P03-10",
+      "scores": [
+        1,
+        4,
+        5,
+        3,
+        2
+      ],
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Pilih tindakan yang paling solutif, profesional, dan sesuai indikator Pelayanan Publik menurut kisi-kisi SKD CPNS.",
+      "optionExplanations": [
+        "Pedagang ditinggalkan tanpa penjelasan dan tanpa kepastian.",
+        "Ada tindak lanjut, tetapi pedagang belum diberi tahu kapan dan apakah mereka aman dari denda.",
+        "Pedagang mendapat kepastian waktu dan tahu mereka tidak akan rugi.",
+        "Sopan, tetapi tanpa kepastian berapa lama harus menunggu.",
+        "Terlihat cepat, tetapi uang diterima tanpa pencatatan resmi."
+      ],
+      "tip": "Saat layanan terhenti: jelaskan keadaannya dan beri perkiraan waktu yang nyata."
+    }
+  ]
+}

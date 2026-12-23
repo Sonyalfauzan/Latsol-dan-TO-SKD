@@ -1,0 +1,869 @@
+{
+  "packageId": "LAT-TIU-FIGS-P38",
+  "subtest": "TIU",
+  "materi": "Figural Serial",
+  "difficulty": "Menengah",
+  "questionCount": 10,
+  "questions": [
+    {
+      "id": "LAT-TIU-FIGS-P38-01",
+      "subtest": "TIU",
+      "materi": "Figural Serial",
+      "topic": "Kemampuan Figural — Serial",
+      "difficulty": "Menengah",
+      "question": "Pola serial gambar (LAT-TIU-FIGS-P38-01): Tentukan gambar kelima yang melanjutkan deret berikut.",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/LAT-TIU-FIGS-P38-01.svg",
+        "type": "serial",
+        "frames": [
+          {
+            "s": "diamond",
+            "r": 210,
+            "f": "outline",
+            "d": 3,
+            "c": "#1e40af"
+          },
+          {
+            "s": "diamond",
+            "r": 300,
+            "f": "hatch",
+            "d": 4,
+            "c": "#1e40af"
+          },
+          {
+            "s": "diamond",
+            "r": 30,
+            "f": "solid",
+            "d": 5,
+            "c": "#1e40af"
+          },
+          {
+            "s": "diamond",
+            "r": 120,
+            "f": "outline",
+            "d": 0,
+            "c": "#1e40af"
+          }
+        ],
+        "opts": [
+          {
+            "s": "diamond",
+            "r": 210,
+            "f": "solid",
+            "d": 1,
+            "c": "#1e40af"
+          },
+          {
+            "s": "diamond",
+            "r": 300,
+            "f": "hatch",
+            "d": 1,
+            "c": "#1e40af"
+          },
+          {
+            "s": "diamond",
+            "r": 210,
+            "f": "hatch",
+            "d": 1,
+            "c": "#1e40af"
+          },
+          {
+            "s": "diamond",
+            "r": 210,
+            "f": "hatch",
+            "d": 0,
+            "c": "#1e40af"
+          },
+          {
+            "s": "square",
+            "r": 210,
+            "f": "hatch",
+            "d": 1,
+            "c": "#1e40af"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LAT-TIU-FIGS-P38-02",
+      "subtest": "TIU",
+      "materi": "Figural Serial",
+      "topic": "Kemampuan Figural — Serial",
+      "difficulty": "Menengah",
+      "question": "Pola serial gambar (LAT-TIU-FIGS-P38-02): Tentukan gambar kelima yang melanjutkan deret berikut.",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/LAT-TIU-FIGS-P38-02.svg",
+        "type": "serial",
+        "frames": [
+          {
+            "s": "triangle",
+            "r": 30,
+            "f": "hatch",
+            "d": 0,
+            "c": "#be123c"
+          },
+          {
+            "s": "triangle",
+            "r": 120,
+            "f": "outline",
+            "d": 1,
+            "c": "#be123c"
+          },
+          {
+            "s": "triangle",
+            "r": 210,
+            "f": "solid",
+            "d": 2,
+            "c": "#be123c"
+          },
+          {
+            "s": "triangle",
+            "r": 300,
+            "f": "hatch",
+            "d": 3,
+            "c": "#be123c"
+          }
+        ],
+        "opts": [
+          {
+            "s": "triangle",
+            "r": 30,
+            "f": "outline",
+            "d": 4,
+            "c": "#be123c"
+          },
+          {
+            "s": "triangle",
+            "r": 120,
+            "f": "outline",
+            "d": 4,
+            "c": "#be123c"
+          },
+          {
+            "s": "square",
+            "r": 30,
+            "f": "outline",
+            "d": 4,
+            "c": "#be123c"
+          },
+          {
+            "s": "triangle",
+            "r": 30,
+            "f": "outline",
+            "d": 3,
+            "c": "#be123c"
+          },
+          {
+            "s": "triangle",
+            "r": 30,
+            "f": "solid",
+            "d": 4,
+            "c": "#be123c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LAT-TIU-FIGS-P38-03",
+      "subtest": "TIU",
+      "materi": "Figural Serial",
+      "topic": "Kemampuan Figural — Serial",
+      "difficulty": "Menengah",
+      "question": "Pola serial gambar (LAT-TIU-FIGS-P38-03): Tentukan gambar kelima yang melanjutkan deret berikut.",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/LAT-TIU-FIGS-P38-03.svg",
+        "type": "serial",
+        "frames": [
+          {
+            "s": "square",
+            "r": 0,
+            "f": "solid",
+            "d": 1,
+            "c": "#b45309"
+          },
+          {
+            "s": "square",
+            "r": 120,
+            "f": "hatch",
+            "d": 2,
+            "c": "#b45309"
+          },
+          {
+            "s": "square",
+            "r": 240,
+            "f": "outline",
+            "d": 3,
+            "c": "#b45309"
+          },
+          {
+            "s": "square",
+            "r": 0,
+            "f": "solid",
+            "d": 4,
+            "c": "#b45309"
+          }
+        ],
+        "opts": [
+          {
+            "s": "diamond",
+            "r": 120,
+            "f": "hatch",
+            "d": 5,
+            "c": "#b45309"
+          },
+          {
+            "s": "square",
+            "r": 120,
+            "f": "hatch",
+            "d": 5,
+            "c": "#b45309"
+          },
+          {
+            "s": "square",
+            "r": 120,
+            "f": "hatch",
+            "d": 4,
+            "c": "#b45309"
+          },
+          {
+            "s": "square",
+            "r": 120,
+            "f": "solid",
+            "d": 5,
+            "c": "#b45309"
+          },
+          {
+            "s": "square",
+            "r": 210,
+            "f": "hatch",
+            "d": 5,
+            "c": "#b45309"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LAT-TIU-FIGS-P38-04",
+      "subtest": "TIU",
+      "materi": "Figural Serial",
+      "topic": "Kemampuan Figural — Serial",
+      "difficulty": "Menengah",
+      "question": "Pola serial gambar (LAT-TIU-FIGS-P38-04): Tentukan gambar kelima yang melanjutkan deret berikut.",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/LAT-TIU-FIGS-P38-04.svg",
+        "type": "serial",
+        "frames": [
+          {
+            "s": "hexagon",
+            "r": 15,
+            "f": "outline",
+            "d": 1,
+            "c": "#4338ca"
+          },
+          {
+            "s": "hexagon",
+            "r": 135,
+            "f": "solid",
+            "d": 2,
+            "c": "#4338ca"
+          },
+          {
+            "s": "hexagon",
+            "r": 255,
+            "f": "hatch",
+            "d": 3,
+            "c": "#4338ca"
+          },
+          {
+            "s": "hexagon",
+            "r": 15,
+            "f": "outline",
+            "d": 4,
+            "c": "#4338ca"
+          }
+        ],
+        "opts": [
+          {
+            "s": "square",
+            "r": 135,
+            "f": "solid",
+            "d": 5,
+            "c": "#4338ca"
+          },
+          {
+            "s": "hexagon",
+            "r": 135,
+            "f": "solid",
+            "d": 4,
+            "c": "#4338ca"
+          },
+          {
+            "s": "hexagon",
+            "r": 225,
+            "f": "solid",
+            "d": 5,
+            "c": "#4338ca"
+          },
+          {
+            "s": "hexagon",
+            "r": 135,
+            "f": "hatch",
+            "d": 5,
+            "c": "#4338ca"
+          },
+          {
+            "s": "hexagon",
+            "r": 135,
+            "f": "solid",
+            "d": 5,
+            "c": "#4338ca"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LAT-TIU-FIGS-P38-05",
+      "subtest": "TIU",
+      "materi": "Figural Serial",
+      "topic": "Kemampuan Figural — Serial",
+      "difficulty": "Menengah",
+      "question": "Pola serial gambar (LAT-TIU-FIGS-P38-05): Tentukan gambar kelima yang melanjutkan deret berikut.",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/LAT-TIU-FIGS-P38-05.svg",
+        "type": "serial",
+        "frames": [
+          {
+            "s": "triangle",
+            "r": 75,
+            "f": "hatch",
+            "d": 1,
+            "c": "#0f766e"
+          },
+          {
+            "s": "triangle",
+            "r": 105,
+            "f": "outline",
+            "d": 2,
+            "c": "#0f766e"
+          },
+          {
+            "s": "triangle",
+            "r": 135,
+            "f": "solid",
+            "d": 3,
+            "c": "#0f766e"
+          },
+          {
+            "s": "triangle",
+            "r": 165,
+            "f": "hatch",
+            "d": 4,
+            "c": "#0f766e"
+          }
+        ],
+        "opts": [
+          {
+            "s": "triangle",
+            "r": 195,
+            "f": "outline",
+            "d": 5,
+            "c": "#0f766e"
+          },
+          {
+            "s": "square",
+            "r": 195,
+            "f": "outline",
+            "d": 5,
+            "c": "#0f766e"
+          },
+          {
+            "s": "triangle",
+            "r": 285,
+            "f": "outline",
+            "d": 5,
+            "c": "#0f766e"
+          },
+          {
+            "s": "triangle",
+            "r": 195,
+            "f": "solid",
+            "d": 5,
+            "c": "#0f766e"
+          },
+          {
+            "s": "triangle",
+            "r": 195,
+            "f": "outline",
+            "d": 4,
+            "c": "#0f766e"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LAT-TIU-FIGS-P38-06",
+      "subtest": "TIU",
+      "materi": "Figural Serial",
+      "topic": "Kemampuan Figural — Serial",
+      "difficulty": "Menengah",
+      "question": "Pola serial gambar (LAT-TIU-FIGS-P38-06): Tentukan gambar kelima yang melanjutkan deret berikut.",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/LAT-TIU-FIGS-P38-06.svg",
+        "type": "serial",
+        "frames": [
+          {
+            "s": "diamond",
+            "r": 90,
+            "f": "outline",
+            "d": 3,
+            "c": "#0369a1"
+          },
+          {
+            "s": "diamond",
+            "r": 195,
+            "f": "hatch",
+            "d": 4,
+            "c": "#0369a1"
+          },
+          {
+            "s": "diamond",
+            "r": 300,
+            "f": "solid",
+            "d": 5,
+            "c": "#0369a1"
+          },
+          {
+            "s": "diamond",
+            "r": 45,
+            "f": "outline",
+            "d": 0,
+            "c": "#0369a1"
+          }
+        ],
+        "opts": [
+          {
+            "s": "diamond",
+            "r": 150,
+            "f": "hatch",
+            "d": 0,
+            "c": "#0369a1"
+          },
+          {
+            "s": "square",
+            "r": 150,
+            "f": "hatch",
+            "d": 1,
+            "c": "#0369a1"
+          },
+          {
+            "s": "diamond",
+            "r": 240,
+            "f": "hatch",
+            "d": 1,
+            "c": "#0369a1"
+          },
+          {
+            "s": "diamond",
+            "r": 150,
+            "f": "hatch",
+            "d": 1,
+            "c": "#0369a1"
+          },
+          {
+            "s": "diamond",
+            "r": 150,
+            "f": "solid",
+            "d": 1,
+            "c": "#0369a1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LAT-TIU-FIGS-P38-07",
+      "subtest": "TIU",
+      "materi": "Figural Serial",
+      "topic": "Kemampuan Figural — Serial",
+      "difficulty": "Menengah",
+      "question": "Pola serial gambar (LAT-TIU-FIGS-P38-07): Tentukan gambar kelima yang melanjutkan deret berikut.",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/LAT-TIU-FIGS-P38-07.svg",
+        "type": "serial",
+        "frames": [
+          {
+            "s": "hexagon",
+            "r": 30,
+            "f": "outline",
+            "d": 2,
+            "c": "#0369a1"
+          },
+          {
+            "s": "hexagon",
+            "r": 120,
+            "f": "solid",
+            "d": 3,
+            "c": "#0369a1"
+          },
+          {
+            "s": "hexagon",
+            "r": 210,
+            "f": "hatch",
+            "d": 4,
+            "c": "#0369a1"
+          },
+          {
+            "s": "hexagon",
+            "r": 300,
+            "f": "outline",
+            "d": 5,
+            "c": "#0369a1"
+          }
+        ],
+        "opts": [
+          {
+            "s": "hexagon",
+            "r": 30,
+            "f": "solid",
+            "d": 4,
+            "c": "#0369a1"
+          },
+          {
+            "s": "square",
+            "r": 30,
+            "f": "solid",
+            "d": 5,
+            "c": "#0369a1"
+          },
+          {
+            "s": "hexagon",
+            "r": 30,
+            "f": "solid",
+            "d": 5,
+            "c": "#0369a1"
+          },
+          {
+            "s": "hexagon",
+            "r": 120,
+            "f": "solid",
+            "d": 5,
+            "c": "#0369a1"
+          },
+          {
+            "s": "hexagon",
+            "r": 30,
+            "f": "hatch",
+            "d": 5,
+            "c": "#0369a1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LAT-TIU-FIGS-P38-08",
+      "subtest": "TIU",
+      "materi": "Figural Serial",
+      "topic": "Kemampuan Figural — Serial",
+      "difficulty": "Menengah",
+      "question": "Pola serial gambar (LAT-TIU-FIGS-P38-08): Tentukan gambar kelima yang melanjutkan deret berikut.",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/LAT-TIU-FIGS-P38-08.svg",
+        "type": "serial",
+        "frames": [
+          {
+            "s": "hexagon",
+            "r": 150,
+            "f": "solid",
+            "d": 1,
+            "c": "#be123c"
+          },
+          {
+            "s": "hexagon",
+            "r": 195,
+            "f": "outline",
+            "d": 2,
+            "c": "#be123c"
+          },
+          {
+            "s": "hexagon",
+            "r": 240,
+            "f": "hatch",
+            "d": 3,
+            "c": "#be123c"
+          },
+          {
+            "s": "hexagon",
+            "r": 285,
+            "f": "solid",
+            "d": 4,
+            "c": "#be123c"
+          }
+        ],
+        "opts": [
+          {
+            "s": "hexagon",
+            "r": 330,
+            "f": "outline",
+            "d": 4,
+            "c": "#be123c"
+          },
+          {
+            "s": "hexagon",
+            "r": 330,
+            "f": "solid",
+            "d": 5,
+            "c": "#be123c"
+          },
+          {
+            "s": "hexagon",
+            "r": 60,
+            "f": "outline",
+            "d": 5,
+            "c": "#be123c"
+          },
+          {
+            "s": "hexagon",
+            "r": 330,
+            "f": "outline",
+            "d": 5,
+            "c": "#be123c"
+          },
+          {
+            "s": "square",
+            "r": 330,
+            "f": "outline",
+            "d": 5,
+            "c": "#be123c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LAT-TIU-FIGS-P38-09",
+      "subtest": "TIU",
+      "materi": "Figural Serial",
+      "topic": "Kemampuan Figural — Serial",
+      "difficulty": "Menengah",
+      "question": "Pola serial gambar (LAT-TIU-FIGS-P38-09): Tentukan gambar kelima yang melanjutkan deret berikut.",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/LAT-TIU-FIGS-P38-09.svg",
+        "type": "serial",
+        "frames": [
+          {
+            "s": "hexagon",
+            "r": 285,
+            "f": "hatch",
+            "d": 1,
+            "c": "#1e40af"
+          },
+          {
+            "s": "hexagon",
+            "r": 345,
+            "f": "outline",
+            "d": 2,
+            "c": "#1e40af"
+          },
+          {
+            "s": "hexagon",
+            "r": 45,
+            "f": "solid",
+            "d": 3,
+            "c": "#1e40af"
+          },
+          {
+            "s": "hexagon",
+            "r": 105,
+            "f": "hatch",
+            "d": 4,
+            "c": "#1e40af"
+          }
+        ],
+        "opts": [
+          {
+            "s": "hexagon",
+            "r": 165,
+            "f": "solid",
+            "d": 5,
+            "c": "#1e40af"
+          },
+          {
+            "s": "hexagon",
+            "r": 255,
+            "f": "outline",
+            "d": 5,
+            "c": "#1e40af"
+          },
+          {
+            "s": "hexagon",
+            "r": 165,
+            "f": "outline",
+            "d": 5,
+            "c": "#1e40af"
+          },
+          {
+            "s": "square",
+            "r": 165,
+            "f": "outline",
+            "d": 5,
+            "c": "#1e40af"
+          },
+          {
+            "s": "hexagon",
+            "r": 165,
+            "f": "outline",
+            "d": 4,
+            "c": "#1e40af"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LAT-TIU-FIGS-P38-10",
+      "subtest": "TIU",
+      "materi": "Figural Serial",
+      "topic": "Kemampuan Figural — Serial",
+      "difficulty": "Menengah",
+      "question": "Pola serial gambar (LAT-TIU-FIGS-P38-10): Tentukan gambar kelima yang melanjutkan deret berikut.",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/LAT-TIU-FIGS-P38-10.svg",
+        "type": "serial",
+        "frames": [
+          {
+            "s": "hexagon",
+            "r": 0,
+            "f": "outline",
+            "d": 1,
+            "c": "#4338ca"
+          },
+          {
+            "s": "hexagon",
+            "r": 60,
+            "f": "solid",
+            "d": 2,
+            "c": "#4338ca"
+          },
+          {
+            "s": "hexagon",
+            "r": 120,
+            "f": "hatch",
+            "d": 3,
+            "c": "#4338ca"
+          },
+          {
+            "s": "hexagon",
+            "r": 180,
+            "f": "outline",
+            "d": 4,
+            "c": "#4338ca"
+          }
+        ],
+        "opts": [
+          {
+            "s": "square",
+            "r": 240,
+            "f": "solid",
+            "d": 5,
+            "c": "#4338ca"
+          },
+          {
+            "s": "hexagon",
+            "r": 240,
+            "f": "hatch",
+            "d": 5,
+            "c": "#4338ca"
+          },
+          {
+            "s": "hexagon",
+            "r": 240,
+            "f": "solid",
+            "d": 4,
+            "c": "#4338ca"
+          },
+          {
+            "s": "hexagon",
+            "r": 240,
+            "f": "solid",
+            "d": 5,
+            "c": "#4338ca"
+          },
+          {
+            "s": "hexagon",
+            "r": 330,
+            "f": "solid",
+            "d": 5,
+            "c": "#4338ca"
+          }
+        ]
+      }
+    }
+  ]
+}

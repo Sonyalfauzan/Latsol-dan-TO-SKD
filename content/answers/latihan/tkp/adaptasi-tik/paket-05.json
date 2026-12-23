@@ -1,0 +1,215 @@
+{
+  "packageId": "LAT-TKP-adaptasi-tik-P05",
+  "answers": [
+    {
+      "id": "LAT-TKP-ADA-P05-01",
+      "scores": [
+        3,
+        5,
+        1,
+        2,
+        4
+      ],
+      "bestIndex": 1,
+      "bestLetter": "B",
+      "explanation": "Arsip penting hanya ada di satu perangkat yang mulai rusak. Yang diuji: memindahkan ke penyimpanan resmi yang aman sebelum terlambat.",
+      "optionExplanations": [
+        "Ada cadangan, tetapi bukan penyimpanan resmi.",
+        "Aman, sah, dan hasilnya dicek.",
+        "Data kantor keluar dari jalur resmi.",
+        "Menunda, risiko kehilangan data tetap ada.",
+        "Arah benar, tetapi hasil pemindahan tidak diperiksa."
+      ],
+      "tip": "Arsip di satu perangkat yang mulai rusak: segera pindahkan ke penyimpanan resmi yang dicadangkan."
+    },
+    {
+      "id": "LAT-TKP-ADA-P05-02",
+      "scores": [
+        3,
+        4,
+        1,
+        2,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Lestari sudah mahir, rekannya masih kesulitan. Yang diuji: menularkan kemampuan teknologi kepada tim, bukan menyimpannya sendiri.",
+      "optionExplanations": [
+        "Melempar ke atasan tanpa membantu langsung.",
+        "Membantu, tetapi satu arah.",
+        "Menyimpan pengetahuan demi kepentingan pribadi.",
+        "Tidak peduli pada kesulitan tim.",
+        "Menularkan kemampuan secara langsung."
+      ],
+      "tip": "Kamu sudah mahir, rekan masih kesulitan: tularkan caranya dengan contoh langsung."
+    },
+    {
+      "id": "LAT-TKP-ADA-P05-03",
+      "scores": [
+        4,
+        2,
+        3,
+        1,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Warga tanpa sadar membuka data pribadinya di ruang publik. Yang diuji: melindungi data warga dan tetap menindaklanjuti keluhan.",
+      "optionExplanations": [
+        "Data aman, tetapi keluhan tidak ditindaklanjuti.",
+        "Data dibiarkan terbuka.",
+        "Keluhan diarahkan, tetapi data masih terbuka.",
+        "Data terlindungi dan keluhan tetap ditangani.",
+        "Mengabaikan perlindungan data warga."
+      ],
+      "tip": "Data pribadi warga terbuka di komentar: sembunyikan datanya, pindahkan ke pesan pribadi, dan tindak lanjuti keluhannya."
+    },
+    {
+      "id": "LAT-TKP-ADA-P05-04",
+      "scores": [
+        3,
+        2,
+        1,
+        5,
+        4
+      ],
+      "bestIndex": 3,
+      "bestLetter": "D",
+      "explanation": "Pihak luar meminta akses ke jaringan yang terhubung dengan data penting. Yang diuji: tetap membantu tamu tanpa membuka jaringan internal.",
+      "optionExplanations": [
+        "Aman, tetapi melempar kebutuhan ke tamu.",
+        "Jaringan internal tetap sempat terbuka.",
+        "Membuka akses ke data penting.",
+        "Tamu terbantu, jaringan internal tetap aman.",
+        "Aman, tetapi tamu tidak dibantu padahal ada jaringan tamu."
+      ],
+      "tip": "Tamu butuh internet: berikan jaringan tamu, bukan jaringan internal."
+    },
+    {
+      "id": "LAT-TKP-ADA-P05-05",
+      "scores": [
+        3,
+        2,
+        5,
+        4,
+        1
+      ],
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Perangkat berisi data rahasia hilang. Yang diuji: bergerak cepat mengamankan data lewat jalur resmi, bukan menyembunyikan atau hanya mencari sendiri.",
+      "optionExplanations": [
+        "Lapor, tetapi terlambat dan data dibiarkan terbuka.",
+        "Pengamanan sebagian, laptop tetap tidak dikunci.",
+        "Data diamankan dulu, barang tetap dicari.",
+        "Mencari, tetapi pengamanan data tertunda.",
+        "Menyembunyikan kejadian, data tetap berisiko."
+      ],
+      "tip": "Laptop dinas hilang: segera lapor ke TI untuk dikunci, lalu urus kehilangannya."
+    },
+    {
+      "id": "LAT-TKP-ADA-P05-06",
+      "scores": [
+        4,
+        2,
+        5,
+        1,
+        3
+      ],
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Media penyimpanan dari luar terdeteksi berisiko. Yang diuji: tugas tetap selesai tanpa membahayakan komputer kantor.",
+      "optionExplanations": [
+        "Aman, tetapi materi belum didapat.",
+        "Sengaja membuka celah keamanan.",
+        "Aman dan materi tetap bisa diunggah hari ini.",
+        "Membuka berkas berbahaya di jaringan kantor.",
+        "Memindahkan risiko ke perangkat lain."
+      ],
+      "tip": "Flashdisk mencurigakan: jangan dibuka, minta materi lewat jalur yang aman."
+    },
+    {
+      "id": "LAT-TKP-ADA-P05-07",
+      "scores": [
+        5,
+        1,
+        3,
+        2,
+        4
+      ],
+      "bestIndex": 0,
+      "bestLetter": "A",
+      "explanation": "Suara bisa ditiru teknologi. Yang diuji: memastikan lewat kanal yang sudah dikenal sebelum bertindak.",
+      "optionExplanations": [
+        "Verifikasi lewat kanal yang sudah dikenal.",
+        "Tertipu suara tiruan.",
+        "Bertanya ke pihak yang belum jelas.",
+        "Tetap mengirim uang tanpa kepastian.",
+        "Aman, tetapi belum memastikan langsung ke atasan."
+      ],
+      "tip": "Permintaan uang lewat pesan aneh: pastikan langsung ke nomor resmi atasan."
+    },
+    {
+      "id": "LAT-TKP-ADA-P05-08",
+      "scores": [
+        3,
+        2,
+        1,
+        5,
+        4
+      ],
+      "bestIndex": 3,
+      "bestLetter": "D",
+      "explanation": "Banyak versi dokumen membuat orang salah pakai. Yang diuji: membereskan sumber kebingungannya, bukan sekadar mengingatkan.",
+      "optionExplanations": [
+        "Membantu, tetapi berkas yang membingungkan masih ada.",
+        "Membiarkan kesalahan berulang.",
+        "Beban dipindahkan ke pegawai lain.",
+        "Akar masalah dibereskan langsung.",
+        "Tambal sementara, sumber masalah tetap ada."
+      ],
+      "tip": "Versi dokumen membingungkan: sisakan satu versi resmi, arsipkan sisanya."
+    },
+    {
+      "id": "LAT-TKP-ADA-P05-09",
+      "scores": [
+        4,
+        2,
+        1,
+        3,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Dokumen pribadi warga diminta lewat jalur pribadi. Yang diuji: tetap melayani lewat kanal resmi dan membantu warga memakainya.",
+      "optionExplanations": [
+        "Aman, tetapi warga dibiarkan mencoba sendiri.",
+        "Data tetap sempat keluar dari jalur resmi.",
+        "Data pribadi warga keluar dari jalur resmi.",
+        "Pelayanan tertunda.",
+        "Kanal resmi dipakai dan warga terlayani."
+      ],
+      "tip": "Warga minta lewat WA pribadi: arahkan ke portal resmi dan dampingi langsung."
+    },
+    {
+      "id": "LAT-TKP-ADA-P05-10",
+      "scores": [
+        4,
+        5,
+        2,
+        1,
+        3
+      ],
+      "bestIndex": 1,
+      "bestLetter": "B",
+      "explanation": "Formulir terlalu rumit membuat orang batal mendaftar. Yang diuji: memperbaiki desain layanan digital berdasarkan data.",
+      "optionExplanations": [
+        "Membantu, tetapi pertanyaan yang tidak perlu tetap ada.",
+        "Akar masalah dibereskan dan hasilnya dicek.",
+        "Membebankan masalah kepada pendaftar.",
+        "Mengabaikan data yang jelas.",
+        "Tidak menyentuh penyebab utama."
+      ],
+      "tip": "Banyak yang berhenti mengisi: sederhanakan formulir, buang pertanyaan yang tidak perlu."
+    }
+  ]
+}

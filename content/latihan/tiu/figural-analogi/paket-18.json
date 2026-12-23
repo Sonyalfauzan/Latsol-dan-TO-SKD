@@ -1,0 +1,798 @@
+{
+  "packageId": "LAT-TIU-figural-analogi-P18",
+  "subtest": "TIU",
+  "materi": "Figural Analogi",
+  "difficulty": "HOTS",
+  "questions": [
+    {
+      "id": "LAT-TIU-FIGA-P18-01",
+      "subtest": "TIU",
+      "materi": "Figural Analogi",
+      "topic": "Kemampuan Figural — Analogi",
+      "difficulty": "HOTS",
+      "question": "Analogi visual (#1924): Hubungan gambar (1) ke (2) setara dengan gambar (3) ke …",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/LAT-TIU-FIGA-P18-01.svg",
+        "type": "analogy",
+        "frames": [
+          {
+            "s": "pentagon",
+            "r": 30,
+            "f": "hatch",
+            "d": 3,
+            "c": "#be123c"
+          },
+          {
+            "s": "pentagon",
+            "r": 135,
+            "f": "outline",
+            "d": 5,
+            "c": "#be123c"
+          },
+          {
+            "s": "diamond",
+            "r": 150,
+            "f": "hatch",
+            "d": 2,
+            "c": "#1e40af"
+          }
+        ],
+        "opts": [
+          {
+            "s": "square",
+            "r": 255,
+            "f": "outline",
+            "d": 4,
+            "c": "#1e40af"
+          },
+          {
+            "s": "diamond",
+            "r": 255,
+            "f": "solid",
+            "d": 4,
+            "c": "#1e40af"
+          },
+          {
+            "s": "diamond",
+            "r": 345,
+            "f": "outline",
+            "d": 4,
+            "c": "#1e40af"
+          },
+          {
+            "s": "diamond",
+            "r": 255,
+            "f": "outline",
+            "d": 3,
+            "c": "#1e40af"
+          },
+          {
+            "s": "diamond",
+            "r": 255,
+            "f": "outline",
+            "d": 4,
+            "c": "#1e40af"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LAT-TIU-FIGA-P18-02",
+      "subtest": "TIU",
+      "materi": "Figural Analogi",
+      "topic": "Kemampuan Figural — Analogi",
+      "difficulty": "HOTS",
+      "question": "Analogi visual (#1925): Hubungan gambar (1) ke (2) setara dengan gambar (3) ke …",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/LAT-TIU-FIGA-P18-02.svg",
+        "type": "analogy",
+        "frames": [
+          {
+            "s": "pentagon",
+            "r": 195,
+            "f": "outline",
+            "d": 1,
+            "c": "#be123c"
+          },
+          {
+            "s": "pentagon",
+            "r": 225,
+            "f": "solid",
+            "d": 3,
+            "c": "#be123c"
+          },
+          {
+            "s": "circle",
+            "r": 60,
+            "f": "outline",
+            "d": 3,
+            "c": "#be123c"
+          }
+        ],
+        "opts": [
+          {
+            "s": "circle",
+            "r": 90,
+            "f": "solid",
+            "d": 4,
+            "c": "#be123c"
+          },
+          {
+            "s": "circle",
+            "r": 90,
+            "f": "hatch",
+            "d": 5,
+            "c": "#be123c"
+          },
+          {
+            "s": "circle",
+            "r": 90,
+            "f": "solid",
+            "d": 5,
+            "c": "#be123c"
+          },
+          {
+            "s": "circle",
+            "r": 180,
+            "f": "solid",
+            "d": 5,
+            "c": "#be123c"
+          },
+          {
+            "s": "square",
+            "r": 90,
+            "f": "solid",
+            "d": 5,
+            "c": "#be123c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LAT-TIU-FIGA-P18-03",
+      "subtest": "TIU",
+      "materi": "Figural Analogi",
+      "topic": "Kemampuan Figural — Analogi",
+      "difficulty": "HOTS",
+      "question": "Analogi visual (#1927): Hubungan gambar (1) ke (2) setara dengan gambar (3) ke …",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/LAT-TIU-FIGA-P18-03.svg",
+        "type": "analogy",
+        "frames": [
+          {
+            "s": "square",
+            "r": 345,
+            "f": "solid",
+            "d": 1,
+            "c": "#4338ca"
+          },
+          {
+            "s": "square",
+            "r": 75,
+            "f": "hatch",
+            "d": 2,
+            "c": "#4338ca"
+          },
+          {
+            "s": "hexagon",
+            "r": 180,
+            "f": "solid",
+            "d": 1,
+            "c": "#be123c"
+          }
+        ],
+        "opts": [
+          {
+            "s": "hexagon",
+            "r": 270,
+            "f": "hatch",
+            "d": 1,
+            "c": "#be123c"
+          },
+          {
+            "s": "square",
+            "r": 270,
+            "f": "hatch",
+            "d": 2,
+            "c": "#be123c"
+          },
+          {
+            "s": "hexagon",
+            "r": 270,
+            "f": "solid",
+            "d": 2,
+            "c": "#be123c"
+          },
+          {
+            "s": "hexagon",
+            "r": 270,
+            "f": "hatch",
+            "d": 2,
+            "c": "#be123c"
+          },
+          {
+            "s": "hexagon",
+            "r": 0,
+            "f": "hatch",
+            "d": 2,
+            "c": "#be123c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LAT-TIU-FIGA-P18-04",
+      "subtest": "TIU",
+      "materi": "Figural Analogi",
+      "topic": "Kemampuan Figural — Analogi",
+      "difficulty": "HOTS",
+      "question": "Analogi visual (#1929): Hubungan gambar (1) ke (2) setara dengan gambar (3) ke …",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/LAT-TIU-FIGA-P18-04.svg",
+        "type": "analogy",
+        "frames": [
+          {
+            "s": "pentagon",
+            "r": 315,
+            "f": "solid",
+            "d": 0,
+            "c": "#0f766e"
+          },
+          {
+            "s": "pentagon",
+            "r": 45,
+            "f": "hatch",
+            "d": 2,
+            "c": "#0f766e"
+          },
+          {
+            "s": "diamond",
+            "r": 30,
+            "f": "solid",
+            "d": 0,
+            "c": "#be123c"
+          }
+        ],
+        "opts": [
+          {
+            "s": "square",
+            "r": 120,
+            "f": "hatch",
+            "d": 2,
+            "c": "#be123c"
+          },
+          {
+            "s": "diamond",
+            "r": 210,
+            "f": "hatch",
+            "d": 2,
+            "c": "#be123c"
+          },
+          {
+            "s": "diamond",
+            "r": 120,
+            "f": "solid",
+            "d": 2,
+            "c": "#be123c"
+          },
+          {
+            "s": "diamond",
+            "r": 120,
+            "f": "hatch",
+            "d": 1,
+            "c": "#be123c"
+          },
+          {
+            "s": "diamond",
+            "r": 120,
+            "f": "hatch",
+            "d": 2,
+            "c": "#be123c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LAT-TIU-FIGA-P18-05",
+      "subtest": "TIU",
+      "materi": "Figural Analogi",
+      "topic": "Kemampuan Figural — Analogi",
+      "difficulty": "HOTS",
+      "question": "Analogi visual (#1931): Hubungan gambar (1) ke (2) setara dengan gambar (3) ke …",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/LAT-TIU-FIGA-P18-05.svg",
+        "type": "analogy",
+        "frames": [
+          {
+            "s": "square",
+            "r": 300,
+            "f": "solid",
+            "d": 0,
+            "c": "#be123c"
+          },
+          {
+            "s": "square",
+            "r": 60,
+            "f": "hatch",
+            "d": 1,
+            "c": "#be123c"
+          },
+          {
+            "s": "triangle",
+            "r": 210,
+            "f": "solid",
+            "d": 3,
+            "c": "#4338ca"
+          }
+        ],
+        "opts": [
+          {
+            "s": "triangle",
+            "r": 330,
+            "f": "solid",
+            "d": 4,
+            "c": "#4338ca"
+          },
+          {
+            "s": "triangle",
+            "r": 60,
+            "f": "hatch",
+            "d": 4,
+            "c": "#4338ca"
+          },
+          {
+            "s": "square",
+            "r": 330,
+            "f": "hatch",
+            "d": 4,
+            "c": "#4338ca"
+          },
+          {
+            "s": "triangle",
+            "r": 330,
+            "f": "hatch",
+            "d": 3,
+            "c": "#4338ca"
+          },
+          {
+            "s": "triangle",
+            "r": 330,
+            "f": "hatch",
+            "d": 4,
+            "c": "#4338ca"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LAT-TIU-FIGA-P18-06",
+      "subtest": "TIU",
+      "materi": "Figural Analogi",
+      "topic": "Kemampuan Figural — Analogi",
+      "difficulty": "HOTS",
+      "question": "Analogi visual (#1932): Hubungan gambar (1) ke (2) setara dengan gambar (3) ke …",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/LAT-TIU-FIGA-P18-06.svg",
+        "type": "analogy",
+        "frames": [
+          {
+            "s": "square",
+            "r": 165,
+            "f": "outline",
+            "d": 0,
+            "c": "#0f766e"
+          },
+          {
+            "s": "square",
+            "r": 270,
+            "f": "hatch",
+            "d": 2,
+            "c": "#0f766e"
+          },
+          {
+            "s": "circle",
+            "r": 30,
+            "f": "outline",
+            "d": 3,
+            "c": "#b45309"
+          }
+        ],
+        "opts": [
+          {
+            "s": "circle",
+            "r": 135,
+            "f": "hatch",
+            "d": 5,
+            "c": "#b45309"
+          },
+          {
+            "s": "square",
+            "r": 135,
+            "f": "hatch",
+            "d": 5,
+            "c": "#b45309"
+          },
+          {
+            "s": "circle",
+            "r": 225,
+            "f": "hatch",
+            "d": 5,
+            "c": "#b45309"
+          },
+          {
+            "s": "circle",
+            "r": 135,
+            "f": "hatch",
+            "d": 4,
+            "c": "#b45309"
+          },
+          {
+            "s": "circle",
+            "r": 135,
+            "f": "solid",
+            "d": 5,
+            "c": "#b45309"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LAT-TIU-FIGA-P18-07",
+      "subtest": "TIU",
+      "materi": "Figural Analogi",
+      "topic": "Kemampuan Figural — Analogi",
+      "difficulty": "HOTS",
+      "question": "Analogi visual (#1933): Hubungan gambar (1) ke (2) setara dengan gambar (3) ke …",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/LAT-TIU-FIGA-P18-07.svg",
+        "type": "analogy",
+        "frames": [
+          {
+            "s": "pentagon",
+            "r": 135,
+            "f": "solid",
+            "d": 0,
+            "c": "#4338ca"
+          },
+          {
+            "s": "pentagon",
+            "r": 165,
+            "f": "hatch",
+            "d": 1,
+            "c": "#4338ca"
+          },
+          {
+            "s": "triangle",
+            "r": 240,
+            "f": "solid",
+            "d": 3,
+            "c": "#4338ca"
+          }
+        ],
+        "opts": [
+          {
+            "s": "triangle",
+            "r": 270,
+            "f": "hatch",
+            "d": 3,
+            "c": "#4338ca"
+          },
+          {
+            "s": "triangle",
+            "r": 270,
+            "f": "solid",
+            "d": 4,
+            "c": "#4338ca"
+          },
+          {
+            "s": "square",
+            "r": 270,
+            "f": "hatch",
+            "d": 4,
+            "c": "#4338ca"
+          },
+          {
+            "s": "triangle",
+            "r": 0,
+            "f": "hatch",
+            "d": 4,
+            "c": "#4338ca"
+          },
+          {
+            "s": "triangle",
+            "r": 270,
+            "f": "hatch",
+            "d": 4,
+            "c": "#4338ca"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LAT-TIU-FIGA-P18-08",
+      "subtest": "TIU",
+      "materi": "Figural Analogi",
+      "topic": "Kemampuan Figural — Analogi",
+      "difficulty": "HOTS",
+      "question": "Analogi visual (#1934): Hubungan gambar (1) ke (2) setara dengan gambar (3) ke …",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/LAT-TIU-FIGA-P18-08.svg",
+        "type": "analogy",
+        "frames": [
+          {
+            "s": "diamond",
+            "r": 150,
+            "f": "outline",
+            "d": 0,
+            "c": "#0f766e"
+          },
+          {
+            "s": "diamond",
+            "r": 210,
+            "f": "hatch",
+            "d": 1,
+            "c": "#0f766e"
+          },
+          {
+            "s": "diamond",
+            "r": 300,
+            "f": "outline",
+            "d": 1,
+            "c": "#be123c"
+          }
+        ],
+        "opts": [
+          {
+            "s": "square",
+            "r": 0,
+            "f": "hatch",
+            "d": 2,
+            "c": "#be123c"
+          },
+          {
+            "s": "diamond",
+            "r": 0,
+            "f": "solid",
+            "d": 2,
+            "c": "#be123c"
+          },
+          {
+            "s": "diamond",
+            "r": 90,
+            "f": "hatch",
+            "d": 2,
+            "c": "#be123c"
+          },
+          {
+            "s": "diamond",
+            "r": 0,
+            "f": "hatch",
+            "d": 1,
+            "c": "#be123c"
+          },
+          {
+            "s": "diamond",
+            "r": 0,
+            "f": "hatch",
+            "d": 2,
+            "c": "#be123c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LAT-TIU-FIGA-P18-09",
+      "subtest": "TIU",
+      "materi": "Figural Analogi",
+      "topic": "Kemampuan Figural — Analogi",
+      "difficulty": "HOTS",
+      "question": "Analogi visual (#1935): Hubungan gambar (1) ke (2) setara dengan gambar (3) ke …",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/LAT-TIU-FIGA-P18-09.svg",
+        "type": "analogy",
+        "frames": [
+          {
+            "s": "square",
+            "r": 255,
+            "f": "outline",
+            "d": 2,
+            "c": "#0369a1"
+          },
+          {
+            "s": "square",
+            "r": 0,
+            "f": "hatch",
+            "d": 3,
+            "c": "#0369a1"
+          },
+          {
+            "s": "pentagon",
+            "r": 90,
+            "f": "outline",
+            "d": 1,
+            "c": "#be123c"
+          }
+        ],
+        "opts": [
+          {
+            "s": "square",
+            "r": 195,
+            "f": "hatch",
+            "d": 2,
+            "c": "#be123c"
+          },
+          {
+            "s": "pentagon",
+            "r": 285,
+            "f": "hatch",
+            "d": 2,
+            "c": "#be123c"
+          },
+          {
+            "s": "pentagon",
+            "r": 195,
+            "f": "hatch",
+            "d": 1,
+            "c": "#be123c"
+          },
+          {
+            "s": "pentagon",
+            "r": 195,
+            "f": "solid",
+            "d": 2,
+            "c": "#be123c"
+          },
+          {
+            "s": "pentagon",
+            "r": 195,
+            "f": "hatch",
+            "d": 2,
+            "c": "#be123c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LAT-TIU-FIGA-P18-10",
+      "subtest": "TIU",
+      "materi": "Figural Analogi",
+      "topic": "Kemampuan Figural — Analogi",
+      "difficulty": "HOTS",
+      "question": "Analogi visual (#1936): Hubungan gambar (1) ke (2) setara dengan gambar (3) ke …",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/LAT-TIU-FIGA-P18-10.svg",
+        "type": "analogy",
+        "frames": [
+          {
+            "s": "square",
+            "r": 225,
+            "f": "solid",
+            "d": 0,
+            "c": "#4338ca"
+          },
+          {
+            "s": "square",
+            "r": 345,
+            "f": "outline",
+            "d": 2,
+            "c": "#4338ca"
+          },
+          {
+            "s": "square",
+            "r": 165,
+            "f": "solid",
+            "d": 1,
+            "c": "#0369a1"
+          }
+        ],
+        "opts": [
+          {
+            "s": "square",
+            "r": 15,
+            "f": "outline",
+            "d": 3,
+            "c": "#0369a1"
+          },
+          {
+            "s": "square",
+            "r": 285,
+            "f": "solid",
+            "d": 3,
+            "c": "#0369a1"
+          },
+          {
+            "s": "diamond",
+            "r": 285,
+            "f": "outline",
+            "d": 3,
+            "c": "#0369a1"
+          },
+          {
+            "s": "square",
+            "r": 285,
+            "f": "outline",
+            "d": 2,
+            "c": "#0369a1"
+          },
+          {
+            "s": "square",
+            "r": 285,
+            "f": "outline",
+            "d": 3,
+            "c": "#0369a1"
+          }
+        ]
+      }
+    }
+  ]
+}

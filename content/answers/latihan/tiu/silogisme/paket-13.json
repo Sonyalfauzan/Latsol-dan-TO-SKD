@@ -1,0 +1,145 @@
+{
+  "packageId": "LAT-TIU-silogisme-P13",
+  "answers": [
+    {
+      "id": "LAT-TIU-SILO-P13-01",
+      "answerIndex": 3,
+      "answerLetter": "D",
+      "explanation": "Modus tollens (P→Q, ¬Q ⟹ ¬P): akibat tidak terjadi sehingga syarat (berorientasi layanan publik) juga tidak terpenuhi.",
+      "optionExplanations": [
+        "Opsi A (Semua peserta tidak berorientasi layanan publik.) tidak cocok dengan pola atau syarat soal.",
+        "Opsi B (Sinta pasti akan segera menjaga kepercayaan publik.) tidak cocok dengan pola atau syarat soal.",
+        "Opsi C (Tidak dapat disimpulkan.) tidak cocok dengan pola atau syarat soal.",
+        "Opsi D (Sinta tidak berorientasi layanan publik.) benar — cocok dengan hasil perhitungan/pola pada pembahasan.",
+        "Opsi E (Sinta tetap berorientasi layanan publik.) tidak cocok dengan pola atau syarat soal."
+      ],
+      "tip": "Terapkan kaidah modus ponens, modus tollens, dan silogisme kategoris tanpa menambah asumsi."
+    },
+    {
+      "id": "LAT-TIU-SILO-P13-02",
+      "answerIndex": 4,
+      "answerLetter": "E",
+      "explanation": "Silogisme kategoris: dari 'Semua A adalah B' dan 'Sebagian C adalah A' ditarik 'Sebagian C adalah B'.",
+      "optionExplanations": [
+        "Opsi A (Tidak dapat disimpulkan.) tidak cocok dengan pola atau syarat soal.",
+        "Opsi B (Tidak ada pegawai tim Dewi yang disiplin waktu.) tidak cocok dengan pola atau syarat soal.",
+        "Opsi C (Semua yang disiplin waktu adalah pegawai tim Dewi.) tidak cocok dengan pola atau syarat soal.",
+        "Opsi D (Semua pegawai tim Dewi wajib disiplin waktu.) tidak cocok dengan pola atau syarat soal.",
+        "Opsi E (Sebagian pegawai tim Dewi wajib disiplin waktu.) benar — cocok dengan hasil perhitungan/pola pada pembahasan."
+      ],
+      "tip": "Terapkan kaidah modus ponens, modus tollens, dan silogisme kategoris tanpa menambah asumsi."
+    },
+    {
+      "id": "LAT-TIU-SILO-P13-03",
+      "answerIndex": 0,
+      "answerLetter": "A",
+      "explanation": "Modus ponens (P→Q, P ⟹ Q): karena Citra memenuhi bekerja akuntabel, maka Citra pasti memenuhi standar kinerja.",
+      "optionExplanations": [
+        "Opsi A (Citra memenuhi standar kinerja.) benar — cocok dengan hasil perhitungan/pola pada pembahasan.",
+        "Opsi B (Sebagian analis tidak memenuhi standar kinerja.) tidak cocok dengan pola atau syarat soal.",
+        "Opsi C (Citra tidak memenuhi standar kinerja.) tidak cocok dengan pola atau syarat soal.",
+        "Opsi D (Tidak dapat disimpulkan.) tidak cocok dengan pola atau syarat soal.",
+        "Opsi E (Semua yang memenuhi standar kinerja adalah analis.) tidak cocok dengan pola atau syarat soal."
+      ],
+      "tip": "Terapkan kaidah modus ponens, modus tollens, dan silogisme kategoris tanpa menambah asumsi."
+    },
+    {
+      "id": "LAT-TIU-SILO-P13-04",
+      "answerIndex": 0,
+      "answerLetter": "A",
+      "explanation": "Modus tollens (P→Q, ¬Q ⟹ ¬P): akibat tidak terjadi sehingga syarat (menjaga keamanan dokumen) juga tidak terpenuhi.",
+      "optionExplanations": [
+        "Opsi A (Joko tidak menjaga keamanan dokumen.) benar — cocok dengan hasil perhitungan/pola pada pembahasan.",
+        "Opsi B (Tidak dapat disimpulkan.) tidak cocok dengan pola atau syarat soal.",
+        "Opsi C (Joko pasti akan segera mendapat apresiasi pimpinan.) tidak cocok dengan pola atau syarat soal.",
+        "Opsi D (Semua dokter tidak menjaga keamanan dokumen.) tidak cocok dengan pola atau syarat soal.",
+        "Opsi E (Joko tetap menjaga keamanan dokumen.) tidak cocok dengan pola atau syarat soal."
+      ],
+      "tip": "Terapkan kaidah modus ponens, modus tollens, dan silogisme kategoris tanpa menambah asumsi."
+    },
+    {
+      "id": "LAT-TIU-SILO-P13-05",
+      "answerIndex": 4,
+      "answerLetter": "E",
+      "explanation": "Silogisme kategoris: dari 'Semua A adalah B' dan 'Sebagian C adalah A' ditarik 'Sebagian C adalah B'.",
+      "optionExplanations": [
+        "Opsi A (Tidak dapat disimpulkan.) tidak cocok dengan pola atau syarat soal.",
+        "Opsi B (Semua yang mengikuti pelatihan digital adalah pegawai tim Rama.) tidak cocok dengan pola atau syarat soal.",
+        "Opsi C (Semua pegawai tim Rama wajib mengikuti pelatihan digital.) tidak cocok dengan pola atau syarat soal.",
+        "Opsi D (Tidak ada pegawai tim Rama yang mengikuti pelatihan digital.) tidak cocok dengan pola atau syarat soal.",
+        "Opsi E (Sebagian pegawai tim Rama wajib mengikuti pelatihan digital.) benar — cocok dengan hasil perhitungan/pola pada pembahasan."
+      ],
+      "tip": "Terapkan kaidah modus ponens, modus tollens, dan silogisme kategoris tanpa menambah asumsi."
+    },
+    {
+      "id": "LAT-TIU-SILO-P13-06",
+      "answerIndex": 4,
+      "answerLetter": "E",
+      "explanation": "Modus ponens (P→Q, P ⟹ Q): karena Dewi memenuhi menguasai literasi data, maka Dewi pasti memberi solusi efektif.",
+      "optionExplanations": [
+        "Opsi A (Tidak dapat disimpulkan.) tidak cocok dengan pola atau syarat soal.",
+        "Opsi B (Dewi tidak memberi solusi efektif.) tidak cocok dengan pola atau syarat soal.",
+        "Opsi C (Semua yang memberi solusi efektif adalah arsitek.) tidak cocok dengan pola atau syarat soal.",
+        "Opsi D (Sebagian arsitek tidak memberi solusi efektif.) tidak cocok dengan pola atau syarat soal.",
+        "Opsi E (Dewi memberi solusi efektif.) benar — cocok dengan hasil perhitungan/pola pada pembahasan."
+      ],
+      "tip": "Terapkan kaidah modus ponens, modus tollens, dan silogisme kategoris tanpa menambah asumsi."
+    },
+    {
+      "id": "LAT-TIU-SILO-P13-07",
+      "answerIndex": 2,
+      "answerLetter": "C",
+      "explanation": "Modus tollens (P→Q, ¬Q ⟹ ¬P): akibat tidak terjadi sehingga syarat (menyusun laporan tepat waktu) juga tidak terpenuhi.",
+      "optionExplanations": [
+        "Opsi A (Semua pustakawan tidak menyusun laporan tepat waktu.) tidak cocok dengan pola atau syarat soal.",
+        "Opsi B (Tidak dapat disimpulkan.) tidak cocok dengan pola atau syarat soal.",
+        "Opsi C (Bima tidak menyusun laporan tepat waktu.) benar — cocok dengan hasil perhitungan/pola pada pembahasan.",
+        "Opsi D (Bima pasti akan segera memenuhi standar kinerja.) tidak cocok dengan pola atau syarat soal.",
+        "Opsi E (Bima tetap menyusun laporan tepat waktu.) tidak cocok dengan pola atau syarat soal."
+      ],
+      "tip": "Terapkan kaidah modus ponens, modus tollens, dan silogisme kategoris tanpa menambah asumsi."
+    },
+    {
+      "id": "LAT-TIU-SILO-P13-08",
+      "answerIndex": 3,
+      "answerLetter": "D",
+      "explanation": "Silogisme kategoris: dari 'Semua A adalah B' dan 'Sebagian C adalah A' ditarik 'Sebagian C adalah B'.",
+      "optionExplanations": [
+        "Opsi A (Tidak ada pegawai tim Intan yang berintegritas tinggi.) tidak cocok dengan pola atau syarat soal.",
+        "Opsi B (Semua pegawai tim Intan wajib berintegritas tinggi.) tidak cocok dengan pola atau syarat soal.",
+        "Opsi C (Semua yang berintegritas tinggi adalah pegawai tim Intan.) tidak cocok dengan pola atau syarat soal.",
+        "Opsi D (Sebagian pegawai tim Intan wajib berintegritas tinggi.) benar — cocok dengan hasil perhitungan/pola pada pembahasan.",
+        "Opsi E (Tidak dapat disimpulkan.) tidak cocok dengan pola atau syarat soal."
+      ],
+      "tip": "Terapkan kaidah modus ponens, modus tollens, dan silogisme kategoris tanpa menambah asumsi."
+    },
+    {
+      "id": "LAT-TIU-SILO-P13-09",
+      "answerIndex": 3,
+      "answerLetter": "D",
+      "explanation": "Modus ponens (P→Q, P ⟹ Q): karena Rama memenuhi memahami SOP resmi, maka Rama pasti menjaga kepercayaan publik.",
+      "optionExplanations": [
+        "Opsi A (Rama tidak menjaga kepercayaan publik.) tidak cocok dengan pola atau syarat soal.",
+        "Opsi B (Tidak dapat disimpulkan.) tidak cocok dengan pola atau syarat soal.",
+        "Opsi C (Sebagian pranata komputer tidak menjaga kepercayaan publik.) tidak cocok dengan pola atau syarat soal.",
+        "Opsi D (Rama menjaga kepercayaan publik.) benar — cocok dengan hasil perhitungan/pola pada pembahasan.",
+        "Opsi E (Semua yang menjaga kepercayaan publik adalah pranata komputer.) tidak cocok dengan pola atau syarat soal."
+      ],
+      "tip": "Terapkan kaidah modus ponens, modus tollens, dan silogisme kategoris tanpa menambah asumsi."
+    },
+    {
+      "id": "LAT-TIU-SILO-P13-10",
+      "answerIndex": 0,
+      "answerLetter": "A",
+      "explanation": "Modus tollens (P→Q, ¬Q ⟹ ¬P): akibat tidak terjadi sehingga syarat (menjunjung etika profesi) juga tidak terpenuhi.",
+      "optionExplanations": [
+        "Opsi A (Bagas tidak menjunjung etika profesi.) benar — cocok dengan hasil perhitungan/pola pada pembahasan.",
+        "Opsi B (Bagas tetap menjunjung etika profesi.) tidak cocok dengan pola atau syarat soal.",
+        "Opsi C (Semua perawat tidak menjunjung etika profesi.) tidak cocok dengan pola atau syarat soal.",
+        "Opsi D (Tidak dapat disimpulkan.) tidak cocok dengan pola atau syarat soal.",
+        "Opsi E (Bagas pasti akan segera memberi solusi efektif.) tidak cocok dengan pola atau syarat soal."
+      ],
+      "tip": "Terapkan kaidah modus ponens, modus tollens, dan silogisme kategoris tanpa menambah asumsi."
+    }
+  ]
+}

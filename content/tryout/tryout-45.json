@@ -1,0 +1,2247 @@
+{
+  "packageId": "TO-45",
+  "title": "Tryout SKD CPNS 2026 — Paket 45",
+  "durationMinutes": 100,
+  "composition": {
+    "TWK": 30,
+    "TIU": 35,
+    "TKP": 45
+  },
+  "passingGrade": {
+    "umum": {
+      "TWK": 65,
+      "TIU": 80,
+      "TKP": 166
+    }
+  },
+  "questions": [
+    {
+      "id": "TO45-TWK-001",
+      "subtest": "TWK",
+      "materi": "Nasionalisme",
+      "topic": "Nasionalisme — Penerapan",
+      "difficulty": "Mudah",
+      "question": "[TO45-TWK-001] Di Dinas Lingkungan Kabupaten D, Eko menghadapi situasi terkait penggunaan produk dalam negeri dan TKDN. Tindakan yang paling mencerminkan nilai Nasionalisme adalah …",
+      "options": [
+        "Memilih produk dalam negeri yang memenuhi spesifikasi teknis untuk memperkuat industri nasional",
+        "Mengikuti saran rekan terdekat meskipun bertentangan dengan ketentuan resmi Kabupaten D",
+        "Menangani kasus secara tertutup agar tidak menimbulkan diskusi di internal kantor",
+        "Meminta pihak luar menyelesaikan persoalan tanpa koordinasi dengan pimpinan",
+        "Menunda keputusan dengan alasan penggunaan produk dalam negeri dan TKDN bukan tanggung jawab utama unit kerjanya"
+      ],
+      "number": 1
+    },
+    {
+      "id": "TO45-TWK-002",
+      "subtest": "TWK",
+      "materi": "Integritas",
+      "topic": "Integritas — Penerapan",
+      "difficulty": "Mudah",
+      "question": "[TO45-TWK-002] Di Dinas Lingkungan Kabupaten D, Sinta menghadapi situasi terkait kejujuran pencatatan absensi. Tindakan yang paling mencerminkan nilai Integritas adalah …",
+      "options": [
+        "Mencatat waktu kehadiran sesuai fakta sebenarnya tanpa memanipulasi data",
+        "Mengikuti saran rekan terdekat meskipun bertentangan dengan ketentuan resmi Kabupaten D",
+        "Meminta pihak luar menyelesaikan persoalan tanpa koordinasi dengan pimpinan",
+        "Menangani kasus secara tertutup agar tidak menimbulkan diskusi di internal kantor",
+        "Menunda keputusan dengan alasan kejujuran pencatatan absensi bukan tanggung jawab utama unit kerjanya"
+      ],
+      "number": 2
+    },
+    {
+      "id": "TO45-TWK-003",
+      "subtest": "TWK",
+      "materi": "Bela Negara",
+      "topic": "Bela Negara — Penerapan",
+      "difficulty": "Mudah",
+      "question": "[TO45-TWK-003] Di Biro Pelayanan Kota E, Raka menghadapi situasi terkait kesadaran membayar pajak. Tindakan yang paling mencerminkan nilai Bela Negara adalah …",
+      "options": [
+        "Melaporkan dan menyetorkan kewajiban pajak tepat waktu sebagai wujud kontribusi pembangunan",
+        "Mengikuti saran rekan terdekat meskipun bertentangan dengan ketentuan resmi Kota E",
+        "Menangani kasus secara tertutup agar tidak menimbulkan diskusi di internal kantor",
+        "Meminta pihak luar menyelesaikan persoalan tanpa koordinasi dengan pimpinan",
+        "Menunda keputusan dengan alasan kesadaran membayar pajak bukan tanggung jawab utama unit kerjanya"
+      ],
+      "number": 3
+    },
+    {
+      "id": "TO45-TWK-004",
+      "subtest": "TWK",
+      "materi": "Empat Konsensus Kebangsaan",
+      "topic": "Empat Konsensus Kebangsaan — Penerapan",
+      "difficulty": "Mudah",
+      "question": "[TO45-TWK-004] Di Biro Pelayanan Kota E, Dina menghadapi situasi terkait semboyan Bhinneka Tunggal Ika. Tindakan yang paling mencerminkan nilai Empat Konsensus Kebangsaan adalah …",
+      "options": [
+        "Meminta pihak luar menyelesaikan persoalan tanpa koordinasi dengan pimpinan",
+        "Mengikuti saran rekan terdekat meskipun bertentangan dengan ketentuan resmi Kota E",
+        "Menunda keputusan dengan alasan semboyan Bhinneka Tunggal Ika bukan tanggung jawab utama unit kerjanya",
+        "Menjaga hak warga dari beragam budaya untuk memperoleh layanan yang setara",
+        "Menangani kasus secara tertutup agar tidak menimbulkan diskusi di internal kantor"
+      ],
+      "number": 4
+    },
+    {
+      "id": "TO45-TWK-005",
+      "subtest": "TWK",
+      "materi": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia — Penerapan",
+      "difficulty": "Mudah",
+      "question": "[TO45-TWK-005] Di Dinas Pendidikan Kota E, Bima menghadapi situasi terkait makna tersurat dan gagasan utama paragraf. Tindakan yang paling mencerminkan nilai Bahasa Indonesia adalah …",
+      "options": [
+        "Menunda keputusan dengan alasan makna tersurat dan gagasan utama paragraf bukan tanggung jawab utama unit kerjanya",
+        "Menangani kasus secara tertutup agar tidak menimbulkan diskusi di internal kantor",
+        "Menentukan kalimat utama yang mencakup seluruh gagasan penjelas di paragraf",
+        "Meminta pihak luar menyelesaikan persoalan tanpa koordinasi dengan pimpinan",
+        "Mengikuti saran rekan terdekat meskipun bertentangan dengan ketentuan resmi Kota E"
+      ],
+      "number": 5
+    },
+    {
+      "id": "TO45-TWK-006",
+      "subtest": "TWK",
+      "materi": "Nasionalisme",
+      "topic": "Nasionalisme — Penerapan",
+      "difficulty": "Mudah",
+      "question": "[TO45-TWK-006] Di Dinas Pendidikan Kota F, Sari menghadapi situasi terkait penggunaan produk dalam negeri dan TKDN. Tindakan yang paling mencerminkan nilai Nasionalisme adalah …",
+      "options": [
+        "Menangani kasus secara tertutup agar tidak menimbulkan diskusi di internal kantor",
+        "Meminta pihak luar menyelesaikan persoalan tanpa koordinasi dengan pimpinan",
+        "Memilih produk dalam negeri yang memenuhi spesifikasi teknis untuk memperkuat industri nasional",
+        "Menunda keputusan dengan alasan penggunaan produk dalam negeri dan TKDN bukan tanggung jawab utama unit kerjanya",
+        "Mengikuti saran rekan terdekat meskipun bertentangan dengan ketentuan resmi Kota F"
+      ],
+      "number": 6
+    },
+    {
+      "id": "TO45-TWK-007",
+      "subtest": "TWK",
+      "materi": "Integritas",
+      "topic": "Integritas — Penerapan",
+      "difficulty": "Mudah",
+      "question": "[TO45-TWK-007] Di Kantor Kecamatan Kota F, Fajar menghadapi situasi terkait kejujuran pencatatan absensi. Tindakan yang paling mencerminkan nilai Integritas adalah …",
+      "options": [
+        "Meminta pihak luar menyelesaikan persoalan tanpa koordinasi dengan pimpinan",
+        "Menangani kasus secara tertutup agar tidak menimbulkan diskusi di internal kantor",
+        "Mengikuti saran rekan terdekat meskipun bertentangan dengan ketentuan resmi Kota F",
+        "Menunda keputusan dengan alasan kejujuran pencatatan absensi bukan tanggung jawab utama unit kerjanya",
+        "Mencatat waktu kehadiran sesuai fakta sebenarnya tanpa memanipulasi data"
+      ],
+      "number": 7
+    },
+    {
+      "id": "TO45-TWK-008",
+      "subtest": "TWK",
+      "materi": "Bela Negara",
+      "topic": "Bela Negara — Penerapan",
+      "difficulty": "Mudah",
+      "question": "[TO45-TWK-008] Di Kantor Kecamatan Kota F, Nadia menghadapi situasi terkait kesadaran membayar pajak. Tindakan yang paling mencerminkan nilai Bela Negara adalah …",
+      "options": [
+        "Melaporkan dan menyetorkan kewajiban pajak tepat waktu sebagai wujud kontribusi pembangunan",
+        "Menunda keputusan dengan alasan kesadaran membayar pajak bukan tanggung jawab utama unit kerjanya",
+        "Meminta pihak luar menyelesaikan persoalan tanpa koordinasi dengan pimpinan",
+        "Menangani kasus secara tertutup agar tidak menimbulkan diskusi di internal kantor",
+        "Mengikuti saran rekan terdekat meskipun bertentangan dengan ketentuan resmi Kota F"
+      ],
+      "number": 8
+    },
+    {
+      "id": "TO45-TWK-009",
+      "subtest": "TWK",
+      "materi": "Empat Konsensus Kebangsaan",
+      "topic": "Empat Konsensus Kebangsaan — Penerapan",
+      "difficulty": "Mudah",
+      "question": "[TO45-TWK-009] Di Unit Arsip Digital Kabupaten G, Tegar menghadapi situasi terkait semboyan Bhinneka Tunggal Ika. Tindakan yang paling mencerminkan nilai Empat Konsensus Kebangsaan adalah …",
+      "options": [
+        "Mengikuti saran rekan terdekat meskipun bertentangan dengan ketentuan resmi Kabupaten G",
+        "Menangani kasus secara tertutup agar tidak menimbulkan diskusi di internal kantor",
+        "Menjaga hak warga dari beragam budaya untuk memperoleh layanan yang setara",
+        "Meminta pihak luar menyelesaikan persoalan tanpa koordinasi dengan pimpinan",
+        "Menunda keputusan dengan alasan semboyan Bhinneka Tunggal Ika bukan tanggung jawab utama unit kerjanya"
+      ],
+      "number": 9
+    },
+    {
+      "id": "TO45-TWK-010",
+      "subtest": "TWK",
+      "materi": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia — Penerapan",
+      "difficulty": "Mudah",
+      "question": "[TO45-TWK-010] Di Unit Arsip Digital Kabupaten G, Wulan menghadapi situasi terkait makna tersurat dan gagasan utama paragraf. Tindakan yang paling mencerminkan nilai Bahasa Indonesia adalah …",
+      "options": [
+        "Menangani kasus secara tertutup agar tidak menimbulkan diskusi di internal kantor",
+        "Menunda keputusan dengan alasan makna tersurat dan gagasan utama paragraf bukan tanggung jawab utama unit kerjanya",
+        "Mengikuti saran rekan terdekat meskipun bertentangan dengan ketentuan resmi Kabupaten G",
+        "Meminta pihak luar menyelesaikan persoalan tanpa koordinasi dengan pimpinan",
+        "Menentukan kalimat utama yang mencakup seluruh gagasan penjelas di paragraf"
+      ],
+      "number": 10
+    },
+    {
+      "id": "TO45-TWK-011",
+      "subtest": "TWK",
+      "materi": "Nasionalisme",
+      "topic": "Nasionalisme — Penerapan",
+      "difficulty": "Menengah",
+      "question": "[TO45-TWK-011] Di Balai Kesehatan Kabupaten G, Arif menghadapi situasi terkait penggunaan produk dalam negeri dan TKDN. Tindakan yang paling mencerminkan nilai Nasionalisme adalah …",
+      "options": [
+        "Menunda keputusan dengan alasan penggunaan produk dalam negeri dan TKDN bukan tanggung jawab utama unit kerjanya",
+        "Meminta pihak luar menyelesaikan persoalan tanpa koordinasi dengan pimpinan",
+        "Menangani kasus secara tertutup agar tidak menimbulkan diskusi di internal kantor",
+        "Memilih produk dalam negeri yang memenuhi spesifikasi teknis untuk memperkuat industri nasional",
+        "Mengikuti saran rekan terdekat meskipun bertentangan dengan ketentuan resmi Kabupaten G"
+      ],
+      "number": 11
+    },
+    {
+      "id": "TO45-TWK-012",
+      "subtest": "TWK",
+      "materi": "Integritas",
+      "topic": "Integritas — Penerapan",
+      "difficulty": "Menengah",
+      "question": "[TO45-TWK-012] Di Balai Kesehatan Kota H, Lestari menghadapi situasi terkait kejujuran pencatatan absensi. Tindakan yang paling mencerminkan nilai Integritas adalah …",
+      "options": [
+        "Meminta pihak luar menyelesaikan persoalan tanpa koordinasi dengan pimpinan",
+        "Menunda keputusan dengan alasan kejujuran pencatatan absensi bukan tanggung jawab utama unit kerjanya",
+        "Mencatat waktu kehadiran sesuai fakta sebenarnya tanpa memanipulasi data",
+        "Mengikuti saran rekan terdekat meskipun bertentangan dengan ketentuan resmi Kota H",
+        "Menangani kasus secara tertutup agar tidak menimbulkan diskusi di internal kantor"
+      ],
+      "number": 12
+    },
+    {
+      "id": "TO45-TWK-013",
+      "subtest": "TWK",
+      "materi": "Bela Negara",
+      "topic": "Bela Negara — Penerapan",
+      "difficulty": "Menengah",
+      "question": "[TO45-TWK-013] Di Subbagian Keuangan Kota H, Hendra menghadapi situasi terkait kesadaran membayar pajak. Tindakan yang paling mencerminkan nilai Bela Negara adalah …",
+      "options": [
+        "Melaporkan dan menyetorkan kewajiban pajak tepat waktu sebagai wujud kontribusi pembangunan",
+        "Menunda keputusan dengan alasan kesadaran membayar pajak bukan tanggung jawab utama unit kerjanya",
+        "Menangani kasus secara tertutup agar tidak menimbulkan diskusi di internal kantor",
+        "Mengikuti saran rekan terdekat meskipun bertentangan dengan ketentuan resmi Kota H",
+        "Meminta pihak luar menyelesaikan persoalan tanpa koordinasi dengan pimpinan"
+      ],
+      "number": 13
+    },
+    {
+      "id": "TO45-TWK-014",
+      "subtest": "TWK",
+      "materi": "Empat Konsensus Kebangsaan",
+      "topic": "Empat Konsensus Kebangsaan — Penerapan",
+      "difficulty": "Menengah",
+      "question": "[TO45-TWK-014] Di Subbagian Keuangan Kota H, Maya menghadapi situasi terkait semboyan Bhinneka Tunggal Ika. Tindakan yang paling mencerminkan nilai Empat Konsensus Kebangsaan adalah …",
+      "options": [
+        "Menjaga hak warga dari beragam budaya untuk memperoleh layanan yang setara",
+        "Menunda keputusan dengan alasan semboyan Bhinneka Tunggal Ika bukan tanggung jawab utama unit kerjanya",
+        "Mengikuti saran rekan terdekat meskipun bertentangan dengan ketentuan resmi Kota H",
+        "Menangani kasus secara tertutup agar tidak menimbulkan diskusi di internal kantor",
+        "Meminta pihak luar menyelesaikan persoalan tanpa koordinasi dengan pimpinan"
+      ],
+      "number": 14
+    },
+    {
+      "id": "TO45-TWK-015",
+      "subtest": "TWK",
+      "materi": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia — Penerapan",
+      "difficulty": "Menengah",
+      "question": "[TO45-TWK-015] Di Dinas Perhubungan Kota I, Gilang menghadapi situasi terkait makna tersurat dan gagasan utama paragraf. Tindakan yang paling mencerminkan nilai Bahasa Indonesia adalah …",
+      "options": [
+        "Menangani kasus secara tertutup agar tidak menimbulkan diskusi di internal kantor",
+        "Meminta pihak luar menyelesaikan persoalan tanpa koordinasi dengan pimpinan",
+        "Menentukan kalimat utama yang mencakup seluruh gagasan penjelas di paragraf",
+        "Mengikuti saran rekan terdekat meskipun bertentangan dengan ketentuan resmi Kota I",
+        "Menunda keputusan dengan alasan makna tersurat dan gagasan utama paragraf bukan tanggung jawab utama unit kerjanya"
+      ],
+      "number": 15
+    },
+    {
+      "id": "TO45-TWK-016",
+      "subtest": "TWK",
+      "materi": "Nasionalisme",
+      "topic": "Nasionalisme — Penerapan",
+      "difficulty": "Menengah",
+      "question": "[TO45-TWK-016] Di Dinas Perhubungan Kota I, Putri menghadapi situasi terkait penggunaan produk dalam negeri dan TKDN. Tindakan yang paling mencerminkan nilai Nasionalisme adalah …",
+      "options": [
+        "Meminta pihak luar menyelesaikan persoalan tanpa koordinasi dengan pimpinan",
+        "Memilih produk dalam negeri yang memenuhi spesifikasi teknis untuk memperkuat industri nasional",
+        "Menunda keputusan dengan alasan penggunaan produk dalam negeri dan TKDN bukan tanggung jawab utama unit kerjanya",
+        "Mengikuti saran rekan terdekat meskipun bertentangan dengan ketentuan resmi Kota I",
+        "Menangani kasus secara tertutup agar tidak menimbulkan diskusi di internal kantor"
+      ],
+      "number": 16
+    },
+    {
+      "id": "TO45-TWK-017",
+      "subtest": "TWK",
+      "materi": "Integritas",
+      "topic": "Integritas — Penerapan",
+      "difficulty": "Menengah",
+      "question": "[TO45-TWK-017] Di Pusat Data Daerah Kota I, Yoga menghadapi situasi terkait kejujuran pencatatan absensi. Tindakan yang paling mencerminkan nilai Integritas adalah …",
+      "options": [
+        "Mencatat waktu kehadiran sesuai fakta sebenarnya tanpa memanipulasi data",
+        "Meminta pihak luar menyelesaikan persoalan tanpa koordinasi dengan pimpinan",
+        "Mengikuti saran rekan terdekat meskipun bertentangan dengan ketentuan resmi Kota I",
+        "Menangani kasus secara tertutup agar tidak menimbulkan diskusi di internal kantor",
+        "Menunda keputusan dengan alasan kejujuran pencatatan absensi bukan tanggung jawab utama unit kerjanya"
+      ],
+      "number": 17
+    },
+    {
+      "id": "TO45-TWK-018",
+      "subtest": "TWK",
+      "materi": "Bela Negara",
+      "topic": "Bela Negara — Penerapan",
+      "difficulty": "Menengah",
+      "question": "[TO45-TWK-018] Di Pusat Data Daerah Kabupaten J, Citra menghadapi situasi terkait kesadaran membayar pajak. Tindakan yang paling mencerminkan nilai Bela Negara adalah …",
+      "options": [
+        "Menunda keputusan dengan alasan kesadaran membayar pajak bukan tanggung jawab utama unit kerjanya",
+        "Mengikuti saran rekan terdekat meskipun bertentangan dengan ketentuan resmi Kabupaten J",
+        "Melaporkan dan menyetorkan kewajiban pajak tepat waktu sebagai wujud kontribusi pembangunan",
+        "Meminta pihak luar menyelesaikan persoalan tanpa koordinasi dengan pimpinan",
+        "Menangani kasus secara tertutup agar tidak menimbulkan diskusi di internal kantor"
+      ],
+      "number": 18
+    },
+    {
+      "id": "TO45-TWK-019",
+      "subtest": "TWK",
+      "materi": "Empat Konsensus Kebangsaan",
+      "topic": "Empat Konsensus Kebangsaan — Penerapan",
+      "difficulty": "Menengah",
+      "question": "[TO45-TWK-019] Di Kantor Pertanahan Kabupaten J, Rendra menghadapi situasi terkait semboyan Bhinneka Tunggal Ika. Tindakan yang paling mencerminkan nilai Empat Konsensus Kebangsaan adalah …",
+      "options": [
+        "Menjaga hak warga dari beragam budaya untuk memperoleh layanan yang setara",
+        "Mengikuti saran rekan terdekat meskipun bertentangan dengan ketentuan resmi Kabupaten J",
+        "Menangani kasus secara tertutup agar tidak menimbulkan diskusi di internal kantor",
+        "Menunda keputusan dengan alasan semboyan Bhinneka Tunggal Ika bukan tanggung jawab utama unit kerjanya",
+        "Meminta pihak luar menyelesaikan persoalan tanpa koordinasi dengan pimpinan"
+      ],
+      "number": 19
+    },
+    {
+      "id": "TO45-TWK-020",
+      "subtest": "TWK",
+      "materi": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia — Penerapan",
+      "difficulty": "Menengah",
+      "question": "[TO45-TWK-020] Di Kantor Pertanahan Kabupaten J, Ayu menghadapi situasi terkait makna tersurat dan gagasan utama paragraf. Tindakan yang paling mencerminkan nilai Bahasa Indonesia adalah …",
+      "options": [
+        "Menunda keputusan dengan alasan makna tersurat dan gagasan utama paragraf bukan tanggung jawab utama unit kerjanya",
+        "Meminta pihak luar menyelesaikan persoalan tanpa koordinasi dengan pimpinan",
+        "Menangani kasus secara tertutup agar tidak menimbulkan diskusi di internal kantor",
+        "Menentukan kalimat utama yang mencakup seluruh gagasan penjelas di paragraf",
+        "Mengikuti saran rekan terdekat meskipun bertentangan dengan ketentuan resmi Kabupaten J"
+      ],
+      "number": 20
+    },
+    {
+      "id": "TO45-TWK-021",
+      "subtest": "TWK",
+      "materi": "Nasionalisme",
+      "topic": "Nasionalisme — Penerapan",
+      "difficulty": "Menengah",
+      "question": "[TO45-TWK-021] Di Unit Pengadaan Kota A, Bagas menghadapi situasi terkait penggunaan produk dalam negeri dan TKDN. Tindakan yang paling mencerminkan nilai Nasionalisme adalah …",
+      "options": [
+        "Menangani kasus secara tertutup agar tidak menimbulkan diskusi di internal kantor",
+        "Mengikuti saran rekan terdekat meskipun bertentangan dengan ketentuan resmi Kota A",
+        "Menunda keputusan dengan alasan penggunaan produk dalam negeri dan TKDN bukan tanggung jawab utama unit kerjanya",
+        "Meminta pihak luar menyelesaikan persoalan tanpa koordinasi dengan pimpinan",
+        "Memilih produk dalam negeri yang memenuhi spesifikasi teknis untuk memperkuat industri nasional"
+      ],
+      "number": 21
+    },
+    {
+      "id": "TO45-TWK-022",
+      "subtest": "TWK",
+      "materi": "Integritas",
+      "topic": "Integritas — Penerapan",
+      "difficulty": "Menengah",
+      "question": "[TO45-TWK-022] Di Unit Pengadaan Kota A, Intan menghadapi situasi terkait kejujuran pencatatan absensi. Tindakan yang paling mencerminkan nilai Integritas adalah …",
+      "options": [
+        "Meminta pihak luar menyelesaikan persoalan tanpa koordinasi dengan pimpinan",
+        "Mengikuti saran rekan terdekat meskipun bertentangan dengan ketentuan resmi Kota A",
+        "Menunda keputusan dengan alasan kejujuran pencatatan absensi bukan tanggung jawab utama unit kerjanya",
+        "Menangani kasus secara tertutup agar tidak menimbulkan diskusi di internal kantor",
+        "Mencatat waktu kehadiran sesuai fakta sebenarnya tanpa memanipulasi data"
+      ],
+      "number": 22
+    },
+    {
+      "id": "TO45-TWK-023",
+      "subtest": "TWK",
+      "materi": "Bela Negara",
+      "topic": "Bela Negara — Penerapan",
+      "difficulty": "Sulit",
+      "question": "[TO45-TWK-023] Di Balai Latihan Kerja Kota A, Dimas menghadapi situasi terkait kesadaran membayar pajak. Tindakan yang paling mencerminkan nilai Bela Negara adalah …",
+      "options": [
+        "Melaporkan dan menyetorkan kewajiban pajak tepat waktu sebagai wujud kontribusi pembangunan",
+        "Meminta pihak luar menyelesaikan persoalan tanpa koordinasi dengan pimpinan",
+        "Menunda keputusan dengan alasan kesadaran membayar pajak bukan tanggung jawab utama unit kerjanya",
+        "Mengikuti saran rekan terdekat meskipun bertentangan dengan ketentuan resmi Kota A",
+        "Menangani kasus secara tertutup agar tidak menimbulkan diskusi di internal kantor"
+      ],
+      "number": 23
+    },
+    {
+      "id": "TO45-TWK-024",
+      "subtest": "TWK",
+      "materi": "Empat Konsensus Kebangsaan",
+      "topic": "Empat Konsensus Kebangsaan — Penerapan",
+      "difficulty": "Sulit",
+      "question": "[TO45-TWK-024] Di Balai Latihan Kerja Kabupaten B, Ratna menghadapi situasi terkait semboyan Bhinneka Tunggal Ika. Tindakan yang paling mencerminkan nilai Empat Konsensus Kebangsaan adalah …",
+      "options": [
+        "Menunda keputusan dengan alasan semboyan Bhinneka Tunggal Ika bukan tanggung jawab utama unit kerjanya",
+        "Menjaga hak warga dari beragam budaya untuk memperoleh layanan yang setara",
+        "Meminta pihak luar menyelesaikan persoalan tanpa koordinasi dengan pimpinan",
+        "Menangani kasus secara tertutup agar tidak menimbulkan diskusi di internal kantor",
+        "Mengikuti saran rekan terdekat meskipun bertentangan dengan ketentuan resmi Kabupaten B"
+      ],
+      "number": 24
+    },
+    {
+      "id": "TO45-TWK-025",
+      "subtest": "TWK",
+      "materi": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia — Penerapan",
+      "difficulty": "Sulit",
+      "question": "[TO45-TWK-025] Di Dinas Lingkungan Kabupaten B, Eko menghadapi situasi terkait makna tersurat dan gagasan utama paragraf. Tindakan yang paling mencerminkan nilai Bahasa Indonesia adalah …",
+      "options": [
+        "Mengikuti saran rekan terdekat meskipun bertentangan dengan ketentuan resmi Kabupaten B",
+        "Menentukan kalimat utama yang mencakup seluruh gagasan penjelas di paragraf",
+        "Meminta pihak luar menyelesaikan persoalan tanpa koordinasi dengan pimpinan",
+        "Menangani kasus secara tertutup agar tidak menimbulkan diskusi di internal kantor",
+        "Menunda keputusan dengan alasan makna tersurat dan gagasan utama paragraf bukan tanggung jawab utama unit kerjanya"
+      ],
+      "number": 25
+    },
+    {
+      "id": "TO45-TWK-026",
+      "subtest": "TWK",
+      "materi": "Nasionalisme",
+      "topic": "Nasionalisme — Penerapan",
+      "difficulty": "Sulit",
+      "question": "[TO45-TWK-026] Di Dinas Lingkungan Kabupaten B, Sinta menghadapi situasi terkait penggunaan produk dalam negeri dan TKDN. Tindakan yang paling mencerminkan nilai Nasionalisme adalah …",
+      "options": [
+        "Meminta pihak luar menyelesaikan persoalan tanpa koordinasi dengan pimpinan",
+        "Menunda keputusan dengan alasan penggunaan produk dalam negeri dan TKDN bukan tanggung jawab utama unit kerjanya",
+        "Memilih produk dalam negeri yang memenuhi spesifikasi teknis untuk memperkuat industri nasional",
+        "Menangani kasus secara tertutup agar tidak menimbulkan diskusi di internal kantor",
+        "Mengikuti saran rekan terdekat meskipun bertentangan dengan ketentuan resmi Kabupaten B"
+      ],
+      "number": 26
+    },
+    {
+      "id": "TO45-TWK-027",
+      "subtest": "TWK",
+      "materi": "Integritas",
+      "topic": "Integritas — Penerapan",
+      "difficulty": "Sulit",
+      "question": "[TO45-TWK-027] Di Biro Pelayanan Kota C, Raka menghadapi situasi terkait kejujuran pencatatan absensi. Tindakan yang paling mencerminkan nilai Integritas adalah …",
+      "options": [
+        "Menangani kasus secara tertutup agar tidak menimbulkan diskusi di internal kantor",
+        "Mencatat waktu kehadiran sesuai fakta sebenarnya tanpa memanipulasi data",
+        "Meminta pihak luar menyelesaikan persoalan tanpa koordinasi dengan pimpinan",
+        "Menunda keputusan dengan alasan kejujuran pencatatan absensi bukan tanggung jawab utama unit kerjanya",
+        "Mengikuti saran rekan terdekat meskipun bertentangan dengan ketentuan resmi Kota C"
+      ],
+      "number": 27
+    },
+    {
+      "id": "TO45-TWK-028",
+      "subtest": "TWK",
+      "materi": "Bela Negara",
+      "topic": "Bela Negara — Penerapan",
+      "difficulty": "Sulit",
+      "question": "[TO45-TWK-028] Di Biro Pelayanan Kota C, Dina menghadapi situasi terkait kesadaran membayar pajak. Tindakan yang paling mencerminkan nilai Bela Negara adalah …",
+      "options": [
+        "Menunda keputusan dengan alasan kesadaran membayar pajak bukan tanggung jawab utama unit kerjanya",
+        "Mengikuti saran rekan terdekat meskipun bertentangan dengan ketentuan resmi Kota C",
+        "Meminta pihak luar menyelesaikan persoalan tanpa koordinasi dengan pimpinan",
+        "Melaporkan dan menyetorkan kewajiban pajak tepat waktu sebagai wujud kontribusi pembangunan",
+        "Menangani kasus secara tertutup agar tidak menimbulkan diskusi di internal kantor"
+      ],
+      "number": 28
+    },
+    {
+      "id": "TO45-TWK-029",
+      "subtest": "TWK",
+      "materi": "Empat Konsensus Kebangsaan",
+      "topic": "Empat Konsensus Kebangsaan — Penerapan",
+      "difficulty": "Sulit",
+      "question": "[TO45-TWK-029] Di Dinas Pendidikan Kota C, Bima menghadapi situasi terkait semboyan Bhinneka Tunggal Ika. Tindakan yang paling mencerminkan nilai Empat Konsensus Kebangsaan adalah …",
+      "options": [
+        "Meminta pihak luar menyelesaikan persoalan tanpa koordinasi dengan pimpinan",
+        "Menunda keputusan dengan alasan semboyan Bhinneka Tunggal Ika bukan tanggung jawab utama unit kerjanya",
+        "Mengikuti saran rekan terdekat meskipun bertentangan dengan ketentuan resmi Kota C",
+        "Menjaga hak warga dari beragam budaya untuk memperoleh layanan yang setara",
+        "Menangani kasus secara tertutup agar tidak menimbulkan diskusi di internal kantor"
+      ],
+      "number": 29
+    },
+    {
+      "id": "TO45-TWK-030",
+      "subtest": "TWK",
+      "materi": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia — Penerapan",
+      "difficulty": "Sulit",
+      "question": "[TO45-TWK-030] Di Dinas Pendidikan Kabupaten D, Sari menghadapi situasi terkait makna tersurat dan gagasan utama paragraf. Tindakan yang paling mencerminkan nilai Bahasa Indonesia adalah …",
+      "options": [
+        "Menunda keputusan dengan alasan makna tersurat dan gagasan utama paragraf bukan tanggung jawab utama unit kerjanya",
+        "Menangani kasus secara tertutup agar tidak menimbulkan diskusi di internal kantor",
+        "Mengikuti saran rekan terdekat meskipun bertentangan dengan ketentuan resmi Kabupaten D",
+        "Meminta pihak luar menyelesaikan persoalan tanpa koordinasi dengan pimpinan",
+        "Menentukan kalimat utama yang mencakup seluruh gagasan penjelas di paragraf"
+      ],
+      "number": 30
+    },
+    {
+      "id": "TO45-TIU-001",
+      "subtest": "TIU",
+      "materi": "Berhitung",
+      "topic": "Kemampuan Numerik — Berhitung",
+      "difficulty": "Mudah",
+      "question": "Hasil dari (26 × 8) + (3 × 7) + 1 (kode TO45-TIU-001) adalah …",
+      "options": [
+        "226",
+        "233",
+        "224",
+        "237",
+        "230"
+      ],
+      "number": 31
+    },
+    {
+      "id": "TO45-TIU-002",
+      "subtest": "TIU",
+      "materi": "Deret Angka",
+      "topic": "Kemampuan Numerik — Deret Angka",
+      "difficulty": "Mudah",
+      "question": "Angka lanjutan dari deret 4, 9, 6, 11, 8, 13, … (TO45-TIU-002) adalah …",
+      "options": [
+        "6",
+        "15",
+        "10",
+        "8",
+        "12"
+      ],
+      "number": 32
+    },
+    {
+      "id": "TO45-TIU-003",
+      "subtest": "TIU",
+      "materi": "Perbandingan Kuantitatif",
+      "topic": "Kemampuan Numerik — Perbandingan Kuantitatif",
+      "difficulty": "Mudah",
+      "question": "Diketahui P = 5 × 5 + 8 dan Q = 5 × 4 + 10 (TO45-TIU-003). Hubungan P dan Q adalah …",
+      "options": [
+        "P > Q",
+        "Tidak dapat ditentukan",
+        "P < Q",
+        "P = Q",
+        "2P = Q"
+      ],
+      "number": 33
+    },
+    {
+      "id": "TO45-TIU-004",
+      "subtest": "TIU",
+      "materi": "Soal Cerita",
+      "topic": "Kemampuan Numerik — Soal Cerita",
+      "difficulty": "Mudah",
+      "question": "Sebuah barang seharga Rp210.000 (TO45-TIU-004) mendapat diskon 25%. Harga bayarnya adalah …",
+      "options": [
+        "Rp157.500",
+        "Rp177.500",
+        "Rp167.500",
+        "Rp142.500",
+        "Rp147.500"
+      ],
+      "number": 34
+    },
+    {
+      "id": "TO45-TIU-005",
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "Kemampuan Verbal — Silogisme",
+      "difficulty": "Mudah",
+      "question": "[TO45-TIU-005] Premis 1: Semua anggota Dinas Lingkungan wajib menyusun laporan bulanan. Premis 2: Maya adalah anggota Dinas Lingkungan. Simpulan yang sah adalah …",
+      "options": [
+        "Maya tidak perlu membuat laporan jika sibuk",
+        "Sebagian anggota Dinas Lingkungan tidak wajib melapor",
+        "Maya wajib menyusun laporan bulanan",
+        "Semua penyusun laporan pasti bernama Maya",
+        "Tidak dapat disimpulkan"
+      ],
+      "number": 35
+    },
+    {
+      "id": "TO45-TIU-006",
+      "subtest": "TIU",
+      "materi": "Penalaran Induktif",
+      "topic": "Kemampuan Verbal — Penalaran Induktif",
+      "difficulty": "Mudah",
+      "question": "Analogi kata (TO45-TIU-006): KILOMETER : JARAK setara dengan KILOGRAM : …",
+      "options": [
+        "ALAT",
+        "MASSA",
+        "GEDUNG",
+        "KECEPATAN",
+        "WAKTU"
+      ],
+      "number": 36
+    },
+    {
+      "id": "TO45-TIU-007",
+      "subtest": "TIU",
+      "materi": "Penalaran Analitis",
+      "topic": "Kemampuan Verbal — Penalaran Analitis",
+      "difficulty": "Mudah",
+      "question": "[TO45-TIU-007] Lima peserta (A, B, C, D, E) antre berurutan: B tepat di depan D, E berada tepat di tengah, dan C paling belakang. Peserta urutan pertama adalah …",
+      "options": [
+        "D",
+        "A",
+        "C",
+        "B",
+        "E"
+      ],
+      "number": 37
+    },
+    {
+      "id": "TO45-TIU-008",
+      "subtest": "TIU",
+      "materi": "Kecukupan Data — Aritmatika Sosial",
+      "topic": "Kemampuan Numerik — Kecukupan Data (Aritmatika Sosial)",
+      "difficulty": "Mudah",
+      "question": "[TO45-TIU-008] Berapa total bayar setelah diskon & pajak? (1) Harga awal Rp130.000. (2) Diskon 20% lalu pajak 10%.",
+      "options": [
+        "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+        "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+        "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+        "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+      ],
+      "number": 38
+    },
+    {
+      "id": "TO45-TIU-009",
+      "subtest": "TIU",
+      "materi": "Kecukupan Data — Jarak, Kecepatan, dan Waktu",
+      "topic": "Kemampuan Numerik — Kecukupan Data (Jarak, Kecepatan, dan Waktu)",
+      "difficulty": "Mudah",
+      "question": "[TO45-TIU-009] Berapa kecepatan bus A–B? (1) 375 km dalam 5 jam. (2) Setiap 30 menit menempuh 37.5 km.",
+      "options": [
+        "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+        "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+        "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+        "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup."
+      ],
+      "number": 39
+    },
+    {
+      "id": "TO45-TIU-010",
+      "subtest": "TIU",
+      "materi": "Kecukupan Data — Perbandingan",
+      "topic": "Kemampuan Numerik — Kecukupan Data (Perbandingan)",
+      "difficulty": "Menengah",
+      "question": "[TO45-TIU-010] Berapa rasio luas P dan Q? (1) Panjang P lebih panjang 5 cm dari Q. (2) Lebar Q > 4 cm.",
+      "options": [
+        "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+        "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+        "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+        "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+        "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup."
+      ],
+      "number": 40
+    },
+    {
+      "id": "TO45-TIU-011",
+      "subtest": "TIU",
+      "materi": "Analitis Kombinasi dan Kehematan Tabel",
+      "topic": "Kemampuan Numerik — Analitis Kombinasi dan Kehematan Tabel",
+      "difficulty": "Menengah",
+      "question": "Tabel paket (TO45-TIU-011): A (2 unit)=Rp5.500; B (5 unit)=Rp12.925; C (10 unit)=Rp24.200. Biaya minimum tepat 22 unit adalah …",
+      "options": [
+        "Rp55.700",
+        "Rp60.200",
+        "Rp57.200",
+        "Rp61.700",
+        "Rp58.700"
+      ],
+      "number": 41
+    },
+    {
+      "id": "TO45-TIU-012",
+      "subtest": "TIU",
+      "materi": "Deret Tabel",
+      "topic": "Kemampuan Numerik — Deret Tabel",
+      "difficulty": "Menengah",
+      "question": "Deret tabel (TO45-TIU-012): B1 [14|10|145]; B2 [16|11|181]; B3 [18|12|?]. Nilai (?) adalah …",
+      "options": [
+        "216",
+        "224",
+        "221",
+        "219",
+        "227"
+      ],
+      "number": 42
+    },
+    {
+      "id": "TO45-TIU-013",
+      "subtest": "TIU",
+      "materi": "Estimasi Hasil Operasi Hitung",
+      "topic": "Kemampuan Numerik — Estimasi Hasil Operasi Hitung",
+      "difficulty": "Menengah",
+      "question": "Estimasi terdekat dari (678 × 68) ÷ 100 (TO45-TIU-013) adalah …",
+      "options": [
+        "496",
+        "429",
+        "479",
+        "461",
+        "445"
+      ],
+      "number": 43
+    },
+    {
+      "id": "TO45-TIU-014",
+      "subtest": "TIU",
+      "materi": "Perbandingan Operasi",
+      "topic": "Kemampuan Numerik — Perbandingan Operasi",
+      "difficulty": "Menengah",
+      "question": "Diketahui P = 16×7+10 dan Q = 16×6+11 (TO45-TIU-014). Hubungan operasi yang tepat adalah …",
+      "options": [
+        "P < Q",
+        "P = Q",
+        "P > Q",
+        "Hubungan P dan Q tidak dapat ditentukan",
+        "2P = Q"
+      ],
+      "number": 44
+    },
+    {
+      "id": "TO45-TIU-015",
+      "subtest": "TIU",
+      "materi": "Berhitung",
+      "topic": "Kemampuan Numerik — Berhitung",
+      "difficulty": "Menengah",
+      "question": "Hasil dari (17 × 10) + (8 × 7) + 2 (kode TO45-TIU-015) adalah …",
+      "options": [
+        "231",
+        "222",
+        "235",
+        "228",
+        "224"
+      ],
+      "number": 45
+    },
+    {
+      "id": "TO45-TIU-016",
+      "subtest": "TIU",
+      "materi": "Deret Angka",
+      "topic": "Kemampuan Numerik — Deret Angka",
+      "difficulty": "Menengah",
+      "question": "Angka lanjutan dari deret 18, 25, 23, 30, 28, 35, … (TO45-TIU-016) adalah …",
+      "options": [
+        "33",
+        "29",
+        "31",
+        "35",
+        "38"
+      ],
+      "number": 46
+    },
+    {
+      "id": "TO45-TIU-017",
+      "subtest": "TIU",
+      "materi": "Perbandingan Kuantitatif",
+      "topic": "Kemampuan Numerik — Perbandingan Kuantitatif",
+      "difficulty": "Menengah",
+      "question": "Diketahui P = 19 × 10 + 11 dan Q = 19 × 9 + 13 (TO45-TIU-017). Hubungan P dan Q adalah …",
+      "options": [
+        "P > Q",
+        "2P = Q",
+        "P < Q",
+        "Tidak dapat ditentukan",
+        "P = Q"
+      ],
+      "number": 47
+    },
+    {
+      "id": "TO45-TIU-018",
+      "subtest": "TIU",
+      "materi": "Soal Cerita",
+      "topic": "Kemampuan Numerik — Soal Cerita",
+      "difficulty": "Menengah",
+      "question": "Sebuah barang seharga Rp200.000 (TO45-TIU-018) mendapat diskon 20%. Harga bayarnya adalah …",
+      "options": [
+        "Rp150.000",
+        "Rp180.000",
+        "Rp145.000",
+        "Rp170.000",
+        "Rp160.000"
+      ],
+      "number": 48
+    },
+    {
+      "id": "TO45-TIU-019",
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "Kemampuan Verbal — Silogisme",
+      "difficulty": "Menengah",
+      "question": "[TO45-TIU-019] Premis 1: Semua anggota Dinas Pendidikan wajib menyusun laporan bulanan. Premis 2: Dina adalah anggota Dinas Pendidikan. Simpulan yang sah adalah …",
+      "options": [
+        "Dina tidak perlu membuat laporan jika sibuk",
+        "Semua penyusun laporan pasti bernama Dina",
+        "Tidak dapat disimpulkan",
+        "Dina wajib menyusun laporan bulanan",
+        "Sebagian anggota Dinas Pendidikan tidak wajib melapor"
+      ],
+      "number": 49
+    },
+    {
+      "id": "TO45-TIU-020",
+      "subtest": "TIU",
+      "materi": "Penalaran Induktif",
+      "topic": "Kemampuan Verbal — Penalaran Induktif",
+      "difficulty": "Menengah",
+      "question": "Analogi kata (TO45-TIU-020): BUKU : PERPUSTAKAAN setara dengan LUKISAN : …",
+      "options": [
+        "GEDUNG",
+        "GALERI",
+        "WAKTU",
+        "KECEPATAN",
+        "ALAT"
+      ],
+      "number": 50
+    },
+    {
+      "id": "TO45-TIU-021",
+      "subtest": "TIU",
+      "materi": "Penalaran Analitis",
+      "topic": "Kemampuan Verbal — Penalaran Analitis",
+      "difficulty": "Sulit",
+      "question": "[TO45-TIU-021] Lima peserta (A, B, C, D, E) antre berurutan: A tepat di depan B, C berada tepat di tengah, dan E paling belakang. Peserta urutan pertama adalah …",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "number": 51
+    },
+    {
+      "id": "TO45-TIU-022",
+      "subtest": "TIU",
+      "materi": "Kecukupan Data — Aritmatika Sosial",
+      "topic": "Kemampuan Numerik — Kecukupan Data (Aritmatika Sosial)",
+      "difficulty": "Sulit",
+      "question": "[TO45-TIU-022] Berapa besar untung penjualan? (1) Untung > 10%. (2) Harga beli Rp340.000 dan harga jual Rp375.000.",
+      "options": [
+        "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+        "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+        "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+        "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+        "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup."
+      ],
+      "number": 52
+    },
+    {
+      "id": "TO45-TIU-023",
+      "subtest": "TIU",
+      "materi": "Kecukupan Data — Jarak, Kecepatan, dan Waktu",
+      "topic": "Kemampuan Numerik — Kecukupan Data (Jarak, Kecepatan, dan Waktu)",
+      "difficulty": "Sulit",
+      "question": "[TO45-TIU-023] Pukul berapa tiba di B? (1) Jarak 195 km, berangkat 07.00. (2) Kecepatan rata-rata 65 km/jam.",
+      "options": [
+        "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+        "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+        "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+        "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+        "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup."
+      ],
+      "number": 53
+    },
+    {
+      "id": "TO45-TIU-024",
+      "subtest": "TIU",
+      "materi": "Kecukupan Data — Perbandingan",
+      "topic": "Kemampuan Numerik — Kecukupan Data (Perbandingan)",
+      "difficulty": "Sulit",
+      "question": "[TO45-TIU-024] Diketahui x:y = 4:5. Berapa x? (1) y = 55. (2) x + y = 99.",
+      "options": [
+        "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+        "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+        "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+        "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup."
+      ],
+      "number": 54
+    },
+    {
+      "id": "TO45-TIU-025",
+      "subtest": "TIU",
+      "materi": "Analitis Kombinasi dan Kehematan Tabel",
+      "topic": "Kemampuan Numerik — Analitis Kombinasi dan Kehematan Tabel",
+      "difficulty": "Sulit",
+      "question": "Tabel paket (TO45-TIU-025): A (2 unit)=Rp9.700; B (5 unit)=Rp22.795; C (10 unit)=Rp42.680. Biaya minimum tepat 14 unit adalah …",
+      "options": [
+        "Rp63.580",
+        "Rp62.080",
+        "Rp65.080",
+        "Rp66.580",
+        "Rp60.580"
+      ],
+      "number": 55
+    },
+    {
+      "id": "TO45-TIU-026",
+      "subtest": "TIU",
+      "materi": "Deret Tabel",
+      "topic": "Kemampuan Numerik — Deret Tabel",
+      "difficulty": "Sulit",
+      "question": "Deret tabel (TO45-TIU-026): B1 [5|13|75]; B2 [7|14|108]; B3 [9|15|?]. Nilai (?) adalah …",
+      "options": [
+        "151",
+        "148",
+        "145",
+        "140",
+        "143"
+      ],
+      "number": 56
+    },
+    {
+      "id": "TO45-TIU-027",
+      "subtest": "TIU",
+      "materi": "Estimasi Hasil Operasi Hitung",
+      "topic": "Kemampuan Numerik — Estimasi Hasil Operasi Hitung",
+      "difficulty": "HOTS",
+      "question": "Estimasi terdekat dari (238 × 98) ÷ 100 (TO45-TIU-027) adalah …",
+      "options": [
+        "251",
+        "268",
+        "233",
+        "201",
+        "217"
+      ],
+      "number": 57
+    },
+    {
+      "id": "TO45-TIU-028",
+      "subtest": "TIU",
+      "materi": "Perbandingan Operasi",
+      "topic": "Kemampuan Numerik — Perbandingan Operasi",
+      "difficulty": "HOTS",
+      "question": "Diketahui P = 7×(13+3) dan Q = (7×13)+(7×3) (TO45-TIU-028). Hubungan operasi yang tepat adalah …",
+      "options": [
+        "P < Q",
+        "Hubungan P dan Q tidak dapat ditentukan",
+        "P > Q",
+        "2P = Q",
+        "P = Q"
+      ],
+      "number": 58
+    },
+    {
+      "id": "TO45-TIU-029",
+      "subtest": "TIU",
+      "materi": "Berhitung",
+      "topic": "Kemampuan Numerik — Berhitung",
+      "difficulty": "HOTS",
+      "question": "Hasil dari (8 × 13) + (4 × 7) + 3 (kode TO45-TIU-029) adalah …",
+      "options": [
+        "135",
+        "138",
+        "142",
+        "129",
+        "131"
+      ],
+      "number": 59
+    },
+    {
+      "id": "TO45-FIG-01",
+      "subtest": "TIU",
+      "materi": "Figural Analogi",
+      "topic": "Kemampuan Figural — Analogi",
+      "difficulty": "Menengah",
+      "question": "Analogi visual (TO45-FIG-01): Hubungan gambar (1) ke (2) setara dengan gambar (3) ke …",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/TO45-FIG-01.svg",
+        "type": "analogy",
+        "frames": [
+          {
+            "s": "hexagon",
+            "r": 45,
+            "f": "outline",
+            "d": 2,
+            "c": "#4338ca"
+          },
+          {
+            "s": "hexagon",
+            "r": 135,
+            "f": "solid",
+            "d": 3,
+            "c": "#4338ca"
+          },
+          {
+            "s": "circle",
+            "r": 60,
+            "f": "outline",
+            "d": 3,
+            "c": "#be123c"
+          }
+        ],
+        "opts": [
+          {
+            "s": "circle",
+            "r": 240,
+            "f": "solid",
+            "d": 4,
+            "c": "#be123c"
+          },
+          {
+            "s": "circle",
+            "r": 150,
+            "f": "hatch",
+            "d": 4,
+            "c": "#be123c"
+          },
+          {
+            "s": "square",
+            "r": 150,
+            "f": "solid",
+            "d": 4,
+            "c": "#be123c"
+          },
+          {
+            "s": "circle",
+            "r": 150,
+            "f": "solid",
+            "d": 3,
+            "c": "#be123c"
+          },
+          {
+            "s": "circle",
+            "r": 150,
+            "f": "solid",
+            "d": 4,
+            "c": "#be123c"
+          }
+        ]
+      },
+      "number": 60
+    },
+    {
+      "id": "TO45-FIG-02",
+      "subtest": "TIU",
+      "materi": "Figural Analogi",
+      "topic": "Kemampuan Figural — Analogi",
+      "difficulty": "Sulit",
+      "question": "Analogi visual (TO45-FIG-02): Hubungan gambar (1) ke (2) setara dengan gambar (3) ke …",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/TO45-FIG-02.svg",
+        "type": "analogy",
+        "frames": [
+          {
+            "s": "triangle",
+            "r": 15,
+            "f": "hatch",
+            "d": 2,
+            "c": "#0f766e"
+          },
+          {
+            "s": "triangle",
+            "r": 165,
+            "f": "outline",
+            "d": 3,
+            "c": "#0f766e"
+          },
+          {
+            "s": "pentagon",
+            "r": 30,
+            "f": "hatch",
+            "d": 3,
+            "c": "#b45309"
+          }
+        ],
+        "opts": [
+          {
+            "s": "pentagon",
+            "r": 180,
+            "f": "solid",
+            "d": 4,
+            "c": "#b45309"
+          },
+          {
+            "s": "square",
+            "r": 180,
+            "f": "outline",
+            "d": 4,
+            "c": "#b45309"
+          },
+          {
+            "s": "pentagon",
+            "r": 180,
+            "f": "outline",
+            "d": 4,
+            "c": "#b45309"
+          },
+          {
+            "s": "pentagon",
+            "r": 270,
+            "f": "outline",
+            "d": 4,
+            "c": "#b45309"
+          },
+          {
+            "s": "pentagon",
+            "r": 180,
+            "f": "outline",
+            "d": 3,
+            "c": "#b45309"
+          }
+        ]
+      },
+      "number": 61
+    },
+    {
+      "id": "TO45-FIG-03",
+      "subtest": "TIU",
+      "materi": "Figural Serial",
+      "topic": "Kemampuan Figural — Serial",
+      "difficulty": "Menengah",
+      "question": "Pola serial gambar (TO45-FIG-03): Tentukan gambar kelima yang melanjutkan deret berikut.",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/TO45-FIG-03.svg",
+        "type": "serial",
+        "frames": [
+          {
+            "s": "hexagon",
+            "r": 45,
+            "f": "outline",
+            "d": 2,
+            "c": "#0369a1"
+          },
+          {
+            "s": "hexagon",
+            "r": 135,
+            "f": "solid",
+            "d": 3,
+            "c": "#0369a1"
+          },
+          {
+            "s": "hexagon",
+            "r": 225,
+            "f": "hatch",
+            "d": 4,
+            "c": "#0369a1"
+          },
+          {
+            "s": "hexagon",
+            "r": 315,
+            "f": "outline",
+            "d": 5,
+            "c": "#0369a1"
+          }
+        ],
+        "opts": [
+          {
+            "s": "hexagon",
+            "r": 45,
+            "f": "solid",
+            "d": 5,
+            "c": "#0369a1"
+          },
+          {
+            "s": "hexagon",
+            "r": 45,
+            "f": "hatch",
+            "d": 5,
+            "c": "#0369a1"
+          },
+          {
+            "s": "square",
+            "r": 45,
+            "f": "solid",
+            "d": 5,
+            "c": "#0369a1"
+          },
+          {
+            "s": "hexagon",
+            "r": 135,
+            "f": "solid",
+            "d": 5,
+            "c": "#0369a1"
+          },
+          {
+            "s": "hexagon",
+            "r": 45,
+            "f": "solid",
+            "d": 4,
+            "c": "#0369a1"
+          }
+        ]
+      },
+      "number": 62
+    },
+    {
+      "id": "TO45-FIG-04",
+      "subtest": "TIU",
+      "materi": "Figural Serial",
+      "topic": "Kemampuan Figural — Serial",
+      "difficulty": "Sulit",
+      "question": "Pola serial gambar (TO45-FIG-04): Tentukan gambar kelima yang melanjutkan deret berikut.",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/TO45-FIG-04.svg",
+        "type": "serial",
+        "frames": [
+          {
+            "s": "triangle",
+            "r": 30,
+            "f": "hatch",
+            "d": 2,
+            "c": "#be123c"
+          },
+          {
+            "s": "triangle",
+            "r": 120,
+            "f": "outline",
+            "d": 3,
+            "c": "#be123c"
+          },
+          {
+            "s": "triangle",
+            "r": 210,
+            "f": "solid",
+            "d": 4,
+            "c": "#be123c"
+          },
+          {
+            "s": "triangle",
+            "r": 300,
+            "f": "hatch",
+            "d": 5,
+            "c": "#be123c"
+          }
+        ],
+        "opts": [
+          {
+            "s": "triangle",
+            "r": 30,
+            "f": "outline",
+            "d": 5,
+            "c": "#be123c"
+          },
+          {
+            "s": "triangle",
+            "r": 30,
+            "f": "outline",
+            "d": 4,
+            "c": "#be123c"
+          },
+          {
+            "s": "triangle",
+            "r": 120,
+            "f": "outline",
+            "d": 5,
+            "c": "#be123c"
+          },
+          {
+            "s": "square",
+            "r": 30,
+            "f": "outline",
+            "d": 5,
+            "c": "#be123c"
+          },
+          {
+            "s": "triangle",
+            "r": 30,
+            "f": "solid",
+            "d": 5,
+            "c": "#be123c"
+          }
+        ]
+      },
+      "number": 63
+    },
+    {
+      "id": "TO45-FIG-05",
+      "subtest": "TIU",
+      "materi": "Penalaran Matriks",
+      "topic": "Kemampuan Figural — Penalaran Matriks",
+      "difficulty": "Menengah",
+      "question": "Matriks penalaran 3×3 (TO45-FIG-05): Pilih gambar yang tepat untuk mengisi kotak bertanda tanya.",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/TO45-FIG-05.svg",
+        "type": "matrix",
+        "frames": [
+          {
+            "s": "triangle",
+            "r": 15,
+            "f": "outline",
+            "d": 1,
+            "c": "#4338ca"
+          },
+          {
+            "s": "triangle",
+            "r": 60,
+            "f": "solid",
+            "d": 2,
+            "c": "#4338ca"
+          },
+          {
+            "s": "triangle",
+            "r": 105,
+            "f": "hatch",
+            "d": 3,
+            "c": "#4338ca"
+          },
+          {
+            "s": "pentagon",
+            "r": 30,
+            "f": "solid",
+            "d": 2,
+            "c": "#b45309"
+          },
+          {
+            "s": "pentagon",
+            "r": 75,
+            "f": "hatch",
+            "d": 3,
+            "c": "#b45309"
+          },
+          {
+            "s": "pentagon",
+            "r": 120,
+            "f": "outline",
+            "d": 4,
+            "c": "#b45309"
+          },
+          {
+            "s": "hexagon",
+            "r": 45,
+            "f": "hatch",
+            "d": 3,
+            "c": "#be123c"
+          },
+          {
+            "s": "hexagon",
+            "r": 90,
+            "f": "outline",
+            "d": 4,
+            "c": "#be123c"
+          }
+        ],
+        "opts": [
+          {
+            "s": "hexagon",
+            "r": 135,
+            "f": "solid",
+            "d": 4,
+            "c": "#be123c"
+          },
+          {
+            "s": "hexagon",
+            "r": 135,
+            "f": "hatch",
+            "d": 5,
+            "c": "#be123c"
+          },
+          {
+            "s": "hexagon",
+            "r": 225,
+            "f": "solid",
+            "d": 5,
+            "c": "#be123c"
+          },
+          {
+            "s": "square",
+            "r": 135,
+            "f": "solid",
+            "d": 5,
+            "c": "#be123c"
+          },
+          {
+            "s": "hexagon",
+            "r": 135,
+            "f": "solid",
+            "d": 5,
+            "c": "#be123c"
+          }
+        ]
+      },
+      "number": 64
+    },
+    {
+      "id": "TO45-FIG-06",
+      "subtest": "TIU",
+      "materi": "Penalaran Matriks",
+      "topic": "Kemampuan Figural — Penalaran Matriks",
+      "difficulty": "Sulit",
+      "question": "Matriks penalaran 3×3 (TO45-FIG-06): Pilih gambar yang tepat untuk mengisi kotak bertanda tanya.",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/TO45-FIG-06.svg",
+        "type": "matrix",
+        "frames": [
+          {
+            "s": "square",
+            "r": 240,
+            "f": "solid",
+            "d": 1,
+            "c": "#b45309"
+          },
+          {
+            "s": "square",
+            "r": 270,
+            "f": "hatch",
+            "d": 2,
+            "c": "#b45309"
+          },
+          {
+            "s": "square",
+            "r": 300,
+            "f": "outline",
+            "d": 3,
+            "c": "#b45309"
+          },
+          {
+            "s": "square",
+            "r": 300,
+            "f": "hatch",
+            "d": 2,
+            "c": "#b45309"
+          },
+          {
+            "s": "square",
+            "r": 330,
+            "f": "outline",
+            "d": 3,
+            "c": "#b45309"
+          },
+          {
+            "s": "square",
+            "r": 0,
+            "f": "solid",
+            "d": 4,
+            "c": "#b45309"
+          },
+          {
+            "s": "hexagon",
+            "r": 0,
+            "f": "outline",
+            "d": 3,
+            "c": "#0f766e"
+          },
+          {
+            "s": "hexagon",
+            "r": 30,
+            "f": "solid",
+            "d": 4,
+            "c": "#0f766e"
+          }
+        ],
+        "opts": [
+          {
+            "s": "square",
+            "r": 60,
+            "f": "hatch",
+            "d": 5,
+            "c": "#0f766e"
+          },
+          {
+            "s": "hexagon",
+            "r": 60,
+            "f": "hatch",
+            "d": 4,
+            "c": "#0f766e"
+          },
+          {
+            "s": "hexagon",
+            "r": 60,
+            "f": "hatch",
+            "d": 5,
+            "c": "#0f766e"
+          },
+          {
+            "s": "hexagon",
+            "r": 150,
+            "f": "hatch",
+            "d": 5,
+            "c": "#0f766e"
+          },
+          {
+            "s": "hexagon",
+            "r": 60,
+            "f": "solid",
+            "d": 5,
+            "c": "#0f766e"
+          }
+        ]
+      },
+      "number": 65
+    },
+    {
+      "id": "TO45-TKP-001",
+      "subtest": "TKP",
+      "materi": "Pelayanan Publik",
+      "topic": "Pelayanan Publik — Situasional",
+      "difficulty": "Mudah",
+      "question": "[TO45-TKP-001] Tegar di Unit Arsip Digital Kota H sedang menangani antrean layanan warga yang membeludak. Langkah paling tepat yang seharusnya diambil Tegar adalah …",
+      "options": [
+        "Mengatur prioritas layanan secara adil, menjelaskan alur dengan ramah, dan menyiapkan bantuan bagi kelompok rentan",
+        "Menjalankan prosedur standar terkait menangani antrean layanan warga yang membeludak sambil berkonsultasi dengan rekan satu tim",
+        "Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait",
+        "Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi",
+        "Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan"
+      ],
+      "number": 66
+    },
+    {
+      "id": "TO45-TKP-002",
+      "subtest": "TKP",
+      "materi": "Jejaring Kerja",
+      "topic": "Jejaring Kerja — Situasional",
+      "difficulty": "Mudah",
+      "question": "[TO45-TKP-002] Wulan di Balai Kesehatan Kota H sedang mengoordinasikan proyek lintas instansi dengan jadwal ketat. Langkah paling tepat yang seharusnya diambil Wulan adalah …",
+      "options": [
+        "Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait",
+        "Menjalankan prosedur standar terkait mengoordinasikan proyek lintas instansi dengan jadwal ketat sambil berkonsultasi dengan rekan satu tim",
+        "Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan",
+        "Membangun komunikasi terbuka, menyepakati pembagian peran tertulis, dan memantau progres bersama secara berkala",
+        "Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi"
+      ],
+      "number": 67
+    },
+    {
+      "id": "TO45-TKP-003",
+      "subtest": "TKP",
+      "materi": "Sosial Budaya",
+      "topic": "Sosial Budaya — Situasional",
+      "difficulty": "Mudah",
+      "question": "[TO45-TKP-003] Arif di Balai Kesehatan Kota H sedang bekerja bersama rekan dari latar belakang budaya dan bahasa berbeda. Langkah paling tepat yang seharusnya diambil Arif adalah …",
+      "options": [
+        "Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait",
+        "Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi",
+        "Menjalankan prosedur standar terkait bekerja bersama rekan dari latar belakang budaya dan bahasa berbeda sambil berkonsultasi dengan rekan satu tim",
+        "Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan",
+        "Menghargai kebiasaan setempat, memakai komunikasi yang santun, dan memfokuskan kolaborasi pada target layanan"
+      ],
+      "number": 68
+    },
+    {
+      "id": "TO45-TKP-004",
+      "subtest": "TKP",
+      "materi": "Adaptasi TIK",
+      "topic": "Adaptasi TIK — Situasional",
+      "difficulty": "Mudah",
+      "question": "[TO45-TKP-004] Lestari di Subbagian Keuangan Kota I sedang menerapkan aplikasi layanan digital baru di tengah keluhan pegawai senior. Langkah paling tepat yang seharusnya diambil Lestari adalah …",
+      "options": [
+        "Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait",
+        "Menjalankan prosedur standar terkait menerapkan aplikasi layanan digital baru di tengah keluhan pegawai senior sambil berkonsultasi dengan rekan satu tim",
+        "Mempelajari sistem baru dengan cepat, mendampingi rekan yang kesulitan secara sabar, dan mencatat kendala teknis untuk perbaikan",
+        "Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi",
+        "Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan"
+      ],
+      "number": 69
+    },
+    {
+      "id": "TO45-TKP-005",
+      "subtest": "TKP",
+      "materi": "Profesionalisme",
+      "topic": "Profesionalisme — Situasional",
+      "difficulty": "Mudah",
+      "question": "[TO45-TKP-005] Hendra di Subbagian Keuangan Kota I sedang menerima tugas mendadak yang berbarengan dengan tenggat laporan rutin. Langkah paling tepat yang seharusnya diambil Hendra adalah …",
+      "options": [
+        "Memetakan prioritas, berkoordinasi soal jadwal dengan atasan, dan menuntaskan keduanya sesuai standar mutu",
+        "Menjalankan prosedur standar terkait menerima tugas mendadak yang berbarengan dengan tenggat laporan rutin sambil berkonsultasi dengan rekan satu tim",
+        "Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait",
+        "Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi",
+        "Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan"
+      ],
+      "number": 70
+    },
+    {
+      "id": "TO45-TKP-006",
+      "subtest": "TKP",
+      "materi": "Antiradikalisme",
+      "topic": "Antiradikalisme — Situasional",
+      "difficulty": "Mudah",
+      "question": "[TO45-TKP-006] Maya di Dinas Perhubungan Kota I sedang mendapati konten intoleran beredar di grup komunikasi kerja. Langkah paling tepat yang seharusnya diambil Maya adalah …",
+      "options": [
+        "Mengingatkan secara tenang agar mematuhi etika ASN, memverifikasi fakta, dan melaporkan ke saluran resmi bila melanggar aturan",
+        "Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi",
+        "Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait",
+        "Menjalankan prosedur standar terkait mendapati konten intoleran beredar di grup komunikasi kerja sambil berkonsultasi dengan rekan satu tim",
+        "Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan"
+      ],
+      "number": 71
+    },
+    {
+      "id": "TO45-TKP-007",
+      "subtest": "TKP",
+      "materi": "Pelayanan Publik",
+      "topic": "Pelayanan Publik — Situasional",
+      "difficulty": "Mudah",
+      "question": "[TO45-TKP-007] Gilang di Dinas Perhubungan Kota I sedang menangani antrean layanan warga yang membeludak. Langkah paling tepat yang seharusnya diambil Gilang adalah …",
+      "options": [
+        "Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait",
+        "Mengatur prioritas layanan secara adil, menjelaskan alur dengan ramah, dan menyiapkan bantuan bagi kelompok rentan",
+        "Menjalankan prosedur standar terkait menangani antrean layanan warga yang membeludak sambil berkonsultasi dengan rekan satu tim",
+        "Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi",
+        "Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan"
+      ],
+      "number": 72
+    },
+    {
+      "id": "TO45-TKP-008",
+      "subtest": "TKP",
+      "materi": "Jejaring Kerja",
+      "topic": "Jejaring Kerja — Situasional",
+      "difficulty": "Mudah",
+      "question": "[TO45-TKP-008] Putri di Pusat Data Daerah Kabupaten J sedang mengoordinasikan proyek lintas instansi dengan jadwal ketat. Langkah paling tepat yang seharusnya diambil Putri adalah …",
+      "options": [
+        "Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan",
+        "Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait",
+        "Menjalankan prosedur standar terkait mengoordinasikan proyek lintas instansi dengan jadwal ketat sambil berkonsultasi dengan rekan satu tim",
+        "Membangun komunikasi terbuka, menyepakati pembagian peran tertulis, dan memantau progres bersama secara berkala",
+        "Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi"
+      ],
+      "number": 73
+    },
+    {
+      "id": "TO45-TKP-009",
+      "subtest": "TKP",
+      "materi": "Sosial Budaya",
+      "topic": "Sosial Budaya — Situasional",
+      "difficulty": "Mudah",
+      "question": "[TO45-TKP-009] Yoga di Pusat Data Daerah Kabupaten J sedang bekerja bersama rekan dari latar belakang budaya dan bahasa berbeda. Langkah paling tepat yang seharusnya diambil Yoga adalah …",
+      "options": [
+        "Menjalankan prosedur standar terkait bekerja bersama rekan dari latar belakang budaya dan bahasa berbeda sambil berkonsultasi dengan rekan satu tim",
+        "Menghargai kebiasaan setempat, memakai komunikasi yang santun, dan memfokuskan kolaborasi pada target layanan",
+        "Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi",
+        "Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait",
+        "Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan"
+      ],
+      "number": 74
+    },
+    {
+      "id": "TO45-TKP-010",
+      "subtest": "TKP",
+      "materi": "Adaptasi TIK",
+      "topic": "Adaptasi TIK — Situasional",
+      "difficulty": "Mudah",
+      "question": "[TO45-TKP-010] Citra di Kantor Pertanahan Kabupaten J sedang menerapkan aplikasi layanan digital baru di tengah keluhan pegawai senior. Langkah paling tepat yang seharusnya diambil Citra adalah …",
+      "options": [
+        "Mempelajari sistem baru dengan cepat, mendampingi rekan yang kesulitan secara sabar, dan mencatat kendala teknis untuk perbaikan",
+        "Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait",
+        "Menjalankan prosedur standar terkait menerapkan aplikasi layanan digital baru di tengah keluhan pegawai senior sambil berkonsultasi dengan rekan satu tim",
+        "Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi",
+        "Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan"
+      ],
+      "number": 75
+    },
+    {
+      "id": "TO45-TKP-011",
+      "subtest": "TKP",
+      "materi": "Profesionalisme",
+      "topic": "Profesionalisme — Situasional",
+      "difficulty": "Mudah",
+      "question": "[TO45-TKP-011] Rendra di Kantor Pertanahan Kabupaten J sedang menerima tugas mendadak yang berbarengan dengan tenggat laporan rutin. Langkah paling tepat yang seharusnya diambil Rendra adalah …",
+      "options": [
+        "Memetakan prioritas, berkoordinasi soal jadwal dengan atasan, dan menuntaskan keduanya sesuai standar mutu",
+        "Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi",
+        "Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan",
+        "Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait",
+        "Menjalankan prosedur standar terkait menerima tugas mendadak yang berbarengan dengan tenggat laporan rutin sambil berkonsultasi dengan rekan satu tim"
+      ],
+      "number": 76
+    },
+    {
+      "id": "TO45-TKP-012",
+      "subtest": "TKP",
+      "materi": "Antiradikalisme",
+      "topic": "Antiradikalisme — Situasional",
+      "difficulty": "Mudah",
+      "question": "[TO45-TKP-012] Ayu di Unit Pengadaan Kota A sedang mendapati konten intoleran beredar di grup komunikasi kerja. Langkah paling tepat yang seharusnya diambil Ayu adalah …",
+      "options": [
+        "Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi",
+        "Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan",
+        "Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait",
+        "Menjalankan prosedur standar terkait mendapati konten intoleran beredar di grup komunikasi kerja sambil berkonsultasi dengan rekan satu tim",
+        "Mengingatkan secara tenang agar mematuhi etika ASN, memverifikasi fakta, dan melaporkan ke saluran resmi bila melanggar aturan"
+      ],
+      "number": 77
+    },
+    {
+      "id": "TO45-TKP-013",
+      "subtest": "TKP",
+      "materi": "Pelayanan Publik",
+      "topic": "Pelayanan Publik — Situasional",
+      "difficulty": "Mudah",
+      "question": "[TO45-TKP-013] Bagas di Unit Pengadaan Kota A sedang menangani antrean layanan warga yang membeludak. Langkah paling tepat yang seharusnya diambil Bagas adalah …",
+      "options": [
+        "Menjalankan prosedur standar terkait menangani antrean layanan warga yang membeludak sambil berkonsultasi dengan rekan satu tim",
+        "Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan",
+        "Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait",
+        "Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi",
+        "Mengatur prioritas layanan secara adil, menjelaskan alur dengan ramah, dan menyiapkan bantuan bagi kelompok rentan"
+      ],
+      "number": 78
+    },
+    {
+      "id": "TO45-TKP-014",
+      "subtest": "TKP",
+      "materi": "Jejaring Kerja",
+      "topic": "Jejaring Kerja — Situasional",
+      "difficulty": "Mudah",
+      "question": "[TO45-TKP-014] Intan di Balai Latihan Kerja Kota A sedang mengoordinasikan proyek lintas instansi dengan jadwal ketat. Langkah paling tepat yang seharusnya diambil Intan adalah …",
+      "options": [
+        "Membangun komunikasi terbuka, menyepakati pembagian peran tertulis, dan memantau progres bersama secara berkala",
+        "Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi",
+        "Menjalankan prosedur standar terkait mengoordinasikan proyek lintas instansi dengan jadwal ketat sambil berkonsultasi dengan rekan satu tim",
+        "Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait",
+        "Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan"
+      ],
+      "number": 79
+    },
+    {
+      "id": "TO45-TKP-015",
+      "subtest": "TKP",
+      "materi": "Sosial Budaya",
+      "topic": "Sosial Budaya — Situasional",
+      "difficulty": "Mudah",
+      "question": "[TO45-TKP-015] Dimas di Balai Latihan Kerja Kota A sedang bekerja bersama rekan dari latar belakang budaya dan bahasa berbeda. Langkah paling tepat yang seharusnya diambil Dimas adalah …",
+      "options": [
+        "Menghargai kebiasaan setempat, memakai komunikasi yang santun, dan memfokuskan kolaborasi pada target layanan",
+        "Menjalankan prosedur standar terkait bekerja bersama rekan dari latar belakang budaya dan bahasa berbeda sambil berkonsultasi dengan rekan satu tim",
+        "Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi",
+        "Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan",
+        "Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait"
+      ],
+      "number": 80
+    },
+    {
+      "id": "TO45-TKP-016",
+      "subtest": "TKP",
+      "materi": "Adaptasi TIK",
+      "topic": "Adaptasi TIK — Situasional",
+      "difficulty": "Menengah",
+      "question": "[TO45-TKP-016] Ratna di Dinas Lingkungan Kabupaten B sedang menerapkan aplikasi layanan digital baru di tengah keluhan pegawai senior. Langkah paling tepat yang seharusnya diambil Ratna adalah …",
+      "options": [
+        "Mempelajari sistem baru dengan cepat, mendampingi rekan yang kesulitan secara sabar, dan mencatat kendala teknis untuk perbaikan",
+        "Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan",
+        "Menjalankan prosedur standar terkait menerapkan aplikasi layanan digital baru di tengah keluhan pegawai senior sambil berkonsultasi dengan rekan satu tim",
+        "Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait",
+        "Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi"
+      ],
+      "number": 81
+    },
+    {
+      "id": "TO45-TKP-017",
+      "subtest": "TKP",
+      "materi": "Profesionalisme",
+      "topic": "Profesionalisme — Situasional",
+      "difficulty": "Menengah",
+      "question": "[TO45-TKP-017] Eko di Dinas Lingkungan Kabupaten B sedang menerima tugas mendadak yang berbarengan dengan tenggat laporan rutin. Langkah paling tepat yang seharusnya diambil Eko adalah …",
+      "options": [
+        "Menjalankan prosedur standar terkait menerima tugas mendadak yang berbarengan dengan tenggat laporan rutin sambil berkonsultasi dengan rekan satu tim",
+        "Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi",
+        "Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan",
+        "Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait",
+        "Memetakan prioritas, berkoordinasi soal jadwal dengan atasan, dan menuntaskan keduanya sesuai standar mutu"
+      ],
+      "number": 82
+    },
+    {
+      "id": "TO45-TKP-018",
+      "subtest": "TKP",
+      "materi": "Antiradikalisme",
+      "topic": "Antiradikalisme — Situasional",
+      "difficulty": "Menengah",
+      "question": "[TO45-TKP-018] Sinta di Biro Pelayanan Kabupaten B sedang mendapati konten intoleran beredar di grup komunikasi kerja. Langkah paling tepat yang seharusnya diambil Sinta adalah …",
+      "options": [
+        "Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi",
+        "Mengingatkan secara tenang agar mematuhi etika ASN, memverifikasi fakta, dan melaporkan ke saluran resmi bila melanggar aturan",
+        "Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait",
+        "Menjalankan prosedur standar terkait mendapati konten intoleran beredar di grup komunikasi kerja sambil berkonsultasi dengan rekan satu tim",
+        "Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan"
+      ],
+      "number": 83
+    },
+    {
+      "id": "TO45-TKP-019",
+      "subtest": "TKP",
+      "materi": "Pelayanan Publik",
+      "topic": "Pelayanan Publik — Situasional",
+      "difficulty": "Menengah",
+      "question": "[TO45-TKP-019] Raka di Biro Pelayanan Kabupaten B sedang menangani antrean layanan warga yang membeludak. Langkah paling tepat yang seharusnya diambil Raka adalah …",
+      "options": [
+        "Menjalankan prosedur standar terkait menangani antrean layanan warga yang membeludak sambil berkonsultasi dengan rekan satu tim",
+        "Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi",
+        "Mengatur prioritas layanan secara adil, menjelaskan alur dengan ramah, dan menyiapkan bantuan bagi kelompok rentan",
+        "Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait",
+        "Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan"
+      ],
+      "number": 84
+    },
+    {
+      "id": "TO45-TKP-020",
+      "subtest": "TKP",
+      "materi": "Jejaring Kerja",
+      "topic": "Jejaring Kerja — Situasional",
+      "difficulty": "Menengah",
+      "question": "[TO45-TKP-020] Dina di Dinas Pendidikan Kota C sedang mengoordinasikan proyek lintas instansi dengan jadwal ketat. Langkah paling tepat yang seharusnya diambil Dina adalah …",
+      "options": [
+        "Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan",
+        "Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait",
+        "Membangun komunikasi terbuka, menyepakati pembagian peran tertulis, dan memantau progres bersama secara berkala",
+        "Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi",
+        "Menjalankan prosedur standar terkait mengoordinasikan proyek lintas instansi dengan jadwal ketat sambil berkonsultasi dengan rekan satu tim"
+      ],
+      "number": 85
+    },
+    {
+      "id": "TO45-TKP-021",
+      "subtest": "TKP",
+      "materi": "Sosial Budaya",
+      "topic": "Sosial Budaya — Situasional",
+      "difficulty": "Menengah",
+      "question": "[TO45-TKP-021] Bima di Dinas Pendidikan Kota C sedang bekerja bersama rekan dari latar belakang budaya dan bahasa berbeda. Langkah paling tepat yang seharusnya diambil Bima adalah …",
+      "options": [
+        "Menghargai kebiasaan setempat, memakai komunikasi yang santun, dan memfokuskan kolaborasi pada target layanan",
+        "Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi",
+        "Menjalankan prosedur standar terkait bekerja bersama rekan dari latar belakang budaya dan bahasa berbeda sambil berkonsultasi dengan rekan satu tim",
+        "Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait",
+        "Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan"
+      ],
+      "number": 86
+    },
+    {
+      "id": "TO45-TKP-022",
+      "subtest": "TKP",
+      "materi": "Adaptasi TIK",
+      "topic": "Adaptasi TIK — Situasional",
+      "difficulty": "Menengah",
+      "question": "[TO45-TKP-022] Sari di Kantor Kecamatan Kota C sedang menerapkan aplikasi layanan digital baru di tengah keluhan pegawai senior. Langkah paling tepat yang seharusnya diambil Sari adalah …",
+      "options": [
+        "Menjalankan prosedur standar terkait menerapkan aplikasi layanan digital baru di tengah keluhan pegawai senior sambil berkonsultasi dengan rekan satu tim",
+        "Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan",
+        "Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi",
+        "Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait",
+        "Mempelajari sistem baru dengan cepat, mendampingi rekan yang kesulitan secara sabar, dan mencatat kendala teknis untuk perbaikan"
+      ],
+      "number": 87
+    },
+    {
+      "id": "TO45-TKP-023",
+      "subtest": "TKP",
+      "materi": "Profesionalisme",
+      "topic": "Profesionalisme — Situasional",
+      "difficulty": "Menengah",
+      "question": "[TO45-TKP-023] Fajar di Kantor Kecamatan Kota C sedang menerima tugas mendadak yang berbarengan dengan tenggat laporan rutin. Langkah paling tepat yang seharusnya diambil Fajar adalah …",
+      "options": [
+        "Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi",
+        "Memetakan prioritas, berkoordinasi soal jadwal dengan atasan, dan menuntaskan keduanya sesuai standar mutu",
+        "Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan",
+        "Menjalankan prosedur standar terkait menerima tugas mendadak yang berbarengan dengan tenggat laporan rutin sambil berkonsultasi dengan rekan satu tim",
+        "Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait"
+      ],
+      "number": 88
+    },
+    {
+      "id": "TO45-TKP-024",
+      "subtest": "TKP",
+      "materi": "Antiradikalisme",
+      "topic": "Antiradikalisme — Situasional",
+      "difficulty": "Menengah",
+      "question": "[TO45-TKP-024] Nadia di Unit Arsip Digital Kabupaten D sedang mendapati konten intoleran beredar di grup komunikasi kerja. Langkah paling tepat yang seharusnya diambil Nadia adalah …",
+      "options": [
+        "Menjalankan prosedur standar terkait mendapati konten intoleran beredar di grup komunikasi kerja sambil berkonsultasi dengan rekan satu tim",
+        "Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait",
+        "Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan",
+        "Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi",
+        "Mengingatkan secara tenang agar mematuhi etika ASN, memverifikasi fakta, dan melaporkan ke saluran resmi bila melanggar aturan"
+      ],
+      "number": 89
+    },
+    {
+      "id": "TO45-TKP-025",
+      "subtest": "TKP",
+      "materi": "Pelayanan Publik",
+      "topic": "Pelayanan Publik — Situasional",
+      "difficulty": "Menengah",
+      "question": "[TO45-TKP-025] Tegar di Unit Arsip Digital Kabupaten D sedang menangani antrean layanan warga yang membeludak. Langkah paling tepat yang seharusnya diambil Tegar adalah …",
+      "options": [
+        "Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi",
+        "Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait",
+        "Mengatur prioritas layanan secara adil, menjelaskan alur dengan ramah, dan menyiapkan bantuan bagi kelompok rentan",
+        "Menjalankan prosedur standar terkait menangani antrean layanan warga yang membeludak sambil berkonsultasi dengan rekan satu tim",
+        "Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan"
+      ],
+      "number": 90
+    },
+    {
+      "id": "TO45-TKP-026",
+      "subtest": "TKP",
+      "materi": "Jejaring Kerja",
+      "topic": "Jejaring Kerja — Situasional",
+      "difficulty": "Menengah",
+      "question": "[TO45-TKP-026] Wulan di Balai Kesehatan Kabupaten D sedang mengoordinasikan proyek lintas instansi dengan jadwal ketat. Langkah paling tepat yang seharusnya diambil Wulan adalah …",
+      "options": [
+        "Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi",
+        "Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait",
+        "Menjalankan prosedur standar terkait mengoordinasikan proyek lintas instansi dengan jadwal ketat sambil berkonsultasi dengan rekan satu tim",
+        "Membangun komunikasi terbuka, menyepakati pembagian peran tertulis, dan memantau progres bersama secara berkala",
+        "Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan"
+      ],
+      "number": 91
+    },
+    {
+      "id": "TO45-TKP-027",
+      "subtest": "TKP",
+      "materi": "Sosial Budaya",
+      "topic": "Sosial Budaya — Situasional",
+      "difficulty": "Menengah",
+      "question": "[TO45-TKP-027] Arif di Balai Kesehatan Kabupaten D sedang bekerja bersama rekan dari latar belakang budaya dan bahasa berbeda. Langkah paling tepat yang seharusnya diambil Arif adalah …",
+      "options": [
+        "Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi",
+        "Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait",
+        "Menghargai kebiasaan setempat, memakai komunikasi yang santun, dan memfokuskan kolaborasi pada target layanan",
+        "Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan",
+        "Menjalankan prosedur standar terkait bekerja bersama rekan dari latar belakang budaya dan bahasa berbeda sambil berkonsultasi dengan rekan satu tim"
+      ],
+      "number": 92
+    },
+    {
+      "id": "TO45-TKP-028",
+      "subtest": "TKP",
+      "materi": "Adaptasi TIK",
+      "topic": "Adaptasi TIK — Situasional",
+      "difficulty": "Menengah",
+      "question": "[TO45-TKP-028] Lestari di Subbagian Keuangan Kota E sedang menerapkan aplikasi layanan digital baru di tengah keluhan pegawai senior. Langkah paling tepat yang seharusnya diambil Lestari adalah …",
+      "options": [
+        "Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan",
+        "Menjalankan prosedur standar terkait menerapkan aplikasi layanan digital baru di tengah keluhan pegawai senior sambil berkonsultasi dengan rekan satu tim",
+        "Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi",
+        "Mempelajari sistem baru dengan cepat, mendampingi rekan yang kesulitan secara sabar, dan mencatat kendala teknis untuk perbaikan",
+        "Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait"
+      ],
+      "number": 93
+    },
+    {
+      "id": "TO45-TKP-029",
+      "subtest": "TKP",
+      "materi": "Profesionalisme",
+      "topic": "Profesionalisme — Situasional",
+      "difficulty": "Menengah",
+      "question": "[TO45-TKP-029] Hendra di Subbagian Keuangan Kota E sedang menerima tugas mendadak yang berbarengan dengan tenggat laporan rutin. Langkah paling tepat yang seharusnya diambil Hendra adalah …",
+      "options": [
+        "Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi",
+        "Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan",
+        "Menjalankan prosedur standar terkait menerima tugas mendadak yang berbarengan dengan tenggat laporan rutin sambil berkonsultasi dengan rekan satu tim",
+        "Memetakan prioritas, berkoordinasi soal jadwal dengan atasan, dan menuntaskan keduanya sesuai standar mutu",
+        "Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait"
+      ],
+      "number": 94
+    },
+    {
+      "id": "TO45-TKP-030",
+      "subtest": "TKP",
+      "materi": "Antiradikalisme",
+      "topic": "Antiradikalisme — Situasional",
+      "difficulty": "Menengah",
+      "question": "[TO45-TKP-030] Maya di Dinas Perhubungan Kota E sedang mendapati konten intoleran beredar di grup komunikasi kerja. Langkah paling tepat yang seharusnya diambil Maya adalah …",
+      "options": [
+        "Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait",
+        "Mengingatkan secara tenang agar mematuhi etika ASN, memverifikasi fakta, dan melaporkan ke saluran resmi bila melanggar aturan",
+        "Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi",
+        "Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan",
+        "Menjalankan prosedur standar terkait mendapati konten intoleran beredar di grup komunikasi kerja sambil berkonsultasi dengan rekan satu tim"
+      ],
+      "number": 95
+    },
+    {
+      "id": "TO45-TKP-031",
+      "subtest": "TKP",
+      "materi": "Pelayanan Publik",
+      "topic": "Pelayanan Publik — Situasional",
+      "difficulty": "Menengah",
+      "question": "[TO45-TKP-031] Gilang di Dinas Perhubungan Kota E sedang menangani antrean layanan warga yang membeludak. Langkah paling tepat yang seharusnya diambil Gilang adalah …",
+      "options": [
+        "Menjalankan prosedur standar terkait menangani antrean layanan warga yang membeludak sambil berkonsultasi dengan rekan satu tim",
+        "Mengatur prioritas layanan secara adil, menjelaskan alur dengan ramah, dan menyiapkan bantuan bagi kelompok rentan",
+        "Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait",
+        "Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi",
+        "Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan"
+      ],
+      "number": 96
+    },
+    {
+      "id": "TO45-TKP-032",
+      "subtest": "TKP",
+      "materi": "Jejaring Kerja",
+      "topic": "Jejaring Kerja — Situasional",
+      "difficulty": "Menengah",
+      "question": "[TO45-TKP-032] Putri di Pusat Data Daerah Kota F sedang mengoordinasikan proyek lintas instansi dengan jadwal ketat. Langkah paling tepat yang seharusnya diambil Putri adalah …",
+      "options": [
+        "Menjalankan prosedur standar terkait mengoordinasikan proyek lintas instansi dengan jadwal ketat sambil berkonsultasi dengan rekan satu tim",
+        "Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait",
+        "Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan",
+        "Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi",
+        "Membangun komunikasi terbuka, menyepakati pembagian peran tertulis, dan memantau progres bersama secara berkala"
+      ],
+      "number": 97
+    },
+    {
+      "id": "TO45-TKP-033",
+      "subtest": "TKP",
+      "materi": "Sosial Budaya",
+      "topic": "Sosial Budaya — Situasional",
+      "difficulty": "Sulit",
+      "question": "[TO45-TKP-033] Yoga di Pusat Data Daerah Kota F sedang bekerja bersama rekan dari latar belakang budaya dan bahasa berbeda. Langkah paling tepat yang seharusnya diambil Yoga adalah …",
+      "options": [
+        "Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan",
+        "Menghargai kebiasaan setempat, memakai komunikasi yang santun, dan memfokuskan kolaborasi pada target layanan",
+        "Menjalankan prosedur standar terkait bekerja bersama rekan dari latar belakang budaya dan bahasa berbeda sambil berkonsultasi dengan rekan satu tim",
+        "Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait",
+        "Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi"
+      ],
+      "number": 98
+    },
+    {
+      "id": "TO45-TKP-034",
+      "subtest": "TKP",
+      "materi": "Adaptasi TIK",
+      "topic": "Adaptasi TIK — Situasional",
+      "difficulty": "Sulit",
+      "question": "[TO45-TKP-034] Citra di Kantor Pertanahan Kota F sedang menerapkan aplikasi layanan digital baru di tengah keluhan pegawai senior. Langkah paling tepat yang seharusnya diambil Citra adalah …",
+      "options": [
+        "Mempelajari sistem baru dengan cepat, mendampingi rekan yang kesulitan secara sabar, dan mencatat kendala teknis untuk perbaikan",
+        "Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait",
+        "Menjalankan prosedur standar terkait menerapkan aplikasi layanan digital baru di tengah keluhan pegawai senior sambil berkonsultasi dengan rekan satu tim",
+        "Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi",
+        "Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan"
+      ],
+      "number": 99
+    },
+    {
+      "id": "TO45-TKP-035",
+      "subtest": "TKP",
+      "materi": "Profesionalisme",
+      "topic": "Profesionalisme — Situasional",
+      "difficulty": "Sulit",
+      "question": "[TO45-TKP-035] Rendra di Kantor Pertanahan Kota F sedang menerima tugas mendadak yang berbarengan dengan tenggat laporan rutin. Langkah paling tepat yang seharusnya diambil Rendra adalah …",
+      "options": [
+        "Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait",
+        "Memetakan prioritas, berkoordinasi soal jadwal dengan atasan, dan menuntaskan keduanya sesuai standar mutu",
+        "Menjalankan prosedur standar terkait menerima tugas mendadak yang berbarengan dengan tenggat laporan rutin sambil berkonsultasi dengan rekan satu tim",
+        "Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan",
+        "Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi"
+      ],
+      "number": 100
+    },
+    {
+      "id": "TO45-TKP-036",
+      "subtest": "TKP",
+      "materi": "Antiradikalisme",
+      "topic": "Antiradikalisme — Situasional",
+      "difficulty": "Sulit",
+      "question": "[TO45-TKP-036] Ayu di Unit Pengadaan Kabupaten G sedang mendapati konten intoleran beredar di grup komunikasi kerja. Langkah paling tepat yang seharusnya diambil Ayu adalah …",
+      "options": [
+        "Menjalankan prosedur standar terkait mendapati konten intoleran beredar di grup komunikasi kerja sambil berkonsultasi dengan rekan satu tim",
+        "Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan",
+        "Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait",
+        "Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi",
+        "Mengingatkan secara tenang agar mematuhi etika ASN, memverifikasi fakta, dan melaporkan ke saluran resmi bila melanggar aturan"
+      ],
+      "number": 101
+    },
+    {
+      "id": "TO45-TKP-037",
+      "subtest": "TKP",
+      "materi": "Pelayanan Publik",
+      "topic": "Pelayanan Publik — Situasional",
+      "difficulty": "Sulit",
+      "question": "[TO45-TKP-037] Bagas di Unit Pengadaan Kabupaten G sedang menangani antrean layanan warga yang membeludak. Langkah paling tepat yang seharusnya diambil Bagas adalah …",
+      "options": [
+        "Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan",
+        "Menjalankan prosedur standar terkait menangani antrean layanan warga yang membeludak sambil berkonsultasi dengan rekan satu tim",
+        "Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait",
+        "Mengatur prioritas layanan secara adil, menjelaskan alur dengan ramah, dan menyiapkan bantuan bagi kelompok rentan",
+        "Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi"
+      ],
+      "number": 102
+    },
+    {
+      "id": "TO45-TKP-038",
+      "subtest": "TKP",
+      "materi": "Jejaring Kerja",
+      "topic": "Jejaring Kerja — Situasional",
+      "difficulty": "Sulit",
+      "question": "[TO45-TKP-038] Intan di Balai Latihan Kerja Kabupaten G sedang mengoordinasikan proyek lintas instansi dengan jadwal ketat. Langkah paling tepat yang seharusnya diambil Intan adalah …",
+      "options": [
+        "Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi",
+        "Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait",
+        "Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan",
+        "Membangun komunikasi terbuka, menyepakati pembagian peran tertulis, dan memantau progres bersama secara berkala",
+        "Menjalankan prosedur standar terkait mengoordinasikan proyek lintas instansi dengan jadwal ketat sambil berkonsultasi dengan rekan satu tim"
+      ],
+      "number": 103
+    },
+    {
+      "id": "TO45-TKP-039",
+      "subtest": "TKP",
+      "materi": "Sosial Budaya",
+      "topic": "Sosial Budaya — Situasional",
+      "difficulty": "Sulit",
+      "question": "[TO45-TKP-039] Dimas di Balai Latihan Kerja Kabupaten G sedang bekerja bersama rekan dari latar belakang budaya dan bahasa berbeda. Langkah paling tepat yang seharusnya diambil Dimas adalah …",
+      "options": [
+        "Menghargai kebiasaan setempat, memakai komunikasi yang santun, dan memfokuskan kolaborasi pada target layanan",
+        "Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait",
+        "Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi",
+        "Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan",
+        "Menjalankan prosedur standar terkait bekerja bersama rekan dari latar belakang budaya dan bahasa berbeda sambil berkonsultasi dengan rekan satu tim"
+      ],
+      "number": 104
+    },
+    {
+      "id": "TO45-TKP-040",
+      "subtest": "TKP",
+      "materi": "Adaptasi TIK",
+      "topic": "Adaptasi TIK — Situasional",
+      "difficulty": "Sulit",
+      "question": "[TO45-TKP-040] Ratna di Dinas Lingkungan Kota H sedang menerapkan aplikasi layanan digital baru di tengah keluhan pegawai senior. Langkah paling tepat yang seharusnya diambil Ratna adalah …",
+      "options": [
+        "Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan",
+        "Menjalankan prosedur standar terkait menerapkan aplikasi layanan digital baru di tengah keluhan pegawai senior sambil berkonsultasi dengan rekan satu tim",
+        "Mempelajari sistem baru dengan cepat, mendampingi rekan yang kesulitan secara sabar, dan mencatat kendala teknis untuk perbaikan",
+        "Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait",
+        "Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi"
+      ],
+      "number": 105
+    },
+    {
+      "id": "TO45-TKP-041",
+      "subtest": "TKP",
+      "materi": "Profesionalisme",
+      "topic": "Profesionalisme — Situasional",
+      "difficulty": "Sulit",
+      "question": "[TO45-TKP-041] Eko di Dinas Lingkungan Kota H sedang menerima tugas mendadak yang berbarengan dengan tenggat laporan rutin. Langkah paling tepat yang seharusnya diambil Eko adalah …",
+      "options": [
+        "Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi",
+        "Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan",
+        "Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait",
+        "Menjalankan prosedur standar terkait menerima tugas mendadak yang berbarengan dengan tenggat laporan rutin sambil berkonsultasi dengan rekan satu tim",
+        "Memetakan prioritas, berkoordinasi soal jadwal dengan atasan, dan menuntaskan keduanya sesuai standar mutu"
+      ],
+      "number": 106
+    },
+    {
+      "id": "TO45-TKP-042",
+      "subtest": "TKP",
+      "materi": "Antiradikalisme",
+      "topic": "Antiradikalisme — Situasional",
+      "difficulty": "Sulit",
+      "question": "[TO45-TKP-042] Sinta di Biro Pelayanan Kota H sedang mendapati konten intoleran beredar di grup komunikasi kerja. Langkah paling tepat yang seharusnya diambil Sinta adalah …",
+      "options": [
+        "Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait",
+        "Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi",
+        "Mengingatkan secara tenang agar mematuhi etika ASN, memverifikasi fakta, dan melaporkan ke saluran resmi bila melanggar aturan",
+        "Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan",
+        "Menjalankan prosedur standar terkait mendapati konten intoleran beredar di grup komunikasi kerja sambil berkonsultasi dengan rekan satu tim"
+      ],
+      "number": 107
+    },
+    {
+      "id": "TO45-TKP-043",
+      "subtest": "TKP",
+      "materi": "Pelayanan Publik",
+      "topic": "Pelayanan Publik — Situasional",
+      "difficulty": "Sulit",
+      "question": "[TO45-TKP-043] Raka di Biro Pelayanan Kota H sedang menangani antrean layanan warga yang membeludak. Langkah paling tepat yang seharusnya diambil Raka adalah …",
+      "options": [
+        "Mengatur prioritas layanan secara adil, menjelaskan alur dengan ramah, dan menyiapkan bantuan bagi kelompok rentan",
+        "Menjalankan prosedur standar terkait menangani antrean layanan warga yang membeludak sambil berkonsultasi dengan rekan satu tim",
+        "Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi",
+        "Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan",
+        "Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait"
+      ],
+      "number": 108
+    },
+    {
+      "id": "TO45-TKP-044",
+      "subtest": "TKP",
+      "materi": "Jejaring Kerja",
+      "topic": "Jejaring Kerja — Situasional",
+      "difficulty": "Sulit",
+      "question": "[TO45-TKP-044] Dina di Dinas Pendidikan Kota I sedang mengoordinasikan proyek lintas instansi dengan jadwal ketat. Langkah paling tepat yang seharusnya diambil Dina adalah …",
+      "options": [
+        "Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi",
+        "Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan",
+        "Membangun komunikasi terbuka, menyepakati pembagian peran tertulis, dan memantau progres bersama secara berkala",
+        "Menjalankan prosedur standar terkait mengoordinasikan proyek lintas instansi dengan jadwal ketat sambil berkonsultasi dengan rekan satu tim",
+        "Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait"
+      ],
+      "number": 109
+    },
+    {
+      "id": "TO45-TKP-045",
+      "subtest": "TKP",
+      "materi": "Sosial Budaya",
+      "topic": "Sosial Budaya — Situasional",
+      "difficulty": "Sulit",
+      "question": "[TO45-TKP-045] Bima di Dinas Pendidikan Kota I sedang bekerja bersama rekan dari latar belakang budaya dan bahasa berbeda. Langkah paling tepat yang seharusnya diambil Bima adalah …",
+      "options": [
+        "Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan",
+        "Menghargai kebiasaan setempat, memakai komunikasi yang santun, dan memfokuskan kolaborasi pada target layanan",
+        "Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait",
+        "Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi",
+        "Menjalankan prosedur standar terkait bekerja bersama rekan dari latar belakang budaya dan bahasa berbeda sambil berkonsultasi dengan rekan satu tim"
+      ],
+      "number": 110
+    }
+  ]
+}

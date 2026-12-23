@@ -1,0 +1,145 @@
+{
+  "packageId": "LAT-TIU-DTBL-P02",
+  "answers": [
+    {
+      "id": "LAT-TIU-DTBL-P02-01",
+      "answerIndex": 2,
+      "answerLetter": "C",
+      "explanation": "Pola tiap baris: kolom 3 = (kolom 1 + kolom 2) × 4. Maka baris 3: (5 + 9) × 4 = 56.",
+      "optionExplanations": [
+        "Opsi A (53) keliru — hasil ini meleset dari nilai yang tepat (56).",
+        "Opsi B (58) keliru — hasil ini meleset dari nilai yang tepat (56).",
+        "Opsi C (56) tepat karena sesuai perhitungan.",
+        "Opsi D (61) keliru — hasil ini meleset dari nilai yang tepat (56).",
+        "Opsi E (50) keliru — hasil ini meleset dari nilai yang tepat (56)."
+      ],
+      "tip": "Trik deret tabel: bandingkan dulu arah baris (kiri→kanan) dan kolom (atas→bawah). Uji operasi sederhana (tambah, kali, kuadrat) pada baris 1 dan langsung verifikasi di baris 2."
+    },
+    {
+      "id": "LAT-TIU-DTBL-P02-02",
+      "answerIndex": 3,
+      "answerLetter": "D",
+      "explanation": "Ke kanan selalu +4 dan ke bawah selalu +6. Dari 21 ditambah 4 diperoleh 25.",
+      "optionExplanations": [
+        "Opsi A (27) keliru — hasil ini meleset dari nilai yang tepat (25).",
+        "Opsi B (19) keliru — hasil ini meleset dari nilai yang tepat (25).",
+        "Opsi C (22) keliru — hasil ini meleset dari nilai yang tepat (25).",
+        "Opsi D (25) tepat karena sesuai perhitungan.",
+        "Opsi E (30) keliru — hasil ini meleset dari nilai yang tepat (25)."
+      ],
+      "tip": "Trik deret tabel: bandingkan dulu arah baris (kiri→kanan) dan kolom (atas→bawah). Uji operasi sederhana (tambah, kali, kuadrat) pada baris 1 dan langsung verifikasi di baris 2."
+    },
+    {
+      "id": "LAT-TIU-DTBL-P02-03",
+      "answerIndex": 4,
+      "answerLetter": "E",
+      "explanation": "Pola tiap baris: kolom 3 = (kolom 1 × kolom 2) + 1. Cek baris 1: (6×3)+1=19. Maka baris 3: (10×5)+1 = 51.",
+      "optionExplanations": [
+        "Opsi A (45) keliru — hasil ini meleset dari nilai yang tepat (51).",
+        "Opsi B (48) keliru — hasil ini meleset dari nilai yang tepat (51).",
+        "Opsi C (56) keliru — hasil ini meleset dari nilai yang tepat (51).",
+        "Opsi D (53) keliru — hasil ini meleset dari nilai yang tepat (51).",
+        "Opsi E (51) tepat karena sesuai perhitungan."
+      ],
+      "tip": "Trik deret tabel: bandingkan dulu arah baris (kiri→kanan) dan kolom (atas→bawah). Uji operasi sederhana (tambah, kali, kuadrat) pada baris 1 dan langsung verifikasi di baris 2."
+    },
+    {
+      "id": "LAT-TIU-DTBL-P02-04",
+      "answerIndex": 2,
+      "answerLetter": "C",
+      "explanation": "Pola tiap kolom: baris 3 = (baris 1)² + baris 2. Cek kolom 1: 7²+3=52. Kolom 3: 9²+8 = 89.",
+      "optionExplanations": [
+        "Opsi A (91) keliru — hasil ini meleset dari nilai yang tepat (89).",
+        "Opsi B (86) keliru — hasil ini meleset dari nilai yang tepat (89).",
+        "Opsi C (89) tepat karena sesuai perhitungan.",
+        "Opsi D (83) keliru — hasil ini meleset dari nilai yang tepat (89).",
+        "Opsi E (94) keliru — hasil ini meleset dari nilai yang tepat (89)."
+      ],
+      "tip": "Trik deret tabel: bandingkan dulu arah baris (kiri→kanan) dan kolom (atas→bawah). Uji operasi sederhana (tambah, kali, kuadrat) pada baris 1 dan langsung verifikasi di baris 2."
+    },
+    {
+      "id": "LAT-TIU-DTBL-P02-05",
+      "answerIndex": 4,
+      "answerLetter": "E",
+      "explanation": "Pola tiap baris: kolom 3 = (kolom 1 + kolom 2) × 4. Maka baris 3: (9 + 9) × 4 = 72.",
+      "optionExplanations": [
+        "Opsi A (69) keliru — hasil ini meleset dari nilai yang tepat (72).",
+        "Opsi B (74) keliru — hasil ini meleset dari nilai yang tepat (72).",
+        "Opsi C (77) keliru — hasil ini meleset dari nilai yang tepat (72).",
+        "Opsi D (66) keliru — hasil ini meleset dari nilai yang tepat (72).",
+        "Opsi E (72) tepat karena sesuai perhitungan."
+      ],
+      "tip": "Trik deret tabel: bandingkan dulu arah baris (kiri→kanan) dan kolom (atas→bawah). Uji operasi sederhana (tambah, kali, kuadrat) pada baris 1 dan langsung verifikasi di baris 2."
+    },
+    {
+      "id": "LAT-TIU-DTBL-P02-06",
+      "answerIndex": 0,
+      "answerLetter": "A",
+      "explanation": "Ke kanan selalu +3 dan ke bawah selalu +7. Dari 26 ditambah 3 diperoleh 29.",
+      "optionExplanations": [
+        "Opsi A (29) tepat karena sesuai perhitungan.",
+        "Opsi B (31) keliru — hasil ini meleset dari nilai yang tepat (29).",
+        "Opsi C (23) keliru — hasil ini meleset dari nilai yang tepat (29).",
+        "Opsi D (34) keliru — hasil ini meleset dari nilai yang tepat (29).",
+        "Opsi E (26) keliru — hasil ini meleset dari nilai yang tepat (29)."
+      ],
+      "tip": "Trik deret tabel: bandingkan dulu arah baris (kiri→kanan) dan kolom (atas→bawah). Uji operasi sederhana (tambah, kali, kuadrat) pada baris 1 dan langsung verifikasi di baris 2."
+    },
+    {
+      "id": "LAT-TIU-DTBL-P02-07",
+      "answerIndex": 0,
+      "answerLetter": "A",
+      "explanation": "Pola tiap baris: kolom 3 = (kolom 1 × kolom 2) + 1. Cek baris 1: (10×3)+1=31. Maka baris 3: (14×5)+1 = 71.",
+      "optionExplanations": [
+        "Opsi A (71) tepat karena sesuai perhitungan.",
+        "Opsi B (73) keliru — hasil ini meleset dari nilai yang tepat (71).",
+        "Opsi C (76) keliru — hasil ini meleset dari nilai yang tepat (71).",
+        "Opsi D (68) keliru — hasil ini meleset dari nilai yang tepat (71).",
+        "Opsi E (65) keliru — hasil ini meleset dari nilai yang tepat (71)."
+      ],
+      "tip": "Trik deret tabel: bandingkan dulu arah baris (kiri→kanan) dan kolom (atas→bawah). Uji operasi sederhana (tambah, kali, kuadrat) pada baris 1 dan langsung verifikasi di baris 2."
+    },
+    {
+      "id": "LAT-TIU-DTBL-P02-08",
+      "answerIndex": 4,
+      "answerLetter": "E",
+      "explanation": "Pola tiap kolom: baris 3 = (baris 1)² + baris 2. Cek kolom 1: 11²+3=124. Kolom 3: 13²+8 = 177.",
+      "optionExplanations": [
+        "Opsi A (174) keliru — hasil ini meleset dari nilai yang tepat (177).",
+        "Opsi B (171) keliru — hasil ini meleset dari nilai yang tepat (177).",
+        "Opsi C (179) keliru — hasil ini meleset dari nilai yang tepat (177).",
+        "Opsi D (182) keliru — hasil ini meleset dari nilai yang tepat (177).",
+        "Opsi E (177) tepat karena sesuai perhitungan."
+      ],
+      "tip": "Trik deret tabel: bandingkan dulu arah baris (kiri→kanan) dan kolom (atas→bawah). Uji operasi sederhana (tambah, kali, kuadrat) pada baris 1 dan langsung verifikasi di baris 2."
+    },
+    {
+      "id": "LAT-TIU-DTBL-P02-09",
+      "answerIndex": 3,
+      "answerLetter": "D",
+      "explanation": "Pola tiap baris: kolom 3 = (kolom 1 + kolom 2) × 4. Maka baris 3: (4 + 10) × 4 = 56.",
+      "optionExplanations": [
+        "Opsi A (50) keliru — hasil ini meleset dari nilai yang tepat (56).",
+        "Opsi B (58) keliru — hasil ini meleset dari nilai yang tepat (56).",
+        "Opsi C (61) keliru — hasil ini meleset dari nilai yang tepat (56).",
+        "Opsi D (56) tepat karena sesuai perhitungan.",
+        "Opsi E (53) keliru — hasil ini meleset dari nilai yang tepat (56)."
+      ],
+      "tip": "Trik deret tabel: bandingkan dulu arah baris (kiri→kanan) dan kolom (atas→bawah). Uji operasi sederhana (tambah, kali, kuadrat) pada baris 1 dan langsung verifikasi di baris 2."
+    },
+    {
+      "id": "LAT-TIU-DTBL-P02-10",
+      "answerIndex": 4,
+      "answerLetter": "E",
+      "explanation": "Ke kanan selalu +7 dan ke bawah selalu +7. Dari 25 ditambah 7 diperoleh 32.",
+      "optionExplanations": [
+        "Opsi A (29) keliru — hasil ini meleset dari nilai yang tepat (32).",
+        "Opsi B (37) keliru — hasil ini meleset dari nilai yang tepat (32).",
+        "Opsi C (34) keliru — hasil ini meleset dari nilai yang tepat (32).",
+        "Opsi D (26) keliru — hasil ini meleset dari nilai yang tepat (32).",
+        "Opsi E (32) tepat karena sesuai perhitungan."
+      ],
+      "tip": "Trik deret tabel: bandingkan dulu arah baris (kiri→kanan) dan kolom (atas→bawah). Uji operasi sederhana (tambah, kali, kuadrat) pada baris 1 dan langsung verifikasi di baris 2."
+    }
+  ]
+}

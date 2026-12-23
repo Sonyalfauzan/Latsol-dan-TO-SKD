@@ -1,0 +1,215 @@
+{
+  "packageId": "LAT-TKP-profesionalisme-P19",
+  "answers": [
+    {
+      "id": "LAT-TKP-PRO-P19-01",
+      "scores": [
+        1,
+        3,
+        5,
+        4,
+        2
+      ],
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Ada dua masalah: warga yang datang hari ini, dan sumber informasi yang salah. Yang harus beres: keduanya.",
+      "optionExplanations": [
+        "Melempar kesalahan kantor kepada warga.",
+        "Masalahnya disampaikan, tetapi bukan ke yang berwenang dan warga hari ini tidak terbantu.",
+        "Warga hari ini terbantu, dan sumber kesalahan diperbaiki.",
+        "Warga yang datang terbantu, tetapi situs tetap menyesatkan warga lain.",
+        "Warga dirugikan oleh kesalahan kantor sendiri."
+      ],
+      "tip": "Bantu warga yang datang, dan perbaiki sumber kesalahannya."
+    },
+    {
+      "id": "LAT-TKP-PRO-P19-02",
+      "scores": [
+        5,
+        1,
+        2,
+        3,
+        4
+      ],
+      "bestIndex": 0,
+      "bestLetter": "A",
+      "explanation": "Dokumen di arsip Hasan hilang, tetapi salinan resminya ada. Yang diuji: jujur soal kehilangan, dan tetap menyerahkan dokumen yang diminta.",
+      "optionExplanations": [
+        "Jujur, dan pemeriksa tetap menerima dokumennya tepat waktu.",
+        "Berbohong kepada pemeriksa.",
+        "Menutupi kehilangan arsip.",
+        "Dokumen sampai, tetapi tanggung jawab atas arsipnya dilempar.",
+        "Jujur, tetapi memperlambat pemeriksaan padahal salinannya tersedia."
+      ],
+      "tip": "Jujur soal yang hilang, dan serahkan salinan resminya tepat waktu."
+    },
+    {
+      "id": "LAT-TKP-PRO-P19-03",
+      "scores": [
+        4,
+        5,
+        3,
+        1,
+        2
+      ],
+      "bestIndex": 1,
+      "bestLetter": "B",
+      "explanation": "Pilihan termurah belum tentu terbaik. Yang diuji: memilih dengan kriteria yang sudah ditetapkan, dan bisa dipertanggungjawabkan.",
+      "optionExplanations": [
+        "Tugas memilih dikembalikan ke atasan.",
+        "Pilihannya masuk akal, tetapi belum dinilai dengan semua kriteria dan alasannya tidak tertulis.",
+        "Mengabaikan rekam jejak demi harga.",
+        "Pilihannya adil, dan bisa dipertanggungjawabkan.",
+        "Memilih karena kedekatan."
+      ],
+      "tip": "Pilih dengan semua kriteria yang ditetapkan, dan tulis alasannya."
+    },
+    {
+      "id": "LAT-TKP-PRO-P19-04",
+      "scores": [
+        4,
+        2,
+        3,
+        5,
+        1
+      ],
+      "bestIndex": 3,
+      "bestLetter": "D",
+      "explanation": "Kesalahan sendiri yang sudah telanjur terkirim. Yang diuji: jujur mengakui dan memperbaikinya sebelum dipakai orang lain.",
+      "optionExplanations": [
+        "Jujur, tetapi peserta sempat menyiapkan diri dengan angka keliru.",
+        "Angka keliru tetap beredar di tangan peserta.",
+        "Perbaikan yang menjadi wewenangnya sendiri malah ditunda.",
+        "Kesalahan diakui dan diperbaiki sebelum angka dipakai.",
+        "Menutupi kesalahan."
+      ],
+      "tip": "Kesalahan sendiri sudah beredar: kirim ralat ke semua peserta sebelum forum, sertakan penjelasan singkat."
+    },
+    {
+      "id": "LAT-TKP-PRO-P19-05",
+      "scores": [
+        5,
+        2,
+        3,
+        4,
+        1
+      ],
+      "bestIndex": 0,
+      "bestLetter": "A",
+      "explanation": "Warga tidak bisa membaca formulir. Yang diuji: menembus hambatan itu dengan cara yang sah sampai urusannya selesai.",
+      "optionExplanations": [
+        "Hambatan ditembus dengan cara yang sah, urusan selesai.",
+        "Terlihat membantu, tetapi melanggar syarat dibacakan ulang.",
+        "Bisa dibantu sendiri, malah dialihkan.",
+        "Membantu, tetapi formulir tetap belum terisi.",
+        "Warga pulang tanpa hasil."
+      ],
+      "tip": "Warga tidak bisa membaca: bantu isi formulir, bacakan ulang semua isian, minta persetujuannya, urusan selesai hari itu."
+    },
+    {
+      "id": "LAT-TKP-PRO-P19-06",
+      "scores": [
+        5,
+        1,
+        4,
+        3,
+        2
+      ],
+      "bestIndex": 0,
+      "bestLetter": "A",
+      "explanation": "Pendatang baru di lingkungan dengan adat gotong royong. Yang diuji: mau terlibat dan membaur, bukan menjaga jarak.",
+      "optionExplanations": [
+        "Langsung terlibat dan membaur.",
+        "Menjaga jarak dari warga.",
+        "Arahnya benar, tetapi menunda.",
+        "Peduli, tetapi tidak ikut membaur.",
+        "Keterlibatan setengah hati."
+      ],
+      "tip": "Pendatang baru dengan adat gotong royong: langsung ikut terlibat, sekaligus berkenalan dengan warga."
+    },
+    {
+      "id": "LAT-TKP-PRO-P19-07",
+      "scores": [
+        1,
+        4,
+        3,
+        5,
+        2
+      ],
+      "bestIndex": 3,
+      "bestLetter": "D",
+      "explanation": "Data dari mitra terlambat. Yang diuji: menghubungi langsung, mencari tahu kendalanya, dan menyepakati jalan keluar bersama.",
+      "optionExplanations": [
+        "Pasif menunggu.",
+        "Berkomunikasi, tetapi satu arah dan tidak menyentuh kendalanya.",
+        "Dilempar ke atasan padahal bisa dihubungi sendiri.",
+        "Langsung, dua arah, dan ada kesepakatan.",
+        "Tenggat terpenuhi dengan data yang tidak benar."
+      ],
+      "tip": "Data mitra terlambat: hubungi langsung, tanyakan kendalanya, sepakati tanggal kirim. Jangan mengarang data."
+    },
+    {
+      "id": "LAT-TKP-PRO-P19-08",
+      "scores": [
+        4,
+        2,
+        3,
+        5,
+        1
+      ],
+      "bestIndex": 3,
+      "bestLetter": "D",
+      "explanation": "Memakai karya orang lain tanpa izin. Yang diuji: menyelesaikan tugas dengan cara yang sah memakai sarana yang tersedia.",
+      "optionExplanations": [
+        "Menyamarkan pelanggaran.",
+        "Mencantumkan nama bukan berarti mendapat izin.",
+        "Sah, memakai sarana yang ada, tetap tepat waktu.",
+        "Tetap melanggar dengan dalih lingkup kecil.",
+        "Sah, tetapi mengabaikan sarana resmi dan berisiko telat."
+      ],
+      "tip": "Gambar melanggar hak cipta: ganti dengan gambar berlisensi milik kantor, tugas tetap selesai tepat waktu."
+    },
+    {
+      "id": "LAT-TKP-PRO-P19-09",
+      "scores": [
+        3,
+        5,
+        4,
+        1,
+        2
+      ],
+      "bestIndex": 1,
+      "bestLetter": "B",
+      "explanation": "Teman mulai terpapar paham yang menolak dasar negara. Yang diuji: merangkul dan meluruskan dengan tenang, lalu melibatkan pihak yang tepat.",
+      "optionExplanations": [
+        "Imbauan tanpa pelurusan.",
+        "Merangkul, meluruskan, dan melibatkan pihak yang tepat.",
+        "Meluruskan, tetapi berhenti sendirian.",
+        "Menjauhi orangnya.",
+        "Melapor tanpa merangkul dan tanpa memeriksa."
+      ],
+      "tip": "Teman terpapar paham anti-Pancasila: rangkul dan ajak bicara dengan tenang, hubungkan dengan pembina kampus."
+    },
+    {
+      "id": "LAT-TKP-PRO-P19-10",
+      "scores": [
+        4,
+        3,
+        5,
+        1,
+        2
+      ],
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Tugas di luar keahlian. Yang diuji: menerima, langsung belajar sambil bekerja, dan memastikan hasilnya benar lewat pihak yang paham.",
+      "optionExplanations": [
+        "Sungguh-sungguh, tetapi tidak ada yang memeriksa kebenarannya.",
+        "Jujur, tetapi tugas dikembalikan ke atasan.",
+        "Belajar sambil bekerja dan hasilnya diverifikasi.",
+        "Menghindari tugas.",
+        "Tugas selesai di atas kertas, mutunya tidak dijamin."
+      ],
+      "tip": "Tugas di luar keahlian: terima, belajar sambil mencoba, minta pihak yang paham memeriksa hasilnya."
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "packageId": "LAT-TIU-FIGS-P38",
+  "answers": [
+    {
+      "id": "LAT-TIU-FIGS-P38-01",
+      "answerIndex": 2,
+      "answerLetter": "C",
+      "explanation": "Tiap langkah bentuk berputar +90°, isian bergeser siklis (penuh→arsir→kosong), dan jumlah titik berputar mod 6. Gambar ke-5 tepat: belah ketupat, rotasi 210°, isian arsir, 1 titik.",
+      "optionExplanations": [
+        "Gambar A keliru karena isiannya penuh (seharusnya arsir).",
+        "Gambar B keliru karena sudut rotasinya 300° (seharusnya 210°).",
+        "Gambar C tepat: memenuhi seluruh aturan sekaligus (belah ketupat, rotasi 210°, isian arsir, 1 titik).",
+        "Gambar D keliru karena jumlah titiknya 0 (seharusnya 1).",
+        "Gambar E keliru karena bentuknya persegi (seharusnya belah ketupat)."
+      ],
+      "tip": "Trik cepat figural (<30 dtk): urutkan dari atribut paling mencolok — bentuk & garis penanda rotasi dulu, lalu jumlah titik, baru arsiran."
+    },
+    {
+      "id": "LAT-TIU-FIGS-P38-02",
+      "answerIndex": 0,
+      "answerLetter": "A",
+      "explanation": "Setiap langkah berputar +90°, isian berganti siklis (penuh→arsir→kosong), dan jumlah titik +1 (maks 5). Gambar ke-5 adalah segitiga, rotasi 30°, isian kosong, 4 titik.",
+      "optionExplanations": [
+        "Gambar A tepat: memenuhi seluruh aturan sekaligus (segitiga, rotasi 30°, isian kosong, 4 titik).",
+        "Gambar B keliru karena sudut rotasinya 120° (seharusnya 30°).",
+        "Gambar C keliru karena bentuknya persegi (seharusnya segitiga).",
+        "Gambar D keliru karena jumlah titiknya 3 (seharusnya 4).",
+        "Gambar E keliru karena isiannya penuh (seharusnya kosong)."
+      ],
+      "tip": "Trik cepat figural (<30 dtk): urutkan dari atribut paling mencolok — bentuk & garis penanda rotasi dulu, lalu jumlah titik, baru arsiran."
+    },
+    {
+      "id": "LAT-TIU-FIGS-P38-03",
+      "answerIndex": 1,
+      "answerLetter": "B",
+      "explanation": "Setiap langkah berputar +120°, isian berganti siklis (penuh→arsir→kosong), dan jumlah titik +1 (maks 5). Gambar ke-5 adalah persegi, rotasi 120°, isian arsir, 5 titik.",
+      "optionExplanations": [
+        "Gambar A keliru karena bentuknya belah ketupat (seharusnya persegi).",
+        "Gambar B tepat: memenuhi seluruh aturan sekaligus (persegi, rotasi 120°, isian arsir, 5 titik).",
+        "Gambar C keliru karena jumlah titiknya 4 (seharusnya 5).",
+        "Gambar D keliru karena isiannya penuh (seharusnya arsir).",
+        "Gambar E keliru karena sudut rotasinya 210° (seharusnya 120°)."
+      ],
+      "tip": "Trik cepat figural (<30 dtk): urutkan dari atribut paling mencolok — bentuk & garis penanda rotasi dulu, lalu jumlah titik, baru arsiran."
+    },
+    {
+      "id": "LAT-TIU-FIGS-P38-04",
+      "answerIndex": 4,
+      "answerLetter": "E",
+      "explanation": "Setiap langkah berputar +120°, isian berganti siklis (penuh→arsir→kosong), dan jumlah titik +1 (maks 5). Gambar ke-5 adalah segienam, rotasi 135°, isian penuh, 5 titik.",
+      "optionExplanations": [
+        "Gambar A keliru karena bentuknya persegi (seharusnya segienam).",
+        "Gambar B keliru karena jumlah titiknya 4 (seharusnya 5).",
+        "Gambar C keliru karena sudut rotasinya 225° (seharusnya 135°).",
+        "Gambar D keliru karena isiannya arsir (seharusnya penuh).",
+        "Gambar E tepat: memenuhi seluruh aturan sekaligus (segienam, rotasi 135°, isian penuh, 5 titik)."
+      ],
+      "tip": "Trik cepat figural (<30 dtk): urutkan dari atribut paling mencolok — bentuk & garis penanda rotasi dulu, lalu jumlah titik, baru arsiran."
+    },
+    {
+      "id": "LAT-TIU-FIGS-P38-05",
+      "answerIndex": 0,
+      "answerLetter": "A",
+      "explanation": "Setiap langkah berputar +30°, isian berganti siklis (penuh→arsir→kosong), dan jumlah titik +1 (maks 5). Gambar ke-5 adalah segitiga, rotasi 195°, isian kosong, 5 titik.",
+      "optionExplanations": [
+        "Gambar A tepat: memenuhi seluruh aturan sekaligus (segitiga, rotasi 195°, isian kosong, 5 titik).",
+        "Gambar B keliru karena bentuknya persegi (seharusnya segitiga).",
+        "Gambar C keliru karena sudut rotasinya 285° (seharusnya 195°).",
+        "Gambar D keliru karena isiannya penuh (seharusnya kosong).",
+        "Gambar E keliru karena jumlah titiknya 4 (seharusnya 5)."
+      ],
+      "tip": "Trik cepat figural (<30 dtk): urutkan dari atribut paling mencolok — bentuk & garis penanda rotasi dulu, lalu jumlah titik, baru arsiran."
+    },
+    {
+      "id": "LAT-TIU-FIGS-P38-06",
+      "answerIndex": 3,
+      "answerLetter": "D",
+      "explanation": "Tiap langkah bentuk berputar +105°, isian bergeser siklis (penuh→arsir→kosong), dan jumlah titik berputar mod 6. Gambar ke-5 tepat: belah ketupat, rotasi 150°, isian arsir, 1 titik.",
+      "optionExplanations": [
+        "Gambar A keliru karena jumlah titiknya 0 (seharusnya 1).",
+        "Gambar B keliru karena bentuknya persegi (seharusnya belah ketupat).",
+        "Gambar C keliru karena sudut rotasinya 240° (seharusnya 150°).",
+        "Gambar D tepat: memenuhi seluruh aturan sekaligus (belah ketupat, rotasi 150°, isian arsir, 1 titik).",
+        "Gambar E keliru karena isiannya penuh (seharusnya arsir)."
+      ],
+      "tip": "Trik cepat figural (<30 dtk): urutkan dari atribut paling mencolok — bentuk & garis penanda rotasi dulu, lalu jumlah titik, baru arsiran."
+    },
+    {
+      "id": "LAT-TIU-FIGS-P38-07",
+      "answerIndex": 2,
+      "answerLetter": "C",
+      "explanation": "Setiap langkah berputar +90°, isian berganti siklis (penuh→arsir→kosong), dan jumlah titik +1 (maks 5). Gambar ke-5 adalah segienam, rotasi 30°, isian penuh, 5 titik.",
+      "optionExplanations": [
+        "Gambar A keliru karena jumlah titiknya 4 (seharusnya 5).",
+        "Gambar B keliru karena bentuknya persegi (seharusnya segienam).",
+        "Gambar C tepat: memenuhi seluruh aturan sekaligus (segienam, rotasi 30°, isian penuh, 5 titik).",
+        "Gambar D keliru karena sudut rotasinya 120° (seharusnya 30°).",
+        "Gambar E keliru karena isiannya arsir (seharusnya penuh)."
+      ],
+      "tip": "Trik cepat figural (<30 dtk): urutkan dari atribut paling mencolok — bentuk & garis penanda rotasi dulu, lalu jumlah titik, baru arsiran."
+    },
+    {
+      "id": "LAT-TIU-FIGS-P38-08",
+      "answerIndex": 3,
+      "answerLetter": "D",
+      "explanation": "Tiap langkah bentuk berputar +45°, isian bergeser siklis (penuh→arsir→kosong), dan jumlah titik berputar mod 6. Gambar ke-5 tepat: segienam, rotasi 330°, isian kosong, 5 titik.",
+      "optionExplanations": [
+        "Gambar A keliru karena jumlah titiknya 4 (seharusnya 5).",
+        "Gambar B keliru karena isiannya penuh (seharusnya kosong).",
+        "Gambar C keliru karena sudut rotasinya 60° (seharusnya 330°).",
+        "Gambar D tepat: memenuhi seluruh aturan sekaligus (segienam, rotasi 330°, isian kosong, 5 titik).",
+        "Gambar E keliru karena bentuknya persegi (seharusnya segienam)."
+      ],
+      "tip": "Trik cepat figural (<30 dtk): urutkan dari atribut paling mencolok — bentuk & garis penanda rotasi dulu, lalu jumlah titik, baru arsiran."
+    },
+    {
+      "id": "LAT-TIU-FIGS-P38-09",
+      "answerIndex": 2,
+      "answerLetter": "C",
+      "explanation": "Tiap langkah bentuk berputar +60°, isian bergeser siklis (penuh→arsir→kosong), dan jumlah titik berputar mod 6. Gambar ke-5 tepat: segienam, rotasi 165°, isian kosong, 5 titik.",
+      "optionExplanations": [
+        "Gambar A keliru karena isiannya penuh (seharusnya kosong).",
+        "Gambar B keliru karena sudut rotasinya 255° (seharusnya 165°).",
+        "Gambar C tepat: memenuhi seluruh aturan sekaligus (segienam, rotasi 165°, isian kosong, 5 titik).",
+        "Gambar D keliru karena bentuknya persegi (seharusnya segienam).",
+        "Gambar E keliru karena jumlah titiknya 4 (seharusnya 5)."
+      ],
+      "tip": "Trik cepat figural (<30 dtk): urutkan dari atribut paling mencolok — bentuk & garis penanda rotasi dulu, lalu jumlah titik, baru arsiran."
+    },
+    {
+      "id": "LAT-TIU-FIGS-P38-10",
+      "answerIndex": 3,
+      "answerLetter": "D",
+      "explanation": "Setiap langkah berputar +60°, isian berganti siklis (penuh→arsir→kosong), dan jumlah titik +1 (maks 5). Gambar ke-5 adalah segienam, rotasi 240°, isian penuh, 5 titik.",
+      "optionExplanations": [
+        "Gambar A keliru karena bentuknya persegi (seharusnya segienam).",
+        "Gambar B keliru karena isiannya arsir (seharusnya penuh).",
+        "Gambar C keliru karena jumlah titiknya 4 (seharusnya 5).",
+        "Gambar D tepat: memenuhi seluruh aturan sekaligus (segienam, rotasi 240°, isian penuh, 5 titik).",
+        "Gambar E keliru karena sudut rotasinya 330° (seharusnya 240°)."
+      ],
+      "tip": "Trik cepat figural (<30 dtk): urutkan dari atribut paling mencolok — bentuk & garis penanda rotasi dulu, lalu jumlah titik, baru arsiran."
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "packageId": "LAT-TKP-profesionalisme-P15",
+  "answers": [
+    {
+      "id": "LAT-TKP-PRO-P15-01",
+      "scores": [
+        1,
+        2,
+        3,
+        5,
+        4
+      ],
+      "bestIndex": 3,
+      "bestLetter": "D",
+      "explanation": "Dokumen asli milik warga tertinggal di kantor. Yang harus beres: dokumen kembali ke pemiliknya, dan penyimpanannya tercatat.",
+      "optionExplanations": [
+        "Dokumen warga dibiarkan makin sulit ditemukan.",
+        "Dokumen aman sementara, tetapi pemiliknya tetap tidak tahu.",
+        "Atasan tahu, tetapi tindakan yang jelas dan bisa ia lakukan sendiri dioper ke atasan.",
+        "Dokumen kembali ke pemiliknya, ada catatan resmi, dan atasan tahu.",
+        "Dokumen diupayakan kembali, tetapi tidak ada catatan penyerahan dan atasan tidak tahu."
+      ],
+      "tip": "Dokumen asli warga: hubungi pemiliknya, catat, dan laporkan ke atasan."
+    },
+    {
+      "id": "LAT-TKP-PRO-P15-02",
+      "scores": [
+        5,
+        1,
+        3,
+        4,
+        2
+      ],
+      "bestIndex": 0,
+      "bestLetter": "A",
+      "explanation": "Warga butuh kepastian, dan petugas yang menangani sedang tidak ada. Yang diuji: tidak berhenti di “itu bukan berkas saya”.",
+      "optionExplanations": [
+        "Warga mendapat kepastian hari ini, dan berkasnya tetap ada yang menindaklanjuti.",
+        "Lepas tangan dari warga yang butuh bantuan.",
+        "Sopan, tetapi warga harus menunggu dua pekan lagi tanpa kepastian.",
+        "Warga mendapat jawaban, tetapi berkas yang macet belum diteruskan ke siapa pun.",
+        "Warga disuruh datang ketiga kalinya tanpa jawaban."
+      ],
+      "tip": "Bukan berkas kita tetap kita bantu: cek sistemnya, beri kepastian, dan pastikan ada yang menindaklanjuti."
+    },
+    {
+      "id": "LAT-TKP-PRO-P15-03",
+      "scores": [
+        3,
+        2,
+        5,
+        1,
+        4
+      ],
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Rahmat punya datanya, tetapi bukan dia yang berwenang bicara kepada media. Yang diuji: menghormati kewenangan tanpa membuat wartawan terlantar.",
+      "optionExplanations": [
+        "Tetap memberi keterangan yang bukan wewenangnya.",
+        "Kewenangan terjaga dan humas bisa menjawab sebelum tenggat.",
+        "Tidak melanggar, tetapi pertanyaan diarahkan ke jalur yang bukan tempatnya.",
+        "Kewenangan terjaga, tetapi humas tidak dibantu sehingga jawabannya bisa terlambat.",
+        "Melangkahi aturan kewenangan bicara kepada media."
+      ],
+      "tip": "Bukan wewenang kita: arahkan ke yang berwenang, dan bantu yang berwenang bergerak cepat."
+    },
+    {
+      "id": "LAT-TKP-PRO-P15-04",
+      "scores": [
+        2,
+        1,
+        5,
+        3,
+        4
+      ],
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Kekeliruan Kiki sendiri sudah sampai ke ketua panitia dan akan diumumkan. Yang harus beres: daftar diperbaiki sebelum pukul 16.00, dan ketua panitia tahu.",
+      "optionExplanations": [
+        "Daftar yang salah tetap dipakai untuk pengumuman.",
+        "Membiarkan peserta dirugikan oleh kesalahan sendiri.",
+        "Kekeliruan diakui dan perbaikannya langsung sampai sebelum pengumuman.",
+        "Jujur, tetapi perbaikan yang bisa ia kerjakan sendiri malah ditanyakan dulu.",
+        "Daftar yang benar terkirim, tetapi ketua panitia tidak tahu ada yang berubah dan mungkin memakai yang lama."
+      ],
+      "tip": "Kekeliruan sendiri yang sudah terkirim: akui ke penerimanya, dan serahkan perbaikannya sebelum terlambat."
+    },
+    {
+      "id": "LAT-TKP-PRO-P15-05",
+      "scores": [
+        4,
+        3,
+        1,
+        2,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Ada hubungan keluarga dengan peserta. Ini soal benturan kepentingan: penilaian harus bersih dan terlihat bersih.",
+      "optionExplanations": [
+        "Benturan kepentingan hilang, tetapi panitia tidak tahu alasannya dan bisa kesulitan mencari pengganti.",
+        "Akhirnya terbuka, tetapi penilaian sudah telanjur dilakukan.",
+        "Mengabaikan benturan kepentingan.",
+        "Tetap menilai tim keluarganya sendiri, dan nilainya tidak jujur.",
+        "Penilaian bersih dan panitia bisa mengatur pengganti sebelum lomba dimulai."
+      ],
+      "tip": "Benturan kepentingan: sampaikan ke panitia hari ini, dan mundur dari bagian yang bersinggungan."
+    },
+    {
+      "id": "LAT-TKP-PRO-P15-06",
+      "scores": [
+        3,
+        1,
+        5,
+        4,
+        2
+      ],
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Barang yang datang tidak sesuai kontrak. Yang diuji: berita acara harus mencatat kenyataan, bukan sekadar “barangnya menyala”.",
+      "optionExplanations": [
+        "Mau memastikan, tetapi yang dinilai mutu, padahal masalahnya ketidaksesuaian kontrak.",
+        "Mencatat penerimaan seolah barang sesuai kontrak.",
+        "Kenyataan tercatat resmi, dan orang yang berwenang atas kontrak tahu.",
+        "Tegas, tetapi pejabat pengadaan yang berwenang atas kontrak tidak dilibatkan.",
+        "Tawar-menawar sendiri di luar kontrak."
+      ],
+      "tip": "Barang tidak sesuai kontrak: tulis apa adanya di berita acara, dan laporkan ke pejabat pengadaan."
+    },
+    {
+      "id": "LAT-TKP-PRO-P15-07",
+      "scores": [
+        1,
+        3,
+        4,
+        5,
+        2
+      ],
+      "bestIndex": 3,
+      "bestLetter": "D",
+      "explanation": "Ada kecurangan dalam daftar bantuan. Bukan wewenang Sigit menghukum rekannya, tetapi ia wajib memastikan kecurangan itu sampai ke yang berwenang dengan bukti.",
+      "optionExplanations": [
+        "Membiarkan kecurangan karena sungkan.",
+        "Kecurangan dicegah, tetapi daftar diubah tanpa kewenangan dan tanpa catatan.",
+        "Berani dan bisa saja berhasil, tetapi kalau rekannya menolak, tidak ada yang berwenang tahu.",
+        "Bukti jelas dan sampai ke orang yang berwenang sebelum daftar ditetapkan.",
+        "Hanya mengumpulkan saksi, kecurangan tetap berjalan."
+      ],
+      "tip": "Kecurangan orang lain: kumpulkan bukti, serahkan ke pejabat yang berwenang sebelum terlambat."
+    },
+    {
+      "id": "LAT-TKP-PRO-P15-08",
+      "scores": [
+        2,
+        1,
+        5,
+        3,
+        4
+      ],
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Febri ditawari dokumen palsu untuk syarat jabatan. Yang diuji: memilih jalan jujur walaupun harus menunggu.",
+      "optionExplanations": [
+        "Jujur dan langsung menempuh jalan yang sah.",
+        "Tetap membeli dokumen yang tidak sah.",
+        "Jujur, tetapi belum ada langkah nyata untuk memenuhi syaratnya.",
+        "Belum memakai, tetapi masih mencari celah memakai sertifikat yang jelas tidak sah.",
+        "Memakai dokumen palsu untuk naik jabatan."
+      ],
+      "tip": "Syarat jabatan dipenuhi dengan cara yang sah, walaupun harus menunda."
+    },
+    {
+      "id": "LAT-TKP-PRO-P15-09",
+      "scores": [
+        4,
+        2,
+        3,
+        1,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Pengaduan menyangkut atasan Umar sendiri. Yang diuji: memproses pengaduan apa adanya, dan tidak membukanya kepada pihak yang diadukan.",
+      "optionExplanations": [
+        "Sampai ke jalurnya, tetapi tidak ada jejak bahwa pengaduan pernah diterima.",
+        "Menahan pengaduan dengan penilaian sendiri.",
+        "Tidak membuka ke yang diadukan, tetapi jalur resmi yang sudah jelas tidak ditempuh.",
+        "Membuka pengaduan kepada pihak yang diadukan.",
+        "Pengaduan diproses lewat jalurnya dan isinya terlindungi dari pihak yang diadukan."
+      ],
+      "tip": "Pengaduan terhadap atasan: catat, teruskan ke jalurnya, dan jangan buka kepada yang diadukan."
+    },
+    {
+      "id": "LAT-TKP-PRO-P15-10",
+      "scores": [
+        5,
+        1,
+        2,
+        4,
+        3
+      ],
+      "bestIndex": 0,
+      "bestLetter": "A",
+      "explanation": "Ada foto milik orang lain yang tidak diizinkan dipakai. Yang diuji: menghormati hak cipta walaupun lebih repot.",
+      "optionExplanations": [
+        "Poster tetap jadi hari ini, dan tidak ada hak orang lain yang dilanggar.",
+        "Memakai karya orang lain tanpa izin.",
+        "Mencantumkan nama tidak sama dengan mendapat izin.",
+        "Cara yang sah, tetapi poster bisa tertunda karena menunggu jawaban padahal ada foto sendiri.",
+        "Tidak gegabah, tetapi hal yang sudah jelas jawabannya dioper ke atasan."
+      ],
+      "tip": "Pakai yang memang boleh dipakai. Kalau sumbernya ada di kantor sendiri, cari di sana."
+    }
+  ]
+}

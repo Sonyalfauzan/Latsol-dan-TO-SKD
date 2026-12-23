@@ -1,0 +1,145 @@
+{
+  "packageId": "LAT-TIU-penalaran-matriks-P05",
+  "answers": [
+    {
+      "id": "LAT-TIU-PMAT-P05-01",
+      "answerIndex": 1,
+      "answerLetter": "B",
+      "explanation": "Setiap baris mempertahankan bentuk sama (star), kolom memutar +90°, arsiran & titik mengikuti siklus baris+kolom. Jadi pada Gambar B, kombinasi akhir harus memiliki sudut 300° dengan 1 titik; opsi lain gugur karena salah satu atributnya meleset.",
+      "optionExplanations": [
+        "Gambar A keliru karena jumlah titiknya 2 (seharusnya 1).",
+        "Gambar B tepat: memenuhi keempat aturan sekaligus (rotasi 300°, 1 titik).",
+        "Gambar C keliru karena isiannya arsir (seharusnya penuh).",
+        "Gambar D keliru karena bentuknya segilima (seharusnya bintang).",
+        "Gambar E keliru karena sudut rotasinya 30° (seharusnya 300°)."
+      ],
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+    },
+    {
+      "id": "LAT-TIU-PMAT-P05-02",
+      "answerIndex": 2,
+      "answerLetter": "C",
+      "explanation": "Setiap baris mempertahankan bentuk sama (square), kolom memutar +90°, arsiran & titik mengikuti siklus baris+kolom. Jadi pada Gambar C, kombinasi akhir harus memiliki sudut 330° dengan 1 titik; opsi lain gugur karena salah satu atributnya meleset.",
+      "optionExplanations": [
+        "Gambar A keliru karena sudut rotasinya 60° (seharusnya 330°).",
+        "Gambar B keliru karena jumlah titiknya 2 (seharusnya 1).",
+        "Gambar C tepat: memenuhi keempat aturan sekaligus (rotasi 330°, 1 titik).",
+        "Gambar D keliru karena isiannya arsir (seharusnya penuh).",
+        "Gambar E keliru karena bentuknya lingkaran (seharusnya persegi)."
+      ],
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+    },
+    {
+      "id": "LAT-TIU-PMAT-P05-03",
+      "answerIndex": 2,
+      "answerLetter": "C",
+      "explanation": "Setiap baris mempertahankan bentuk sama (tri), kolom memutar +90°, arsiran & titik mengikuti siklus baris+kolom. Jadi pada Gambar C, kombinasi akhir harus memiliki sudut 0° dengan 1 titik; opsi lain gugur karena salah satu atributnya meleset.",
+      "optionExplanations": [
+        "Gambar A keliru karena bentuknya belah ketupat (seharusnya segitiga).",
+        "Gambar B keliru karena sudut rotasinya 90° (seharusnya 0°).",
+        "Gambar C tepat: memenuhi keempat aturan sekaligus (rotasi 0°, 1 titik).",
+        "Gambar D keliru karena jumlah titiknya 2 (seharusnya 1).",
+        "Gambar E keliru karena isiannya arsir (seharusnya penuh)."
+      ],
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+    },
+    {
+      "id": "LAT-TIU-PMAT-P05-04",
+      "answerIndex": 0,
+      "answerLetter": "A",
+      "explanation": "Setiap baris mempertahankan bentuk sama (tri), kolom memutar +90°, arsiran & titik mengikuti siklus baris+kolom. Jadi pada Gambar A, kombinasi akhir harus memiliki sudut 30° dengan 1 titik; opsi lain gugur karena salah satu atributnya meleset.",
+      "optionExplanations": [
+        "Gambar A tepat: memenuhi keempat aturan sekaligus (rotasi 30°, 1 titik).",
+        "Gambar B keliru karena isiannya arsir (seharusnya penuh).",
+        "Gambar C keliru karena jumlah titiknya 2 (seharusnya 1).",
+        "Gambar D keliru karena bentuknya belah ketupat (seharusnya segitiga).",
+        "Gambar E keliru karena sudut rotasinya 120° (seharusnya 30°)."
+      ],
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+    },
+    {
+      "id": "LAT-TIU-PMAT-P05-05",
+      "answerIndex": 2,
+      "answerLetter": "C",
+      "explanation": "Setiap baris mempertahankan bentuk sama (diamond), kolom memutar +90°, arsiran & titik mengikuti siklus baris+kolom. Jadi pada Gambar C, kombinasi akhir harus memiliki sudut 60° dengan 1 titik; opsi lain gugur karena salah satu atributnya meleset.",
+      "optionExplanations": [
+        "Gambar A keliru karena jumlah titiknya 2 (seharusnya 1).",
+        "Gambar B keliru karena isiannya arsir (seharusnya penuh).",
+        "Gambar C tepat: memenuhi keempat aturan sekaligus (rotasi 60°, 1 titik).",
+        "Gambar D keliru karena bentuknya persegi (seharusnya belah ketupat).",
+        "Gambar E keliru karena sudut rotasinya 150° (seharusnya 60°)."
+      ],
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+    },
+    {
+      "id": "LAT-TIU-PMAT-P05-06",
+      "answerIndex": 1,
+      "answerLetter": "B",
+      "explanation": "Setiap baris mempertahankan bentuk sama (tri), kolom memutar +45°, arsiran & titik mengikuti siklus baris+kolom. Jadi pada Gambar B, kombinasi akhir harus memiliki sudut 0° dengan 1 titik; opsi lain gugur karena salah satu atributnya meleset.",
+      "optionExplanations": [
+        "Gambar A keliru karena sudut rotasinya 90° (seharusnya 0°).",
+        "Gambar B tepat: memenuhi keempat aturan sekaligus (rotasi 0°, 1 titik).",
+        "Gambar C keliru karena jumlah titiknya 2 (seharusnya 1).",
+        "Gambar D keliru karena bentuknya lingkaran (seharusnya segitiga).",
+        "Gambar E keliru karena isiannya arsir (seharusnya penuh)."
+      ],
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+    },
+    {
+      "id": "LAT-TIU-PMAT-P05-07",
+      "answerIndex": 2,
+      "answerLetter": "C",
+      "explanation": "Setiap baris mempertahankan bentuk sama (pent), kolom memutar +45°, arsiran & titik mengikuti siklus baris+kolom. Jadi pada Gambar C, kombinasi akhir harus memiliki sudut 30° dengan 1 titik; opsi lain gugur karena salah satu atributnya meleset.",
+      "optionExplanations": [
+        "Gambar A keliru karena bentuknya belah ketupat (seharusnya segilima).",
+        "Gambar B keliru karena jumlah titiknya 2 (seharusnya 1).",
+        "Gambar C tepat: memenuhi keempat aturan sekaligus (rotasi 30°, 1 titik).",
+        "Gambar D keliru karena sudut rotasinya 120° (seharusnya 30°).",
+        "Gambar E keliru karena isiannya arsir (seharusnya penuh)."
+      ],
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+    },
+    {
+      "id": "LAT-TIU-PMAT-P05-08",
+      "answerIndex": 2,
+      "answerLetter": "C",
+      "explanation": "Setiap baris mempertahankan bentuk sama (star), kolom memutar +90°, arsiran & titik mengikuti siklus baris+kolom. Jadi pada Gambar C, kombinasi akhir harus memiliki sudut 150° dengan 1 titik; opsi lain gugur karena salah satu atributnya meleset.",
+      "optionExplanations": [
+        "Gambar A keliru karena bentuknya segitiga (seharusnya bintang).",
+        "Gambar B keliru karena sudut rotasinya 240° (seharusnya 150°).",
+        "Gambar C tepat: memenuhi keempat aturan sekaligus (rotasi 150°, 1 titik).",
+        "Gambar D keliru karena jumlah titiknya 2 (seharusnya 1).",
+        "Gambar E keliru karena isiannya arsir (seharusnya penuh)."
+      ],
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+    },
+    {
+      "id": "LAT-TIU-PMAT-P05-09",
+      "answerIndex": 2,
+      "answerLetter": "C",
+      "explanation": "Setiap baris mempertahankan bentuk sama (pent), kolom memutar +90°, arsiran & titik mengikuti siklus baris+kolom. Jadi pada Gambar C, kombinasi akhir harus memiliki sudut 180° dengan 1 titik; opsi lain gugur karena salah satu atributnya meleset.",
+      "optionExplanations": [
+        "Gambar A keliru karena sudut rotasinya 270° (seharusnya 180°).",
+        "Gambar B keliru karena jumlah titiknya 2 (seharusnya 1).",
+        "Gambar C tepat: memenuhi keempat aturan sekaligus (rotasi 180°, 1 titik).",
+        "Gambar D keliru karena isiannya arsir (seharusnya penuh).",
+        "Gambar E keliru karena bentuknya persegi (seharusnya segilima)."
+      ],
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+    },
+    {
+      "id": "LAT-TIU-PMAT-P05-10",
+      "answerIndex": 1,
+      "answerLetter": "B",
+      "explanation": "Setiap baris mempertahankan bentuk sama (square), kolom memutar +45°, arsiran & titik mengikuti siklus baris+kolom. Jadi pada Gambar B, kombinasi akhir harus memiliki sudut 120° dengan 1 titik; opsi lain gugur karena salah satu atributnya meleset.",
+      "optionExplanations": [
+        "Gambar A keliru karena jumlah titiknya 2 (seharusnya 1).",
+        "Gambar B tepat: memenuhi keempat aturan sekaligus (rotasi 120°, 1 titik).",
+        "Gambar C keliru karena sudut rotasinya 210° (seharusnya 120°).",
+        "Gambar D keliru karena isiannya arsir (seharusnya penuh).",
+        "Gambar E keliru karena bentuknya segilima (seharusnya persegi)."
+      ],
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+    }
+  ]
+}

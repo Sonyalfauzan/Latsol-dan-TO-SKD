@@ -1,0 +1,215 @@
+{
+  "packageId": "LAT-TKP-profesionalisme-P11",
+  "answers": [
+    {
+      "id": "LAT-TKP-PRO-P11-01",
+      "scores": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Target jumlah bertabrakan dengan mutu pemeriksaan. Masalahnya ada di target, bukan di Tika, jadi atasan perlu tahu.",
+      "optionExplanations": [
+        "Bekerja untuk angka penilaian, bukan untuk kebenaran berkas.",
+        "Berkas yang belum diperiksa lengkap sudah telanjur lolos lebih dulu.",
+        "Ada usaha menjaga mutu, tetapi sebagian berkas tetap tidak diperiksa lengkap.",
+        "Mutu terjaga, tetapi kendalanya disimpan sendiri sehingga target yang bermasalah tidak pernah diperbaiki.",
+        "Mutu terjaga, dan masalah target dibawa ke orang yang berwenang mengubahnya."
+      ],
+      "tip": "Mutu tidak boleh dikorbankan, dan kendala target harus sampai ke orang yang bisa mengubahnya."
+    },
+    {
+      "id": "LAT-TKP-PRO-P11-02",
+      "scores": [
+        5,
+        1,
+        3,
+        2,
+        4
+      ],
+      "bestIndex": 0,
+      "bestLetter": "A",
+      "explanation": "Keluhan warga itu benar walaupun bahasanya kasar. Ada dua hal yang harus beres: warga dijawab, dan nomor yang rusak diperbaiki.",
+      "optionExplanations": [
+        "Warga mendapat jawaban dan jalan keluar, dan sumber masalahnya ikut ditangani.",
+        "Keluhan yang benar dihilangkan demi nama baik.",
+        "Sumber masalah ditangani, tetapi warga yang mengeluh tidak dijawab sama sekali.",
+        "Keluhan yang benar ditutupi. Warga lain tetap tidak tahu harus menghubungi ke mana.",
+        "Warga terbantu, tetapi nomor yang rusak belum sampai ke pihak yang bisa memperbaikinya."
+      ],
+      "tip": "Lihat isi keluhannya, bukan nadanya. Jawab warganya dan perbaiki sumber masalahnya."
+    },
+    {
+      "id": "LAT-TKP-PRO-P11-03",
+      "scores": [
+        5,
+        3,
+        4,
+        1,
+        2
+      ],
+      "bestIndex": 0,
+      "bestLetter": "A",
+      "explanation": "Wewenang memutuskan sudah diberikan kepada Nisa. Yang diuji: berani memutuskan sendiri dengan dasar yang jelas.",
+      "optionExplanations": [
+        "Memutuskan sendiri, dasarnya data, dan pihak yang terkena dampak diberi tahu.",
+        "Tugas yang diberikan tidak dijalankan dan perbaikan lift ikut tertunda.",
+        "Tanggung jawab memutuskan disebar ke staf.",
+        "Keputusan yang sudah menjadi bagiannya dikembalikan ke atasan, padahal ini bukan keadaan darurat.",
+        "Berani memutuskan, tetapi dasarnya belum melihat dampak ke layanan dan unit lain tidak dikabari."
+      ],
+      "tip": "Kalau wewenang sudah diberikan, putuskan sendiri dengan data, lalu kabari yang terdampak."
+    },
+    {
+      "id": "LAT-TKP-PRO-P11-04",
+      "scores": [
+        1,
+        5,
+        2,
+        3,
+        4
+      ],
+      "bestIndex": 1,
+      "bestLetter": "B",
+      "explanation": "Fajar tidak memegang angka pasti, padahal angkanya akan dipakai untuk publik. Yang diuji: jujur soal apa yang belum diketahui.",
+      "optionExplanations": [
+        "Mengarang angka demi menjaga citra diri.",
+        "Jujur dan langsung menutup kekurangannya dengan data yang benar.",
+        "Angka belum pasti disampaikan seolah-olah pasti.",
+        "Tidak berbohong, tetapi pertanyaan untuknya dioper ke orang lain.",
+        "Jujur bahwa itu kisaran, tetapi angka kira-kira telanjur disebut padahal angka pasti bisa didapat saat itu juga."
+      ],
+      "tip": "Kalau angka pasti bisa didapat dalam lima menit, jangan beri angka kira-kira."
+    },
+    {
+      "id": "LAT-TKP-PRO-P11-05",
+      "scores": [
+        1,
+        2,
+        4,
+        3,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Pekerjaan yang belum selesai akan ditinggal tanpa penjelasan. Yang diuji: tanggung jawab sampai hari terakhir, walaupun tidak ada yang menagih.",
+      "optionExplanations": [
+        "Meninggalkan pekerjaan begitu saja.",
+        "Hanya janji. Pengganti tetap mulai dari nol.",
+        "Usahanya nyata, tetapi sisa pekerjaan tetap tidak punya penjelasan tertulis.",
+        "Niatnya baik, tetapi serah terima jadi bergantung pada keputusan orang lain.",
+        "Siapa pun penggantinya bisa langsung melanjutkan, dan atasan memegang catatannya."
+      ],
+      "tip": "Tinggalkan catatan tertulis di tangan atasan, supaya siapa pun penggantinya bisa langsung melanjutkan."
+    },
+    {
+      "id": "LAT-TKP-PRO-P11-06",
+      "scores": [
+        3,
+        5,
+        4,
+        1,
+        2
+      ],
+      "bestIndex": 1,
+      "bestLetter": "B",
+      "explanation": "Uang penginapan sudah diterima, padahal biayanya tidak ada. Ini soal integritas: uang yang bukan haknya harus kembali.",
+      "optionExplanations": [
+        "Tidak memalsukan, tetapi masih mencari celah untuk tetap menerima uang itu.",
+        "Laporan jujur dan uang yang bukan haknya kembali ke kantor.",
+        "Tidak berbohong, tetapi uang muka yang sudah diterima belum dikembalikan.",
+        "Memalsukan bukti pengeluaran.",
+        "Tetap mengklaim biaya yang tidak pernah ada, walaupun hanya sebagian."
+      ],
+      "tip": "Menolak nota kosong belum cukup. Uang yang tidak terpakai harus dikembalikan."
+    },
+    {
+      "id": "LAT-TKP-PRO-P11-07",
+      "scores": [
+        2,
+        3,
+        1,
+        4,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Cara kerja kantor tidak efisien. Ini masalah sistem, jadi perlu sampai ke orang yang berwenang mengubahnya, dengan bukti.",
+      "optionExplanations": [
+        "Masalah dibiarkan bertahun-tahun.",
+        "Ada usaha, tetapi disampaikan ke orang yang tidak berwenang mengubah aturan.",
+        "Mengubah cara kerja sepihak sehingga catatan kantor jadi tidak seragam.",
+        "Usul sudah sampai ke orang yang tepat, tetapi belum punya data pendukung.",
+        "Usul sampai ke orang yang berwenang dan didukung data."
+      ],
+      "tip": "Masalah sistem: bawa ke atasan. Supaya kuat, bawa datanya."
+    },
+    {
+      "id": "LAT-TKP-PRO-P11-08",
+      "scores": [
+        1,
+        5,
+        2,
+        3,
+        4
+      ],
+      "bestIndex": 1,
+      "bestLetter": "B",
+      "explanation": "Dua atasan memberi tugas dengan waktu yang bertabrakan. Menentukan mana yang didahulukan bukan wewenang Ilham.",
+      "optionExplanations": [
+        "Meninggalkan tugas atasan langsung tanpa kabar.",
+        "Terbuka kepada sekretaris dinas, tetapi urutan antara dua atasan ia putuskan sendiri.",
+        "Dua-duanya berisiko salah karena tidak diperiksa.",
+        "Urutan diputuskan oleh atasan yang berwenang, dan Ilham datang membawa usul sehingga keputusannya cepat.",
+        "Jalurnya benar, tetapi datang tanpa usul sehingga atasan harus memikirkan semuanya dari awal."
+      ],
+      "tip": "Dua perintah atasan bertabrakan: bawa ke atasan langsung, dan datang dengan usul."
+    },
+    {
+      "id": "LAT-TKP-PRO-P11-09",
+      "scores": [
+        4,
+        1,
+        5,
+        3,
+        2
+      ],
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Informasi yang belum diumumkan diminta oleh sahabat. Ini soal menjaga rahasia jabatan.",
+      "optionExplanations": [
+        "Rahasia terjaga, tetapi sahabatnya pulang tanpa jalan keluar.",
+        "Membocorkan informasi yang belum boleh dibuka.",
+        "Rahasia terjaga dan sahabatnya tetap punya jalan yang benar untuk kebutuhannya.",
+        "Tidak membocorkan, tetapi juga tidak tegas.",
+        "Tetap membocorkan, hanya caranya tidak langsung."
+      ],
+      "tip": "Rahasia tetap dijaga, dan sahabat diarahkan ke jalur yang resmi."
+    },
+    {
+      "id": "LAT-TKP-PRO-P11-10",
+      "scores": [
+        2,
+        1,
+        4,
+        3,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Data belum lengkap, tenggat sudah dekat, dan 8 rumah memang tidak mungkin didatangi. Yang diuji: jujur soal data yang belum ada.",
+      "optionExplanations": [
+        "Ada tanda, tetapi pembaca tidak tahu artinya. Data dari ingatan tetap masuk.",
+        "Data yang bukan hasil kunjungan dilaporkan sebagai hasil kunjungan.",
+        "Jujur, tetapi data 22 rumah yang sudah siap ikut tertahan.",
+        "Datanya nanti benar, tetapi tenggat lewat tanpa kabar ke siapa pun.",
+        "Tenggat terpenuhi dan penerima laporan tahu persis mana yang belum ada."
+      ],
+      "tip": "Kirim yang sudah benar tepat waktu, dan tulis terang-terangan bagian yang belum ada."
+    }
+  ]
+}

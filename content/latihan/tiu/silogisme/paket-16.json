@@ -1,0 +1,158 @@
+{
+  "packageId": "LAT-TIU-silogisme-P16",
+  "subtest": "TIU",
+  "materi": "Silogisme",
+  "difficulty": "HOTS",
+  "questions": [
+    {
+      "id": "LAT-TIU-SILO-P16-01",
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "Kemampuan Verbal — Silogisme",
+      "difficulty": "HOTS",
+      "question": "Premis 1: Jika seorang peneliti berintegritas tinggi, maka ia memenuhi standar kinerja. Premis 2: Naufal (peneliti) tidak memenuhi standar kinerja. Simpulan yang sah adalah …",
+      "options": [
+        "Semua peneliti tidak berintegritas tinggi.",
+        "Naufal pasti akan segera memenuhi standar kinerja.",
+        "Tidak dapat disimpulkan.",
+        "Naufal tetap berintegritas tinggi.",
+        "Naufal tidak berintegritas tinggi."
+      ]
+    },
+    {
+      "id": "LAT-TIU-SILO-P16-02",
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "Kemampuan Verbal — Silogisme",
+      "difficulty": "HOTS",
+      "question": "Premis 1: Semua akuntan wajib memahami SOP resmi. Premis 2: Sebagian pegawai tim Eka adalah akuntan. Simpulan yang sah adalah …",
+      "options": [
+        "Semua pegawai tim Eka wajib memahami SOP resmi.",
+        "Sebagian pegawai tim Eka wajib memahami SOP resmi.",
+        "Tidak ada pegawai tim Eka yang memahami SOP resmi.",
+        "Tidak dapat disimpulkan.",
+        "Semua yang memahami SOP resmi adalah pegawai tim Eka."
+      ]
+    },
+    {
+      "id": "LAT-TIU-SILO-P16-03",
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "Kemampuan Verbal — Silogisme",
+      "difficulty": "HOTS",
+      "question": "Premis 1: Jika seorang hakim menjunjung etika profesi, maka ia menjaga kepercayaan publik. Premis 2: Mahesa adalah seorang hakim yang menjunjung etika profesi. Simpulan yang sah adalah …",
+      "options": [
+        "Semua yang menjaga kepercayaan publik adalah hakim.",
+        "Mahesa menjaga kepercayaan publik.",
+        "Mahesa tidak menjaga kepercayaan publik.",
+        "Sebagian hakim tidak menjaga kepercayaan publik.",
+        "Tidak dapat disimpulkan."
+      ]
+    },
+    {
+      "id": "LAT-TIU-SILO-P16-04",
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "Kemampuan Verbal — Silogisme",
+      "difficulty": "HOTS",
+      "question": "Premis 1: Jika seorang diplomat berorientasi layanan publik, maka ia memberi solusi efektif. Premis 2: Vina (diplomat) tidak memberi solusi efektif. Simpulan yang sah adalah …",
+      "options": [
+        "Tidak dapat disimpulkan.",
+        "Vina pasti akan segera memberi solusi efektif.",
+        "Semua diplomat tidak berorientasi layanan publik.",
+        "Vina tidak berorientasi layanan publik.",
+        "Vina tetap berorientasi layanan publik."
+      ]
+    },
+    {
+      "id": "LAT-TIU-SILO-P16-05",
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "Kemampuan Verbal — Silogisme",
+      "difficulty": "HOTS",
+      "question": "Premis 1: Semua kurator wajib disiplin waktu. Premis 2: Sebagian pegawai tim Tania adalah kurator. Simpulan yang sah adalah …",
+      "options": [
+        "Sebagian pegawai tim Tania wajib disiplin waktu.",
+        "Semua pegawai tim Tania wajib disiplin waktu.",
+        "Semua yang disiplin waktu adalah pegawai tim Tania.",
+        "Tidak ada pegawai tim Tania yang disiplin waktu.",
+        "Tidak dapat disimpulkan."
+      ]
+    },
+    {
+      "id": "LAT-TIU-SILO-P16-06",
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "Kemampuan Verbal — Silogisme",
+      "difficulty": "HOTS",
+      "question": "Premis 1: Jika seorang inspektur bekerja akuntabel, maka ia mendapat apresiasi pimpinan. Premis 2: Eka adalah seorang inspektur yang bekerja akuntabel. Simpulan yang sah adalah …",
+      "options": [
+        "Sebagian inspektur tidak mendapat apresiasi pimpinan.",
+        "Eka mendapat apresiasi pimpinan.",
+        "Semua yang mendapat apresiasi pimpinan adalah inspektur.",
+        "Eka tidak mendapat apresiasi pimpinan.",
+        "Tidak dapat disimpulkan."
+      ]
+    },
+    {
+      "id": "LAT-TIU-SILO-P16-07",
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "Kemampuan Verbal — Silogisme",
+      "difficulty": "HOTS",
+      "question": "Premis 1: Jika seorang mediator menjaga keamanan dokumen, maka ia menjaga kepercayaan publik. Premis 2: Laras (mediator) tidak menjaga kepercayaan publik. Simpulan yang sah adalah …",
+      "options": [
+        "Tidak dapat disimpulkan.",
+        "Laras pasti akan segera menjaga kepercayaan publik.",
+        "Laras tidak menjaga keamanan dokumen.",
+        "Semua mediator tidak menjaga keamanan dokumen.",
+        "Laras tetap menjaga keamanan dokumen."
+      ]
+    },
+    {
+      "id": "LAT-TIU-SILO-P16-08",
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "Kemampuan Verbal — Silogisme",
+      "difficulty": "HOTS",
+      "question": "Premis 1: Semua engineer wajib mengikuti pelatihan digital. Premis 2: Sebagian pegawai tim Tegar adalah engineer. Simpulan yang sah adalah …",
+      "options": [
+        "Semua pegawai tim Tegar wajib mengikuti pelatihan digital.",
+        "Semua yang mengikuti pelatihan digital adalah pegawai tim Tegar.",
+        "Sebagian pegawai tim Tegar wajib mengikuti pelatihan digital.",
+        "Tidak ada pegawai tim Tegar yang mengikuti pelatihan digital.",
+        "Tidak dapat disimpulkan."
+      ]
+    },
+    {
+      "id": "LAT-TIU-SILO-P16-09",
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "Kemampuan Verbal — Silogisme",
+      "difficulty": "HOTS",
+      "question": "Premis 1: Jika seorang administrator menguasai literasi data, maka ia memenuhi standar kinerja. Premis 2: Tania adalah seorang administrator yang menguasai literasi data. Simpulan yang sah adalah …",
+      "options": [
+        "Tania memenuhi standar kinerja.",
+        "Tania tidak memenuhi standar kinerja.",
+        "Tidak dapat disimpulkan.",
+        "Semua yang memenuhi standar kinerja adalah administrator.",
+        "Sebagian administrator tidak memenuhi standar kinerja."
+      ]
+    },
+    {
+      "id": "LAT-TIU-SILO-P16-10",
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "Kemampuan Verbal — Silogisme",
+      "difficulty": "HOTS",
+      "question": "Premis 1: Jika seorang ASN menjaga keamanan dokumen, maka ia mendapat apresiasi pimpinan. Premis 2: Dina (ASN) tidak mendapat apresiasi pimpinan. Simpulan yang sah adalah …",
+      "options": [
+        "Tidak dapat disimpulkan.",
+        "Dina tidak menjaga keamanan dokumen.",
+        "Dina tetap menjaga keamanan dokumen.",
+        "Dina pasti akan segera mendapat apresiasi pimpinan.",
+        "Semua ASN tidak menjaga keamanan dokumen."
+      ]
+    }
+  ]
+}

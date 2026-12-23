@@ -1,0 +1,215 @@
+{
+  "packageId": "LAT-TKP-adaptasi-tik-P09",
+  "answers": [
+    {
+      "id": "LAT-TKP-ADA-P09-01",
+      "scores": [
+        1,
+        2,
+        5,
+        3,
+        4
+      ],
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Data survei harus diolah menjadi masukan yang bisa ditindaklanjuti. Yang diuji: menggali penyebab dari data, bukan sekadar melaporkan angka.",
+      "optionExplanations": [
+        "Menyembunyikan temuan.",
+        "Menunda tanpa alasan yang kuat.",
+        "Menggali penyebab dari data.",
+        "Hanya angka tanpa penyebab.",
+        "Benar, tetapi penyebab utama belum dipetakan."
+      ],
+      "tip": "Nilai survei rendah: kelompokkan isi komentar untuk menemukan penyebab utama, lalu sampaikan."
+    },
+    {
+      "id": "LAT-TKP-ADA-P09-02",
+      "scores": [
+        5,
+        3,
+        2,
+        4,
+        1
+      ],
+      "bestIndex": 0,
+      "bestLetter": "A",
+      "explanation": "Data kontak pegawai diminta untuk keperluan di luar dinas. Yang diuji: tidak membagikan data tanpa izin, tetapi tetap membantu sewajarnya.",
+      "optionExplanations": [
+        "Data terlindungi dan panitia tetap terbantu.",
+        "Tetap tanpa izin pemilik data.",
+        "Data sudah keluar tanpa izin.",
+        "Aman, tetapi kurang membantu.",
+        "Membagikan data pribadi tanpa izin."
+      ],
+      "tip": "Data kontak diminta pihak luar: jangan bagikan, teruskan informasinya kepada pegawai agar menghubungi sendiri."
+    },
+    {
+      "id": "LAT-TKP-ADA-P09-03",
+      "scores": [
+        3,
+        1,
+        4,
+        2,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Informasi digital yang keliru merugikan warga. Yang diuji: memperbaiki sumbernya lewat akun resmi dan mengabarkan publik.",
+      "optionExplanations": [
+        "Mengabaikan akun resmi yang dimiliki.",
+        "Sumber diperbaiki dan warga diberi tahu.",
+        "Membantu, tetapi sumber kesalahan tetap ada.",
+        "Sumber diperbaiki, tetapi warga belum diberi tahu.",
+        "Melempar kepada warga."
+      ],
+      "tip": "Lokasi kantor salah di aplikasi peta: perbaiki lewat akun pengelola resmi dan umumkan alamat baru."
+    },
+    {
+      "id": "LAT-TKP-ADA-P09-04",
+      "scores": [
+        2,
+        5,
+        3,
+        1,
+        4
+      ],
+      "bestIndex": 1,
+      "bestLetter": "B",
+      "explanation": "Pengguna ragu terhadap sistem baru. Yang diuji: membangun kepercayaan dengan bukti dan pendampingan, bukan memaksa atau menyerah.",
+      "optionExplanations": [
+        "Menunda peralihan.",
+        "Membangun kepercayaan dengan bukti langsung.",
+        "Selesai, tetapi kepala desa tidak belajar.",
+        "Melempar tanpa mendampingi.",
+        "Meyakinkan, tetapi belum dengan data desanya."
+      ],
+      "tip": "Pengguna ragu pada aplikasi baru: tunjukkan hasilnya cocok dengan cara lama, lalu dampingi peralihan."
+    },
+    {
+      "id": "LAT-TKP-ADA-P09-05",
+      "scores": [
+        4,
+        2,
+        5,
+        1,
+        3
+      ],
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Kanal komunikasi tersumbat karena cara berbagi berkas yang keliru. Yang diuji: memakai alat yang tepat dan mengajak tim memakainya.",
+      "optionExplanations": [
+        "Tambal harian, kebiasaan tidak berubah.",
+        "Berkas dinas keluar dari jalur resmi.",
+        "Masalah dibereskan dan dicegah terulang.",
+        "Mengabaikan surel yang hilang.",
+        "Menunda masalah."
+      ],
+      "tip": "Kotak surel penuh lampiran besar: pindahkan ke penyimpanan bersama, sepakati berbagi lewat tautan."
+    },
+    {
+      "id": "LAT-TKP-ADA-P09-06",
+      "scores": [
+        4,
+        2,
+        3,
+        1,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Data dari AI tanpa sumber akan disebarkan ke publik. Yang diuji: mencocokkan dengan sumber resmi sebelum terbit.",
+      "optionExplanations": [
+        "Aman, tetapi informasi penting hilang.",
+        "Angka belum dicek tetap terbit.",
+        "Melempar pemeriksaan.",
+        "Menyebarkan data yang belum dipastikan.",
+        "Dicek dengan sumber resmi sebelum terbit."
+      ],
+      "tip": "Data dari AI tanpa sumber: cocokkan dengan data resmi dan cantumkan sumbernya."
+    },
+    {
+      "id": "LAT-TKP-ADA-P09-07",
+      "scores": [
+        5,
+        4,
+        2,
+        1,
+        3
+      ],
+      "bestIndex": 0,
+      "bestLetter": "A",
+      "explanation": "Layanan digital belum ramah bagi penyandang disabilitas. Yang diuji: menyediakan materi yang dapat diakses tepat waktu.",
+      "optionExplanations": [
+        "Peserta terlayani setara dan tepat waktu.",
+        "Arah benar, tetapi belum dipastikan selesai.",
+        "Melempar ke peserta.",
+        "Mengabaikan kebutuhan peserta.",
+        "Membantu sebagian."
+      ],
+      "tip": "Materi tidak terbaca pembaca layar: minta berkas asli dan sediakan dokumen teks yang aksesibel."
+    },
+    {
+      "id": "LAT-TKP-ADA-P09-08",
+      "scores": [
+        2,
+        5,
+        3,
+        1,
+        4
+      ],
+      "bestIndex": 1,
+      "bestLetter": "B",
+      "explanation": "Data nilai siswa dibagikan terlalu luas. Yang diuji: menarik data yang terlanjur tersebar dan memakai kanal yang tepat.",
+      "optionExplanations": [
+        "Berkas tetap tersebar di grup.",
+        "Penyebaran dihentikan, tetapi kanal resmi belum diarahkan.",
+        "Mengabaikan privasi siswa.",
+        "Tidak menghentikan penyebaran.",
+        "Privasi dipulihkan dan kanal resmi dipakai."
+      ],
+      "tip": "Nilai seluruh siswa dibagikan di grup: minta berkas ditarik, arahkan orang tua ke portal nilai."
+    },
+    {
+      "id": "LAT-TKP-ADA-P09-09",
+      "scores": [
+        5,
+        2,
+        4,
+        3,
+        1
+      ],
+      "bestIndex": 0,
+      "bestLetter": "A",
+      "explanation": "Celah keamanan yang membuka data warga. Yang diuji: segera melapor lewat jalur resmi agar celah ditutup, tanpa menyebarkannya.",
+      "optionExplanations": [
+        "Celah dilaporkan tepat sasaran dengan bukti.",
+        "Menyebarkan celah ke banyak orang.",
+        "Benar, tetapi terlambat untuk risiko yang sedang terjadi.",
+        "Terlalu lambat.",
+        "Mengabaikan data ribuan warga."
+      ],
+      "tip": "Celah keamanan data warga: laporkan segera ke pengembang dengan bukti, jangan disebarkan."
+    },
+    {
+      "id": "LAT-TKP-ADA-P09-10",
+      "scores": [
+        2,
+        4,
+        3,
+        5,
+        1
+      ],
+      "bestIndex": 3,
+      "bestLetter": "D",
+      "explanation": "Ancaman digital di lingkungan keluarga. Yang diuji: mencegah, menjelaskan, dan menularkan kewaspadaan ke lingkungan sekitar.",
+      "optionExplanations": [
+        "Tetap memasang berkas berbahaya.",
+        "Aman, tetapi warga lain belum diingatkan.",
+        "Berinteraksi dengan pengirim yang belum jelas.",
+        "Mencegah dan menularkan kewaspadaan.",
+        "Membiarkan data ayah dicuri."
+      ],
+      "tip": "Berkas APK mencurigakan: larang dibuka, hapus, lalu ajak ayah mengingatkan grup warganya."
+    }
+  ]
+}

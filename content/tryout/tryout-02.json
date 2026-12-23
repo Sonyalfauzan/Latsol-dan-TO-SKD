@@ -1,0 +1,2247 @@
+{
+  "packageId": "TRYOUT-02",
+  "title": "Tryout SKD CPNS 2026 #02",
+  "durationMinutes": 100,
+  "composition": {
+    "TWK": 30,
+    "TIU": 35,
+    "TKP": 45
+  },
+  "passingGrade": {
+    "umum": {
+      "TWK": 65,
+      "TIU": 80,
+      "TKP": 166
+    }
+  },
+  "questions": [
+    {
+      "id": "TO02-TWK-001",
+      "number": 1,
+      "subtest": "TWK",
+      "materi": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia — Kesimpulan Paragraf",
+      "difficulty": "Menengah",
+      "question": "(1) Sertifikasi keahlian membuat tukang bangunan di Kabupaten X lebih mudah mendapatkan pekerjaan dengan upah yang layak. (2) Dinas pekerjaan umum mewajibkan setiap proyek pemerintah mempekerjakan tukang yang telah lulus uji keahlian. (3) Tukang bersertifikat juga lebih dipercaya oleh pengembang perumahan karena hasil kerjanya terjamin mutunya. (4) Upah harian mereka rata-rata sepertiga lebih tinggi daripada tukang yang belum memiliki sertifikat. (5) Oleh sebab itu, semakin banyak tukang di kabupaten tersebut yang mendaftar uji keahlian setiap tahunnya. Kesimpulan yang paling tepat untuk paragraf tersebut adalah …",
+      "options": [
+        "Upah harian tukang bangunan bersertifikat di Kabupaten X rata-rata sepertiga lebih tinggi daripada tukang yang belum bersertifikat.",
+        "Sertifikasi keahlian membuat tukang bangunan di Kabupaten X lebih mudah mendapat pekerjaan dan upah yang lebih layak.",
+        "Pemerintah sebaiknya menggratiskan uji keahlian bagi semua tukang bangunan di seluruh Indonesia.",
+        "Tukang tanpa sertifikat di Kabupaten X dilarang bekerja di semua proyek bangunan swasta.",
+        "Tukang bangunan di Kabupaten X enggan mengikuti uji keahlian karena biayanya terlalu mahal."
+      ]
+    },
+    {
+      "id": "TO02-TWK-002",
+      "number": 2,
+      "subtest": "TWK",
+      "materi": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia — Kesimpulan Paragraf",
+      "difficulty": "Menengah",
+      "question": "(1) Pemerintah Kota X menambahkan tulisan aksara daerah di bawah huruf Latin pada setiap papan nama jalan dan kantor pemerintahan. (2) Langkah itu dimaksudkan agar warga, terutama generasi muda, kembali mengenal aksara warisan leluhurnya. (3) Namun, survei di sejumlah sekolah menunjukkan sebagian besar pelajar tetap tidak mampu membaca aksara tersebut. (4) Mereka hanya melihat tulisan itu sebagai hiasan karena aksara daerah jarang diajarkan secara rutin di kelas. (5) Papan nama jalan saja ternyata belum cukup untuk membuat pelajar benar-benar menguasai aksara daerah. Pernyataan yang paling tepat menyimpulkan isi paragraf tersebut adalah …",
+      "options": [
+        "Pemerintah Kota X menambahkan tulisan aksara daerah di bawah huruf Latin pada setiap papan nama jalan dan kantor pemerintahan.",
+        "Aksara daerah sudah tidak dipakai lagi dalam upacara adat masyarakat di Kota X.",
+        "Sebagian besar pelajar di Kota X kini lancar membaca aksara daerah berkat papan nama jalan.",
+        "Papan nama jalan beraksara daerah belum membuat pelajar Kota X mampu membaca aksara itu karena jarang diajarkan.",
+        "Sekolah di Kota X sebaiknya mengajarkan aksara daerah secara rutin di kelas setiap minggu."
+      ]
+    },
+    {
+      "id": "TO02-TWK-003",
+      "number": 3,
+      "subtest": "TWK",
+      "materi": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia — Kesimpulan Paragraf",
+      "difficulty": "Menengah",
+      "question": "(1) Sejak jalur kereta listrik diperpanjang hingga Kota Satelit Y, perjalanan ke pusat Kota X hanya memakan waktu empat puluh menit. (2) Sebelumnya, warga harus menempuh hampir dua jam dengan bus atau sepeda motor melalui jalan yang selalu macet. (3) Banyak pekerja kantoran kemudian memilih membeli rumah di Kota Satelit Y yang harganya jauh lebih murah. (4) Dalam tiga tahun, permintaan rumah di sekitar stasiun meningkat tajam sehingga harganya ikut naik. (5) Kawasan yang dahulu sepi itu kini dipenuhi perumahan, minimarket, dan tempat makan. Pernyataan yang paling tepat menyimpulkan isi paragraf tersebut adalah …",
+      "options": [
+        "Perpanjangan jalur kereta listrik mempersingkat waktu tempuh sehingga Kota Satelit Y berkembang menjadi permukiman ramai.",
+        "Warga Kota Satelit Y kini butuh waktu lebih lama untuk sampai ke pusat Kota X.",
+        "Permintaan rumah di sekitar stasiun Kota Satelit Y meningkat tajam sehingga harganya ikut naik dalam tiga tahun terakhir.",
+        "Kota Satelit Y berkembang pesat karena pemerintah memindahkan kantor-kantor pemerintahan ke kota tersebut.",
+        "Kereta listrik selalu membuat harga rumah di semua kota di Indonesia naik tajam."
+      ]
+    },
+    {
+      "id": "TO02-TWK-004",
+      "number": 4,
+      "subtest": "TWK",
+      "materi": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia — Kesimpulan Paragraf",
+      "difficulty": "Menengah",
+      "question": "(1) Berdirinya pabrik sepatu di Kecamatan P diharapkan dapat menyerap banyak tenaga kerja dari desa-desa di sekitarnya. (2) Pabrik itu membuka sekitar dua ribu lowongan untuk operator mesin jahit dan bagian pengendalian mutu. (3) Akan tetapi, sebagian besar pelamar dari desa sekitar belum memiliki keterampilan menjahit dengan mesin industri. (4) Akibatnya, perusahaan lebih banyak merekrut pekerja berpengalaman dari kota lain yang sudah terampil. (5) Hingga kini, warga lokal yang diterima bekerja di pabrik itu tidak sampai seperempat dari seluruh karyawannya. Kesimpulan yang paling tepat untuk paragraf tersebut adalah …",
+      "options": [
+        "Pemerintah daerah sebaiknya membuka pelatihan menjahit dengan mesin industri bagi warga desa sekitar pabrik.",
+        "Kehadiran pabrik sepatu membuka sekitar dua ribu lowongan untuk operator mesin jahit dan bagian pengendalian mutu.",
+        "Pabrik sepatu di Kecamatan P belum banyak menyerap warga lokal karena mereka belum terampil.",
+        "Perusahaan sepatu itu menolak warga lokal karena upah yang mereka minta terlalu tinggi.",
+        "Sebagian besar karyawan pabrik sepatu di Kecamatan P adalah warga desa di sekitar pabrik."
+      ]
+    },
+    {
+      "id": "TO02-TWK-005",
+      "number": 5,
+      "subtest": "TWK",
+      "materi": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia — Kesimpulan Paragraf",
+      "difficulty": "Menengah",
+      "question": "(1) Pemerintah Kabupaten X membagikan traktor, mesin tanam, dan alat panen modern kepada kelompok tani di sejumlah desa. (2) Alat-alat itu diharapkan menarik minat anak muda untuk kembali bertani karena pekerjaan menjadi lebih ringan dan cepat. (3) Kenyataannya, sebagian besar pemuda desa tetap memilih bekerja di kota sebagai buruh pabrik atau pengemudi ojek. (4) Mereka menganggap penghasilan dari bertani tidak pasti karena harga gabah sering anjlok saat panen raya. (5) Alat- alat modern itu akhirnya lebih banyak dipakai oleh petani berusia lanjut. Kesimpulan yang paling tepat untuk paragraf tersebut adalah …",
+      "options": [
+        "Alat pertanian modern belum menarik minat pemuda desa untuk bertani karena penghasilan bertani dianggap tidak pasti.",
+        "Bantuan alat pertanian modern tidak ada gunanya sehingga sebaiknya tidak dibagikan lagi kepada desa.",
+        "Pemuda desa enggan bertani karena tidak mampu mengoperasikan traktor dan mesin tanam modern.",
+        "Kehadiran alat pertanian modern berhasil membuat sebagian besar pemuda desa kembali bekerja sebagai petani.",
+        "Kelompok tani di sejumlah desa Kabupaten X menerima traktor, mesin tanam, dan alat panen modern dari pemerintah."
+      ]
+    },
+    {
+      "id": "TO02-TWK-006",
+      "number": 6,
+      "subtest": "TWK",
+      "materi": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia — Kesimpulan Paragraf",
+      "difficulty": "Menengah",
+      "question": "bagian pembahasan setelah soal 15. (1) Kebakaran lahan gambut di Kabupaten X sejak awal musim kemarau menimbulkan kabut asap tebal yang menyelimuti ibu kota kabupaten. (2) Jarak pandang di jalan raya turun hingga kurang dari seratus meter pada pagi hari. (3) Sekolah-sekolah terpaksa meliburkan siswanya karena udara dinilai berbahaya bagi kesehatan anak. (4) Bandara setempat juga membatalkan belasan penerbangan karena pesawat tidak dapat mendarat dengan aman. (5) Puskesmas mencatat jumlah warga yang berobat karena sesak napas naik tiga kali lipat. Pernyataan yang paling tepat menyimpulkan isi paragraf tersebut adalah …",
+      "options": [
+        "Kabut asap kebakaran lahan gambut mengganggu jalan, sekolah, penerbangan, dan kesehatan warga Kabupaten X.",
+        "Pemerintah sebaiknya melarang warga membuka lahan dengan cara membakar pada musim kemarau.",
+        "Bandara di Kabupaten X terpaksa membatalkan belasan penerbangan karena pesawat tidak dapat mendarat dengan aman di landasan.",
+        "Kabut asap di Kabupaten X terjadi karena letusan gunung berapi yang terjadi di kabupaten tetangga.",
+        "Warga Kabupaten X tetap beraktivitas seperti biasa karena kabut asap tidak berdampak apa pun."
+      ]
+    },
+    {
+      "id": "TO02-TWK-007",
+      "number": 7,
+      "subtest": "TWK",
+      "materi": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia — Kesimpulan Paragraf",
+      "difficulty": "Menengah",
+      "question": "(1) Sungai yang melintasi Desa P dahulu dipenuhi sampah dan dijauhi warga karena airnya keruh dan berbau. (2) Dua tahun lalu, pemuda desa bergotong royong membersihkan sungai dan memasang jaring penahan sampah di bagian hulu. (3) Setelah airnya jernih, mereka membuka wisata susur sungai dengan ban karet yang dikelola badan usaha desa. (4) Setiap akhir pekan, ratusan pengunjung dari kota datang untuk mencoba wisata tersebut. (5) Warga kini memperoleh penghasilan tambahan dari parkir, penyewaan ban, dan warung makan di tepi sungai. Kesimpulan yang paling tepat untuk paragraf tersebut adalah …",
+      "options": [
+        "Sungai di Desa P dahulu dipenuhi sampah dan dijauhi warga karena airnya keruh dan berbau busuk.",
+        "Wisata susur sungai membuat sungai Desa P kembali kotor karena banyak pengunjung membuang sampah sembarangan.",
+        "Pembersihan sungai oleh pemuda Desa P membuka wisata susur sungai yang menambah penghasilan warga.",
+        "Setiap desa yang dilalui sungai sebaiknya segera membuka wisata susur sungai dengan ban karet.",
+        "Sungai Desa P menjadi bersih karena pemerintah provinsi membangun instalasi pengolahan air limbah."
+      ]
+    },
+    {
+      "id": "TO02-TWK-008",
+      "number": 8,
+      "subtest": "TWK",
+      "materi": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia — Kesimpulan Paragraf",
+      "difficulty": "Menengah",
+      "question": "(1) Perpustakaan SMP X selama ini memiliki ribuan buku, tetapi hampir selalu sepi pengunjung. (2) Letaknya di lantai tiga dan hanya buka saat jam pelajaran sehingga siswa jarang sempat datang. (3) Sejak awal semester, guru memindahkan sebagian buku ke pojok baca di setiap kelas. (4) Siswa kini dapat membaca saat jam istirahat atau ketika menunggu guru masuk kelas. (5) Dalam tiga bulan, jumlah buku yang dipinjam siswa naik hampir empat kali lipat. Simpulan paragraf tersebut adalah …",
+      "options": [
+        "Sekolah sebaiknya memindahkan perpustakaan SMP X ke lantai satu dan membukanya hingga sore hari.",
+        "Siswa SMP X tidak suka membaca sehingga pojok baca di kelas tidak pernah digunakan.",
+        "Perpustakaan SMP X memiliki ribuan buku yang tersimpan rapi di lantai tiga gedung sekolah.",
+        "Pojok baca di kelas mendekatkan buku kepada siswa sehingga minat membaca di SMP X meningkat.",
+        "Semua sekolah di Indonesia kini sudah memiliki pojok baca di setiap ruang kelasnya."
+      ]
+    },
+    {
+      "id": "TO02-TWK-009",
+      "number": 9,
+      "subtest": "TWK",
+      "materi": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia — Kesimpulan Paragraf",
+      "difficulty": "Menengah",
+      "question": "(1) Pasar terapung di Sungai P sudah ada sejak puluhan tahun lalu, tetapi pedagangnya terus berkurang. (2) Pembeli lebih memilih berbelanja di minimarket yang buka sepanjang hari dan mudah dijangkau. (3) Tahun lalu, sekelompok pemuda mulai memotret dan merekam suasana pasar lalu membagikannya di media sosial. (4) Unggahan mereka ditonton jutaan kali sehingga wisatawan berdatangan sejak subuh untuk melihat pasar itu. (5) Jumlah perahu pedagang kini bertambah dan dagangan mereka hampir selalu habis sebelum matahari tinggi. Pernyataan yang paling tepat menyimpulkan isi paragraf tersebut adalah …",
+      "options": [
+        "Unggahan pemuda di media sosial menghidupkan kembali pasar terapung Sungai P yang semula makin sepi.",
+        "Pasar terapung di Sungai P sudah ada sejak puluhan tahun lalu dan menjadi kebanggaan warga.",
+        "Pedagang pasar terapung sebaiknya membuka akun media sosial sendiri untuk menjual dagangannya.",
+        "Pasar terapung Sungai P makin sepi karena wisatawan sama sekali tidak tertarik dengan unggahan para pemuda.",
+        "Pasar terapung kembali ramai karena pemerintah membagikan perahu baru kepada para pedagang."
+      ]
+    },
+    {
+      "id": "TO02-TWK-010",
+      "number": 10,
+      "subtest": "TWK",
+      "materi": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia — Kesimpulan Paragraf",
+      "difficulty": "Menengah",
+      "question": "(1) Banyak pegawai kantor di Kota X duduk di depan komputer lebih dari delapan jam setiap hari tanpa banyak bergerak. (2) Kebiasaan itu membuat otot punggung dan leher mereka kaku serta mudah terasa nyeri. (3) Klinik perusahaan mencatat keluhan nyeri punggung menjadi alasan paling sering pegawai meminta izin berobat. (4) Pegawai yang mengalami nyeri juga sulit berkonsentrasi sehingga pekerjaan mereka sering terlambat selesai. (5) Sebagian dari mereka bahkan harus menjalani terapi selama berminggu-minggu. Kesimpulan yang paling tepat untuk paragraf tersebut adalah …",
+      "options": [
+        "Pegawai kantor di Kota X sebaiknya berdiri dan berjalan sebentar setiap satu jam bekerja.",
+        "Duduk terlalu lama di depan komputer membuat pegawai mudah nyeri sehingga pekerjaan mereka terganggu.",
+        "Klinik perusahaan di Kota X kekurangan dokter sehingga pegawai sering terlambat berobat.",
+        "Pegawai yang duduk lama di depan komputer justru lebih segar dan cepat menyelesaikan pekerjaan.",
+        "Keluhan nyeri punggung menjadi alasan paling sering pegawai meminta izin berobat di klinik perusahaan."
+      ]
+    },
+    {
+      "id": "TO02-TWK-011",
+      "number": 11,
+      "subtest": "TWK",
+      "materi": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia — Kesimpulan Paragraf",
+      "difficulty": "Menengah",
+      "question": "(1) Rumah berbahan bambu terbukti lebih tahan terhadap guncangan gempa dibandingkan rumah tembok tanpa tulangan. (2) Rangka bambu bersifat lentur sehingga dapat mengikuti gerakan tanah tanpa mudah patah. (3) Bobot bambu yang ringan juga membuat bangunan tidak mudah roboh dan tidak membahayakan penghuninya. (4) Saat gempa melanda Desa P tahun lalu, hampir semua rumah bambu tetap berdiri, sedangkan banyak rumah tembok rusak berat. (5) Karena itu, sejumlah warga kini kembali membangun rumah dengan rangka bambu. Simpulan paragraf tersebut adalah …",
+      "options": [
+        "Gempa di Desa P tahun lalu merobohkan semua rumah bambu, sedangkan rumah tembok tetap berdiri.",
+        "Setiap rumah di daerah rawan gempa wajib dibangun dengan bambu agar penghuninya selamat.",
+        "Rumah bambu dibangun karena harga semen dan besi di Desa P sangat mahal.",
+        "Bambu memiliki rangka yang lentur sehingga dapat mengikuti gerakan tanah tanpa mudah patah.",
+        "Rumah bambu lebih tahan gempa karena lentur dan ringan sehingga warga kembali memilihnya."
+      ]
+    },
+    {
+      "id": "TO02-TWK-012",
+      "number": 12,
+      "subtest": "TWK",
+      "materi": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia — Kesimpulan Paragraf",
+      "difficulty": "Menengah",
+      "question": "(1) Sejak awal tahun, Pemerintah Kota X melarang penggunaan wadah gabus putih untuk membungkus makanan. (2) Banyak pedagang sempat mengeluh karena wadah pengganti lebih mahal dan lebih sulit didapat. (3) Lambat laun, pedagang beralih memakai daun pisang, kertas, atau kotak bambu buatan perajin setempat. (4) Petugas kebersihan mencatat sampah gabus putih yang tersangkut di pintu air sungai kota turun drastis. (5) Pesanan kotak bambu dari perajin di pinggiran kota juga meningkat sepanjang tahun. Pernyataan yang paling tepat menyimpulkan isi paragraf tersebut adalah …",
+      "options": [
+        "Semua pedagang di Kota X menutup usaha makanannya setelah wadah gabus putih dilarang.",
+        "Pedagang di Kota X mengeluh karena wadah pengganti lebih mahal dan lebih sulit didapat.",
+        "Pemerintah sebaiknya memberi bantuan wadah daun pisang gratis kepada setiap pedagang makanan.",
+        "Larangan wadah gabus putih mengurangi sampah sungai dan menambah pesanan bagi perajin setempat.",
+        "Sampah gabus putih yang tersangkut di sungai Kota X justru bertambah banyak setelah larangan itu diberlakukan."
+      ]
+    },
+    {
+      "id": "TO02-TWK-013",
+      "number": 13,
+      "subtest": "TWK",
+      "materi": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia — Kesimpulan Paragraf",
+      "difficulty": "Menengah",
+      "question": "(1) Setiap musim hujan, jalan utama Desa P tergenang air hingga setinggi lutut orang dewasa. (2) Sebaliknya, pada musim kemarau, sumur-sumur warga sering kering sehingga mereka harus membeli air. (3) Tahun lalu, warga membuat ratusan sumur resapan di halaman rumah dan di sepanjang tepi jalan. (4) Musim hujan kali ini, genangan di jalan utama surut dalam waktu kurang dari satu jam. (5) Warga juga berharap air sumur mereka tidak lagi cepat kering pada musim kemarau mendatang. Kesimpulan yang paling tepat untuk paragraf tersebut adalah …",
+      "options": [
+        "Warga Desa P membuat ratusan sumur resapan di halaman rumah dan di sepanjang tepi jalan desa.",
+        "Sumur resapan mengatasi genangan di Desa P dan diharapkan menjaga ketersediaan air sumur warga.",
+        "Genangan di Desa P makin lama surut setelah warga membuat ratusan sumur resapan.",
+        "Setiap desa di Indonesia sebaiknya membuat sumur resapan sebelum musim hujan tiba.",
+        "Air sumur di Desa P sudah pasti penuh sepanjang tahun sehingga warga tidak perlu lagi membeli air."
+      ]
+    },
+    {
+      "id": "TO02-TWK-014",
+      "number": 14,
+      "subtest": "TWK",
+      "materi": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia — Kesimpulan Paragraf",
+      "difficulty": "Menengah",
+      "question": "(1) Banyak orang mengira menabung emas hanya bisa dilakukan oleh orang yang berpenghasilan besar. (2) Mereka membayangkan harus membeli emas batangan seharga jutaan rupiah sekaligus. (3) Padahal, kini emas dapat dibeli mulai sepuluh ribu rupiah melalui layanan resmi di kantor pegadaian atau aplikasi. (4) Seorang pedagang sayur di Kota X, misalnya, rutin menyisihkan dua puluh ribu rupiah setiap hari untuk membeli emas. (5) Dalam lima tahun, tabungan emasnya cukup untuk membayar uang masuk kuliah anaknya. Simpulan paragraf tersebut adalah …",
+      "options": [
+        "Menabung emas hanya cocok bagi orang berpenghasilan besar yang mampu membeli emas batangan.",
+        "Semua pedagang sayur di Kota X kini menabung emas setiap hari di kantor pegadaian.",
+        "Menabung emas ternyata dapat dilakukan siapa saja dengan uang kecil dan hasilnya bisa bermanfaat.",
+        "Masyarakat sebaiknya menabung emas daripada menyimpan uang di bank setiap bulan.",
+        "Banyak orang mengira menabung emas harus dilakukan dengan membeli emas batangan seharga jutaan rupiah sekaligus."
+      ]
+    },
+    {
+      "id": "TO02-TWK-015",
+      "number": 15,
+      "subtest": "TWK",
+      "materi": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia — Kesimpulan Paragraf",
+      "difficulty": "Menengah",
+      "question": "(1) SMA X memasang kamera pengawas di lorong, kantin, dan halaman sekolah untuk mencegah perundungan. (2) Sejak kamera dipasang, kejadian perundungan yang terlihat di lingkungan sekolah memang jauh berkurang. (3) Namun, guru bimbingan konseling justru menerima lebih banyak laporan siswa yang diejek dan diancam lewat grup percakapan daring. (4) Pelaku memindahkan perundungan ke dunia maya yang tidak terpantau kamera sekolah. (5) Kamera pengawas ternyata belum cukup untuk menghentikan perundungan di SMA X. Pernyataan yang paling tepat menyimpulkan isi paragraf tersebut adalah …",
+      "options": [
+        "Kamera pengawas berhasil menghapus semua bentuk perundungan di SMA X sejak pertama dipasang.",
+        "SMA X memasang kamera pengawas di lorong, kantin, dan halaman sekolah untuk mencegah perundungan.",
+        "Siswa SMA X sebaiknya dilarang membawa ponsel ke sekolah agar tidak dapat bergabung dalam grup percakapan.",
+        "Perundungan di SMA X terjadi karena guru bimbingan konseling jarang berada di sekolah.",
+        "Kamera pengawas belum menghentikan perundungan di SMA X karena pelaku pindah ke dunia maya."
+      ]
+    },
+    {
+      "id": "TO02-TWK-016",
+      "number": 16,
+      "subtest": "TWK",
+      "materi": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia — Kesimpulan Paragraf",
+      "difficulty": "Menengah",
+      "question": "(1) Petani di Desa P selama ini menjual biji kopi mentah kepada pengepul dengan harga yang sangat rendah. (2) Tahun lalu, dinas koperasi melatih para petani menyangrai, menggiling, dan mengemas kopi dengan merek desa. (3) Kopi kemasan itu kini dijual di toko oleh-oleh dan pasar daring dengan harga tiga kali lipat. (4) Keuntungan yang lebih besar membuat sebagian pemuda yang merantau kembali ke desa untuk mengurus kebun kopi. (5) Desa P bahkan mulai dikunjungi wisatawan yang ingin melihat proses pengolahan kopi. Kesimpulan yang paling tepat untuk paragraf tersebut adalah …",
+      "options": [
+        "Petani Desa P sebaiknya berhenti menjual biji kopi mentah kepada pengepul mulai tahun depan.",
+        "Kopi kemasan Desa P kini dijual di toko oleh-oleh dan pasar daring dengan harga tiga kali lipat.",
+        "Pemuda Desa P meninggalkan kebun kopi karena keuntungan bertani kopi terus menurun.",
+        "Pelatihan mengolah dan mengemas kopi menaikkan nilai jual kopi Desa P dan menghidupkan desa.",
+        "Kopi Desa P menjadi mahal karena hasil panennya turun akibat cuaca buruk sepanjang tahun."
+      ]
+    },
+    {
+      "id": "TO02-TWK-017",
+      "number": 17,
+      "subtest": "TWK",
+      "materi": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia — Kesimpulan Paragraf",
+      "difficulty": "Menengah",
+      "question": "(1) Banyak lansia di Kota X menghabiskan hari sendirian di rumah karena anak-anaknya bekerja di luar kota. (2) Kondisi itu membuat sebagian dari mereka mudah murung dan kehilangan semangat. (3) Sejak tahun lalu, sebuah komunitas membuka kelas menggambar dan melukis khusus lansia setiap minggu. (4) Para lansia bertemu teman baru, saling bercerita, dan memamerkan karya mereka di balai kelurahan. (5) Keluarga peserta mengaku orang tua mereka kini lebih ceria dan bersemangat menjalani hari. Simpulan paragraf tersebut adalah …",
+      "options": [
+        "Kelas menggambar membuat lansia di Kota X yang semula kesepian menjadi lebih ceria dan bersemangat.",
+        "Para lansia di Kota X memamerkan karya gambar mereka di balai kelurahan setiap minggu.",
+        "Lansia di Kota X makin murung karena tidak mampu mengikuti kelas menggambar yang dinilai terlalu sulit bagi mereka.",
+        "Anak-anak sebaiknya tidak bekerja di luar kota agar orang tuanya tidak kesepian di rumah.",
+        "Semua lansia di Indonesia kini sudah mengikuti kelas menggambar yang diadakan komunitas."
+      ]
+    },
+    {
+      "id": "TO02-TWK-018",
+      "number": 18,
+      "subtest": "TWK",
+      "materi": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia — Kesimpulan Paragraf",
+      "difficulty": "Menengah",
+      "question": "(1) Sejak tarif jalan tol antarkota dinaikkan, banyak sopir truk memilih melewati jalan nasional yang tidak berbayar. (2) Jalan nasional yang melintasi Kecamatan P kini dilalui ratusan truk bermuatan berat setiap malam. (3) Aspal jalan itu cepat retak dan berlubang karena tidak dirancang untuk beban sebesar itu. (4) Pada pagi hari, antrean kendaraan mengular di sejumlah titik yang sedang ditambal. (5) Kecelakaan sepeda motor akibat lubang jalan juga lebih sering terjadi dibandingkan tahun sebelumnya. Pernyataan yang paling tepat menyimpulkan isi paragraf tersebut adalah …",
+      "options": [
+        "Pemerintah sebaiknya menurunkan kembali tarif jalan tol agar truk tidak melewati jalan nasional.",
+        "Jalan nasional di Kecamatan P rusak karena hujan deras yang turun sepanjang tahun.",
+        "Kenaikan tarif tol membuat truk pindah ke jalan nasional sehingga jalan rusak, macet, dan rawan.",
+        "Aspal jalan nasional di Kecamatan P cepat retak dan berlubang karena tidak dirancang untuk truk berat.",
+        "Sejak tarif tol dinaikkan, jalan nasional di Kecamatan P justru makin lengang dari kendaraan besar."
+      ]
+    },
+    {
+      "id": "TO02-TWK-019",
+      "number": 19,
+      "subtest": "TWK",
+      "materi": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia — Kesimpulan Paragraf",
+      "difficulty": "Menengah",
+      "question": "(1) Angka anak balita bertubuh pendek akibat kurang gizi di Desa P termasuk yang tertinggi di kabupaten. (2) Banyak ibu memberi makanan pendamping yang kurang beragam karena mengira makanan bergizi harus mahal. (3) Bidan desa kemudian mengadakan kelas memasak makanan pendamping dari telur, ikan, sayur, dan kacang hasil kebun sendiri. (4) Para ibu belajar menakar porsi dan mengolah bahan murah menjadi menu yang disukai anak. (5) Dalam dua tahun, jumlah balita bertubuh pendek di desa itu turun hampir separuh. Kesimpulan yang paling tepat untuk paragraf tersebut adalah …",
+      "options": [
+        "Ibu-ibu di Desa P belajar menakar porsi makan dan mengolah bahan murah menjadi menu yang disukai anak-anak.",
+        "Balita di Desa P bertubuh pendek karena keturunan dari orang tuanya yang juga pendek.",
+        "Setiap desa sebaiknya mewajibkan ibu-ibu mengikuti kelas memasak setiap minggu.",
+        "Jumlah balita bertubuh pendek di Desa P justru bertambah setelah kelas memasak diadakan.",
+        "Kelas memasak dari bahan lokal yang murah berhasil menurunkan angka balita bertubuh pendek di Desa P."
+      ]
+    },
+    {
+      "id": "TO02-TWK-020",
+      "number": 20,
+      "subtest": "TWK",
+      "materi": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia — Kesimpulan Paragraf",
+      "difficulty": "Menengah",
+      "question": "(1) Pemerintah Kota X membangun pasar dua lantai agar pedagang kaki lima tidak lagi berjualan di bahu jalan. (2) Semua pedagang mendapat kios gratis di lantai dua selama satu tahun pertama. (3) Akan tetapi, pembeli enggan naik ke lantai dua sehingga dagangan sering tidak laku. (4) Setelah beberapa bulan, satu per satu pedagang kembali berjualan di bahu jalan depan pasar. (5) Kios-kios di lantai dua kini sebagian besar kosong dan berdebu. Simpulan paragraf tersebut adalah …",
+      "options": [
+        "Pemerintah Kota X membangun pasar dua lantai dan memberi kios gratis kepada pedagang kaki lima.",
+        "Pasar dua lantai gagal menampung pedagang kaki lima karena pembeli enggan naik ke lantai dua.",
+        "Pedagang kaki lima kembali ke bahu jalan karena sewa kios di pasar baru terlalu mahal.",
+        "Pemerintah sebaiknya melengkapi pasar dua lantai dengan tangga berjalan agar pembeli mau naik.",
+        "Pedagang di lantai dua pasar baru Kota X selalu kehabisan dagangan karena pembeli ramai."
+      ]
+    },
+    {
+      "id": "TO02-TWK-021",
+      "number": 21,
+      "subtest": "TWK",
+      "materi": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia — Kata Baku",
+      "difficulty": "Menengah",
+      "question": "bagian pembahasan setelah soal 15. Perhatikan paragraf berikut! (1) Badan meteorologi Provinsi X memperingatkan potensi cuaca ekstrim selama sepekan ke depan. (2) Peringatan itu masuk kategori siaga untuk wilayah pesisir selatan. (3) Pola angin di kawasan tersebut tergolong kompleks karena dipengaruhi pegunungan. (4) Petugas dengan kualifikasi pemantau cuaca disiagakan di setiap kabupaten. (5) Informasi disampaikan kepada warga secara sistematis melalui pesan singkat. (6) Nelayan diminta menunda melaut sampai kondisi kembali normal. Kata bercetak tebal yang tidak baku terdapat pada …",
+      "options": [
+        "kompleks (kalimat 3)",
+        "sistematis (kalimat 5)",
+        "ekstrim (kalimat 1)",
+        "kategori (kalimat 2)",
+        "kualifikasi (kalimat 4)"
+      ]
+    },
+    {
+      "id": "TO02-TWK-022",
+      "number": 22,
+      "subtest": "TWK",
+      "materi": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia — Kata Baku",
+      "difficulty": "Menengah",
+      "question": "Perhatikan paragraf berikut! (1) Rumah sakit daerah Kota Y membuka layanan deteksi dini kanker. (2) Dokter menegakkan diagnosa berdasarkan hasil pemeriksaan laboratorium. (3) Pasien yang membutuhkan rujukan diantar dengan ambulans milik rumah sakit. (4) Biaya pemeriksaan ditanggung program jaminan kesehatan sehingga tidak menambah utang pasien. (5) Rumah sakit juga menerapkan manajemen antrean berbasis aplikasi. (6) Layanan itu dinilai efektif menjaring pasien pada stadium awal. Kata bercetak tebal yang tidak baku terdapat pada …",
+      "options": [
+        "diagnosa (kalimat 2)",
+        "manajemen (kalimat 5)",
+        "ambulans (kalimat 3)",
+        "efektif (kalimat 6)",
+        "utang (kalimat 4)"
+      ]
+    },
+    {
+      "id": "TO02-TWK-023",
+      "number": 23,
+      "subtest": "TWK",
+      "materi": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia — Kata Baku",
+      "difficulty": "Menengah",
+      "question": "Perhatikan paragraf berikut! (1) Syahbandar Pelabuhan P memperketat pemeriksaan kapal penumpang menjelang libur akhir tahun. (2) Setiap kapal wajib memiliki sertifikat kelaiklautan yang masih berlaku. (3) Petugas juga memeriksa kuantitas pelampung dan sekoci di setiap dek. (4) Kapal yang melanggar dikenai sanksi larangan berlayar. (5) Pemeriksaan dilakukan sesuai kaidah keselamatan pelayaran. (6) Setiap nahkoda wajib melapor sebelum kapal meninggalkan dermaga. Kata bercetak tebal yang tidak baku terdapat pada …",
+      "options": [
+        "sanksi (kalimat 4)",
+        "kaidah (kalimat 5)",
+        "sertifikat (kalimat 2)",
+        "kuantitas (kalimat 3)",
+        "nahkoda (kalimat 6)"
+      ]
+    },
+    {
+      "id": "TO02-TWK-024",
+      "number": 24,
+      "subtest": "TWK",
+      "materi": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia — Kata Baku",
+      "difficulty": "Menengah",
+      "question": "Perhatikan paragraf berikut! (1) Balai penelitian tanaman di Kabupaten Z menguji tiga varietas padi baru. (2) Uji coba dilakukan pada lahan sawah yang udaranya lembab sepanjang tahun. (3) Peneliti mencatat data pertumbuhan secara sistematis setiap minggu. (4) Varietas terbaik dipilih berdasarkan hasil panen dan ketahanan terhadap hama. (5) Hasil penelitian disampaikan kepada kelompok tani agar relevan dengan kebutuhan mereka. (6) Benih unggul itu ditargetkan siap diekspor dalam lima tahun. Kata bercetak tebal yang tidak baku terdapat pada …",
+      "options": [
+        "relevan (kalimat 5)",
+        "varietas (kalimat 1)",
+        "diekspor (kalimat 6)",
+        "lembab (kalimat 2)",
+        "sistematis (kalimat 3)"
+      ]
+    },
+    {
+      "id": "TO02-TWK-025",
+      "number": 25,
+      "subtest": "TWK",
+      "materi": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia — Kata Baku",
+      "difficulty": "Menengah",
+      "question": "Perhatikan paragraf berikut! (1) Pemerintah Kota X memberikan penghargaan kepada guru berprestasi setiap Hari Guru. (2) Para penerima dinilai mampu menjadi tauladan bagi murid dan rekan sejawatnya. (3) Penilaian mencakup kualifikasi akademik dan kreativitas mengajar. (4) Panitia melibatkan cendekiawan dari perguruan tinggi sebagai juri. (5) Hasil penilaian disusun dalam rapor kinerja yang terbuka bagi publik. (6) Penghargaan itu diharapkan memotivasi guru di sekolah tradisional maupun modern. Kata bercetak tebal yang tidak baku terdapat pada …",
+      "options": [
+        "tauladan (kalimat 2)",
+        "rapor (kalimat 5)",
+        "cendekiawan (kalimat 4)",
+        "tradisional (kalimat 6)",
+        "kualifikasi (kalimat 3)"
+      ]
+    },
+    {
+      "id": "TO02-TWK-026",
+      "number": 26,
+      "subtest": "TWK",
+      "materi": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia — Kata Baku",
+      "difficulty": "Menengah",
+      "question": "Perhatikan kalimat rumpang berikut! Di …(1)… serba digital, warga tidak perlu …(2)… di loket karena petugas …(3)… mereka mendaftar lewat aplikasi. Kata baku yang tepat untuk melengkapi bagian rumpang tersebut adalah …",
+      "options": [
+        "jaman, antre, mempersilakan",
+        "zaman, antri, mempersilakan",
+        "zaman, antre, mempersilakan",
+        "zaman, antre, mempersilahkan",
+        "jaman, antri, mempersilahkan"
+      ]
+    },
+    {
+      "id": "TO02-TWK-027",
+      "number": 27,
+      "subtest": "TWK",
+      "materi": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia — Kata Baku",
+      "difficulty": "Menengah",
+      "question": "Perhatikan paragraf berikut! (1) Badan kepegawaian daerah Kabupaten Y membuka seleksi pegawai pemerintah dengan perjanjian kerja. (2) Pelamar wajib mengunggah ijasah terakhir dan kartu identitas. (3) Verifikasi berkas dilakukan secara daring agar lebih efisien. (4) Pelamar yang lolos administrasi mengikuti tes kompetensi di gedung yang mudah dijangkau. (5) Panitia mengingatkan pelamar agar tidak khawatir terhadap tawaran calo. (6) Peserta yang lulus wajib menyerahkan berkas yang telah dilegalisasi. Kata bercetak tebal yang tidak baku terdapat pada …",
+      "options": [
+        "khawatir (kalimat 5)",
+        "efisien (kalimat 3)",
+        "dilegalisasi (kalimat 6)",
+        "kompetensi (kalimat 4)",
+        "ijasah (kalimat 2)"
+      ]
+    },
+    {
+      "id": "TO02-TWK-028",
+      "number": 28,
+      "subtest": "TWK",
+      "materi": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia — Kata Baku",
+      "difficulty": "Menengah",
+      "question": "Perhatikan paragraf berikut! (1) Pemerintah Provinsi Q menyiapkan posko terpadu menghadapi musim banjir. (2) Posko itu menjadi pusat kordinasi antara dinas, relawan, dan aparat desa. (3) Setiap posko dilengkapi peralatan evakuasi dan ambulans. (4) Petugas mencatat kebutuhan logistik secara rinci, termasuk kuantitas air bersih. (5) Relawan dilatih menerapkan prosedur penyelamatan warga. (6) Pemerintah berharap jumlah korban dapat ditekan secara signifikan. Kata bercetak tebal yang tidak baku terdapat pada …",
+      "options": [
+        "prosedur (kalimat 5)",
+        "kordinasi (kalimat 2)",
+        "kuantitas (kalimat 4)",
+        "signifikan (kalimat 6)",
+        "ambulans (kalimat 3)"
+      ]
+    },
+    {
+      "id": "TO02-TWK-029",
+      "number": 29,
+      "subtest": "TWK",
+      "materi": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia — Kata Baku",
+      "difficulty": "Menengah",
+      "question": "Perhatikan paragraf berikut! (1) Dinas kependudukan Kota Z memperbarui data penduduk setiap enam bulan. (2) Pembaruan dilakukan agar data selalu muktahir dan siap dipakai. (3) Petugas memprioritaskan warga lanjut usia yang sulit bepergian. (4) Setiap warga diperlakukan sebagai subjek pendataan, bukan hanya angka. (5) Hasil pendataan dilaporkan secara berkala dalam format yang ringkas. (6) Pemerintah kota menilai cara ini efektif menekan data ganda. Kata bercetak tebal yang tidak baku terdapat pada …",
+      "options": [
+        "format (kalimat 5)",
+        "subjek (kalimat 4)",
+        "efektif (kalimat 6)",
+        "muktahir (kalimat 2)",
+        "memprioritaskan (kalimat 3)"
+      ]
+    },
+    {
+      "id": "TO02-TWK-030",
+      "number": 30,
+      "subtest": "TWK",
+      "materi": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia — Kata Baku",
+      "difficulty": "Menengah",
+      "question": "Perhatikan paragraf berikut! (1) Pemerintah Kota Y memberlakukan larangan merokok di seluruh kantor pemerintahan. (2) Aturan itu disusun berdasarkan kajian ilmiah tentang bahaya asap rokok. (3) Pegawai yang melanggar akan menerima sanksi teguran tertulis. (4) Pelanggaran berulang membawa konsekwensi pada penilaian kinerja. (5) Area merokok disediakan di luar kompleks perkantoran. (6) Kebijakan itu dinilai relevan dengan upaya menjaga kesehatan pegawai. Kata bercetak tebal yang tidak baku terdapat pada …",
+      "options": [
+        "sanksi (kalimat 3)",
+        "kompleks (kalimat 5)",
+        "ilmiah (kalimat 2)",
+        "relevan (kalimat 6)",
+        "konsekwensi (kalimat 4)"
+      ]
+    },
+    {
+      "id": "TO02-TIU-001",
+      "number": 31,
+      "subtest": "TIU",
+      "materi": "Kecukupan Data",
+      "topic": "Numerik — Kecukupan Data",
+      "difficulty": "Sulit",
+      "question": "Berapa nilai x + y? (1) x · y = 12 (2) x > y",
+      "options": [
+        "Pernyataan (1) saja cukup, pernyataan (2) saja tidak cukup.",
+        "Pernyataan (2) saja cukup, pernyataan (1) saja tidak cukup.",
+        "Dua pernyataan bersama-sama cukup, tetapi satu pernyataan saja tidak cukup.",
+        "Pernyataan (1) saja cukup atau pernyataan (2) saja cukup.",
+        "Pernyataan (1) dan pernyataan (2) tidak cukup."
+      ]
+    },
+    {
+      "id": "TO02-TIU-002",
+      "number": 32,
+      "subtest": "TIU",
+      "materi": "Kecukupan Data",
+      "topic": "Numerik — Kecukupan Data",
+      "difficulty": "Sulit",
+      "question": "Berapa banyak kelereng Budi? (1) Kelereng Budi 5 lebih banyak dari kelereng Dodi. (2) Jumlah kelereng Budi dan Dodi 35.",
+      "options": [
+        "Pernyataan (1) saja cukup, pernyataan (2) saja tidak cukup.",
+        "Pernyataan (2) saja cukup, pernyataan (1) saja tidak cukup.",
+        "Dua pernyataan bersama-sama cukup, tetapi satu pernyataan saja tidak cukup.",
+        "Pernyataan (1) saja cukup atau pernyataan (2) saja cukup.",
+        "Pernyataan (1) dan pernyataan (2) tidak cukup."
+      ]
+    },
+    {
+      "id": "TO02-TIU-003",
+      "number": 33,
+      "subtest": "TIU",
+      "materi": "Kecukupan Data",
+      "topic": "Numerik — Kecukupan Data",
+      "difficulty": "Mudah",
+      "question": "Diketahui : Huruf p dan q mewakili dua bilangan real. Ditanyakan : Tentukan nilai 4p − 6q. Pernyataan (1) : p + q = 10 Pernyataan (2) : 2p − 3q = 5 Apakah pernyataan (1) dan (2) cukup untuk menjawab pertanyaan itu?",
+      "options": [
+        "Pernyataan (1) saja cukup, pernyataan (2) saja tidak cukup.",
+        "Pernyataan (2) saja cukup, pernyataan (1) saja tidak cukup.",
+        "Kedua pernyataan baru cukup jika digabung; masing‑masing saja tidak cukup.",
+        "Masing-masing pernyataan saja sudah cukup.",
+        "Digabung pun kedua pernyataan tetap tidak cukup."
+      ]
+    },
+    {
+      "id": "TO02-TIU-004",
+      "number": 34,
+      "subtest": "TIU",
+      "materi": "Kecukupan Data",
+      "topic": "Numerik — Kecukupan Data",
+      "difficulty": "Mudah",
+      "question": "Diketahui : Dua tim memasang panel surya di atap dua bangunan pabrik. Lama kerja per hari kedua tim sama. Data kedua tim ada pada tabel berikut. Tim Jumlah Petugas Waktu Selesai Tim Utara 8 orang 15 hari Tim Selatan x orang t hari Ditanyakan : Apakah pemasangan panel surya oleh Tim Selatan selesai dalam waktu tidak lebih dari 10 hari? Pernyataan (1) : Tim Selatan terdiri atas 12 petugas, dan setiap petugasnya bekerja secepat petugas Tim Utara. Pernyataan (2) : Banyak dan jenis panel surya yang dipasang kedua tim sama, begitu pula kondisi atap kedua pabrik. Apakah pernyataan (1) dan (2) cukup untuk menjawab pertanyaan itu?",
+      "options": [
+        "Pernyataan (1) saja cukup, pernyataan (2) saja tidak cukup.",
+        "Pernyataan (2) saja cukup, pernyataan (1) saja tidak cukup.",
+        "Kedua pernyataan baru cukup jika digabung; masing‑masing saja tidak cukup.",
+        "Masing-masing pernyataan saja sudah cukup.",
+        "Digabung pun kedua pernyataan tetap tidak cukup."
+      ]
+    },
+    {
+      "id": "TO02-TIU-005",
+      "number": 35,
+      "subtest": "TIU",
+      "materi": "Kecukupan Data",
+      "topic": "Numerik — Kecukupan Data",
+      "difficulty": "Mudah",
+      "question": "Diketahui : Dua pelari berlatih dengan kecepatan tetap. Perhatikan data pada tabel berikut. Pelari Kecepatan Waktu Lari Andi 10 km/jam 3 jam Budi 15 km/jam t jam Ditanyakan : Berapa nilai t (waktu lari Budi)? Pernyataan (1) : Budi menempuh jarak yang sama dengan Andi. Pernyataan (2) : Budi berlari di lintasan yang panjang satu putarannya 400 meter. Apakah pernyataan (1) dan (2) cukup untuk menjawab pertanyaan itu?",
+      "options": [
+        "Pernyataan (1) saja cukup, pernyataan (2) saja tidak cukup.",
+        "Pernyataan (2) saja cukup, pernyataan (1) saja tidak cukup.",
+        "Kedua pernyataan baru cukup jika digabung; masing‑masing saja tidak cukup.",
+        "Masing-masing pernyataan saja sudah cukup.",
+        "Digabung pun kedua pernyataan tetap tidak cukup."
+      ]
+    },
+    {
+      "id": "TO02-TIU-006",
+      "number": 36,
+      "subtest": "TIU",
+      "materi": "Kecukupan Data",
+      "topic": "Numerik — Kecukupan Data",
+      "difficulty": "Mudah",
+      "question": "Diketahui : Sebuah asrama memiliki persediaan beras untuk para penghuninya. Akan datang 10 penghuni baru, sedangkan persediaan beras tidak ditambah. Ditanyakan : Berapa hari persediaan beras itu akan habis setelah penghuni bertambah? Pernyataan (1) : Dengan jumlah penghuni yang ada sekarang, persediaan beras itu cukup untuk 20 hari. Pernyataan (2) : Setiap penghuni, yang lama maupun yang baru, menghabiskan 0,4 kg beras per hari. Apakah pernyataan (1) dan (2) cukup untuk menjawab pertanyaan itu?",
+      "options": [
+        "Pernyataan (1) saja cukup, pernyataan (2) saja tidak cukup.",
+        "Pernyataan (2) saja cukup, pernyataan (1) saja tidak cukup.",
+        "Kedua pernyataan baru cukup jika digabung; masing‑masing saja tidak cukup.",
+        "Masing-masing pernyataan saja sudah cukup.",
+        "Digabung pun kedua pernyataan tetap tidak cukup."
+      ]
+    },
+    {
+      "id": "TO02-FIG-01",
+      "number": 37,
+      "subtest": "TIU",
+      "materi": "Figural Analogi",
+      "topic": "Kemampuan Figural — Analogi",
+      "difficulty": "Menengah",
+      "question": "Analogi visual (TO-02 #1): Hubungan gambar (1) ke (2) setara dengan gambar (3) ke …",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/TO02-FIG-01.svg",
+        "type": "analogy",
+        "frames": [
+          {
+            "s": "circle",
+            "r": 15,
+            "f": "solid",
+            "d": 1,
+            "c": "#b45309"
+          },
+          {
+            "s": "circle",
+            "r": 75,
+            "f": "hatch",
+            "d": 2,
+            "c": "#b45309"
+          },
+          {
+            "s": "square",
+            "r": 30,
+            "f": "solid",
+            "d": 2,
+            "c": "#1e40af"
+          }
+        ],
+        "opts": [
+          {
+            "s": "square",
+            "r": 90,
+            "f": "solid",
+            "d": 3,
+            "c": "#1e40af"
+          },
+          {
+            "s": "square",
+            "r": 180,
+            "f": "hatch",
+            "d": 3,
+            "c": "#1e40af"
+          },
+          {
+            "s": "square",
+            "r": 90,
+            "f": "hatch",
+            "d": 2,
+            "c": "#1e40af"
+          },
+          {
+            "s": "square",
+            "r": 90,
+            "f": "hatch",
+            "d": 3,
+            "c": "#1e40af"
+          },
+          {
+            "s": "diamond",
+            "r": 90,
+            "f": "hatch",
+            "d": 3,
+            "c": "#1e40af"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TO02-FIG-02",
+      "number": 38,
+      "subtest": "TIU",
+      "materi": "Figural Analogi",
+      "topic": "Kemampuan Figural — Analogi",
+      "difficulty": "Sulit",
+      "question": "Analogi visual (TO-02 #2): Hubungan gambar (1) ke (2) setara dengan gambar (3) ke …",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/TO02-FIG-02.svg",
+        "type": "analogy",
+        "frames": [
+          {
+            "s": "square",
+            "r": 0,
+            "f": "hatch",
+            "d": 2,
+            "c": "#be123c"
+          },
+          {
+            "s": "square",
+            "r": 60,
+            "f": "outline",
+            "d": 4,
+            "c": "#be123c"
+          },
+          {
+            "s": "diamond",
+            "r": 15,
+            "f": "hatch",
+            "d": 3,
+            "c": "#0f766e"
+          }
+        ],
+        "opts": [
+          {
+            "s": "diamond",
+            "r": 75,
+            "f": "solid",
+            "d": 5,
+            "c": "#0f766e"
+          },
+          {
+            "s": "square",
+            "r": 75,
+            "f": "outline",
+            "d": 5,
+            "c": "#0f766e"
+          },
+          {
+            "s": "diamond",
+            "r": 75,
+            "f": "outline",
+            "d": 5,
+            "c": "#0f766e"
+          },
+          {
+            "s": "diamond",
+            "r": 75,
+            "f": "outline",
+            "d": 4,
+            "c": "#0f766e"
+          },
+          {
+            "s": "diamond",
+            "r": 165,
+            "f": "outline",
+            "d": 5,
+            "c": "#0f766e"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TO02-TIU-009",
+      "number": 39,
+      "subtest": "TIU",
+      "materi": "Memperkuat Argumen",
+      "topic": "Verbal — Memperkuat Argumen",
+      "difficulty": "Mudah",
+      "question": "Mulai bulan Maret, pemerintah Desa P melarang warganya membakar sampah di pekarangan dan menyediakan truk pengangkut sampah dua kali seminggu. Dalam delapan bulan, kunjungan warga ke puskesmas karena infeksi saluran pernapasan turun dari tiga ratus menjadi seratus dua puluh kasus. Kepala dinas kesehatan menyimpulkan bahwa larangan membakar sampah itulah yang mengurangi infeksi saluran pernapasan warga. Pernyataan manakah yang paling MEMPERKUAT kesimpulan kepala dinas kesehatan tersebut?",
+      "options": [
+        "Puskesmas yang melayani warga Desa P buka setiap hari kerja dan memiliki dua dokter umum serta lima orang perawat.",
+        "Tahun lalu terjadi kebakaran lahan besar di dekat Desa P selama berbulan-bulan, sedangkan tahun ini tidak ada kebakaran lahan sama sekali.",
+        "Pada periode itu tidak ada perubahan asap dari luar desa, dan cuaca serta musimnya sama dengan periode yang sama tahun lalu.",
+        "Larangan merokok di kantor-kantor Kecamatan Q mulai bulan Maret membuat pegawai yang merokok pindah ke halaman belakang kantor.",
+        "Warga Desa P mendukung larangan tersebut karena pekarangan mereka menjadi lebih bersih dan tidak lagi dipenuhi tumpukan abu hitam."
+      ]
+    },
+    {
+      "id": "TO02-TIU-010",
+      "number": 40,
+      "subtest": "TIU",
+      "materi": "Memperkuat Argumen",
+      "topic": "Verbal — Memperkuat Argumen",
+      "difficulty": "Mudah",
+      "question": "Sejak bulan Februari, Rumah Sakit X mengirim pesan singkat pengingat jadwal kontrol kepada seluruh pasien darah tinggi tepat dua hari sebelum jadwalnya. Dalam enam bulan, persentase pasien darah tinggi yang datang kontrol tepat waktu naik dari lima puluh menjadi delapan puluh persen. Direktur rumah sakit menyimpulkan bahwa pesan pengingat itulah yang membuat pasien lebih disiplin kontrol. Pernyataan manakah yang paling MEMPERKUAT kesimpulan direktur rumah sakit tersebut?",
+      "options": [
+        "Di Rumah Sakit Y yang pasiennya serupa tetapi tidak mengirim pengingat, pasien yang kontrol tepat waktu tetap sekitar lima puluh persen.",
+        "Pesan pengingat pembayaran iuran bulanan yang dikirim kantor asuransi kepada para pesertanya juga mulai dipakai sejak bulan Februari tahun ini.",
+        "Banyak pasien mengatakan bahwa kalimat dalam pesan pengingat itu sopan, singkat, dan mudah dipahami oleh pasien yang sudah lanjut usia.",
+        "Pasien darah tinggi di rumah sakit itu sebagian besar berusia di atas lima puluh tahun dan tinggal di sekitar pusat kota.",
+        "Sejak bulan Februari, rumah sakit itu juga menghapus biaya pendaftaran sehingga pasien kontrol tidak perlu membayar biaya apa pun lagi."
+      ]
+    },
+    {
+      "id": "TO02-FIG-03",
+      "number": 41,
+      "subtest": "TIU",
+      "materi": "Figural Serial",
+      "topic": "Kemampuan Figural — Serial",
+      "difficulty": "Menengah",
+      "question": "Pola serial gambar (TO-02 #3): Tentukan gambar kelima yang melanjutkan deret berikut.",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/TO02-FIG-03.svg",
+        "type": "serial",
+        "frames": [
+          {
+            "s": "diamond",
+            "r": 15,
+            "f": "outline",
+            "d": 1,
+            "c": "#1e40af"
+          },
+          {
+            "s": "diamond",
+            "r": 105,
+            "f": "solid",
+            "d": 2,
+            "c": "#1e40af"
+          },
+          {
+            "s": "diamond",
+            "r": 195,
+            "f": "hatch",
+            "d": 3,
+            "c": "#1e40af"
+          },
+          {
+            "s": "diamond",
+            "r": 285,
+            "f": "outline",
+            "d": 4,
+            "c": "#1e40af"
+          }
+        ],
+        "opts": [
+          {
+            "s": "diamond",
+            "r": 105,
+            "f": "solid",
+            "d": 5,
+            "c": "#1e40af"
+          },
+          {
+            "s": "square",
+            "r": 15,
+            "f": "solid",
+            "d": 5,
+            "c": "#1e40af"
+          },
+          {
+            "s": "diamond",
+            "r": 15,
+            "f": "solid",
+            "d": 4,
+            "c": "#1e40af"
+          },
+          {
+            "s": "diamond",
+            "r": 15,
+            "f": "hatch",
+            "d": 5,
+            "c": "#1e40af"
+          },
+          {
+            "s": "diamond",
+            "r": 15,
+            "f": "solid",
+            "d": 5,
+            "c": "#1e40af"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TO02-TIU-012",
+      "number": 42,
+      "subtest": "TIU",
+      "materi": "Memperlemah Argumen",
+      "topic": "Verbal — Memperlemah Argumen",
+      "difficulty": "Mudah",
+      "question": "Pada tahun lalu, Pemerintah Kota X membangun dua puluh taman bermain anak yang dilengkapi lapangan lari dan alat panjat di setiap kelurahan. Tahun ini, persentase anak sekolah dasar yang mengalami kegemukan di kota itu turun dari delapan belas menjadi dua belas persen. Kepala dinas pertamanan menyimpulkan bahwa taman bermain itulah yang mengurangi kegemukan pada anak. Pernyataan manakah yang paling MEMPERLEMAH kesimpulan kepala dinas pertamanan tersebut?",
+      "options": [
+        "Anak-anak yang paling sering bermain di taman baru itu adalah anak yang berat badannya paling banyak turun tahun ini.",
+        "Beberapa warga mengeluh karena taman bermain itu ramai dan berisik hingga malam sehingga mengganggu waktu istirahat mereka di rumah.",
+        "Sebagian besar taman bermain itu dibangun di atas lahan kosong milik pemerintah kota yang dahulu dipakai sebagai lapangan upacara.",
+        "Taman baca yang dibangun di setiap kelurahan Kota Z tahun lalu membuat anak-anak lebih sering meminjam buku cerita.",
+        "Kota Y yang tahun lalu membangun lebih banyak taman bermain serupa tidak mengalami penurunan persentase anak yang mengalami kegemukan."
+      ]
+    },
+    {
+      "id": "TO02-TIU-013",
+      "number": 43,
+      "subtest": "TIU",
+      "materi": "Memperlemah Argumen",
+      "topic": "Verbal — Memperlemah Argumen",
+      "difficulty": "Mudah",
+      "question": "Hingga akhir tahun ini, banyak pelaku usaha kecil di Kabupaten X ternyata belum mendaftarkan usahanya untuk mendapatkan nomor induk berusaha dari pemerintah. Kepala dinas koperasi menilai hal itu terjadi karena para pelaku usaha tidak memiliki komputer untuk mengisi formulir pendaftaran daring. Ia menyarankan agar dinas menyediakan komputer gratis di setiap kantor kecamatan di wilayahnya untuk pendaftaran usaha. Pernyataan manakah yang paling MEMPERLEMAH saran kepala dinas koperasi tersebut?",
+      "options": [
+        "Pendaftaran itu bisa dilakukan lewat ponsel yang dimiliki hampir semua pelaku usaha, tetapi mereka enggan karena takut dikenai pajak.",
+        "Formulir pendaftaran nomor induk berusaha ternyata hanya dapat dibuka dan diisi lewat komputer, tidak bisa melalui ponsel sama sekali.",
+        "Komputer gratis di perpustakaan Kecamatan Q sejak tahun lalu ramai dipakai pelajar untuk mengerjakan tugas sekolah setiap sore.",
+        "Pengadaan komputer untuk semua kantor kecamatan membutuhkan biaya besar dan petugas terlatih untuk mendampingi para pendaftar setiap hari kerja.",
+        "Pelaku usaha kecil di Kabupaten X kebanyakan berjualan makanan dan minuman di rumah atau di pinggir jalan raya."
+      ]
+    },
+    {
+      "id": "TO02-FIG-04",
+      "number": 44,
+      "subtest": "TIU",
+      "materi": "Figural Serial",
+      "topic": "Kemampuan Figural — Serial",
+      "difficulty": "Sulit",
+      "question": "Pola serial gambar (TO-02 #4): Tentukan gambar kelima yang melanjutkan deret berikut.",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/TO02-FIG-04.svg",
+        "type": "serial",
+        "frames": [
+          {
+            "s": "triangle",
+            "r": 0,
+            "f": "solid",
+            "d": 0,
+            "c": "#0f766e"
+          },
+          {
+            "s": "triangle",
+            "r": 120,
+            "f": "hatch",
+            "d": 1,
+            "c": "#0f766e"
+          },
+          {
+            "s": "triangle",
+            "r": 240,
+            "f": "outline",
+            "d": 2,
+            "c": "#0f766e"
+          },
+          {
+            "s": "triangle",
+            "r": 0,
+            "f": "solid",
+            "d": 3,
+            "c": "#0f766e"
+          }
+        ],
+        "opts": [
+          {
+            "s": "square",
+            "r": 120,
+            "f": "hatch",
+            "d": 4,
+            "c": "#0f766e"
+          },
+          {
+            "s": "triangle",
+            "r": 210,
+            "f": "hatch",
+            "d": 4,
+            "c": "#0f766e"
+          },
+          {
+            "s": "triangle",
+            "r": 120,
+            "f": "hatch",
+            "d": 4,
+            "c": "#0f766e"
+          },
+          {
+            "s": "triangle",
+            "r": 120,
+            "f": "solid",
+            "d": 4,
+            "c": "#0f766e"
+          },
+          {
+            "s": "triangle",
+            "r": 120,
+            "f": "hatch",
+            "d": 3,
+            "c": "#0f766e"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TO02-TIU-015",
+      "number": 45,
+      "subtest": "TIU",
+      "materi": "Kemampuan Numerik — Berhitung",
+      "topic": "Kemampuan Numerik — Berhitung",
+      "difficulty": "Sulit",
+      "question": "Hasil dari 16 × 37 + 124 adalah …",
+      "options": [
+        "755",
+        "716",
+        "911",
+        "677",
+        "638"
+      ]
+    },
+    {
+      "id": "TO02-TIU-016",
+      "number": 46,
+      "subtest": "TIU",
+      "materi": "Kemampuan Numerik — Deret Angka",
+      "topic": "Kemampuan Numerik — Deret Angka",
+      "difficulty": "HOTS",
+      "question": "Angka lanjutan dari deret 69, 86, 105, 126, 149, … adalah …",
+      "options": [
+        "207",
+        "152",
+        "174",
+        "130",
+        "141"
+      ]
+    },
+    {
+      "id": "TO02-TIU-017",
+      "number": 47,
+      "subtest": "TIU",
+      "materi": "Kemampuan Numerik — Perbandingan Kuantitatif",
+      "topic": "Kemampuan Numerik — Perbandingan Kuantitatif",
+      "difficulty": "Mudah",
+      "question": "Diketahui P = 28 × 11 dan Q = 25 × 5. Hubungan yang benar antara P dan Q adalah …",
+      "options": [
+        "P > Q",
+        "P < Q",
+        "P = Q",
+        "2P = Q",
+        "Hubungan P dan Q tidak dapat ditentukan"
+      ]
+    },
+    {
+      "id": "TO02-TIU-018",
+      "number": 48,
+      "subtest": "TIU",
+      "materi": "Kemampuan Numerik — Soal Cerita",
+      "topic": "Kemampuan Numerik — Soal Cerita",
+      "difficulty": "Menengah",
+      "question": "Dua bilangan berbanding 6 : 9 dengan jumlah 165. Nilai bilangan kedua adalah …",
+      "options": [
+        "121",
+        "99",
+        "88",
+        "55",
+        "77"
+      ]
+    },
+    {
+      "id": "TO02-TIU-019",
+      "number": 49,
+      "subtest": "TIU",
+      "materi": "Kemampuan Verbal — Silogisme",
+      "topic": "Kemampuan Verbal — Silogisme",
+      "difficulty": "Sulit",
+      "question": "Premis 1: Jika seorang ASN berintegritas tinggi, maka ia mendapat apresiasi pimpinan. Premis 2: Bagas (ASN) tidak mendapat apresiasi pimpinan. Simpulan yang sah adalah …",
+      "options": [
+        "Bagas pasti akan segera mendapat apresiasi pimpinan.",
+        "Bagas tetap berintegritas tinggi.",
+        "Semua ASN tidak berintegritas tinggi.",
+        "Tidak dapat disimpulkan.",
+        "Bagas tidak berintegritas tinggi."
+      ]
+    },
+    {
+      "id": "TO02-TIU-020",
+      "number": 50,
+      "subtest": "TIU",
+      "materi": "Kemampuan Verbal — Penalaran Induktif",
+      "topic": "Kemampuan Verbal — Penalaran Induktif",
+      "difficulty": "HOTS",
+      "question": "Pengamatan induktif #2201: Hasil uji ke-1 = 9, ke-2 = 18, ke-3 = 36. Berdasarkan pola tersebut, hasil uji ke-4 adalah …",
+      "options": [
+        "0",
+        "108",
+        "72",
+        "162",
+        "18"
+      ]
+    },
+    {
+      "id": "TO02-TIU-021",
+      "number": 51,
+      "subtest": "TIU",
+      "materi": "Kemampuan Verbal — Penalaran Analitis",
+      "topic": "Kemampuan Verbal — Penalaran Analitis",
+      "difficulty": "Mudah",
+      "question": "Analisis urutan #2202: Lima peserta mengikuti evaluasi. Dimas mendapat skor lebih tinggi dari Joko. Yuda lebih rendah dari Joko namun lebih tinggi dari Intan. Eka memperoleh skor paling rendah. Peserta di peringkat peringkat ketiga adalah …",
+      "options": [
+        "Dimas",
+        "Joko",
+        "Eka",
+        "Intan",
+        "Yuda"
+      ]
+    },
+    {
+      "id": "TO02-TIU-022",
+      "number": 52,
+      "subtest": "TIU",
+      "materi": "Kemampuan Numerik — Berhitung",
+      "topic": "Kemampuan Numerik — Berhitung",
+      "difficulty": "Menengah",
+      "question": "Nilai dari 49² − 7² adalah …",
+      "options": [
+        "2.222",
+        "2.352",
+        "1.962",
+        "2.872",
+        "2.482"
+      ]
+    },
+    {
+      "id": "TO02-TIU-023",
+      "number": 53,
+      "subtest": "TIU",
+      "materi": "Kemampuan Numerik — Deret Angka",
+      "topic": "Kemampuan Numerik — Deret Angka",
+      "difficulty": "Sulit",
+      "question": "Angka lanjutan dari deret 28, 39, 52, 67, 84, … adalah …",
+      "options": [
+        "103",
+        "111",
+        "143",
+        "87",
+        "119"
+      ]
+    },
+    {
+      "id": "TO02-TIU-024",
+      "number": 54,
+      "subtest": "TIU",
+      "materi": "Kemampuan Numerik — Perbandingan Kuantitatif",
+      "topic": "Kemampuan Numerik — Perbandingan Kuantitatif",
+      "difficulty": "HOTS",
+      "question": "Diketahui P = 80 × 14 dan Q = 81 × 4. Hubungan yang benar antara P dan Q adalah …",
+      "options": [
+        "P > Q",
+        "P < Q",
+        "P = Q",
+        "2P = Q",
+        "Hubungan P dan Q tidak dapat ditentukan"
+      ]
+    },
+    {
+      "id": "TO02-TIU-025",
+      "number": 55,
+      "subtest": "TIU",
+      "materi": "Kemampuan Numerik — Soal Cerita",
+      "topic": "Kemampuan Numerik — Soal Cerita",
+      "difficulty": "Mudah",
+      "question": "Dua bilangan berbanding 5 : 2 dengan jumlah 35. Nilai bilangan kedua adalah …",
+      "options": [
+        "30",
+        "25",
+        "15",
+        "-5",
+        "10"
+      ]
+    },
+    {
+      "id": "TO02-TIU-026",
+      "number": 56,
+      "subtest": "TIU",
+      "materi": "Kemampuan Verbal — Silogisme",
+      "topic": "Kemampuan Verbal — Silogisme",
+      "difficulty": "Menengah",
+      "question": "Premis 1: Jika seorang penyuluh menguasai literasi data, maka ia mendapat apresiasi pimpinan. Premis 2: Zahra adalah seorang penyuluh yang menguasai literasi data. Simpulan yang sah adalah …",
+      "options": [
+        "Tidak dapat disimpulkan.",
+        "Semua yang mendapat apresiasi pimpinan adalah penyuluh.",
+        "Sebagian penyuluh tidak mendapat apresiasi pimpinan.",
+        "Zahra mendapat apresiasi pimpinan.",
+        "Zahra tidak mendapat apresiasi pimpinan."
+      ]
+    },
+    {
+      "id": "TO02-TIU-027",
+      "number": 57,
+      "subtest": "TIU",
+      "materi": "Kemampuan Verbal — Penalaran Induktif",
+      "topic": "Kemampuan Verbal — Penalaran Induktif",
+      "difficulty": "Sulit",
+      "question": "Pengamatan induktif #2209: Hasil uji ke-1 = 4, ke-2 = 12, ke-3 = 36. Berdasarkan pola tersebut, hasil uji ke-4 adalah …",
+      "options": [
+        "60",
+        "144",
+        "108",
+        "120",
+        "156"
+      ]
+    },
+    {
+      "id": "TO02-TIU-028",
+      "number": 58,
+      "subtest": "TIU",
+      "materi": "Kemampuan Verbal — Penalaran Analitis",
+      "topic": "Kemampuan Verbal — Penalaran Analitis",
+      "difficulty": "HOTS",
+      "question": "Analisis urutan #2210: Lima peserta mengikuti evaluasi. Sari memperoleh skor paling rendah. Citra lebih rendah dari Sinta namun lebih tinggi dari Vina. Hadi mendapat skor lebih tinggi dari Sinta. Peserta di peringkat tertinggi adalah …",
+      "options": [
+        "Vina",
+        "Hadi",
+        "Sinta",
+        "Citra",
+        "Sari"
+      ]
+    },
+    {
+      "id": "TO02-TIU-029",
+      "number": 59,
+      "subtest": "TIU",
+      "materi": "Kemampuan Numerik — Berhitung",
+      "topic": "Kemampuan Numerik — Berhitung",
+      "difficulty": "Mudah",
+      "question": "Nilai dari 53² − 6² adalah …",
+      "options": [
+        "3.543",
+        "2.773",
+        "3.081",
+        "2.311",
+        "2.157"
+      ]
+    },
+    {
+      "id": "TO02-TIU-030",
+      "number": 60,
+      "subtest": "TIU",
+      "materi": "Kemampuan Numerik — Deret Angka",
+      "topic": "Kemampuan Numerik — Deret Angka",
+      "difficulty": "Menengah",
+      "question": "Angka lanjutan dari deret 81, 90, 87, 96, 93, 102, … adalah …",
+      "options": [
+        "115",
+        "103",
+        "119",
+        "99",
+        "95"
+      ]
+    },
+    {
+      "id": "TO02-TIU-031",
+      "number": 61,
+      "subtest": "TIU",
+      "materi": "Kemampuan Numerik — Perbandingan Kuantitatif",
+      "topic": "Kemampuan Numerik — Perbandingan Kuantitatif",
+      "difficulty": "Sulit",
+      "question": "Diketahui P = 81 × 2 dan Q = 54 × 9. Hubungan yang benar antara P dan Q adalah …",
+      "options": [
+        "P > Q",
+        "P < Q",
+        "P = Q",
+        "2P = Q",
+        "Hubungan P dan Q tidak dapat ditentukan"
+      ]
+    },
+    {
+      "id": "TO02-TIU-032",
+      "number": 62,
+      "subtest": "TIU",
+      "materi": "Kemampuan Numerik — Soal Cerita",
+      "topic": "Kemampuan Numerik — Soal Cerita",
+      "difficulty": "HOTS",
+      "question": "Dua bilangan berbanding 3 : 4 dengan jumlah 217. Nilai bilangan kedua adalah …",
+      "options": [
+        "186",
+        "31",
+        "0",
+        "124",
+        "248"
+      ]
+    },
+    {
+      "id": "TO02-FIG-05",
+      "number": 63,
+      "subtest": "TIU",
+      "materi": "Penalaran Matriks",
+      "topic": "Kemampuan Figural — Penalaran Matriks",
+      "difficulty": "Menengah",
+      "question": "Matriks penalaran 3×3 (TO-02 #5): Pilih gambar yang tepat untuk mengisi kotak bertanda tanya.",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/TO02-FIG-05.svg",
+        "type": "matrix",
+        "frames": [
+          {
+            "s": "diamond",
+            "r": 45,
+            "f": "hatch",
+            "d": 1,
+            "c": "#4338ca"
+          },
+          {
+            "s": "diamond",
+            "r": 165,
+            "f": "outline",
+            "d": 2,
+            "c": "#4338ca"
+          },
+          {
+            "s": "diamond",
+            "r": 285,
+            "f": "solid",
+            "d": 3,
+            "c": "#4338ca"
+          },
+          {
+            "s": "triangle",
+            "r": 60,
+            "f": "outline",
+            "d": 2,
+            "c": "#b45309"
+          },
+          {
+            "s": "triangle",
+            "r": 180,
+            "f": "solid",
+            "d": 3,
+            "c": "#b45309"
+          },
+          {
+            "s": "triangle",
+            "r": 300,
+            "f": "hatch",
+            "d": 4,
+            "c": "#b45309"
+          },
+          {
+            "s": "pentagon",
+            "r": 75,
+            "f": "solid",
+            "d": 3,
+            "c": "#be123c"
+          },
+          {
+            "s": "pentagon",
+            "r": 195,
+            "f": "hatch",
+            "d": 4,
+            "c": "#be123c"
+          }
+        ],
+        "opts": [
+          {
+            "s": "pentagon",
+            "r": 315,
+            "f": "solid",
+            "d": 5,
+            "c": "#be123c"
+          },
+          {
+            "s": "square",
+            "r": 315,
+            "f": "outline",
+            "d": 5,
+            "c": "#be123c"
+          },
+          {
+            "s": "pentagon",
+            "r": 315,
+            "f": "outline",
+            "d": 5,
+            "c": "#be123c"
+          },
+          {
+            "s": "pentagon",
+            "r": 45,
+            "f": "outline",
+            "d": 5,
+            "c": "#be123c"
+          },
+          {
+            "s": "pentagon",
+            "r": 315,
+            "f": "outline",
+            "d": 4,
+            "c": "#be123c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TO02-FIG-06",
+      "number": 64,
+      "subtest": "TIU",
+      "materi": "Penalaran Matriks",
+      "topic": "Kemampuan Figural — Penalaran Matriks",
+      "difficulty": "Sulit",
+      "question": "Matriks penalaran 3×3 (TO-02 #6): Pilih gambar yang tepat untuk mengisi kotak bertanda tanya.",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/TO02-FIG-06.svg",
+        "type": "matrix",
+        "frames": [
+          {
+            "s": "triangle",
+            "r": 45,
+            "f": "outline",
+            "d": 1,
+            "c": "#4338ca"
+          },
+          {
+            "s": "triangle",
+            "r": 165,
+            "f": "solid",
+            "d": 2,
+            "c": "#4338ca"
+          },
+          {
+            "s": "triangle",
+            "r": 285,
+            "f": "hatch",
+            "d": 3,
+            "c": "#4338ca"
+          },
+          {
+            "s": "pentagon",
+            "r": 60,
+            "f": "solid",
+            "d": 2,
+            "c": "#b45309"
+          },
+          {
+            "s": "pentagon",
+            "r": 180,
+            "f": "hatch",
+            "d": 3,
+            "c": "#b45309"
+          },
+          {
+            "s": "pentagon",
+            "r": 300,
+            "f": "outline",
+            "d": 4,
+            "c": "#b45309"
+          },
+          {
+            "s": "hexagon",
+            "r": 75,
+            "f": "hatch",
+            "d": 3,
+            "c": "#be123c"
+          },
+          {
+            "s": "hexagon",
+            "r": 195,
+            "f": "outline",
+            "d": 4,
+            "c": "#be123c"
+          }
+        ],
+        "opts": [
+          {
+            "s": "hexagon",
+            "r": 315,
+            "f": "hatch",
+            "d": 5,
+            "c": "#be123c"
+          },
+          {
+            "s": "hexagon",
+            "r": 315,
+            "f": "solid",
+            "d": 4,
+            "c": "#be123c"
+          },
+          {
+            "s": "square",
+            "r": 315,
+            "f": "solid",
+            "d": 5,
+            "c": "#be123c"
+          },
+          {
+            "s": "hexagon",
+            "r": 45,
+            "f": "solid",
+            "d": 5,
+            "c": "#be123c"
+          },
+          {
+            "s": "hexagon",
+            "r": 315,
+            "f": "solid",
+            "d": 5,
+            "c": "#be123c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TO02-TIU-035",
+      "number": 65,
+      "subtest": "TIU",
+      "materi": "Kemampuan Verbal — Penalaran Analitis",
+      "topic": "Kemampuan Verbal — Penalaran Analitis",
+      "difficulty": "Sulit",
+      "question": "Analisis urutan #2218: Lima peserta mengikuti evaluasi. Oki memperoleh skor paling rendah. Bima lebih rendah dari Naufal namun lebih tinggi dari Fajar. Gita mendapat skor lebih tinggi dari Naufal. Peserta di peringkat keempat adalah …",
+      "options": [
+        "Naufal",
+        "Bima",
+        "Gita",
+        "Oki",
+        "Fajar"
+      ]
+    },
+    {
+      "id": "TO02-TKP-001",
+      "number": 66,
+      "subtest": "TKP",
+      "materi": "Pelayanan Publik",
+      "topic": "Pelayanan Publik",
+      "difficulty": "Mudah",
+      "question": "Dalam skenario Pelayanan Publik #379 di balai pengawas pangan, Bima menghadapi situasi ketika warga mengalami kendala teknis saat mengurus dokumen penting. Sikap terbaik yang seharusnya diambil adalah …",
+      "options": [
+        "Segera mendampingi warga secara ramah, memeriksa inti kendala, dan menuntaskan layanan sesuai sop.",
+        "Menyatakan masalah di luar kewenangan tanpa memberikan solusi.",
+        "Mengarahkan ke loket tepat disertai penjelasan alur yang mudah dipahami.",
+        "Menyuruh warga kembali pada hari kerja berikutnya.",
+        "Meminta warga menunggu sampai antrean berkurang."
+      ]
+    },
+    {
+      "id": "TO02-TKP-002",
+      "number": 67,
+      "subtest": "TKP",
+      "materi": "Jejaring Kerja",
+      "topic": "Jejaring Kerja",
+      "difficulty": "Menengah",
+      "question": "Dalam skenario Jejaring Kerja #380 di pemerintah kabupaten, Fajar menghadapi situasi ketika terjadi perbedaan jadwal dan data antardivisi menjelang tenggat laporan bersama. Sikap terbaik yang seharusnya diambil adalah …",
+      "options": [
+        "Tetap memakai rencana sendiri tanpa melibatkan divisi terkait.",
+        "Menghubungi koordinator tiap divisi agar mencapai titik temu.",
+        "Menyerahkan persoalan sepenuhnya kepada atasan tanpa usulan.",
+        "Menginisiasi diskusi terbuka berbasis data untuk menyepakati langkah tindak lanjut terpadu.",
+        "Menjalankan bagian sendiri sambil menunggu divisi lain selesai."
+      ]
+    },
+    {
+      "id": "TO02-TKP-003",
+      "number": 68,
+      "subtest": "TKP",
+      "materi": "Sosial Budaya",
+      "topic": "Sosial Budaya",
+      "difficulty": "Sulit",
+      "question": "Dalam skenario Sosial Budaya #381 di dinas kesehatan, Intan menghadapi situasi ketika terdapat perbedaan kebiasaan komunikasi antarpegawai dari latar budaya berbeda. Sikap terbaik yang seharusnya diambil adalah …",
+      "options": [
+        "Menghindari kerja sama dengan rekan berbeda latar belakang.",
+        "Menghormati norma setempat dan menyesuaikan gaya komunikasi secara empatik serta inklusif.",
+        "Meminta rekan lain langsung mengikuti kebiasaan anda.",
+        "Mendengarkan sudut pandang rekan sebelum mengambil keputusan.",
+        "Bersikap netral tanpa terlibat aktif dalam penyelarasan."
+      ]
+    },
+    {
+      "id": "TO02-TKP-004",
+      "number": 69,
+      "subtest": "TKP",
+      "materi": "Adaptasi TIK",
+      "topic": "Adaptasi TIK",
+      "difficulty": "HOTS",
+      "question": "Dalam skenario Adaptasi TIK #382 di inspektorat daerah, Laras menghadapi situasi ketika diterapkan pembaruan aplikasi kerja dan protokol keamanan data baru. Sikap terbaik yang seharusnya diambil adalah …",
+      "options": [
+        "Tetap memakai cara manual hingga seluruh rekan beralih.",
+        "Menyerahkan seluruh pekerjaan digital kepada rekan yang lebih muda.",
+        "Mempelajari panduan resmi, segera menerapkan fitur baru secara aman, dan menjaga kerahasiaan data.",
+        "Menguji fitur baru secara bertahap sembari berkonsultasi dengan tim ti.",
+        "Mengabaikan protokol keamanan agar pekerjaan cepat selesai."
+      ]
+    },
+    {
+      "id": "TO02-TKP-005",
+      "number": 70,
+      "subtest": "TKP",
+      "materi": "Profesionalisme",
+      "topic": "Profesionalisme",
+      "difficulty": "Menengah",
+      "question": "Aisyah, penyuluh pertanian berusia 52 tahun, kini wajib mengirim laporan lahan melalui aplikasi peta di tablet. Ia sudah mengikuti pelatihan satu hari, tetapi masih sering keliru. Laporan pertama harus masuk akhir bulan. Dua rekan mudanya di kantor sudah mahir memakai aplikasi itu. Sikap yang paling tepat dilakukan Aisyah adalah …",
+      "options": [
+        "Mengajukan keringanan kepada atasan agar boleh tetap memakai laporan kertas karena faktor usia.",
+        "Meminta rekan mudanya memasukkan laporan ke aplikasi sambil ia memperhatikan caranya.",
+        "Tetap membuat laporan di kertas karena menurutnya cara lama sudah terbukti cukup.",
+        "Berlatih memakai aplikasi setiap hari dan meminta rekan mudanya mengajari bagian yang sulit.",
+        "Mempelajari ulang materi pelatihan sendiri di rumah sampai bisa membuat laporan tanpa keliru."
+      ]
+    },
+    {
+      "id": "TO02-TKP-006",
+      "number": 71,
+      "subtest": "TKP",
+      "materi": "Antiradikalisme",
+      "topic": "Antiradikalisme",
+      "difficulty": "Menengah",
+      "question": "Dalam skenario Antiradikalisme #383 di rumah sakit umum daerah, Oki menghadapi situasi ketika muncul ajakan tertutup di lingkungan kerja yang merendahkan konsensus kebangsaan. Sikap terbaik yang seharusnya diambil adalah …",
+      "options": [
+        "Membiarkan ajakan tersebut demi menjaga perasaan rekan.",
+        "Mengingatkan secara umum pentingnya netralitas dan toleransi.",
+        "Memilih diam agar tidak terlibat dalam perdebatan.",
+        "Meluruskan narasi keliru secara santun berdasarkan fakta resmi.",
+        "Menegaskan komitmen pada pancasila dan uud 1945 secara tenang serta melapor ke pihak berwenang."
+      ]
+    },
+    {
+      "id": "TO02-TKP-007",
+      "number": 72,
+      "subtest": "TKP",
+      "materi": "Pelayanan Publik",
+      "topic": "Pelayanan Publik",
+      "difficulty": "Sulit",
+      "question": "Dalam skenario Pelayanan Publik #384 di dinas komunikasi dan informatika, Tegar menghadapi situasi ketika warga mengalami kendala teknis saat mengurus dokumen penting. Sikap terbaik yang seharusnya diambil adalah …",
+      "options": [
+        "Mengarahkan ke loket tepat disertai penjelasan alur yang mudah dipahami.",
+        "Menyatakan masalah di luar kewenangan tanpa memberikan solusi.",
+        "Menyuruh warga kembali pada hari kerja berikutnya.",
+        "Segera mendampingi warga secara ramah, memeriksa inti kendala, dan menuntaskan layanan sesuai sop.",
+        "Meminta warga menunggu sampai antrean berkurang."
+      ]
+    },
+    {
+      "id": "TO02-TKP-008",
+      "number": 73,
+      "subtest": "TKP",
+      "materi": "Jejaring Kerja",
+      "topic": "Jejaring Kerja",
+      "difficulty": "HOTS",
+      "question": "Dalam skenario Jejaring Kerja #385 di dinas pariwisata, Yuda menghadapi situasi ketika terjadi perbedaan jadwal dan data antardivisi menjelang tenggat laporan bersama. Sikap terbaik yang seharusnya diambil adalah …",
+      "options": [
+        "Menginisiasi diskusi terbuka berbasis data untuk menyepakati langkah tindak lanjut terpadu.",
+        "Menjalankan bagian sendiri sambil menunggu divisi lain selesai.",
+        "Menyerahkan persoalan sepenuhnya kepada atasan tanpa usulan.",
+        "Menghubungi koordinator tiap divisi agar mencapai titik temu.",
+        "Tetap memakai rencana sendiri tanpa melibatkan divisi terkait."
+      ]
+    },
+    {
+      "id": "TO02-TKP-009",
+      "number": 74,
+      "subtest": "TKP",
+      "materi": "Sosial Budaya",
+      "topic": "Sosial Budaya",
+      "difficulty": "Mudah",
+      "question": "Dalam skenario Sosial Budaya #386 di satuan kerja perbatasan, Dewi menghadapi situasi ketika terdapat perbedaan kebiasaan komunikasi antarpegawai dari latar budaya berbeda. Sikap terbaik yang seharusnya diambil adalah …",
+      "options": [
+        "Menghindari kerja sama dengan rekan berbeda latar belakang.",
+        "Menghormati norma setempat dan menyesuaikan gaya komunikasi secara empatik serta inklusif.",
+        "Meminta rekan lain langsung mengikuti kebiasaan anda.",
+        "Bersikap netral tanpa terlibat aktif dalam penyelarasan.",
+        "Mendengarkan sudut pandang rekan sebelum mengambil keputusan."
+      ]
+    },
+    {
+      "id": "TO02-TKP-010",
+      "number": 75,
+      "subtest": "TKP",
+      "materi": "Adaptasi TIK",
+      "topic": "Adaptasi TIK",
+      "difficulty": "Menengah",
+      "question": "Dalam skenario Adaptasi TIK #387 di kelurahan digital, Naufal menghadapi situasi ketika diterapkan pembaruan aplikasi kerja dan protokol keamanan data baru. Sikap terbaik yang seharusnya diambil adalah …",
+      "options": [
+        "Mengabaikan protokol keamanan agar pekerjaan cepat selesai.",
+        "Menyerahkan seluruh pekerjaan digital kepada rekan yang lebih muda.",
+        "Menguji fitur baru secara bertahap sembari berkonsultasi dengan tim ti.",
+        "Tetap memakai cara manual hingga seluruh rekan beralih.",
+        "Mempelajari panduan resmi, segera menerapkan fitur baru secara aman, dan menjaga kerahasiaan data."
+      ]
+    },
+    {
+      "id": "TO02-TKP-011",
+      "number": 76,
+      "subtest": "TKP",
+      "materi": "Profesionalisme",
+      "topic": "Profesionalisme",
+      "difficulty": "Menengah",
+      "question": "Fauzan berjaga di pos pemantauan tinggi muka air sungai pada malam hujan deras. Istrinya menelepon bahwa anak mereka demam tinggi dan meminta Fauzan pulang. Pos tidak boleh kosong karena data harus dilaporkan setiap jam. Petugas cadangan tinggal sepuluh menit dari pos. Sikap yang paling tepat dilakukan Fauzan adalah …",
+      "options": [
+        "Pulang sebentar mengantar anaknya ke dokter, lalu kembali ke pos secepat mungkin.",
+        "Memanggil petugas cadangan, menunggu serah terima di pos, lalu pulang mengurus anaknya.",
+        "Langsung pulang tanpa memberi kabar karena keluarga lebih penting daripada pekerjaan.",
+        "Tetap berjaga dan meminta kerabat terdekat membantu istrinya membawa anak ke dokter.",
+        "Meminta istrinya menunggu sampai jaga malamnya selesai pukul enam pagi nanti."
+      ]
+    },
+    {
+      "id": "TO02-TKP-012",
+      "number": 77,
+      "subtest": "TKP",
+      "materi": "Antiradikalisme",
+      "topic": "Antiradikalisme",
+      "difficulty": "HOTS",
+      "question": "Dalam skenario Antiradikalisme #388 di kantor imigrasi, Bima menghadapi situasi ketika muncul ajakan tertutup di lingkungan kerja yang merendahkan konsensus kebangsaan. Sikap terbaik yang seharusnya diambil adalah …",
+      "options": [
+        "Menegaskan komitmen pada pancasila dan uud 1945 secara tenang serta melapor ke pihak berwenang.",
+        "Mengingatkan secara umum pentingnya netralitas dan toleransi.",
+        "Meluruskan narasi keliru secara santun berdasarkan fakta resmi.",
+        "Memilih diam agar tidak terlibat dalam perdebatan.",
+        "Membiarkan ajakan tersebut demi menjaga perasaan rekan."
+      ]
+    },
+    {
+      "id": "TO02-TKP-013",
+      "number": 78,
+      "subtest": "TKP",
+      "materi": "Pelayanan Publik",
+      "topic": "Pelayanan Publik",
+      "difficulty": "Mudah",
+      "question": "Dalam skenario Pelayanan Publik #389 di balai pengawas pangan, Eka menghadapi situasi ketika warga mengalami kendala teknis saat mengurus dokumen penting. Sikap terbaik yang seharusnya diambil adalah …",
+      "options": [
+        "Menyuruh warga kembali pada hari kerja berikutnya.",
+        "Mengarahkan ke loket tepat disertai penjelasan alur yang mudah dipahami.",
+        "Meminta warga menunggu sampai antrean berkurang.",
+        "Segera mendampingi warga secara ramah, memeriksa inti kendala, dan menuntaskan layanan sesuai sop.",
+        "Menyatakan masalah di luar kewenangan tanpa memberikan solusi."
+      ]
+    },
+    {
+      "id": "TO02-TKP-014",
+      "number": 79,
+      "subtest": "TKP",
+      "materi": "Jejaring Kerja",
+      "topic": "Jejaring Kerja",
+      "difficulty": "Menengah",
+      "question": "Dalam skenario Jejaring Kerja #390 di pemerintah kabupaten, Hadi menghadapi situasi ketika terjadi perbedaan jadwal dan data antardivisi menjelang tenggat laporan bersama. Sikap terbaik yang seharusnya diambil adalah …",
+      "options": [
+        "Menghubungi koordinator tiap divisi agar mencapai titik temu.",
+        "Tetap memakai rencana sendiri tanpa melibatkan divisi terkait.",
+        "Menyerahkan persoalan sepenuhnya kepada atasan tanpa usulan.",
+        "Menginisiasi diskusi terbuka berbasis data untuk menyepakati langkah tindak lanjut terpadu.",
+        "Menjalankan bagian sendiri sambil menunggu divisi lain selesai."
+      ]
+    },
+    {
+      "id": "TO02-TKP-015",
+      "number": 80,
+      "subtest": "TKP",
+      "materi": "Sosial Budaya",
+      "topic": "Sosial Budaya",
+      "difficulty": "Sulit",
+      "question": "Dalam skenario Sosial Budaya #391 di dinas kesehatan, Kartika menghadapi situasi ketika terdapat perbedaan kebiasaan komunikasi antarpegawai dari latar budaya berbeda. Sikap terbaik yang seharusnya diambil adalah …",
+      "options": [
+        "Bersikap netral tanpa terlibat aktif dalam penyelarasan.",
+        "Menghormati norma setempat dan menyesuaikan gaya komunikasi secara empatik serta inklusif.",
+        "Mendengarkan sudut pandang rekan sebelum mengambil keputusan.",
+        "Menghindari kerja sama dengan rekan berbeda latar belakang.",
+        "Meminta rekan lain langsung mengikuti kebiasaan anda."
+      ]
+    },
+    {
+      "id": "TO02-TKP-016",
+      "number": 81,
+      "subtest": "TKP",
+      "materi": "Adaptasi TIK",
+      "topic": "Adaptasi TIK",
+      "difficulty": "HOTS",
+      "question": "Dalam skenario Adaptasi TIK #392 di inspektorat daerah, Oki menghadapi situasi ketika diterapkan pembaruan aplikasi kerja dan protokol keamanan data baru. Sikap terbaik yang seharusnya diambil adalah …",
+      "options": [
+        "Tetap memakai cara manual hingga seluruh rekan beralih.",
+        "Menguji fitur baru secara bertahap sembari berkonsultasi dengan tim ti.",
+        "Menyerahkan seluruh pekerjaan digital kepada rekan yang lebih muda.",
+        "Mempelajari panduan resmi, segera menerapkan fitur baru secara aman, dan menjaga kerahasiaan data.",
+        "Mengabaikan protokol keamanan agar pekerjaan cepat selesai."
+      ]
+    },
+    {
+      "id": "TO02-TKP-017",
+      "number": 82,
+      "subtest": "TKP",
+      "materi": "Profesionalisme",
+      "topic": "Profesionalisme",
+      "difficulty": "Menengah",
+      "question": "Gina menyiapkan naskah sambutan bupati yang sudah disetujui kepala bagian. Tiga puluh menit sebelum acara, ia melihat jumlah sekolah yang direnovasi tertulis 120, padahal data dinas pendidikan 102. Kepala bagian sedang mendampingi bupati dalam perjalanan. Naskah dicetak oleh Gina sendiri. Sikap yang paling tepat dilakukan Gina adalah …",
+      "options": [
+        "Menghubungi kepala bagian untuk mengonfirmasi angka itu dan mencetak ulang naskah yang benar.",
+        "Membiarkan naskah apa adanya karena isinya sudah disetujui oleh kepala bagian.",
+        "Memberi tahu rekan protokol lain bahwa angka di naskah itu tampaknya keliru.",
+        "Menyelipkan catatan kecil di naskah bahwa angka 120 kemungkinan perlu diperiksa ulang.",
+        "Mencetak ulang naskah dengan angka 102 dan memberi tahu kepala bagian setelah acara."
+      ]
+    },
+    {
+      "id": "TO02-TKP-018",
+      "number": 83,
+      "subtest": "TKP",
+      "materi": "Antiradikalisme",
+      "topic": "Antiradikalisme",
+      "difficulty": "Menengah",
+      "question": "Dalam skenario Antiradikalisme #393 di rumah sakit umum daerah, Sinta menghadapi situasi ketika muncul ajakan tertutup di lingkungan kerja yang merendahkan konsensus kebangsaan. Sikap terbaik yang seharusnya diambil adalah …",
+      "options": [
+        "Memilih diam agar tidak terlibat dalam perdebatan.",
+        "Meluruskan narasi keliru secara santun berdasarkan fakta resmi.",
+        "Menegaskan komitmen pada pancasila dan uud 1945 secara tenang serta melapor ke pihak berwenang.",
+        "Mengingatkan secara umum pentingnya netralitas dan toleransi.",
+        "Membiarkan ajakan tersebut demi menjaga perasaan rekan."
+      ]
+    },
+    {
+      "id": "TO02-TKP-019",
+      "number": 84,
+      "subtest": "TKP",
+      "materi": "Pelayanan Publik",
+      "topic": "Pelayanan Publik",
+      "difficulty": "Sulit",
+      "question": "Dalam skenario Pelayanan Publik #394 di dinas komunikasi dan informatika, Wulan menghadapi situasi ketika warga mengalami kendala teknis saat mengurus dokumen penting. Sikap terbaik yang seharusnya diambil adalah …",
+      "options": [
+        "Meminta warga menunggu sampai antrean berkurang.",
+        "Mengarahkan ke loket tepat disertai penjelasan alur yang mudah dipahami.",
+        "Menyatakan masalah di luar kewenangan tanpa memberikan solusi.",
+        "Segera mendampingi warga secara ramah, memeriksa inti kendala, dan menuntaskan layanan sesuai sop.",
+        "Menyuruh warga kembali pada hari kerja berikutnya."
+      ]
+    },
+    {
+      "id": "TO02-TKP-020",
+      "number": 85,
+      "subtest": "TKP",
+      "materi": "Jejaring Kerja",
+      "topic": "Jejaring Kerja",
+      "difficulty": "HOTS",
+      "question": "Dalam skenario Jejaring Kerja #395 di dinas pariwisata, Bagas menghadapi situasi ketika terjadi perbedaan jadwal dan data antardivisi menjelang tenggat laporan bersama. Sikap terbaik yang seharusnya diambil adalah …",
+      "options": [
+        "Menghubungi koordinator tiap divisi agar mencapai titik temu.",
+        "Tetap memakai rencana sendiri tanpa melibatkan divisi terkait.",
+        "Menginisiasi diskusi terbuka berbasis data untuk menyepakati langkah tindak lanjut terpadu.",
+        "Menyerahkan persoalan sepenuhnya kepada atasan tanpa usulan.",
+        "Menjalankan bagian sendiri sambil menunggu divisi lain selesai."
+      ]
+    },
+    {
+      "id": "TO02-TKP-021",
+      "number": 86,
+      "subtest": "TKP",
+      "materi": "Sosial Budaya",
+      "topic": "Sosial Budaya",
+      "difficulty": "Mudah",
+      "question": "Dalam skenario Sosial Budaya #396 di satuan kerja perbatasan, Naufal menghadapi situasi ketika terdapat perbedaan kebiasaan komunikasi antarpegawai dari latar budaya berbeda. Sikap terbaik yang seharusnya diambil adalah …",
+      "options": [
+        "Menghormati norma setempat dan menyesuaikan gaya komunikasi secara empatik serta inklusif.",
+        "Menghindari kerja sama dengan rekan berbeda latar belakang.",
+        "Mendengarkan sudut pandang rekan sebelum mengambil keputusan.",
+        "Meminta rekan lain langsung mengikuti kebiasaan anda.",
+        "Bersikap netral tanpa terlibat aktif dalam penyelarasan."
+      ]
+    },
+    {
+      "id": "TO02-TKP-022",
+      "number": 87,
+      "subtest": "TKP",
+      "materi": "Adaptasi TIK",
+      "topic": "Adaptasi TIK",
+      "difficulty": "Menengah",
+      "question": "Dalam skenario Adaptasi TIK #397 di kelurahan digital, Adi menghadapi situasi ketika diterapkan pembaruan aplikasi kerja dan protokol keamanan data baru. Sikap terbaik yang seharusnya diambil adalah …",
+      "options": [
+        "Menyerahkan seluruh pekerjaan digital kepada rekan yang lebih muda.",
+        "Tetap memakai cara manual hingga seluruh rekan beralih.",
+        "Menguji fitur baru secara bertahap sembari berkonsultasi dengan tim ti.",
+        "Mengabaikan protokol keamanan agar pekerjaan cepat selesai.",
+        "Mempelajari panduan resmi, segera menerapkan fitur baru secara aman, dan menjaga kerahasiaan data."
+      ]
+    },
+    {
+      "id": "TO02-TKP-023",
+      "number": 88,
+      "subtest": "TKP",
+      "materi": "Profesionalisme",
+      "topic": "Profesionalisme",
+      "difficulty": "Menengah",
+      "question": "Harun memimpin tim kecil penyelenggara pameran produk desa yang dibuka besok pagi. Anggota barunya salah menulis ukuran saat memesan spanduk utama sehingga hasilnya terlalu kecil. Percetakan sanggup mencetak ulang sampai malam ini. Anggota itu tampak sangat menyesal. Sikap yang paling tepat dilakukan Harun adalah …",
+      "options": [
+        "Memakai spanduk kecil itu saja dan menambah hiasan supaya kekurangannya tidak terlalu terlihat.",
+        "Segera meminta percetakan mencetak ulang dan mengambil alih semua pemesanan berikutnya sendiri.",
+        "Memesan cetak ulang hari ini dan mengajari anggota itu memeriksa ukuran sebelum memesan.",
+        "Menegur anggota baru itu di depan tim agar semua orang lebih berhati-hati.",
+        "Meminta anggota baru itu mengurus sendiri cetak ulang spanduk sampai selesai malam ini."
+      ]
+    },
+    {
+      "id": "TO02-TKP-024",
+      "number": 89,
+      "subtest": "TKP",
+      "materi": "Antiradikalisme",
+      "topic": "Antiradikalisme",
+      "difficulty": "HOTS",
+      "question": "Dalam skenario Antiradikalisme #398 di kantor imigrasi, Dina menghadapi situasi ketika muncul ajakan tertutup di lingkungan kerja yang merendahkan konsensus kebangsaan. Sikap terbaik yang seharusnya diambil adalah …",
+      "options": [
+        "Memilih diam agar tidak terlibat dalam perdebatan.",
+        "Membiarkan ajakan tersebut demi menjaga perasaan rekan.",
+        "Meluruskan narasi keliru secara santun berdasarkan fakta resmi.",
+        "Menegaskan komitmen pada pancasila dan uud 1945 secara tenang serta melapor ke pihak berwenang.",
+        "Mengingatkan secara umum pentingnya netralitas dan toleransi."
+      ]
+    },
+    {
+      "id": "TO02-TKP-025",
+      "number": 90,
+      "subtest": "TKP",
+      "materi": "Pelayanan Publik",
+      "topic": "Pelayanan Publik",
+      "difficulty": "Mudah",
+      "question": "Dalam skenario Pelayanan Publik #399 di balai pengawas pangan, Gita menghadapi situasi ketika warga mengalami kendala teknis saat mengurus dokumen penting. Sikap terbaik yang seharusnya diambil adalah …",
+      "options": [
+        "Mengarahkan ke loket tepat disertai penjelasan alur yang mudah dipahami.",
+        "Menyatakan masalah di luar kewenangan tanpa memberikan solusi.",
+        "Menyuruh warga kembali pada hari kerja berikutnya.",
+        "Segera mendampingi warga secara ramah, memeriksa inti kendala, dan menuntaskan layanan sesuai sop.",
+        "Meminta warga menunggu sampai antrean berkurang."
+      ]
+    },
+    {
+      "id": "TO02-TKP-026",
+      "number": 91,
+      "subtest": "TKP",
+      "materi": "Jejaring Kerja",
+      "topic": "Jejaring Kerja",
+      "difficulty": "Menengah",
+      "question": "Dalam skenario Jejaring Kerja #400 di pemerintah kabupaten, Kartika menghadapi situasi ketika terjadi perbedaan jadwal dan data antardivisi menjelang tenggat laporan bersama. Sikap terbaik yang seharusnya diambil adalah …",
+      "options": [
+        "Menghubungi koordinator tiap divisi agar mencapai titik temu.",
+        "Menyerahkan persoalan sepenuhnya kepada atasan tanpa usulan.",
+        "Menginisiasi diskusi terbuka berbasis data untuk menyepakati langkah tindak lanjut terpadu.",
+        "Menjalankan bagian sendiri sambil menunggu divisi lain selesai.",
+        "Tetap memakai rencana sendiri tanpa melibatkan divisi terkait."
+      ]
+    },
+    {
+      "id": "TO02-TKP-027",
+      "number": 92,
+      "subtest": "TKP",
+      "materi": "Sosial Budaya",
+      "topic": "Sosial Budaya",
+      "difficulty": "Sulit",
+      "question": "Dalam skenario Sosial Budaya #401 di dinas kesehatan, Nadia menghadapi situasi ketika terdapat perbedaan kebiasaan komunikasi antarpegawai dari latar budaya berbeda. Sikap terbaik yang seharusnya diambil adalah …",
+      "options": [
+        "Bersikap netral tanpa terlibat aktif dalam penyelarasan.",
+        "Mendengarkan sudut pandang rekan sebelum mengambil keputusan.",
+        "Menghindari kerja sama dengan rekan berbeda latar belakang.",
+        "Meminta rekan lain langsung mengikuti kebiasaan anda.",
+        "Menghormati norma setempat dan menyesuaikan gaya komunikasi secara empatik serta inklusif."
+      ]
+    },
+    {
+      "id": "TO02-TKP-028",
+      "number": 93,
+      "subtest": "TKP",
+      "materi": "Adaptasi TIK",
+      "topic": "Adaptasi TIK",
+      "difficulty": "HOTS",
+      "question": "Dalam skenario Adaptasi TIK #402 di inspektorat daerah, Rama menghadapi situasi ketika diterapkan pembaruan aplikasi kerja dan protokol keamanan data baru. Sikap terbaik yang seharusnya diambil adalah …",
+      "options": [
+        "Mengabaikan protokol keamanan agar pekerjaan cepat selesai.",
+        "Tetap memakai cara manual hingga seluruh rekan beralih.",
+        "Mempelajari panduan resmi, segera menerapkan fitur baru secara aman, dan menjaga kerahasiaan data.",
+        "Menyerahkan seluruh pekerjaan digital kepada rekan yang lebih muda.",
+        "Menguji fitur baru secara bertahap sembari berkonsultasi dengan tim ti."
+      ]
+    },
+    {
+      "id": "TO02-TKP-029",
+      "number": 94,
+      "subtest": "TKP",
+      "materi": "Profesionalisme",
+      "topic": "Profesionalisme",
+      "difficulty": "Menengah",
+      "question": "Dalam rapat, pimpinan bertanya kepada Qori apakah sistem antrean baru bisa selesai dua pekan lagi. Menurut perhitungan Qori, pekerjaan itu butuh empat pekan. Rekan setimnya berbisik agar ia menyanggupi saja supaya pimpinan senang. Fitur pendaftaran dasarnya sebenarnya bisa selesai dalam dua pekan. Sikap yang paling tepat dilakukan Qori adalah …",
+      "options": [
+        "Menyanggupi dua pekan, lalu berencana lembur setiap malam agar target itu terkejar.",
+        "Meminta waktu untuk menghitung ulang bersama tim sebelum memberi jawaban kepada pimpinan.",
+        "Menyampaikan perkiraan empat pekan dan menawarkan fitur pendaftaran dasar selesai lebih dulu.",
+        "Menjawab jujur bahwa pekerjaan itu baru bisa selesai empat pekan lagi.",
+        "Mengiyakan target dua pekan sesuai saran rekan, padahal ia tahu itu mustahil."
+      ]
+    },
+    {
+      "id": "TO02-TKP-030",
+      "number": 95,
+      "subtest": "TKP",
+      "materi": "Antiradikalisme",
+      "topic": "Antiradikalisme",
+      "difficulty": "Menengah",
+      "question": "Dalam skenario Antiradikalisme #403 di rumah sakit umum daerah, Vina menghadapi situasi ketika muncul ajakan tertutup di lingkungan kerja yang merendahkan konsensus kebangsaan. Sikap terbaik yang seharusnya diambil adalah …",
+      "options": [
+        "Memilih diam agar tidak terlibat dalam perdebatan.",
+        "Mengingatkan secara umum pentingnya netralitas dan toleransi.",
+        "Menegaskan komitmen pada pancasila dan uud 1945 secara tenang serta melapor ke pihak berwenang.",
+        "Meluruskan narasi keliru secara santun berdasarkan fakta resmi.",
+        "Membiarkan ajakan tersebut demi menjaga perasaan rekan."
+      ]
+    },
+    {
+      "id": "TO02-TKP-031",
+      "number": 96,
+      "subtest": "TKP",
+      "materi": "Pelayanan Publik",
+      "topic": "Pelayanan Publik",
+      "difficulty": "Sulit",
+      "question": "Dalam skenario Pelayanan Publik #404 di dinas komunikasi dan informatika, Bagas menghadapi situasi ketika warga mengalami kendala teknis saat mengurus dokumen penting. Sikap terbaik yang seharusnya diambil adalah …",
+      "options": [
+        "Meminta warga menunggu sampai antrean berkurang.",
+        "Menyuruh warga kembali pada hari kerja berikutnya.",
+        "Segera mendampingi warga secara ramah, memeriksa inti kendala, dan menuntaskan layanan sesuai sop.",
+        "Mengarahkan ke loket tepat disertai penjelasan alur yang mudah dipahami.",
+        "Menyatakan masalah di luar kewenangan tanpa memberikan solusi."
+      ]
+    },
+    {
+      "id": "TO02-TKP-032",
+      "number": 97,
+      "subtest": "TKP",
+      "materi": "Jejaring Kerja",
+      "topic": "Jejaring Kerja",
+      "difficulty": "HOTS",
+      "question": "Dalam skenario Jejaring Kerja #405 di dinas pariwisata, Tania menghadapi situasi ketika terjadi perbedaan jadwal dan data antardivisi menjelang tenggat laporan bersama. Sikap terbaik yang seharusnya diambil adalah …",
+      "options": [
+        "Menjalankan bagian sendiri sambil menunggu divisi lain selesai.",
+        "Menyerahkan persoalan sepenuhnya kepada atasan tanpa usulan.",
+        "Tetap memakai rencana sendiri tanpa melibatkan divisi terkait.",
+        "Menghubungi koordinator tiap divisi agar mencapai titik temu.",
+        "Menginisiasi diskusi terbuka berbasis data untuk menyepakati langkah tindak lanjut terpadu."
+      ]
+    },
+    {
+      "id": "TO02-TKP-033",
+      "number": 98,
+      "subtest": "TKP",
+      "materi": "Sosial Budaya",
+      "topic": "Sosial Budaya",
+      "difficulty": "Mudah",
+      "question": "Dalam skenario Sosial Budaya #406 di satuan kerja perbatasan, Dimas menghadapi situasi ketika terdapat perbedaan kebiasaan komunikasi antarpegawai dari latar budaya berbeda. Sikap terbaik yang seharusnya diambil adalah …",
+      "options": [
+        "Menghindari kerja sama dengan rekan berbeda latar belakang.",
+        "Meminta rekan lain langsung mengikuti kebiasaan anda.",
+        "Menghormati norma setempat dan menyesuaikan gaya komunikasi secara empatik serta inklusif.",
+        "Mendengarkan sudut pandang rekan sebelum mengambil keputusan.",
+        "Bersikap netral tanpa terlibat aktif dalam penyelarasan."
+      ]
+    },
+    {
+      "id": "TO02-TKP-034",
+      "number": 99,
+      "subtest": "TKP",
+      "materi": "Adaptasi TIK",
+      "topic": "Adaptasi TIK",
+      "difficulty": "Menengah",
+      "question": "Dalam skenario Adaptasi TIK #407 di kelurahan digital, Citra menghadapi situasi ketika diterapkan pembaruan aplikasi kerja dan protokol keamanan data baru. Sikap terbaik yang seharusnya diambil adalah …",
+      "options": [
+        "Menguji fitur baru secara bertahap sembari berkonsultasi dengan tim ti.",
+        "Tetap memakai cara manual hingga seluruh rekan beralih.",
+        "Mempelajari panduan resmi, segera menerapkan fitur baru secara aman, dan menjaga kerahasiaan data.",
+        "Menyerahkan seluruh pekerjaan digital kepada rekan yang lebih muda.",
+        "Mengabaikan protokol keamanan agar pekerjaan cepat selesai."
+      ]
+    },
+    {
+      "id": "TO02-TKP-035",
+      "number": 100,
+      "subtest": "TKP",
+      "materi": "Profesionalisme",
+      "topic": "Profesionalisme",
+      "difficulty": "Menengah",
+      "question": "Zahra bertugas di perpustakaan daerah yang baru memindahkan katalog ke aplikasi daring. Ia menemukan sekitar 300 judul buku tercatat dengan nomor rak yang salah, sehingga pengunjung sering gagal menemukan buku. Data itu dimasukkan oleh tim pada masa pemindahan. Zahra memiliki akses untuk menyunting katalog. Sikap yang paling tepat dilakukan Zahra adalah …",
+      "options": [
+        "Melaporkan temuan itu kepada kepala perpustakaan, lalu menunggu siapa yang ditunjuk memperbaiki.",
+        "Menyunting sendiri nomor rak 300 judul itu satu per satu sampai semuanya benar.",
+        "Membiarkannya karena kesalahan itu dibuat tim lain pada masa pemindahan data.",
+        "Memasang pengumuman agar pengunjung bertanya ke petugas bila buku tidak ditemukan di rak.",
+        "Memperbaiki nomor rak yang salah sambil mengajak tim mencocokkan ulang seluruh data rak."
+      ]
+    },
+    {
+      "id": "TO02-TKP-036",
+      "number": 101,
+      "subtest": "TKP",
+      "materi": "Antiradikalisme",
+      "topic": "Antiradikalisme",
+      "difficulty": "HOTS",
+      "question": "Dalam skenario Antiradikalisme #408 di kantor imigrasi, Gita menghadapi situasi ketika muncul ajakan tertutup di lingkungan kerja yang merendahkan konsensus kebangsaan. Sikap terbaik yang seharusnya diambil adalah …",
+      "options": [
+        "Meluruskan narasi keliru secara santun berdasarkan fakta resmi.",
+        "Membiarkan ajakan tersebut demi menjaga perasaan rekan.",
+        "Memilih diam agar tidak terlibat dalam perdebatan.",
+        "Mengingatkan secara umum pentingnya netralitas dan toleransi.",
+        "Menegaskan komitmen pada pancasila dan uud 1945 secara tenang serta melapor ke pihak berwenang."
+      ]
+    },
+    {
+      "id": "TO02-TKP-037",
+      "number": 102,
+      "subtest": "TKP",
+      "materi": "Pelayanan Publik",
+      "topic": "Pelayanan Publik",
+      "difficulty": "Mudah",
+      "question": "Dalam skenario Pelayanan Publik #409 di balai pengawas pangan, Joko menghadapi situasi ketika warga mengalami kendala teknis saat mengurus dokumen penting. Sikap terbaik yang seharusnya diambil adalah …",
+      "options": [
+        "Mengarahkan ke loket tepat disertai penjelasan alur yang mudah dipahami.",
+        "Menyuruh warga kembali pada hari kerja berikutnya.",
+        "Segera mendampingi warga secara ramah, memeriksa inti kendala, dan menuntaskan layanan sesuai sop.",
+        "Menyatakan masalah di luar kewenangan tanpa memberikan solusi.",
+        "Meminta warga menunggu sampai antrean berkurang."
+      ]
+    },
+    {
+      "id": "TO02-TKP-038",
+      "number": 103,
+      "subtest": "TKP",
+      "materi": "Jejaring Kerja",
+      "topic": "Jejaring Kerja",
+      "difficulty": "Menengah",
+      "question": "Dalam skenario Jejaring Kerja #410 di pemerintah kabupaten, Mahesa menghadapi situasi ketika terjadi perbedaan jadwal dan data antardivisi menjelang tenggat laporan bersama. Sikap terbaik yang seharusnya diambil adalah …",
+      "options": [
+        "Menghubungi koordinator tiap divisi agar mencapai titik temu.",
+        "Menjalankan bagian sendiri sambil menunggu divisi lain selesai.",
+        "Tetap memakai rencana sendiri tanpa melibatkan divisi terkait.",
+        "Menginisiasi diskusi terbuka berbasis data untuk menyepakati langkah tindak lanjut terpadu.",
+        "Menyerahkan persoalan sepenuhnya kepada atasan tanpa usulan."
+      ]
+    },
+    {
+      "id": "TO02-TKP-039",
+      "number": 104,
+      "subtest": "TKP",
+      "materi": "Sosial Budaya",
+      "topic": "Sosial Budaya",
+      "difficulty": "Sulit",
+      "question": "Dalam skenario Sosial Budaya #411 di dinas kesehatan, Putri menghadapi situasi ketika terdapat perbedaan kebiasaan komunikasi antarpegawai dari latar budaya berbeda. Sikap terbaik yang seharusnya diambil adalah …",
+      "options": [
+        "Bersikap netral tanpa terlibat aktif dalam penyelarasan.",
+        "Meminta rekan lain langsung mengikuti kebiasaan anda.",
+        "Menghindari kerja sama dengan rekan berbeda latar belakang.",
+        "Mendengarkan sudut pandang rekan sebelum mengambil keputusan.",
+        "Menghormati norma setempat dan menyesuaikan gaya komunikasi secara empatik serta inklusif."
+      ]
+    },
+    {
+      "id": "TO02-TKP-040",
+      "number": 105,
+      "subtest": "TKP",
+      "materi": "Adaptasi TIK",
+      "topic": "Adaptasi TIK",
+      "difficulty": "HOTS",
+      "question": "Dalam skenario Adaptasi TIK #412 di inspektorat daerah, Vina menghadapi situasi ketika diterapkan pembaruan aplikasi kerja dan protokol keamanan data baru. Sikap terbaik yang seharusnya diambil adalah …",
+      "options": [
+        "Mengabaikan protokol keamanan agar pekerjaan cepat selesai.",
+        "Tetap memakai cara manual hingga seluruh rekan beralih.",
+        "Menguji fitur baru secara bertahap sembari berkonsultasi dengan tim ti.",
+        "Menyerahkan seluruh pekerjaan digital kepada rekan yang lebih muda.",
+        "Mempelajari panduan resmi, segera menerapkan fitur baru secara aman, dan menjaga kerahasiaan data."
+      ]
+    },
+    {
+      "id": "TO02-TKP-041",
+      "number": 106,
+      "subtest": "TKP",
+      "materi": "Profesionalisme",
+      "topic": "Profesionalisme",
+      "difficulty": "Menengah",
+      "question": "Bening, ahli gizi program makan sekolah, sudah mengirim laporan bulanan yang menyatakan semua menu memenuhi standar. Hari ini hasil uji laboratorium keluar. Menu di dua sekolah ternyata kekurangan protein. Laporan itu akan dipakai dinas untuk rapat evaluasi pekan depan. Sikap yang paling tepat dilakukan Bening adalah …",
+      "options": [
+        "Menunggu dinas menanyakan hasil uji sebelum memutuskan perlu tidaknya ralat laporan.",
+        "Membiarkan laporan apa adanya karena selisih protein di dua sekolah dianggap kecil.",
+        "Memberi tahu dinas tentang hasil uji dan berjanji menyusulkan rencana perbaikan menu setelah rapat.",
+        "Mengirim ralat laporan beserta hasil uji dan rencana perbaikan menu di kedua sekolah.",
+        "Memperbaiki menu kedua sekolah mulai besok tanpa mengubah laporan yang sudah terkirim."
+      ]
+    },
+    {
+      "id": "TO02-TKP-042",
+      "number": 107,
+      "subtest": "TKP",
+      "materi": "Antiradikalisme",
+      "topic": "Antiradikalisme",
+      "difficulty": "Menengah",
+      "question": "Dalam skenario Antiradikalisme #413 di rumah sakit umum daerah, Zahra menghadapi situasi ketika muncul ajakan tertutup di lingkungan kerja yang merendahkan konsensus kebangsaan. Sikap terbaik yang seharusnya diambil adalah …",
+      "options": [
+        "Membiarkan ajakan tersebut demi menjaga perasaan rekan.",
+        "Meluruskan narasi keliru secara santun berdasarkan fakta resmi.",
+        "Memilih diam agar tidak terlibat dalam perdebatan.",
+        "Menegaskan komitmen pada pancasila dan uud 1945 secara tenang serta melapor ke pihak berwenang.",
+        "Mengingatkan secara umum pentingnya netralitas dan toleransi."
+      ]
+    },
+    {
+      "id": "TO02-TKP-043",
+      "number": 108,
+      "subtest": "TKP",
+      "materi": "Pelayanan Publik",
+      "topic": "Pelayanan Publik",
+      "difficulty": "Sulit",
+      "question": "Dalam skenario Pelayanan Publik #414 di dinas komunikasi dan informatika, Rizal menghadapi situasi ketika warga mengalami kendala teknis saat mengurus dokumen penting. Sikap terbaik yang seharusnya diambil adalah …",
+      "options": [
+        "Mengarahkan ke loket tepat disertai penjelasan alur yang mudah dipahami.",
+        "Segera mendampingi warga secara ramah, memeriksa inti kendala, dan menuntaskan layanan sesuai sop.",
+        "Menyatakan masalah di luar kewenangan tanpa memberikan solusi.",
+        "Meminta warga menunggu sampai antrean berkurang.",
+        "Menyuruh warga kembali pada hari kerja berikutnya."
+      ]
+    },
+    {
+      "id": "TO02-TKP-044",
+      "number": 109,
+      "subtest": "TKP",
+      "materi": "Jejaring Kerja",
+      "topic": "Jejaring Kerja",
+      "difficulty": "HOTS",
+      "question": "Dalam skenario Jejaring Kerja #415 di dinas pariwisata, Sari menghadapi situasi ketika terjadi perbedaan jadwal dan data antardivisi menjelang tenggat laporan bersama. Sikap terbaik yang seharusnya diambil adalah …",
+      "options": [
+        "Menghubungi koordinator tiap divisi agar mencapai titik temu.",
+        "Tetap memakai rencana sendiri tanpa melibatkan divisi terkait.",
+        "Menyerahkan persoalan sepenuhnya kepada atasan tanpa usulan.",
+        "Menginisiasi diskusi terbuka berbasis data untuk menyepakati langkah tindak lanjut terpadu.",
+        "Menjalankan bagian sendiri sambil menunggu divisi lain selesai."
+      ]
+    },
+    {
+      "id": "TO02-TKP-045",
+      "number": 110,
+      "subtest": "TKP",
+      "materi": "Sosial Budaya",
+      "topic": "Sosial Budaya",
+      "difficulty": "Mudah",
+      "question": "Dalam skenario Sosial Budaya #416 di satuan kerja perbatasan, Citra menghadapi situasi ketika terdapat perbedaan kebiasaan komunikasi antarpegawai dari latar budaya berbeda. Sikap terbaik yang seharusnya diambil adalah …",
+      "options": [
+        "Menghindari kerja sama dengan rekan berbeda latar belakang.",
+        "Menghormati norma setempat dan menyesuaikan gaya komunikasi secara empatik serta inklusif.",
+        "Mendengarkan sudut pandang rekan sebelum mengambil keputusan.",
+        "Meminta rekan lain langsung mengikuti kebiasaan anda.",
+        "Bersikap netral tanpa terlibat aktif dalam penyelarasan."
+      ]
+    }
+  ]
+}

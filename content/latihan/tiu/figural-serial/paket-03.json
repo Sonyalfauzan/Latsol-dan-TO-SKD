@@ -1,0 +1,868 @@
+{
+  "packageId": "LAT-TIU-figural-serial-P03",
+  "subtest": "TIU",
+  "materi": "Figural Serial",
+  "difficulty": "Mudah",
+  "questions": [
+    {
+      "id": "LAT-TIU-FIGS-P03-01",
+      "subtest": "TIU",
+      "materi": "Figural Serial",
+      "topic": "Kemampuan Figural — Serial",
+      "difficulty": "Mudah",
+      "question": "Perhatikan urutan pola visual berikut (#1518). Gambar yang tepat melengkapi kotak (?) adalah …",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/LAT-TIU-FIGS-P03-01.svg",
+        "type": "serial",
+        "frames": [
+          {
+            "s": "circle",
+            "r": 180,
+            "f": "none",
+            "d": 0,
+            "c": "#be123c"
+          },
+          {
+            "s": "circle",
+            "r": 315,
+            "f": "none",
+            "d": 0,
+            "c": "#be123c"
+          },
+          {
+            "s": "circle",
+            "r": 90,
+            "f": "none",
+            "d": 0,
+            "c": "#be123c"
+          },
+          {
+            "s": "circle",
+            "r": 225,
+            "f": "none",
+            "d": 0,
+            "c": "#be123c"
+          }
+        ],
+        "opts": [
+          {
+            "s": "circle",
+            "r": 90,
+            "f": "none",
+            "d": 0,
+            "c": "#be123c"
+          },
+          {
+            "s": "circle",
+            "r": 180,
+            "f": "none",
+            "d": 0,
+            "c": "#be123c"
+          },
+          {
+            "s": "square",
+            "r": 0,
+            "f": "none",
+            "d": 0,
+            "c": "#be123c"
+          },
+          {
+            "s": "circle",
+            "r": 45,
+            "f": "none",
+            "d": 0,
+            "c": "#be123c"
+          },
+          {
+            "s": "circle",
+            "r": 0,
+            "f": "none",
+            "d": 0,
+            "c": "#be123c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LAT-TIU-FIGS-P03-02",
+      "subtest": "TIU",
+      "materi": "Figural Serial",
+      "topic": "Kemampuan Figural — Serial",
+      "difficulty": "Mudah",
+      "question": "Perhatikan urutan pola visual berikut (#1519). Gambar yang tepat melengkapi kotak (?) adalah …",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/LAT-TIU-FIGS-P03-02.svg",
+        "type": "serial",
+        "frames": [
+          {
+            "s": "square",
+            "r": 210,
+            "f": "solid",
+            "d": 0,
+            "c": "#4338ca"
+          },
+          {
+            "s": "square",
+            "r": 345,
+            "f": "solid",
+            "d": 0,
+            "c": "#4338ca"
+          },
+          {
+            "s": "square",
+            "r": 120,
+            "f": "solid",
+            "d": 0,
+            "c": "#4338ca"
+          },
+          {
+            "s": "square",
+            "r": 255,
+            "f": "solid",
+            "d": 0,
+            "c": "#4338ca"
+          }
+        ],
+        "opts": [
+          {
+            "s": "tri",
+            "r": 30,
+            "f": "solid",
+            "d": 0,
+            "c": "#4338ca"
+          },
+          {
+            "s": "square",
+            "r": 30,
+            "f": "solid",
+            "d": 0,
+            "c": "#4338ca"
+          },
+          {
+            "s": "square",
+            "r": 75,
+            "f": "solid",
+            "d": 0,
+            "c": "#4338ca"
+          },
+          {
+            "s": "square",
+            "r": 210,
+            "f": "solid",
+            "d": 0,
+            "c": "#4338ca"
+          },
+          {
+            "s": "square",
+            "r": 120,
+            "f": "solid",
+            "d": 0,
+            "c": "#4338ca"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LAT-TIU-FIGS-P03-03",
+      "subtest": "TIU",
+      "materi": "Figural Serial",
+      "topic": "Kemampuan Figural — Serial",
+      "difficulty": "Mudah",
+      "question": "Perhatikan urutan pola visual berikut (#1520). Gambar yang tepat melengkapi kotak (?) adalah …",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/LAT-TIU-FIGS-P03-03.svg",
+        "type": "serial",
+        "frames": [
+          {
+            "s": "tri",
+            "r": 240,
+            "f": "hatch",
+            "d": 0,
+            "c": "#1e40af"
+          },
+          {
+            "s": "tri",
+            "r": 285,
+            "f": "hatch",
+            "d": 0,
+            "c": "#1e40af"
+          },
+          {
+            "s": "tri",
+            "r": 330,
+            "f": "hatch",
+            "d": 0,
+            "c": "#1e40af"
+          },
+          {
+            "s": "tri",
+            "r": 15,
+            "f": "hatch",
+            "d": 0,
+            "c": "#1e40af"
+          }
+        ],
+        "opts": [
+          {
+            "s": "diamond",
+            "r": 60,
+            "f": "hatch",
+            "d": 0,
+            "c": "#1e40af"
+          },
+          {
+            "s": "tri",
+            "r": 60,
+            "f": "hatch",
+            "d": 0,
+            "c": "#1e40af"
+          },
+          {
+            "s": "tri",
+            "r": 105,
+            "f": "hatch",
+            "d": 0,
+            "c": "#1e40af"
+          },
+          {
+            "s": "tri",
+            "r": 150,
+            "f": "hatch",
+            "d": 0,
+            "c": "#1e40af"
+          },
+          {
+            "s": "tri",
+            "r": 240,
+            "f": "hatch",
+            "d": 0,
+            "c": "#1e40af"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LAT-TIU-FIGS-P03-04",
+      "subtest": "TIU",
+      "materi": "Figural Serial",
+      "topic": "Kemampuan Figural — Serial",
+      "difficulty": "Mudah",
+      "question": "Perhatikan urutan pola visual berikut (#1521). Gambar yang tepat melengkapi kotak (?) adalah …",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/LAT-TIU-FIGS-P03-04.svg",
+        "type": "serial",
+        "frames": [
+          {
+            "s": "diamond",
+            "r": 270,
+            "f": "none",
+            "d": 0,
+            "c": "#0f766e"
+          },
+          {
+            "s": "diamond",
+            "r": 45,
+            "f": "none",
+            "d": 0,
+            "c": "#0f766e"
+          },
+          {
+            "s": "diamond",
+            "r": 180,
+            "f": "none",
+            "d": 0,
+            "c": "#0f766e"
+          },
+          {
+            "s": "diamond",
+            "r": 315,
+            "f": "none",
+            "d": 0,
+            "c": "#0f766e"
+          }
+        ],
+        "opts": [
+          {
+            "s": "diamond",
+            "r": 90,
+            "f": "none",
+            "d": 0,
+            "c": "#0f766e"
+          },
+          {
+            "s": "pent",
+            "r": 90,
+            "f": "none",
+            "d": 0,
+            "c": "#0f766e"
+          },
+          {
+            "s": "diamond",
+            "r": 270,
+            "f": "none",
+            "d": 0,
+            "c": "#0f766e"
+          },
+          {
+            "s": "diamond",
+            "r": 135,
+            "f": "none",
+            "d": 0,
+            "c": "#0f766e"
+          },
+          {
+            "s": "diamond",
+            "r": 180,
+            "f": "none",
+            "d": 0,
+            "c": "#0f766e"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LAT-TIU-FIGS-P03-05",
+      "subtest": "TIU",
+      "materi": "Figural Serial",
+      "topic": "Kemampuan Figural — Serial",
+      "difficulty": "Mudah",
+      "question": "Perhatikan urutan pola visual berikut (#1522). Gambar yang tepat melengkapi kotak (?) adalah …",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/LAT-TIU-FIGS-P03-05.svg",
+        "type": "serial",
+        "frames": [
+          {
+            "s": "pent",
+            "r": 300,
+            "f": "solid",
+            "d": 0,
+            "c": "#b45309"
+          },
+          {
+            "s": "pent",
+            "r": 0,
+            "f": "solid",
+            "d": 0,
+            "c": "#b45309"
+          },
+          {
+            "s": "pent",
+            "r": 60,
+            "f": "solid",
+            "d": 0,
+            "c": "#b45309"
+          },
+          {
+            "s": "pent",
+            "r": 120,
+            "f": "solid",
+            "d": 0,
+            "c": "#b45309"
+          }
+        ],
+        "opts": [
+          {
+            "s": "star",
+            "r": 180,
+            "f": "solid",
+            "d": 0,
+            "c": "#b45309"
+          },
+          {
+            "s": "pent",
+            "r": 270,
+            "f": "solid",
+            "d": 0,
+            "c": "#b45309"
+          },
+          {
+            "s": "pent",
+            "r": 180,
+            "f": "solid",
+            "d": 0,
+            "c": "#b45309"
+          },
+          {
+            "s": "pent",
+            "r": 225,
+            "f": "solid",
+            "d": 0,
+            "c": "#b45309"
+          },
+          {
+            "s": "pent",
+            "r": 0,
+            "f": "solid",
+            "d": 0,
+            "c": "#b45309"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LAT-TIU-FIGS-P03-06",
+      "subtest": "TIU",
+      "materi": "Figural Serial",
+      "topic": "Kemampuan Figural — Serial",
+      "difficulty": "Mudah",
+      "question": "Perhatikan urutan pola visual berikut (#1523). Gambar yang tepat melengkapi kotak (?) adalah …",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/LAT-TIU-FIGS-P03-06.svg",
+        "type": "serial",
+        "frames": [
+          {
+            "s": "star",
+            "r": 330,
+            "f": "hatch",
+            "d": 0,
+            "c": "#be123c"
+          },
+          {
+            "s": "star",
+            "r": 30,
+            "f": "hatch",
+            "d": 0,
+            "c": "#be123c"
+          },
+          {
+            "s": "star",
+            "r": 90,
+            "f": "hatch",
+            "d": 0,
+            "c": "#be123c"
+          },
+          {
+            "s": "star",
+            "r": 150,
+            "f": "hatch",
+            "d": 0,
+            "c": "#be123c"
+          }
+        ],
+        "opts": [
+          {
+            "s": "star",
+            "r": 255,
+            "f": "hatch",
+            "d": 0,
+            "c": "#be123c"
+          },
+          {
+            "s": "star",
+            "r": 300,
+            "f": "hatch",
+            "d": 0,
+            "c": "#be123c"
+          },
+          {
+            "s": "circle",
+            "r": 210,
+            "f": "hatch",
+            "d": 0,
+            "c": "#be123c"
+          },
+          {
+            "s": "star",
+            "r": 30,
+            "f": "hatch",
+            "d": 0,
+            "c": "#be123c"
+          },
+          {
+            "s": "star",
+            "r": 210,
+            "f": "hatch",
+            "d": 0,
+            "c": "#be123c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LAT-TIU-FIGS-P03-07",
+      "subtest": "TIU",
+      "materi": "Figural Serial",
+      "topic": "Kemampuan Figural — Serial",
+      "difficulty": "Mudah",
+      "question": "Perhatikan urutan pola visual berikut (#1524). Gambar yang tepat melengkapi kotak (?) adalah …",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/LAT-TIU-FIGS-P03-07.svg",
+        "type": "serial",
+        "frames": [
+          {
+            "s": "circle",
+            "r": 0,
+            "f": "none",
+            "d": 0,
+            "c": "#4338ca"
+          },
+          {
+            "s": "circle",
+            "r": 90,
+            "f": "none",
+            "d": 0,
+            "c": "#4338ca"
+          },
+          {
+            "s": "circle",
+            "r": 180,
+            "f": "none",
+            "d": 0,
+            "c": "#4338ca"
+          },
+          {
+            "s": "circle",
+            "r": 270,
+            "f": "none",
+            "d": 0,
+            "c": "#4338ca"
+          }
+        ],
+        "opts": [
+          {
+            "s": "circle",
+            "r": 45,
+            "f": "none",
+            "d": 0,
+            "c": "#4338ca"
+          },
+          {
+            "s": "circle",
+            "r": 180,
+            "f": "none",
+            "d": 0,
+            "c": "#4338ca"
+          },
+          {
+            "s": "circle",
+            "r": 90,
+            "f": "none",
+            "d": 0,
+            "c": "#4338ca"
+          },
+          {
+            "s": "circle",
+            "r": 0,
+            "f": "none",
+            "d": 0,
+            "c": "#4338ca"
+          },
+          {
+            "s": "square",
+            "r": 0,
+            "f": "none",
+            "d": 0,
+            "c": "#4338ca"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LAT-TIU-FIGS-P03-08",
+      "subtest": "TIU",
+      "materi": "Figural Serial",
+      "topic": "Kemampuan Figural — Serial",
+      "difficulty": "Mudah",
+      "question": "Perhatikan urutan pola visual berikut (#1525). Gambar yang tepat melengkapi kotak (?) adalah …",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/LAT-TIU-FIGS-P03-08.svg",
+        "type": "serial",
+        "frames": [
+          {
+            "s": "square",
+            "r": 30,
+            "f": "solid",
+            "d": 0,
+            "c": "#1e40af"
+          },
+          {
+            "s": "square",
+            "r": 90,
+            "f": "solid",
+            "d": 0,
+            "c": "#1e40af"
+          },
+          {
+            "s": "square",
+            "r": 150,
+            "f": "solid",
+            "d": 0,
+            "c": "#1e40af"
+          },
+          {
+            "s": "square",
+            "r": 210,
+            "f": "solid",
+            "d": 0,
+            "c": "#1e40af"
+          }
+        ],
+        "opts": [
+          {
+            "s": "square",
+            "r": 315,
+            "f": "solid",
+            "d": 0,
+            "c": "#1e40af"
+          },
+          {
+            "s": "tri",
+            "r": 270,
+            "f": "solid",
+            "d": 0,
+            "c": "#1e40af"
+          },
+          {
+            "s": "square",
+            "r": 0,
+            "f": "solid",
+            "d": 0,
+            "c": "#1e40af"
+          },
+          {
+            "s": "square",
+            "r": 270,
+            "f": "solid",
+            "d": 0,
+            "c": "#1e40af"
+          },
+          {
+            "s": "square",
+            "r": 90,
+            "f": "solid",
+            "d": 0,
+            "c": "#1e40af"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LAT-TIU-FIGS-P03-09",
+      "subtest": "TIU",
+      "materi": "Figural Serial",
+      "topic": "Kemampuan Figural — Serial",
+      "difficulty": "Mudah",
+      "question": "Perhatikan urutan pola visual berikut (#1526). Gambar yang tepat melengkapi kotak (?) adalah …",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/LAT-TIU-FIGS-P03-09.svg",
+        "type": "serial",
+        "frames": [
+          {
+            "s": "circle",
+            "r": 315,
+            "f": "hatch",
+            "d": 1,
+            "c": "#0369a1"
+          },
+          {
+            "s": "circle",
+            "r": 345,
+            "f": "solid",
+            "d": 2,
+            "c": "#0369a1"
+          },
+          {
+            "s": "circle",
+            "r": 15,
+            "f": "outline",
+            "d": 3,
+            "c": "#0369a1"
+          },
+          {
+            "s": "circle",
+            "r": 45,
+            "f": "hatch",
+            "d": 4,
+            "c": "#0369a1"
+          }
+        ],
+        "opts": [
+          {
+            "s": "square",
+            "r": 75,
+            "f": "solid",
+            "d": 5,
+            "c": "#0369a1"
+          },
+          {
+            "s": "circle",
+            "r": 165,
+            "f": "solid",
+            "d": 5,
+            "c": "#0369a1"
+          },
+          {
+            "s": "circle",
+            "r": 75,
+            "f": "solid",
+            "d": 4,
+            "c": "#0369a1"
+          },
+          {
+            "s": "circle",
+            "r": 75,
+            "f": "hatch",
+            "d": 5,
+            "c": "#0369a1"
+          },
+          {
+            "s": "circle",
+            "r": 75,
+            "f": "solid",
+            "d": 5,
+            "c": "#0369a1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LAT-TIU-FIGS-P03-10",
+      "subtest": "TIU",
+      "materi": "Figural Serial",
+      "topic": "Kemampuan Figural — Serial",
+      "difficulty": "Mudah",
+      "question": "Perhatikan urutan pola visual berikut (#1527). Gambar yang tepat melengkapi kotak (?) adalah …",
+      "options": [
+        "Gambar A",
+        "Gambar B",
+        "Gambar C",
+        "Gambar D",
+        "Gambar E"
+      ],
+      "figural": {
+        "asset": "content/assets/figural/LAT-TIU-FIGS-P03-10.svg",
+        "type": "serial",
+        "frames": [
+          {
+            "s": "circle",
+            "r": 225,
+            "f": "solid",
+            "d": 0,
+            "c": "#1e40af"
+          },
+          {
+            "s": "circle",
+            "r": 300,
+            "f": "outline",
+            "d": 1,
+            "c": "#1e40af"
+          },
+          {
+            "s": "circle",
+            "r": 15,
+            "f": "hatch",
+            "d": 2,
+            "c": "#1e40af"
+          },
+          {
+            "s": "circle",
+            "r": 90,
+            "f": "solid",
+            "d": 3,
+            "c": "#1e40af"
+          }
+        ],
+        "opts": [
+          {
+            "s": "circle",
+            "r": 165,
+            "f": "outline",
+            "d": 3,
+            "c": "#1e40af"
+          },
+          {
+            "s": "circle",
+            "r": 165,
+            "f": "outline",
+            "d": 4,
+            "c": "#1e40af"
+          },
+          {
+            "s": "square",
+            "r": 165,
+            "f": "outline",
+            "d": 4,
+            "c": "#1e40af"
+          },
+          {
+            "s": "circle",
+            "r": 255,
+            "f": "outline",
+            "d": 4,
+            "c": "#1e40af"
+          },
+          {
+            "s": "circle",
+            "r": 165,
+            "f": "solid",
+            "d": 4,
+            "c": "#1e40af"
+          }
+        ]
+      }
+    }
+  ]
+}

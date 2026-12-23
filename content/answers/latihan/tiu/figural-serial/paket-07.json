@@ -1,0 +1,145 @@
+{
+  "packageId": "LAT-TIU-figural-serial-P07",
+  "answers": [
+    {
+      "id": "LAT-TIU-FIGS-P07-01",
+      "answerIndex": 4,
+      "answerLetter": "E",
+      "explanation": "Tiap langkah bentuk berputar +105°, isian bergeser siklis (penuh→arsir→kosong), dan jumlah titik berputar mod 6. Gambar ke-5 tepat: lingkaran, rotasi 255°, isian kosong, 4 titik.",
+      "optionExplanations": [
+        "Gambar A keliru karena jumlah titiknya 3 (seharusnya 4).",
+        "Gambar B keliru karena bentuknya persegi (seharusnya lingkaran).",
+        "Gambar C keliru karena isiannya penuh (seharusnya kosong).",
+        "Gambar D keliru karena sudut rotasinya 345° (seharusnya 255°).",
+        "Gambar E tepat: memenuhi seluruh aturan sekaligus (lingkaran, rotasi 255°, isian kosong, 4 titik)."
+      ],
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+    },
+    {
+      "id": "LAT-TIU-FIGS-P07-02",
+      "answerIndex": 1,
+      "answerLetter": "B",
+      "explanation": "Pola berputar +135° searah jarum jam pada tiap langkah sehingga posisi kelima berada pada 150°. Jadi pada Gambar B, kombinasi akhir harus memiliki sudut 150° dengan 0 titik; opsi lain gugur karena salah satu atributnya meleset.",
+      "optionExplanations": [
+        "Gambar A keliru karena sudut rotasinya 240° (seharusnya 150°).",
+        "Gambar B tepat: memenuhi keempat aturan sekaligus (rotasi 150°, 0 titik).",
+        "Gambar C keliru karena sudut rotasinya 195° (seharusnya 150°).",
+        "Gambar D keliru karena bentuknya lingkaran (seharusnya bintang).",
+        "Gambar E keliru karena sudut rotasinya 330° (seharusnya 150°)."
+      ],
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+    },
+    {
+      "id": "LAT-TIU-FIGS-P07-03",
+      "answerIndex": 0,
+      "answerLetter": "A",
+      "explanation": "Pola berputar +45° searah jarum jam pada tiap langkah sehingga posisi kelima berada pada 180°. Jadi pada Gambar A, kombinasi akhir harus memiliki sudut 180° dengan 0 titik; opsi lain gugur karena salah satu atributnya meleset.",
+      "optionExplanations": [
+        "Gambar A tepat: memenuhi keempat aturan sekaligus (rotasi 180°, 0 titik).",
+        "Gambar B keliru karena sudut rotasinya 225° (seharusnya 180°).",
+        "Gambar C keliru karena sudut rotasinya 270° (seharusnya 180°).",
+        "Gambar D keliru karena bentuknya persegi (seharusnya lingkaran).",
+        "Gambar E keliru karena sudut rotasinya 0° (seharusnya 180°)."
+      ],
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+    },
+    {
+      "id": "LAT-TIU-FIGS-P07-04",
+      "answerIndex": 1,
+      "answerLetter": "B",
+      "explanation": "Pola berputar +90° searah jarum jam pada tiap langkah sehingga posisi kelima berada pada 30°. Jadi pada Gambar B, kombinasi akhir harus memiliki sudut 30° dengan 0 titik; opsi lain gugur karena salah satu atributnya meleset.",
+      "optionExplanations": [
+        "Gambar A keliru karena bentuknya segitiga (seharusnya persegi).",
+        "Gambar B tepat: memenuhi keempat aturan sekaligus (rotasi 30°, 0 titik).",
+        "Gambar C keliru karena sudut rotasinya 210° (seharusnya 30°).",
+        "Gambar D keliru karena sudut rotasinya 120° (seharusnya 30°).",
+        "Gambar E keliru karena sudut rotasinya 75° (seharusnya 30°)."
+      ],
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+    },
+    {
+      "id": "LAT-TIU-FIGS-P07-05",
+      "answerIndex": 4,
+      "answerLetter": "E",
+      "explanation": "Pola berputar +45° searah jarum jam pada tiap langkah sehingga posisi kelima berada pada 240°. Jadi pada Gambar E, kombinasi akhir harus memiliki sudut 240° dengan 0 titik; opsi lain gugur karena salah satu atributnya meleset.",
+      "optionExplanations": [
+        "Gambar A keliru karena sudut rotasinya 285° (seharusnya 240°).",
+        "Gambar B keliru karena sudut rotasinya 330° (seharusnya 240°).",
+        "Gambar C keliru karena sudut rotasinya 60° (seharusnya 240°).",
+        "Gambar D keliru karena bentuknya belah ketupat (seharusnya segitiga).",
+        "Gambar E tepat: memenuhi keempat aturan sekaligus (rotasi 240°, 0 titik)."
+      ],
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+    },
+    {
+      "id": "LAT-TIU-FIGS-P07-06",
+      "answerIndex": 0,
+      "answerLetter": "A",
+      "explanation": "Pola berputar +90° searah jarum jam pada tiap langkah sehingga posisi kelima berada pada 90°. Jadi pada Gambar A, kombinasi akhir harus memiliki sudut 90° dengan 0 titik; opsi lain gugur karena salah satu atributnya meleset.",
+      "optionExplanations": [
+        "Gambar A tepat: memenuhi keempat aturan sekaligus (rotasi 90°, 0 titik).",
+        "Gambar B keliru karena sudut rotasinya 135° (seharusnya 90°).",
+        "Gambar C keliru karena bentuknya segilima (seharusnya belah ketupat).",
+        "Gambar D keliru karena sudut rotasinya 180° (seharusnya 90°).",
+        "Gambar E keliru karena sudut rotasinya 270° (seharusnya 90°)."
+      ],
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+    },
+    {
+      "id": "LAT-TIU-FIGS-P07-07",
+      "answerIndex": 4,
+      "answerLetter": "E",
+      "explanation": "Tiap langkah bentuk berputar +135°, isian bergeser siklis (penuh→arsir→kosong), dan jumlah titik berputar mod 6. Gambar ke-5 tepat: segilima, rotasi 75°, isian penuh, 1 titik.",
+      "optionExplanations": [
+        "Gambar A keliru karena isiannya arsir (seharusnya penuh).",
+        "Gambar B keliru karena sudut rotasinya 165° (seharusnya 75°).",
+        "Gambar C keliru karena bentuknya persegi (seharusnya segilima).",
+        "Gambar D keliru karena jumlah titiknya 0 (seharusnya 1).",
+        "Gambar E tepat: memenuhi seluruh aturan sekaligus (segilima, rotasi 75°, isian penuh, 1 titik)."
+      ],
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+    },
+    {
+      "id": "LAT-TIU-FIGS-P07-08",
+      "answerIndex": 2,
+      "answerLetter": "C",
+      "explanation": "Pola berputar +45° searah jarum jam pada tiap langkah sehingga posisi kelima berada pada 330°. Jadi pada Gambar C, kombinasi akhir harus memiliki sudut 330° dengan 0 titik; opsi lain gugur karena salah satu atributnya meleset.",
+      "optionExplanations": [
+        "Gambar A keliru karena sudut rotasinya 60° (seharusnya 330°).",
+        "Gambar B keliru karena bentuknya lingkaran (seharusnya bintang).",
+        "Gambar C tepat: memenuhi keempat aturan sekaligus (rotasi 330°, 0 titik).",
+        "Gambar D keliru karena sudut rotasinya 150° (seharusnya 330°).",
+        "Gambar E keliru karena sudut rotasinya 15° (seharusnya 330°)."
+      ],
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+    },
+    {
+      "id": "LAT-TIU-FIGS-P07-09",
+      "answerIndex": 2,
+      "answerLetter": "C",
+      "explanation": "Tiap langkah bentuk berputar +15°, isian bergeser siklis (penuh→arsir→kosong), dan jumlah titik berputar mod 6. Gambar ke-5 tepat: persegi, rotasi 60°, isian arsir, 4 titik.",
+      "optionExplanations": [
+        "Gambar A keliru karena sudut rotasinya 150° (seharusnya 60°).",
+        "Gambar B keliru karena bentuknya belah ketupat (seharusnya persegi).",
+        "Gambar C tepat: memenuhi seluruh aturan sekaligus (persegi, rotasi 60°, isian arsir, 4 titik).",
+        "Gambar D keliru karena jumlah titiknya 3 (seharusnya 4).",
+        "Gambar E keliru karena isiannya penuh (seharusnya arsir)."
+      ],
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+    },
+    {
+      "id": "LAT-TIU-FIGS-P07-10",
+      "answerIndex": 4,
+      "answerLetter": "E",
+      "explanation": "Pola berputar +60° searah jarum jam pada tiap langkah sehingga posisi kelima berada pada 90°. Jadi pada Gambar E, kombinasi akhir harus memiliki sudut 90° dengan 0 titik; opsi lain gugur karena salah satu atributnya meleset.",
+      "optionExplanations": [
+        "Gambar A keliru karena sudut rotasinya 135° (seharusnya 90°).",
+        "Gambar B keliru karena sudut rotasinya 270° (seharusnya 90°).",
+        "Gambar C keliru karena bentuknya segitiga (seharusnya persegi).",
+        "Gambar D keliru karena sudut rotasinya 180° (seharusnya 90°).",
+        "Gambar E tepat: memenuhi keempat aturan sekaligus (rotasi 90°, 0 titik)."
+      ],
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+    }
+  ]
+}

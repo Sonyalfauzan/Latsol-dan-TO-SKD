@@ -1,0 +1,215 @@
+{
+  "packageId": "LAT-TKP-pelayanan-publik-P12",
+  "answers": [
+    {
+      "id": "LAT-TKP-PEL-P12-01",
+      "scores": [
+        3,
+        2,
+        1,
+        5,
+        4
+      ],
+      "bestIndex": 3,
+      "bestLetter": "D",
+      "explanation": "Pilih tindakan yang paling solutif, profesional, dan sesuai indikator Pelayanan Publik menurut kisi-kisi SKD CPNS.",
+      "optionExplanations": [
+        "Dilempar kepada warga.",
+        "Menunggu dan membuat warga bolak-balik lagi.",
+        "Melanggar wewenang.",
+        "Warga tidak perlu bolak-balik lagi, dan permintaan maaf disampaikan.",
+        "Sarana dipakai, tetapi waktunya belum pasti dan tanpa permintaan maaf."
+      ],
+      "tip": "Pejabat tidak di tempat: pakai tanda tangan elektronik, selesaikan hari itu, dan minta maaf."
+    },
+    {
+      "id": "LAT-TKP-PEL-P12-02",
+      "scores": [
+        2,
+        5,
+        1,
+        3,
+        4
+      ],
+      "bestIndex": 1,
+      "bestLetter": "B",
+      "explanation": "Pilih tindakan yang paling solutif, profesional, dan sesuai indikator Pelayanan Publik menurut kisi-kisi SKD CPNS.",
+      "optionExplanations": [
+        "Menunggu tanpa kepastian.",
+        "Warga dijawab, aduan sampai ke yang berwenang, dan ada kabar.",
+        "Menutup suara warga.",
+        "Dilempar kepada warga.",
+        "Dijawab dan diteruskan, tetapi warga tidak dikabari kelanjutannya."
+      ],
+      "tip": "Aduan salah alamat: jelaskan kewenangannya, teruskan ke pihak berwenang, kabari warga tindak lanjutnya."
+    },
+    {
+      "id": "LAT-TKP-PEL-P12-03",
+      "scores": [
+        3,
+        5,
+        1,
+        2,
+        4
+      ],
+      "bestIndex": 1,
+      "bestLetter": "B",
+      "explanation": "Pilih tindakan yang paling solutif, profesional, dan sesuai indikator Pelayanan Publik menurut kisi-kisi SKD CPNS.",
+      "optionExplanations": [
+        "Jalur sah dipakai, dan warga mendapat kepastian.",
+        "Menolak padahal ada jalur sah.",
+        "Jalur sah dipakai, tetapi warga belum diberi kepastian jam.",
+        "Dilempar kepada warga.",
+        "Menunggu tanpa kepastian."
+      ],
+      "tip": "Keperluan mendesak dan berkas lengkap: ajukan percepatan yang sah, beri jam ambil yang pasti."
+    },
+    {
+      "id": "LAT-TKP-PEL-P12-04",
+      "scores": [
+        3,
+        4,
+        1,
+        2,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Pilih tindakan yang paling solutif, profesional, dan sesuai indikator Pelayanan Publik menurut kisi-kisi SKD CPNS.",
+      "optionExplanations": [
+        "Dilempar ke orang lain.",
+        "Didata, tetapi bantuan tertunda padahal stok ada.",
+        "Menolak padahal ada aturan susulan.",
+        "Menunggu tanpa kepastian.",
+        "Didata dengan sah, dan langsung tertolong."
+      ],
+      "tip": "Korban belum terdata: data susulan saat itu juga, dan langsung beri bantuan darurat."
+    },
+    {
+      "id": "LAT-TKP-PEL-P12-05",
+      "scores": [
+        4,
+        5,
+        1,
+        3,
+        2
+      ],
+      "bestIndex": 1,
+      "bestLetter": "B",
+      "explanation": "Pilih tindakan yang paling solutif, profesional, dan sesuai indikator Pelayanan Publik menurut kisi-kisi SKD CPNS.",
+      "optionExplanations": [
+        "Terbuka, tetapi jalur sanggah tidak disampaikan.",
+        "Terbuka, dan warga tahu jalurnya bila tidak puas.",
+        "Menutup informasi yang menjadi hak warga.",
+        "Dilempar ke orang lain.",
+        "Tidak menjawab kebutuhannya."
+      ],
+      "tip": "Warga meminta alasan keputusan: jelaskan kriteria dengan terbuka, dan beri tahu jalur sanggah."
+    },
+    {
+      "id": "LAT-TKP-PEL-P12-06",
+      "scores": [
+        2,
+        3,
+        5,
+        1,
+        4
+      ],
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Pilih tindakan yang paling solutif, profesional, dan sesuai indikator Pelayanan Publik menurut kisi-kisi SKD CPNS.",
+      "optionExplanations": [
+        "Menunda tanpa kepastian.",
+        "Dilempar ke orang lain.",
+        "Dibantu langsung, paham isinya, dan tetap sah.",
+        "Melanggar aturan.",
+        "Dibantu dan sah, tetapi ia tidak tahu pasti isi yang ditulis."
+      ],
+      "tip": "Warga tidak bisa baca tulis: bantu mengisi, bacakan isinya, lalu minta cap jempolnya."
+    },
+    {
+      "id": "LAT-TKP-PEL-P12-07",
+      "scores": [
+        2,
+        4,
+        1,
+        5,
+        3
+      ],
+      "bestIndex": 3,
+      "bestLetter": "D",
+      "explanation": "Pilih tindakan yang paling solutif, profesional, dan sesuai indikator Pelayanan Publik menurut kisi-kisi SKD CPNS.",
+      "optionExplanations": [
+        "Yang mendesak ikut menunggu lama.",
+        "Cepat, tetapi yang mendesak tidak didahulukan.",
+        "Mengabaikan warga.",
+        "Yang mendesak didahulukan, dan semua warga cepat terjawab.",
+        "Bantuan dicari, tetapi pesan belum ditangani."
+      ],
+      "tip": "Pesan menumpuk: pilah yang mendesak, dahulukan, dan jawab yang serupa dengan jawaban baku."
+    },
+    {
+      "id": "LAT-TKP-PEL-P12-08",
+      "scores": [
+        3,
+        4,
+        1,
+        2,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Pilih tindakan yang paling solutif, profesional, dan sesuai indikator Pelayanan Publik menurut kisi-kisi SKD CPNS.",
+      "optionExplanations": [
+        "Hak dijalankan, tetapi fasilitas yang ada tidak ditawarkan.",
+        "Setengah melayani dan dilempar ke orang lain.",
+        "Hak prioritas dijalankan, dan ibu itu nyaman.",
+        "Mengabaikan hak prioritas.",
+        "Menyalahkan warga."
+      ],
+      "tip": "Warga berhak prioritas: dahulukan sesuai aturan, dan tawarkan fasilitas yang ada."
+    },
+    {
+      "id": "LAT-TKP-PEL-P12-09",
+      "scores": [
+        3,
+        2,
+        4,
+        1,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Respons cekatan berarti segera bertindak bila kebutuhan warga bisa diselesaikan saat itu juga. Yang diuji: langsung memastikan kamar dan mengabari keluarga, bukan membiarkan mereka menunggu tanpa kepastian.",
+      "optionExplanations": [
+        "Arahnya benar, tetapi beban mengurus dilempar ke keluarga pasien.",
+        "Menunda urusan yang mendesak tanpa alasan.",
+        "Jujur dan informatif, tetapi konfirmasinya tidak segera diurus.",
+        "Berbohong kepada warga demi menghindari pekerjaan.",
+        "Kamar dipastikan cepat dan keluarga mendapat kepastian."
+      ],
+      "tip": "Cekatan: urusan yang bisa beres sekarang, diselesaikan sekarang."
+    },
+    {
+      "id": "LAT-TKP-PEL-P12-10",
+      "scores": [
+        4,
+        3,
+        5,
+        1,
+        2
+      ],
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Pelayanan tanpa pamrih berarti melayani tanpa mengharap imbalan apa pun. Yang diuji: menolak pemberian dengan sopan sambil menjelaskan bahwa membantu warga memang tugas petugas.",
+      "optionExplanations": [
+        "Menolak dengan benar, tetapi tanpa penjelasan yang menjaga perasaan.",
+        "Tidak dinikmati sendiri, tetapi pemberian tetap diterima tanpa dasar.",
+        "Imbalan ditolak, dan sang ayah memahami alasannya tanpa tersinggung.",
+        "Menerima gratifikasi untuk diri sendiri.",
+        "Tetap mengharap imbalan, hanya bentuknya yang diganti."
+      ],
+      "tip": "Tanpa pamrih: tolak dengan sopan, jelaskan bahwa membantu warga memang tugasnya."
+    }
+  ]
+}

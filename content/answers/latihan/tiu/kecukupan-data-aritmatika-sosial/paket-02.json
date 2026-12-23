@@ -1,0 +1,145 @@
+{
+  "packageId": "LAT-TIU-KDAS-P02",
+  "answers": [
+    {
+      "id": "LAT-TIU-KDAS-P02-01",
+      "answerIndex": 0,
+      "answerLetter": "A",
+      "explanation": "Pernyataan (1) langsung memberi harga awal dan persentase diskon sehingga harga akhir tunggal Rp175.000 dapat dihitung. Pernyataan (2) hanya memberi batas atas diskon tanpa harga awal. jadi tidak cukup. Jawaban: (1) SAJA cukup.",
+      "optionExplanations": [
+        "Opsi A tepat: Pernyataan (1) langsung memberi harga awal dan persentase diskon sehingga harga akhir tunggal Rp175.000 dapat dihitung. Pernyataan (2) hanya memberi batas atas diskon tanpa harga awal. jadi tidak cukup. Jawaban: (1) SAJA cukup.",
+        "Opsi B kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
+        "Opsi C kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
+        "Opsi D kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
+        "Opsi E kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas."
+      ],
+      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup."
+    },
+    {
+      "id": "LAT-TIU-KDAS-P02-02",
+      "answerIndex": 1,
+      "answerLetter": "B",
+      "explanation": "Pernyataan (1) hanya berupa pertidaksamaan tanpa nilai harga beli. jadi tidak tunggal. Pernyataan (2) memberi harga beli dan harga jual pasti sehingga keuntungan tunggal dapat dihitung (selisihnya Rp-52.750). Jawaban: (2) SAJA cukup.",
+      "optionExplanations": [
+        "Opsi A kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
+        "Opsi B tepat: Pernyataan (1) hanya berupa pertidaksamaan tanpa nilai harga beli. jadi tidak tunggal. Pernyataan (2) memberi harga beli dan harga jual pasti sehingga keuntungan tunggal dapat dihitung (selisihnya Rp-52.750). Jawaban: (2) SAJA cukup.",
+        "Opsi C kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
+        "Opsi D kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
+        "Opsi E kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas."
+      ],
+      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup."
+    },
+    {
+      "id": "LAT-TIU-KDAS-P02-03",
+      "answerIndex": 2,
+      "answerLetter": "C",
+      "explanation": "Pernyataan (1) saja tidak menyebut diskon/pajak; pernyataan (2) saja tidak menyebut harga awal. Jika digabung. keduanya menghasilkan nominal akhir tunggal Rp277.200. Jawaban: dua pernyataan bersama-sama cukup.",
+      "optionExplanations": [
+        "Opsi A kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
+        "Opsi B kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
+        "Opsi C tepat: Pernyataan (1) saja tidak menyebut diskon/pajak; pernyataan (2) saja tidak menyebut harga awal. Jika digabung. keduanya menghasilkan nominal akhir tunggal Rp277.200. Jawaban: dua pernyataan bersama-sama cukup.",
+        "Opsi D kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
+        "Opsi E kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas."
+      ],
+      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup."
+    },
+    {
+      "id": "LAT-TIU-KDAS-P02-04",
+      "answerIndex": 3,
+      "answerLetter": "D",
+      "explanation": "Dari (1). persen diskon = 44.250/295.000 × 100% = 15%. Dari (2). potongan = Rp295.000 − Rp250.750 = Rp44.250. sehingga persen diskon juga 15%. Keduanya masing-masing cukup.",
+      "optionExplanations": [
+        "Opsi A kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
+        "Opsi B kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
+        "Opsi C kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
+        "Opsi D tepat: Dari (1). persen diskon = 44.250/295.000 × 100% = 15%. Dari (2). potongan = Rp295.000 − Rp250.750 = Rp44.250. sehingga persen diskon juga 15%. Keduanya masing-masing cukup.",
+        "Opsi E kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas."
+      ],
+      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup."
+    },
+    {
+      "id": "LAT-TIU-KDAS-P02-05",
+      "answerIndex": 4,
+      "answerLetter": "E",
+      "explanation": "Pernyataan (1) hanya memuat persentase keuntungan tanpa angka rupiah; pernyataan (2) tidak menyebutkan harga jual maupun modal. Gabungan keduanya tetap tidak menghasilkan nilai modal tunggal.",
+      "optionExplanations": [
+        "Opsi A kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
+        "Opsi B kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
+        "Opsi C kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
+        "Opsi D kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
+        "Opsi E tepat: Pernyataan (1) hanya memuat persentase keuntungan tanpa angka rupiah; pernyataan (2) tidak menyebutkan harga jual maupun modal. Gabungan keduanya tetap tidak menghasilkan nilai modal tunggal."
+      ],
+      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup."
+    },
+    {
+      "id": "LAT-TIU-KDAS-P02-06",
+      "answerIndex": 0,
+      "answerLetter": "A",
+      "explanation": "Pernyataan (1) langsung memberi harga awal dan persentase diskon sehingga harga akhir tunggal Rp243.750 dapat dihitung. Pernyataan (2) hanya memberi batas atas diskon tanpa harga awal. jadi tidak cukup. Jawaban: (1) SAJA cukup.",
+      "optionExplanations": [
+        "Opsi A tepat: Pernyataan (1) langsung memberi harga awal dan persentase diskon sehingga harga akhir tunggal Rp243.750 dapat dihitung. Pernyataan (2) hanya memberi batas atas diskon tanpa harga awal. jadi tidak cukup. Jawaban: (1) SAJA cukup.",
+        "Opsi B kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
+        "Opsi C kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
+        "Opsi D kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
+        "Opsi E kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas."
+      ],
+      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup."
+    },
+    {
+      "id": "LAT-TIU-KDAS-P02-07",
+      "answerIndex": 1,
+      "answerLetter": "B",
+      "explanation": "Pernyataan (1) hanya berupa pertidaksamaan tanpa nilai harga beli. jadi tidak tunggal. Pernyataan (2) memberi harga beli dan harga jual pasti sehingga keuntungan tunggal dapat dihitung (selisihnya Rp-62.000). Jawaban: (2) SAJA cukup.",
+      "optionExplanations": [
+        "Opsi A kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
+        "Opsi B tepat: Pernyataan (1) hanya berupa pertidaksamaan tanpa nilai harga beli. jadi tidak tunggal. Pernyataan (2) memberi harga beli dan harga jual pasti sehingga keuntungan tunggal dapat dihitung (selisihnya Rp-62.000). Jawaban: (2) SAJA cukup.",
+        "Opsi C kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
+        "Opsi D kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
+        "Opsi E kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas."
+      ],
+      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup."
+    },
+    {
+      "id": "LAT-TIU-KDAS-P02-08",
+      "answerIndex": 2,
+      "answerLetter": "C",
+      "explanation": "Pernyataan (1) saja tidak menyebut diskon/pajak; pernyataan (2) saja tidak menyebut harga awal. Jika digabung. keduanya menghasilkan nominal akhir tunggal Rp258.440. Jawaban: dua pernyataan bersama-sama cukup.",
+      "optionExplanations": [
+        "Opsi A kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
+        "Opsi B kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
+        "Opsi C tepat: Pernyataan (1) saja tidak menyebut diskon/pajak; pernyataan (2) saja tidak menyebut harga awal. Jika digabung. keduanya menghasilkan nominal akhir tunggal Rp258.440. Jawaban: dua pernyataan bersama-sama cukup.",
+        "Opsi D kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
+        "Opsi E kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas."
+      ],
+      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup."
+    },
+    {
+      "id": "LAT-TIU-KDAS-P02-09",
+      "answerIndex": 3,
+      "answerLetter": "D",
+      "explanation": "Dari (1). persen diskon = 37.000/370.000 × 100% = 10%. Dari (2). potongan = Rp370.000 − Rp333.000 = Rp37.000. sehingga persen diskon juga 10%. Keduanya masing-masing cukup.",
+      "optionExplanations": [
+        "Opsi A kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
+        "Opsi B kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
+        "Opsi C kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
+        "Opsi D tepat: Dari (1). persen diskon = 37.000/370.000 × 100% = 10%. Dari (2). potongan = Rp370.000 − Rp333.000 = Rp37.000. sehingga persen diskon juga 10%. Keduanya masing-masing cukup.",
+        "Opsi E kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas."
+      ],
+      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup."
+    },
+    {
+      "id": "LAT-TIU-KDAS-P02-10",
+      "answerIndex": 4,
+      "answerLetter": "E",
+      "explanation": "Pernyataan (1) hanya memuat persentase keuntungan tanpa angka rupiah; pernyataan (2) tidak menyebutkan harga jual maupun modal. Gabungan keduanya tetap tidak menghasilkan nilai modal tunggal.",
+      "optionExplanations": [
+        "Opsi A kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
+        "Opsi B kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
+        "Opsi C kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
+        "Opsi D kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
+        "Opsi E tepat: Pernyataan (1) hanya memuat persentase keuntungan tanpa angka rupiah; pernyataan (2) tidak menyebutkan harga jual maupun modal. Gabungan keduanya tetap tidak menghasilkan nilai modal tunggal."
+      ],
+      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup."
+    }
+  ]
+}

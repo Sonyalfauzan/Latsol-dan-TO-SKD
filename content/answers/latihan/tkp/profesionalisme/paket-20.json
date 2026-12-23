@@ -1,0 +1,215 @@
+{
+  "packageId": "LAT-TKP-profesionalisme-P20",
+  "answers": [
+    {
+      "id": "LAT-TKP-PRO-P20-01",
+      "scores": [
+        5,
+        4,
+        2,
+        3,
+        1
+      ],
+      "bestIndex": 0,
+      "bestLetter": "A",
+      "explanation": "Layanan terganggu. Yang diuji: tetap melayani lewat jalan resmi yang tersedia dan memberi kepastian kepada warga.",
+      "optionExplanations": [
+        "Warga tetap terlayani lewat jalan resmi dan mendapat kepastian.",
+        "Memberi kepastian, tetapi tidak memakai jalan resmi yang ada.",
+        "Penjelasan kosong, padahal perkiraannya ada.",
+        "Dialihkan ke kanal lain, warga pulang tanpa hasil.",
+        "Menghentikan layanan."
+      ],
+      "tip": "Sistem gangguan: terima berkas manual dengan tanda terima resmi, sampaikan perkiraan waktu pulihnya."
+    },
+    {
+      "id": "LAT-TKP-PRO-P20-02",
+      "scores": [
+        3,
+        2,
+        1,
+        4,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Mitra kerja belum paham standar. Yang diuji: membantu langsung dan dua arah sampai ada pemahaman bersama, bukan mengambil alih atau menyalahkan.",
+      "optionExplanations": [
+        "Dilempar ke pihak lain.",
+        "Mengambil alih dan mengisi data yang bukan miliknya.",
+        "Membicarakan di belakang.",
+        "Membantu, tetapi satu arah.",
+        "Langsung, dua arah, dan rekan belajar standarnya."
+      ],
+      "tip": "Mitra belum paham standar: bahas langsung kekurangannya, beri contoh format, biarkan ia melengkapi datanya."
+    },
+    {
+      "id": "LAT-TKP-PRO-P20-03",
+      "scores": [
+        3,
+        5,
+        4,
+        1,
+        2
+      ],
+      "bestIndex": 1,
+      "bestLetter": "B",
+      "explanation": "Ada warga yang tertinggal karena keterbatasan fisik. Yang diuji: merangkul semua warga lewat cara yang inklusif dan sah.",
+      "optionExplanations": [
+        "Niat baik, tetapi keputusan sepihak.",
+        "Merangkul semua lewat jalan yang tersedia.",
+        "Diteruskan, tetapi ditunda.",
+        "Mengecualikan warga.",
+        "Dilibatkan, tetapi tetap tidak bisa ikut lomba."
+      ],
+      "tip": "Warga tertinggal karena keterbatasan fisik: usulkan nomor lomba yang bisa diikuti semua warga."
+    },
+    {
+      "id": "LAT-TKP-PRO-P20-04",
+      "scores": [
+        4,
+        2,
+        1,
+        3,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Data pribadi warga diminta lewat jalur yang tidak aman. Yang diuji: tetap membantu dengan cepat, tetapi lewat jalur resmi dan aksesnya tepat sasaran.",
+      "optionExplanations": [
+        "Jalurnya resmi, tetapi aksesnya terlalu luas.",
+        "Menunda, padahal jalur resmi yang cepat tersedia.",
+        "Data rahasia warga dikirim lewat jalur tidak aman.",
+        "Sedikit lebih aman, tetapi tetap jalur pribadi.",
+        "Cepat, aman, dan tepat sasaran."
+      ],
+      "tip": "Data rahasia diminta lewat jalur pribadi: bagikan lewat aplikasi resmi, akses khusus untuk peminta saja."
+    },
+    {
+      "id": "LAT-TKP-PRO-P20-05",
+      "scores": [
+        3,
+        1,
+        4,
+        2,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Ajakan berbuat anarkis menyebar di grup kerja. Yang diuji: tidak ikut, meluruskan dengan tenang, dan membawa ke pihak yang berwenang.",
+      "optionExplanations": [
+        "Aman untuk diri sendiri saja.",
+        "Ikut membenarkan ajakan anarkis.",
+        "Meluruskan, tetapi anggota lain tetap terpapar.",
+        "cara, menambah panas.",
+        "Tidak ikut, meluruskan, dan jalur resmi."
+      ],
+      "tip": "Ajakan anarkis di grup kerja: luruskan dengan tenang di grup, lalu sampaikan ke kepala bagian sebagai admin."
+    },
+    {
+      "id": "LAT-TKP-PRO-P20-06",
+      "scores": [
+        4,
+        5,
+        2,
+        3,
+        1
+      ],
+      "bestIndex": 1,
+      "bestLetter": "B",
+      "explanation": "Pelanggaran berulang setelah ditegur. Yang diuji: naik ke langkah resmi berikutnya, bukan mengulang cara yang sudah gagal.",
+      "optionExplanations": [
+        "Benar, tetapi mengulang cara yang sudah gagal.",
+        "Naik ke langkah resmi yang tersedia.",
+        "cara, mempermalukan.",
+        "Menyesuaikan diri dengan pelanggaran.",
+        "Membiarkan karena sungkan."
+      ],
+      "tip": "Sudah ditegur tetapi tidak berubah: naikkan ke langkah resmi, catat dan teruskan ke bagian kepegawaian."
+    },
+    {
+      "id": "LAT-TKP-PRO-P20-07",
+      "scores": [
+        3,
+        1,
+        5,
+        4,
+        2
+      ],
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Warga dirugikan oleh kelalaian layanan. Yang diuji: meminta maaf dan memastikan kebutuhannya terpenuhi hari itu, tanpa menyalahkan rekan.",
+      "optionExplanations": [
+        "Keluhan dialihkan, masalahnya tidak selesai.",
+        "Warga dirugikan dua kali.",
+        "Minta maaf dan kebutuhannya terpenuhi hari itu.",
+        "Sopan, tetapi ibu itu belum tentu dilayani.",
+        "Membela diri dan menyalahkan rekan."
+      ],
+      "tip": "Warga dirugikan kelalaian layanan: minta maaf, cek riwayat antreannya, pastikan dilayani dokter hari ini."
+    },
+    {
+      "id": "LAT-TKP-PRO-P20-08",
+      "scores": [
+        4,
+        2,
+        1,
+        3,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Mitra menolak karena salah paham. Yang diuji: berdialog berbasis data dan mencari kesepakatan bersama.",
+      "optionExplanations": [
+        "Ditunda, padahal harus sepakat hari itu.",
+        "Berkomunikasi, tetapi kekhawatirannya tidak dijawab dengan data.",
+        "Memaksakan kehendak.",
+        "Dialog dua arah berbasis data sampai sepakat.",
+        "Mengalah tanpa mencari jalan keluar."
+      ],
+      "tip": "Mitra menolak karena khawatir: dengarkan kekhawatirannya, jawab dengan data, cari kesepakatan bersama hari itu."
+    },
+    {
+      "id": "LAT-TKP-PRO-P20-09",
+      "scores": [
+        3,
+        4,
+        1,
+        2,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Kevin sendiri yang membuat kekeliruan, dan kekeliruannya sudah dilihat publik. Yang diuji: berani membetulkan sendiri secepatnya, lengkap dengan penjelasan.",
+      "optionExplanations": [
+        "Jujur, tetapi kekeliruan miliknya sendiri dioper ke atasan, sehingga koreksi tertunda.",
+        "Jujur dan cepat, tetapi data yang benar sebenarnya sudah ada dan tidak dikirim.",
+        "Lepas tangan atas kekeliruan sendiri.",
+        "Menambal. Data salah di situs resmi tetap dipakai orang.",
+        "Data yang benar langsung sampai, dan kantor pusat tahu apa yang terjadi."
+      ],
+      "tip": "Kekeliruan sendiri yang sudah terkirim: kirim data yang benar sekarang, sertakan penjelasannya."
+    },
+    {
+      "id": "LAT-TKP-PRO-P20-10",
+      "scores": [
+        4,
+        2,
+        1,
+        3,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Keterlambatan terjadi karena cara kerja tim, bukan karena orangnya malas. Yang diuji: sebagai koordinator, membereskan penyebabnya bersama tim.",
+      "optionExplanations": [
+        "Data jadi tepat waktu, tetapi penyebabnya tetap ada dan Rangga terus menambal.",
+        "Menyalahkan orang, padahal penyebabnya formulir.",
+        "Menghukum tanpa memahami masalah.",
+        "Masalahnya disiasati, bukan dibereskan.",
+        "Akar masalah beres, dan tim ikut memiliki format barunya."
+      ],
+      "tip": "Masalah di cara kerja tim: perbaiki sistemnya bersama tim, bukan menambal atau menyalahkan orangnya."
+    }
+  ]
+}

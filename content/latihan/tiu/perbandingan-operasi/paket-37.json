@@ -1,0 +1,159 @@
+{
+  "packageId": "LAT-TIU-POPS-P37",
+  "subtest": "TIU",
+  "materi": "Perbandingan Operasi",
+  "difficulty": "Menengah",
+  "questionCount": 10,
+  "questions": [
+    {
+      "id": "LAT-TIU-POPS-P37-01",
+      "subtest": "TIU",
+      "materi": "Perbandingan Operasi",
+      "topic": "Kemampuan Numerik — Perbandingan Operasi",
+      "difficulty": "Menengah",
+      "question": "Diketahui P = 19×2+7 dan Q = 19×1+8 (LAT-TIU-POPS-P37-01). Hubungan operasi yang tepat adalah …",
+      "options": [
+        "P < Q",
+        "P > Q",
+        "2P = Q",
+        "P = Q",
+        "Hubungan P dan Q tidak dapat ditentukan"
+      ]
+    },
+    {
+      "id": "LAT-TIU-POPS-P37-02",
+      "subtest": "TIU",
+      "materi": "Perbandingan Operasi",
+      "topic": "Kemampuan Numerik — Perbandingan Operasi",
+      "difficulty": "Menengah",
+      "question": "Diketahui P = (20+7)×3−7 dan Q = (20+7)×3+20 (LAT-TIU-POPS-P37-02). Hubungan operasi yang tepat adalah …",
+      "options": [
+        "Hubungan P dan Q tidak dapat ditentukan",
+        "P > Q",
+        "P = Q",
+        "P < Q",
+        "2P = Q"
+      ]
+    },
+    {
+      "id": "LAT-TIU-POPS-P37-03",
+      "subtest": "TIU",
+      "materi": "Perbandingan Operasi",
+      "topic": "Kemampuan Numerik — Perbandingan Operasi",
+      "difficulty": "Menengah",
+      "question": "Diketahui P = 21×(7+4) dan Q = (21×7)+(21×4) (LAT-TIU-POPS-P37-03). Hubungan operasi yang tepat adalah …",
+      "options": [
+        "P = Q",
+        "P > Q",
+        "Hubungan P dan Q tidak dapat ditentukan",
+        "2P = Q",
+        "P < Q"
+      ]
+    },
+    {
+      "id": "LAT-TIU-POPS-P37-04",
+      "subtest": "TIU",
+      "materi": "Perbandingan Operasi",
+      "topic": "Kemampuan Numerik — Perbandingan Operasi",
+      "difficulty": "Menengah",
+      "question": "Diketahui P = (22+7)×5 dan Q = (22+7)×10 (LAT-TIU-POPS-P37-04). Hubungan operasi yang tepat adalah …",
+      "options": [
+        "P = Q",
+        "P < Q",
+        "2P = Q",
+        "Hubungan P dan Q tidak dapat ditentukan",
+        "P > Q"
+      ]
+    },
+    {
+      "id": "LAT-TIU-POPS-P37-05",
+      "subtest": "TIU",
+      "materi": "Perbandingan Operasi",
+      "topic": "Kemampuan Numerik — Perbandingan Operasi",
+      "difficulty": "Menengah",
+      "question": "Diketahui P = 23×6+7 dan Q = 23×5+8 (LAT-TIU-POPS-P37-05). Hubungan operasi yang tepat adalah …",
+      "options": [
+        "Hubungan P dan Q tidak dapat ditentukan",
+        "P > Q",
+        "2P = Q",
+        "P = Q",
+        "P < Q"
+      ]
+    },
+    {
+      "id": "LAT-TIU-POPS-P37-06",
+      "subtest": "TIU",
+      "materi": "Perbandingan Operasi",
+      "topic": "Kemampuan Numerik — Perbandingan Operasi",
+      "difficulty": "Menengah",
+      "question": "Diketahui P = (24+8)×7−8 dan Q = (24+8)×7+24 (LAT-TIU-POPS-P37-06). Hubungan operasi yang tepat adalah …",
+      "options": [
+        "2P = Q",
+        "P < Q",
+        "P = Q",
+        "Hubungan P dan Q tidak dapat ditentukan",
+        "P > Q"
+      ]
+    },
+    {
+      "id": "LAT-TIU-POPS-P37-07",
+      "subtest": "TIU",
+      "materi": "Perbandingan Operasi",
+      "topic": "Kemampuan Numerik — Perbandingan Operasi",
+      "difficulty": "Menengah",
+      "question": "Diketahui P = 25×(8+8) dan Q = (25×8)+(25×8) (LAT-TIU-POPS-P37-07). Hubungan operasi yang tepat adalah …",
+      "options": [
+        "P = Q",
+        "P > Q",
+        "P < Q",
+        "2P = Q",
+        "Hubungan P dan Q tidak dapat ditentukan"
+      ]
+    },
+    {
+      "id": "LAT-TIU-POPS-P37-08",
+      "subtest": "TIU",
+      "materi": "Perbandingan Operasi",
+      "topic": "Kemampuan Numerik — Perbandingan Operasi",
+      "difficulty": "Menengah",
+      "question": "Diketahui P = (26+8)×9 dan Q = (26+8)×18 (LAT-TIU-POPS-P37-08). Hubungan operasi yang tepat adalah …",
+      "options": [
+        "P > Q",
+        "P = Q",
+        "Hubungan P dan Q tidak dapat ditentukan",
+        "2P = Q",
+        "P < Q"
+      ]
+    },
+    {
+      "id": "LAT-TIU-POPS-P37-09",
+      "subtest": "TIU",
+      "materi": "Perbandingan Operasi",
+      "topic": "Kemampuan Numerik — Perbandingan Operasi",
+      "difficulty": "Menengah",
+      "question": "Diketahui P = 4×10+8 dan Q = 4×9+9 (LAT-TIU-POPS-P37-09). Hubungan operasi yang tepat adalah …",
+      "options": [
+        "P > Q",
+        "P < Q",
+        "P = Q",
+        "2P = Q",
+        "Hubungan P dan Q tidak dapat ditentukan"
+      ]
+    },
+    {
+      "id": "LAT-TIU-POPS-P37-10",
+      "subtest": "TIU",
+      "materi": "Perbandingan Operasi",
+      "topic": "Kemampuan Numerik — Perbandingan Operasi",
+      "difficulty": "Menengah",
+      "question": "Diketahui P = (5+8)×2−8 dan Q = (5+8)×2+5 (LAT-TIU-POPS-P37-10). Hubungan operasi yang tepat adalah …",
+      "options": [
+        "P > Q",
+        "P = Q",
+        "P < Q",
+        "Hubungan P dan Q tidak dapat ditentukan",
+        "2P = Q"
+      ]
+    }
+  ]
+}

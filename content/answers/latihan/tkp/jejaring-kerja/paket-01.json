@@ -1,0 +1,215 @@
+{
+  "packageId": "LAT-TKP-jejaring-kerja-P01",
+  "answers": [
+    {
+      "id": "LAT-TKP-JEJ-P01-01",
+      "scores": [
+        4,
+        3,
+        5,
+        2,
+        1
+      ],
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Kolaborasi eksternal berarti membangun kerja sama resmi dengan pihak luar yang memiliki keahlian atau sarana. Yang diuji: menjajaki kerja sama yang saling menguntungkan lewat jalur resmi.",
+      "optionExplanations": [
+        "Ada bantuan, tetapi tanpa kerja sama resmi yang berkelanjutan.",
+        "Menunda, padahal naskah mulai rapuh dan mitra tersedia.",
+        "Mitra tepat, jalur resmi, dan saling menguntungkan.",
+        "Usaha sendiri dengan hasil yang tidak memadai.",
+        "Melepas tanggung jawab kepada warga."
+      ],
+      "tip": "Kolaborasi eksternal: ajak mitra yang punya keahlian lewat kerja sama resmi yang saling menguntungkan."
+    },
+    {
+      "id": "LAT-TKP-JEJ-P01-02",
+      "scores": [
+        5,
+        3,
+        4,
+        2,
+        1
+      ],
+      "bestIndex": 0,
+      "bestLetter": "A",
+      "explanation": "Memelihara kolaborasi berarti menjaga kepercayaan mitra: terbuka, menepati janji, dan segera memperbaiki kekeliruan. Yang diuji: mengakui kesalahan dinas dan memberi solusi nyata, bukan sekadar meminta maaf.",
+      "optionExplanations": [
+        "Kesalahan diakui dan janji segera dipulihkan.",
+        "Berusaha, tetapi mitra belum diberi kabar apa pun.",
+        "Terbuka, tetapi belum ada jalan keluar yang pasti.",
+        "Mitra dibiarkan kecewa tanpa kabar.",
+        "Merusak kepercayaan mitra."
+      ],
+      "tip": "Memelihara kolaborasi: akui kekeliruan, minta maaf, dan beri jalan keluar yang pasti."
+    },
+    {
+      "id": "LAT-TKP-JEJ-P01-03",
+      "scores": [
+        3,
+        1,
+        4,
+        5,
+        2
+      ],
+      "bestIndex": 3,
+      "bestLetter": "D",
+      "explanation": "Mendorong peran aktif berarti membuat setiap pihak ikut berpikir dan memegang tugas, bukan sekadar hadir. Yang diuji: memberi ruang dan tanggung jawab kepada kader sesuai kelebihannya.",
+      "optionExplanations": [
+        "Melibatkan sedikit, tetapi keputusan tetap di tangan Kinasih.",
+        "Mengambil alih semua, kader tetap pasif.",
+        "Lebih merata, tetapi kader tetap hanya menjalankan perintah.",
+        "Kader ikut merencanakan dan memegang tanggung jawab.",
+        "Mendorong dengan iming-iming, bukan dengan peran."
+      ],
+      "tip": "Peran aktif: beri pihak lain tanggung jawab sesuai kelebihannya dan libatkan mereka merencanakan."
+    },
+    {
+      "id": "LAT-TKP-JEJ-P01-04",
+      "scores": [
+        2,
+        4,
+        1,
+        3,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Tujuan organisasi berarti kerja sama diarahkan pada tujuan bersama, bukan gengsi unit. Yang diuji: menjaga kejujuran capaian bersama dan mengutamakan keberhasilan program.",
+      "optionExplanations": [
+        "Menghindari tanggung jawab bersama.",
+        "Mengecilkan peran mitra demi gengsi unit.",
+        "Jujur, adil, dan fokus pada tujuan program.",
+        "Jujur, tetapi pencatatan bersama belum disepakati.",
+        "Mengklaim hasil kerja bersama untuk unit sendiri."
+      ],
+      "tip": "Tujuan organisasi: catat capaian bersama dengan jujur, utamakan keberhasilan program."
+    },
+    {
+      "id": "LAT-TKP-JEJ-P01-05",
+      "scores": [
+        3,
+        2,
+        4,
+        5,
+        1
+      ],
+      "bestIndex": 3,
+      "bestLetter": "D",
+      "explanation": "Kolaborasi internal berarti menyepakati cara kerja dengan unit lain agar layanan tidak terganggu. Yang diuji: menyelesaikan sumber masalah bersama unit lain, bukan sekadar memenuhi permintaan mendadak.",
+      "optionExplanations": [
+        "Mengingatkan, tetapi tidak ada cara kerja yang disepakati.",
+        "Menyalahkan unit lain.",
+        "Mengurangi kekosongan, tetapi tanpa kesepakatan dengan laboratorium.",
+        "Cara kerja bersama mencegah kekosongan berulang.",
+        "Jalan sendiri, masalah terus berulang."
+      ],
+      "tip": "Kolaborasi internal: sepakati cara kerja bersama agar masalah tidak berulang."
+    },
+    {
+      "id": "LAT-TKP-JEJ-P01-06",
+      "scores": [
+        5,
+        2,
+        1,
+        4,
+        3
+      ],
+      "bestIndex": 0,
+      "bestLetter": "A",
+      "explanation": "Kolaborasi eksternal berarti membangun kerja sama resmi dengan pihak luar untuk kepentingan warga binaan. Yang diuji: memanfaatkan peluang kerja sama lewat jalur resmi tepat waktu.",
+      "optionExplanations": [
+        "Peluang ditangkap lewat jalur resmi, tepat waktu.",
+        "Ragu tanpa mencari tahu aturannya.",
+        "Melepas peluang bagi warga binaan.",
+        "Memberi informasi, tetapi syarat perjanjian dengan dinas tidak dipenuhi.",
+        "Menunda sampai peluangnya tertutup."
+      ],
+      "tip": "Kolaborasi eksternal: tangkap peluang kerja sama resmi yang tepat sasaran, jangan ditunda."
+    },
+    {
+      "id": "LAT-TKP-JEJ-P01-07",
+      "scores": [
+        2,
+        5,
+        4,
+        3,
+        1
+      ],
+      "bestIndex": 1,
+      "bestLetter": "B",
+      "explanation": "Memelihara kolaborasi berarti menjaga kepercayaan mitra dengan terbuka dan segera memperbaiki kekeliruan. Yang diuji: mengakui kekeliruan instansi sendiri dan meralatnya secara resmi.",
+      "optionExplanations": [
+        "Menutupi kekeliruan dengan cara yang tidak menyelesaikan.",
+        "Kekeliruan diakui dan diperbaiki secara resmi.",
+        "Mengakui, tetapi laporan yang keliru dibiarkan beredar.",
+        "Melempar kesalahan tanpa memperbaiki.",
+        "Merusak kepercayaan mitra."
+      ],
+      "tip": "Memelihara kolaborasi: akui kekeliruan, minta maaf, dan ralat secara resmi."
+    },
+    {
+      "id": "LAT-TKP-JEJ-P01-08",
+      "scores": [
+        3,
+        5,
+        2,
+        1,
+        4
+      ],
+      "bestIndex": 1,
+      "bestLetter": "B",
+      "explanation": "Mendorong peran aktif berarti mengajak pihak lain ikut bertindak, bukan hanya menunggu. Yang diuji: membangun peran petani sendiri dalam mengamati dan menangani masalah.",
+      "optionExplanations": [
+        "Rajin, tetapi petani tetap pasif.",
+        "Petani ikut memantau dan berpikir bersama.",
+        "Memberi barang tanpa membangun peran.",
+        "Menambah ketergantungan, bukan peran.",
+        "Menambah pengetahuan, tetapi belum ada peran nyata."
+      ],
+      "tip": "Peran aktif: libatkan pihak lain sesuai kelebihannya agar ikut bertindak."
+    },
+    {
+      "id": "LAT-TKP-JEJ-P01-09",
+      "scores": [
+        3,
+        2,
+        4,
+        5,
+        1
+      ],
+      "bestIndex": 3,
+      "bestLetter": "D",
+      "explanation": "Tujuan organisasi berarti kerja diarahkan pada prioritas bersama, bukan kepentingan unit sendiri. Yang diuji: menyusun prioritas sesuai tujuan organisasi sambil tetap menghargai unit lain.",
+      "optionExplanations": [
+        "Prioritas organisasi didahulukan dengan penjelasan yang terbuka.",
+        "Adil bagi unit, tetapi prioritas daerah terabaikan.",
+        "Ragu, padahal prioritas sudah ditetapkan.",
+        "Kepentingan unit di atas tujuan organisasi.",
+        "Prioritas benar, tetapi tanpa komunikasi."
+      ],
+      "tip": "Tujuan organisasi: dahulukan prioritas bersama, jelaskan kepada unit, tetap beri ruang yang adil."
+    },
+    {
+      "id": "LAT-TKP-JEJ-P01-10",
+      "scores": [
+        4,
+        1,
+        3,
+        5,
+        2
+      ],
+      "bestIndex": 3,
+      "bestLetter": "D",
+      "explanation": "Kolaborasi internal berarti memakai sarana dan cara kerja bersama dengan unit lain. Yang diuji: membangun satu sumber informasi bersama, bukan saling menyalahkan atau bekerja sendiri-sendiri.",
+      "optionExplanations": [
+        "Membantu, tetapi bergantung pada ingatan satu orang.",
+        "Jalan sendiri, kekeliruan terus berulang.",
+        "Membebani bagian lain tanpa perbaikan cara kerja.",
+        "Satu sumber informasi untuk kedua bagian.",
+        "Menyalahkan unit lain di depan pihak luar."
+      ],
+      "tip": "Kolaborasi internal: pakai satu sumber informasi bersama dengan unit lain."
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "packageId": "LAT-TIU-silogisme-P19",
+  "subtest": "TIU",
+  "materi": "Silogisme",
+  "difficulty": "HOTS",
+  "questions": [
+    {
+      "id": "LAT-TIU-SILO-P19-01",
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "Kemampuan Verbal — Silogisme",
+      "difficulty": "HOTS",
+      "question": "Premis 1: Jika seorang peserta disiplin waktu, maka ia menjaga kepercayaan publik. Premis 2: Hadi (peserta) tidak menjaga kepercayaan publik. Simpulan yang sah adalah …",
+      "options": [
+        "Hadi tetap disiplin waktu.",
+        "Hadi pasti akan segera menjaga kepercayaan publik.",
+        "Semua peserta tidak disiplin waktu.",
+        "Tidak dapat disimpulkan.",
+        "Hadi tidak disiplin waktu."
+      ]
+    },
+    {
+      "id": "LAT-TIU-SILO-P19-02",
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "Kemampuan Verbal — Silogisme",
+      "difficulty": "HOTS",
+      "question": "Premis 1: Semua auditor wajib bekerja akuntabel. Premis 2: Sebagian pegawai tim Oki adalah auditor. Simpulan yang sah adalah …",
+      "options": [
+        "Sebagian pegawai tim Oki wajib bekerja akuntabel.",
+        "Tidak ada pegawai tim Oki yang bekerja akuntabel.",
+        "Semua yang bekerja akuntabel adalah pegawai tim Oki.",
+        "Semua pegawai tim Oki wajib bekerja akuntabel.",
+        "Tidak dapat disimpulkan."
+      ]
+    },
+    {
+      "id": "LAT-TIU-SILO-P19-03",
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "Kemampuan Verbal — Silogisme",
+      "difficulty": "HOTS",
+      "question": "Premis 1: Jika seorang analis menjaga keamanan dokumen, maka ia memenuhi standar kinerja. Premis 2: Zahra adalah seorang analis yang menjaga keamanan dokumen. Simpulan yang sah adalah …",
+      "options": [
+        "Zahra tidak memenuhi standar kinerja.",
+        "Tidak dapat disimpulkan.",
+        "Zahra memenuhi standar kinerja.",
+        "Sebagian analis tidak memenuhi standar kinerja.",
+        "Semua yang memenuhi standar kinerja adalah analis."
+      ]
+    },
+    {
+      "id": "LAT-TIU-SILO-P19-04",
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "Kemampuan Verbal — Silogisme",
+      "difficulty": "HOTS",
+      "question": "Premis 1: Jika seorang dokter mengikuti pelatihan digital, maka ia mendapat apresiasi pimpinan. Premis 2: Dimas (dokter) tidak mendapat apresiasi pimpinan. Simpulan yang sah adalah …",
+      "options": [
+        "Tidak dapat disimpulkan.",
+        "Semua dokter tidak mengikuti pelatihan digital.",
+        "Dimas tetap mengikuti pelatihan digital.",
+        "Dimas tidak mengikuti pelatihan digital.",
+        "Dimas pasti akan segera mendapat apresiasi pimpinan."
+      ]
+    },
+    {
+      "id": "LAT-TIU-SILO-P19-05",
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "Kemampuan Verbal — Silogisme",
+      "difficulty": "HOTS",
+      "question": "Premis 1: Semua guru wajib menguasai literasi data. Premis 2: Sebagian pegawai tim Gita adalah guru. Simpulan yang sah adalah …",
+      "options": [
+        "Tidak dapat disimpulkan.",
+        "Tidak ada pegawai tim Gita yang menguasai literasi data.",
+        "Sebagian pegawai tim Gita wajib menguasai literasi data.",
+        "Semua pegawai tim Gita wajib menguasai literasi data.",
+        "Semua yang menguasai literasi data adalah pegawai tim Gita."
+      ]
+    },
+    {
+      "id": "LAT-TIU-SILO-P19-06",
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "Kemampuan Verbal — Silogisme",
+      "difficulty": "HOTS",
+      "question": "Premis 1: Jika seorang arsitek menyusun laporan tepat waktu, maka ia memberi solusi efektif. Premis 2: Oki adalah seorang arsitek yang menyusun laporan tepat waktu. Simpulan yang sah adalah …",
+      "options": [
+        "Semua yang memberi solusi efektif adalah arsitek.",
+        "Tidak dapat disimpulkan.",
+        "Oki tidak memberi solusi efektif.",
+        "Oki memberi solusi efektif.",
+        "Sebagian arsitek tidak memberi solusi efektif."
+      ]
+    },
+    {
+      "id": "LAT-TIU-SILO-P19-07",
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "Kemampuan Verbal — Silogisme",
+      "difficulty": "HOTS",
+      "question": "Premis 1: Jika seorang pustakawan berintegritas tinggi, maka ia memenuhi standar kinerja. Premis 2: Yuda (pustakawan) tidak memenuhi standar kinerja. Simpulan yang sah adalah …",
+      "options": [
+        "Yuda tetap berintegritas tinggi.",
+        "Yuda pasti akan segera memenuhi standar kinerja.",
+        "Semua pustakawan tidak berintegritas tinggi.",
+        "Tidak dapat disimpulkan.",
+        "Yuda tidak berintegritas tinggi."
+      ]
+    },
+    {
+      "id": "LAT-TIU-SILO-P19-08",
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "Kemampuan Verbal — Silogisme",
+      "difficulty": "HOTS",
+      "question": "Premis 1: Semua penyuluh wajib memahami SOP resmi. Premis 2: Sebagian pegawai tim Sari adalah penyuluh. Simpulan yang sah adalah …",
+      "options": [
+        "Sebagian pegawai tim Sari wajib memahami SOP resmi.",
+        "Tidak ada pegawai tim Sari yang memahami SOP resmi.",
+        "Semua yang memahami SOP resmi adalah pegawai tim Sari.",
+        "Semua pegawai tim Sari wajib memahami SOP resmi.",
+        "Tidak dapat disimpulkan."
+      ]
+    },
+    {
+      "id": "LAT-TIU-SILO-P19-09",
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "Kemampuan Verbal — Silogisme",
+      "difficulty": "HOTS",
+      "question": "Premis 1: Jika seorang pranata komputer menjunjung etika profesi, maka ia menjaga kepercayaan publik. Premis 2: Gita adalah seorang pranata komputer yang menjunjung etika profesi. Simpulan yang sah adalah …",
+      "options": [
+        "Semua yang menjaga kepercayaan publik adalah pranata komputer.",
+        "Sebagian pranata komputer tidak menjaga kepercayaan publik.",
+        "Tidak dapat disimpulkan.",
+        "Gita menjaga kepercayaan publik.",
+        "Gita tidak menjaga kepercayaan publik."
+      ]
+    },
+    {
+      "id": "LAT-TIU-SILO-P19-10",
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "Kemampuan Verbal — Silogisme",
+      "difficulty": "HOTS",
+      "question": "Premis 1: Jika seorang perawat berorientasi layanan publik, maka ia memberi solusi efektif. Premis 2: Nadia (perawat) tidak memberi solusi efektif. Simpulan yang sah adalah …",
+      "options": [
+        "Nadia tetap berorientasi layanan publik.",
+        "Semua perawat tidak berorientasi layanan publik.",
+        "Nadia tidak berorientasi layanan publik.",
+        "Nadia pasti akan segera memberi solusi efektif.",
+        "Tidak dapat disimpulkan."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "packageId": "LAT-TKP-profesionalisme-P08",
+  "answers": [
+    {
+      "id": "LAT-TKP-PRO-P08-01",
+      "scores": [
+        5,
+        3,
+        4,
+        2,
+        1
+      ],
+      "bestIndex": 0,
+      "bestLetter": "A",
+      "explanation": "Pemanfaatan TIK secara etis berarti menjaga data pribadi yang dipercayakan kepada sekolah. Yang diuji: menolak memberikan data dan memberi tahu pimpinan.",
+      "optionExplanations": [
+        "Menjaga data pribadi dan terbuka kepada pimpinan.",
+        "Ragu terhadap hal yang jelas dilarang.",
+        "Menjaga data, tetapi tidak terbuka.",
+        "Tetap membocorkan data pribadi.",
+        "Membocorkan data pribadi demi imbalan."
+      ],
+      "tip": "Etis: jaga data pribadi, tolak imbalan, dan beri tahu pimpinan."
+    },
+    {
+      "id": "LAT-TKP-PRO-P08-02",
+      "scores": [
+        3,
+        4,
+        2,
+        1,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Profesionalisme berarti bertanggung jawab atas tugas sambil menyampaikan kendala dengan terbuka. Yang diuji: mengusahakan tugas selesai sebelum cuti dan memastikan serah terima jelas.",
+      "optionExplanations": [
+        "Menghindari tugas tanpa berusaha.",
+        "Berusaha, tetapi hasilnya belum pasti selesai.",
+        "Menunda dan mengorbankan hak cuti.",
+        "Menolak tanggung jawab.",
+        "Bertanggung jawab dan memastikan serah terima."
+      ],
+      "tip": "Profesional: selesaikan tugas sebelum cuti dan pastikan serah terima jelas."
+    },
+    {
+      "id": "LAT-TKP-PRO-P08-03",
+      "scores": [
+        3,
+        2,
+        5,
+        4,
+        1
+      ],
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Jejaring kerja berarti menyatukan pandangan antarinstansi demi tujuan bersama. Yang diuji: membawa perbedaan ke forum resmi dan mencari kesepakatan yang menjalankan tugas kedua pihak.",
+      "optionExplanations": [
+        "Mengalah tanpa menyatukan tugas kedua pihak.",
+        "Pasif dalam koordinasi.",
+        "Menyatukan pandangan demi tujuan bersama.",
+        "Berkoordinasi, tetapi hanya membawa kepentingan sendiri.",
+        "Bertindak sepihak."
+      ],
+      "tip": "Jejaring: satukan pandangan lewat forum resmi demi tujuan bersama."
+    },
+    {
+      "id": "LAT-TKP-PRO-P08-04",
+      "scores": [
+        1,
+        3,
+        5,
+        2,
+        4
+      ],
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Sosial budaya berarti memastikan kegiatan bersama terbuka bagi semua warga tanpa memandang asal-usul. Yang diuji: membuka kesempatan setara sambil tetap menghormati nilai tradisi.",
+      "optionExplanations": [
+        "Terbuka bagi semua dan tradisi tetap dihormati.",
+        "Memberi kesempatan, tetapi memisahkan.",
+        "Menyisihkan warga karena asal-usul.",
+        "Membuka kesempatan, tetapi tanpa musyawarah.",
+        "Melempar warga yang tersisih."
+      ],
+      "tip": "Sosbud: buka kegiatan bersama untuk semua warga sambil menghormati tradisi."
+    },
+    {
+      "id": "LAT-TKP-PRO-P08-05",
+      "scores": [
+        1,
+        4,
+        3,
+        2,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Anti radikalisme juga berarti menerima perbedaan pandangan yang sah dan tidak memaksakan kehendak. Yang diuji: menjaga ruang diskusi ilmiah tetap terbuka dan mengajak pihak yang keberatan ikut berdialog.",
+      "optionExplanations": [
+        "Menutup ruang bagi kajian yang sah.",
+        "Menjaga ruang diskusi, tetapi tanpa dialog.",
+        "Menghindari konflik dengan membatasi kajian sah.",
+        "Tunduk pada pemaksaan kehendak.",
+        "Menjaga ruang diskusi yang sah dan berdialog."
+      ],
+      "tip": "Antiradikal: beri ruang bagi diskusi yang sah, ajak yang keberatan berdialog."
+    },
+    {
+      "id": "LAT-TKP-PRO-P08-06",
+      "scores": [
+        3,
+        5,
+        1,
+        2,
+        4
+      ],
+      "bestIndex": 1,
+      "bestLetter": "B",
+      "explanation": "Pelayanan publik berarti mencari jalan sah agar layanan penting bagi warga tidak terhenti. Yang diuji: membantu pemohon memakai aturan yang ada secara tepat.",
+      "optionExplanations": [
+        "Taat aturan, tetapi mengabaikan jalan yang tersedia.",
+        "Sesuai aturan dan menjaga layanan warga.",
+        "Melanggar aturan.",
+        "Melempar pemohon.",
+        "Informatif, tetapi kurang membantu."
+      ],
+      "tip": "Pelayanan: bantu pemohon memakai aturan yang sah agar layanan warga tidak terhenti."
+    },
+    {
+      "id": "LAT-TKP-PRO-P08-07",
+      "scores": [
+        5,
+        4,
+        2,
+        3,
+        1
+      ],
+      "bestIndex": 0,
+      "bestLetter": "A",
+      "explanation": "Pemanfaatan TIK secara etis dan bijak berarti tidak membuka celah keamanan dan menghormati hak siar. Yang diuji: menolak dengan sopan dan menawarkan alternatif yang sah.",
+      "optionExplanations": [
+        "Menjaga keamanan dan memberi alternatif sah.",
+        "Menjaga keamanan, tetapi tanpa alternatif.",
+        "Membiarkan pelanggaran.",
+        "Mengurangi risiko, tetapi tetap melanggar.",
+        "Membuka celah keamanan dan melanggar hak siar."
+      ],
+      "tip": "Etis: jangan buka celah keamanan, tawarkan cara yang sah."
+    },
+    {
+      "id": "LAT-TKP-PRO-P08-08",
+      "scores": [
+        1,
+        2,
+        3,
+        5,
+        4
+      ],
+      "bestIndex": 3,
+      "bestLetter": "D",
+      "explanation": "Profesionalisme berarti mengutamakan tugas kedinasan dan menaati aturan tentang kegiatan di luar kantor. Yang diuji: tidak mengorbankan tugas demi honor dan menempuh izin resmi.",
+      "optionExplanations": [
+        "Melanggar aturan demi honor.",
+        "Izin tidak sesuai aturan.",
+        "Mengorbankan tugas demi honor.",
+        "Mengutamakan tugas dan menaati aturan.",
+        "Mengutamakan tugas, tetapi kesempatan tidak diupayakan."
+      ],
+      "tip": "Profesional: utamakan tugas kedinasan dan tempuh izin resmi."
+    },
+    {
+      "id": "LAT-TKP-PRO-P08-09",
+      "scores": [
+        1,
+        4,
+        3,
+        2,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Jejaring kerja berarti menyelesaikan masalah lintas wilayah lewat kerja sama, bukan saling menyalahkan. Yang diuji: mengajak daerah tetangga duduk bersama lewat forum resmi.",
+      "optionExplanations": [
+        "Menyalahkan pihak lain.",
+        "Berkoordinasi, tetapi sepihak.",
+        "Membangun kerja sama lewat jalur resmi.",
+        "Menangani akibat tanpa menyelesaikan akar masalah.",
+        "Merusak hubungan antardaerah."
+      ],
+      "tip": "Jejaring: selesaikan masalah lintas wilayah lewat forum kerja sama resmi."
+    },
+    {
+      "id": "LAT-TKP-PRO-P08-10",
+      "scores": [
+        1,
+        5,
+        4,
+        3,
+        2
+      ],
+      "bestIndex": 1,
+      "bestLetter": "B",
+      "explanation": "Sosial budaya berarti memastikan kegiatan bersama adil bagi semua kelompok budaya. Yang diuji: menyusun juri yang beragam dan kriteria yang jelas sebelum lomba dimulai.",
+      "optionExplanations": [
+        "Tidak adil terhadap kelompok lain.",
+        "Adil bagi semua kelompok budaya.",
+        "Memperbaiki, tetapi belum menyeluruh.",
+        "Menenangkan tanpa memperbaiki.",
+        "Membebani peserta yang berbeda budaya."
+      ],
+      "tip": "Sosbud: pastikan kegiatan bersama adil bagi semua kelompok budaya."
+    }
+  ]
+}
