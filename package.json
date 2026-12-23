@@ -8,7 +8,7 @@
     "node": ">=18.0.0"
   },
   "scripts": {
-    "start": "node server.js",
+    "start": "node local-server.js",
     "validate": "node scripts/validate-questions.js",
     "check-duplicates": "node scripts/check-duplicates.js",
     "build-index": "node scripts/build-content-index.js",
