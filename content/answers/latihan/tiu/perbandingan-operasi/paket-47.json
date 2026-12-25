@@ -13,7 +13,11 @@
         "Opsi D kurang tepat dibandingkan opsi A.",
         "Opsi E kurang tepat dibandingkan opsi A."
       ],
-      "tip": "Manfaatkan sifat distributif untuk membandingkan tanpa menghitung penuh."
+      "tip": "Manfaatkan sifat distributif untuk membandingkan tanpa menghitung penuh.",
+      "fastTrick": "Angka depan sama (4)! Jangan hitung penuh: selisih perkaliannya 4×(3−2) = +4, lalu bandingkan konstanta +10 vs +11 → P > Q (kunci A).",
+      "deepExplanation": "P = (4 × 3) + 10 = 12 + 10 = 22.\nQ = (4 × 2) + 11 = 8 + 11 = 19.\nSelisih P − Q = 3, sehingga P > Q.",
+      "commonTrap": "Menjumlahkan/mengurangkan sebelum mengalikan (melanggar urutan operasi × sebelum +/−).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-POPS-P47-02",
@@ -27,7 +31,11 @@
         "Opsi D kurang tepat dibandingkan opsi A.",
         "Opsi E kurang tepat dibandingkan opsi A."
       ],
-      "tip": "Manfaatkan sifat distributif untuk membandingkan tanpa menghitung penuh."
+      "tip": "Manfaatkan sifat distributif untuk membandingkan tanpa menghitung penuh.",
+      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Perbandingan Operasi) lalu cocokkan langsung ke **A** (*P < Q*).",
+      "deepExplanation": "P = 50 dan Q = 65 → P < Q.\n\nCatatan opsi:\n- A: Opsi A tepat: sesuai prinsip Perbandingan Operasi dan penalaran soal.\n- B: Opsi B kurang tepat dibandingkan opsi A.\n- C: Opsi C kurang tepat dibandingkan opsi A.\n- D: Opsi D kurang tepat dibandingkan opsi A.\n- E: Opsi E kurang tepat dibandingkan opsi A.\n\nKunci jawaban paling tepat (A): P < Q",
+      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**A**: Opsi A tepat: sesuai prinsip Perbandingan Operasi dan penalaran soal.).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-POPS-P47-03",
@@ -41,7 +49,11 @@
         "Opsi D kurang tepat dibandingkan opsi B.",
         "Opsi E kurang tepat dibandingkan opsi B."
       ],
-      "tip": "Manfaatkan sifat distributif untuk membandingkan tanpa menghitung penuh."
+      "tip": "Manfaatkan sifat distributif untuk membandingkan tanpa menghitung penuh.",
+      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Perbandingan Operasi) lalu cocokkan langsung ke **B** (*P = Q*).",
+      "deepExplanation": "P = 90 dan Q = 90 → P = Q.\n\nCatatan opsi:\n- A: Opsi A kurang tepat dibandingkan opsi B.\n- B: Opsi B tepat: sesuai prinsip Perbandingan Operasi dan penalaran soal.\n- C: Opsi C kurang tepat dibandingkan opsi B.\n- D: Opsi D kurang tepat dibandingkan opsi B.\n- E: Opsi E kurang tepat dibandingkan opsi B.\n\nKunci jawaban paling tepat (B): P = Q",
+      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**B**: Opsi B tepat: sesuai prinsip Perbandingan Operasi dan penalaran soal.).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-POPS-P47-04",
@@ -55,7 +67,11 @@
         "Opsi D tepat: sesuai prinsip Perbandingan Operasi dan penalaran soal.",
         "Opsi E kurang tepat dibandingkan opsi D."
       ],
-      "tip": "Manfaatkan sifat distributif untuk membandingkan tanpa menghitung penuh."
+      "tip": "Manfaatkan sifat distributif untuk membandingkan tanpa menghitung penuh.",
+      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Perbandingan Operasi) lalu cocokkan langsung ke **D** (*2P = Q*).",
+      "deepExplanation": "P = 102 dan Q = 204 → 2P = Q.\n\nCatatan opsi:\n- A: Opsi A kurang tepat dibandingkan opsi D.\n- B: Opsi B kurang tepat dibandingkan opsi D.\n- C: Opsi C kurang tepat dibandingkan opsi D.\n- D: Opsi D tepat: sesuai prinsip Perbandingan Operasi dan penalaran soal.\n- E: Opsi E kurang tepat dibandingkan opsi D.\n\nKunci jawaban paling tepat (D): 2P = Q",
+      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**D**: Opsi D tepat: sesuai prinsip Perbandingan Operasi dan penalaran soal.).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-POPS-P47-05",
@@ -69,7 +85,11 @@
         "Opsi D kurang tepat dibandingkan opsi A.",
         "Opsi E kurang tepat dibandingkan opsi A."
       ],
-      "tip": "Manfaatkan sifat distributif untuk membandingkan tanpa menghitung penuh."
+      "tip": "Manfaatkan sifat distributif untuk membandingkan tanpa menghitung penuh.",
+      "fastTrick": "Angka depan sama (8)! Jangan hitung penuh: selisih perkaliannya 8×(7−6) = +8, lalu bandingkan konstanta +10 vs +11 → P > Q (kunci A).",
+      "deepExplanation": "P = (8 × 7) + 10 = 56 + 10 = 66.\nQ = (8 × 6) + 11 = 48 + 11 = 59.\nSelisih P − Q = 7, sehingga P > Q.",
+      "commonTrap": "Menjumlahkan/mengurangkan sebelum mengalikan (melanggar urutan operasi × sebelum +/−).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-POPS-P47-06",
@@ -83,7 +103,11 @@
         "Opsi D kurang tepat dibandingkan opsi C.",
         "Opsi E kurang tepat dibandingkan opsi C."
       ],
-      "tip": "Manfaatkan sifat distributif untuk membandingkan tanpa menghitung penuh."
+      "tip": "Manfaatkan sifat distributif untuk membandingkan tanpa menghitung penuh.",
+      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Perbandingan Operasi) lalu cocokkan langsung ke **C** (*P < Q*).",
+      "deepExplanation": "P = 149 dan Q = 169 → P < Q.\n\nCatatan opsi:\n- A: Opsi A kurang tepat dibandingkan opsi C.\n- B: Opsi B kurang tepat dibandingkan opsi C.\n- C: Opsi C tepat: sesuai prinsip Perbandingan Operasi dan penalaran soal.\n- D: Opsi D kurang tepat dibandingkan opsi C.\n- E: Opsi E kurang tepat dibandingkan opsi C.\n\nKunci jawaban paling tepat (C): P < Q",
+      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**C**: Opsi C tepat: sesuai prinsip Perbandingan Operasi dan penalaran soal.).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-POPS-P47-07",
@@ -97,7 +121,11 @@
         "Opsi D kurang tepat dibandingkan opsi B.",
         "Opsi E kurang tepat dibandingkan opsi B."
       ],
-      "tip": "Manfaatkan sifat distributif untuk membandingkan tanpa menghitung penuh."
+      "tip": "Manfaatkan sifat distributif untuk membandingkan tanpa menghitung penuh.",
+      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Perbandingan Operasi) lalu cocokkan langsung ke **B** (*P = Q*).",
+      "deepExplanation": "P = 200 dan Q = 200 → P = Q.\n\nCatatan opsi:\n- A: Opsi A kurang tepat dibandingkan opsi B.\n- B: Opsi B tepat: sesuai prinsip Perbandingan Operasi dan penalaran soal.\n- C: Opsi C kurang tepat dibandingkan opsi B.\n- D: Opsi D kurang tepat dibandingkan opsi B.\n- E: Opsi E kurang tepat dibandingkan opsi B.\n\nKunci jawaban paling tepat (B): P = Q",
+      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**B**: Opsi B tepat: sesuai prinsip Perbandingan Operasi dan penalaran soal.).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-POPS-P47-08",
@@ -111,7 +139,11 @@
         "Opsi D kurang tepat dibandingkan opsi C.",
         "Opsi E kurang tepat dibandingkan opsi C."
       ],
-      "tip": "Manfaatkan sifat distributif untuk membandingkan tanpa menghitung penuh."
+      "tip": "Manfaatkan sifat distributif untuk membandingkan tanpa menghitung penuh.",
+      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Perbandingan Operasi) lalu cocokkan langsung ke **C** (*2P = Q*).",
+      "deepExplanation": "P = 220 dan Q = 440 → 2P = Q.\n\nCatatan opsi:\n- A: Opsi A kurang tepat dibandingkan opsi C.\n- B: Opsi B kurang tepat dibandingkan opsi C.\n- C: Opsi C tepat: sesuai prinsip Perbandingan Operasi dan penalaran soal.\n- D: Opsi D kurang tepat dibandingkan opsi C.\n- E: Opsi E kurang tepat dibandingkan opsi C.\n\nKunci jawaban paling tepat (C): 2P = Q",
+      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**C**: Opsi C tepat: sesuai prinsip Perbandingan Operasi dan penalaran soal.).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-POPS-P47-09",
@@ -125,7 +157,11 @@
         "Opsi D kurang tepat dibandingkan opsi B.",
         "Opsi E kurang tepat dibandingkan opsi B."
       ],
-      "tip": "Manfaatkan sifat distributif untuk membandingkan tanpa menghitung penuh."
+      "tip": "Manfaatkan sifat distributif untuk membandingkan tanpa menghitung penuh.",
+      "fastTrick": "Angka depan sama (12)! Jangan hitung penuh: selisih perkaliannya 12×(2−1) = +12, lalu bandingkan konstanta +11 vs +12 → P > Q (kunci B).",
+      "deepExplanation": "P = (12 × 2) + 11 = 24 + 11 = 35.\nQ = (12 × 1) + 12 = 12 + 12 = 24.\nSelisih P − Q = 11, sehingga P > Q.",
+      "commonTrap": "Menjumlahkan/mengurangkan sebelum mengalikan (melanggar urutan operasi × sebelum +/−).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-POPS-P47-10",
@@ -139,7 +175,11 @@
         "Opsi D kurang tepat dibandingkan opsi A.",
         "Opsi E kurang tepat dibandingkan opsi A."
       ],
-      "tip": "Manfaatkan sifat distributif untuk membandingkan tanpa menghitung penuh."
+      "tip": "Manfaatkan sifat distributif untuk membandingkan tanpa menghitung penuh.",
+      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Perbandingan Operasi) lalu cocokkan langsung ke **A** (*P < Q*).",
+      "deepExplanation": "P = 61 dan Q = 85 → P < Q.\n\nCatatan opsi:\n- A: Opsi A tepat: sesuai prinsip Perbandingan Operasi dan penalaran soal.\n- B: Opsi B kurang tepat dibandingkan opsi A.\n- C: Opsi C kurang tepat dibandingkan opsi A.\n- D: Opsi D kurang tepat dibandingkan opsi A.\n- E: Opsi E kurang tepat dibandingkan opsi A.\n\nKunci jawaban paling tepat (A): P < Q",
+      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**A**: Opsi A tepat: sesuai prinsip Perbandingan Operasi dan penalaran soal.).",
+      "reviewTier": "curated"
     }
   ]
 }

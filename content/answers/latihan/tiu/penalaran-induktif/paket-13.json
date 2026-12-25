@@ -13,7 +13,11 @@
         "Opsi D (152) meleset +24 dari hasil yang tepat (128).",
         "Opsi E (128) benar — cocok dengan hasil perhitungan/pola pada pembahasan."
       ],
-      "tip": "Rumuskan pola hubungan dari contoh yang tersedia terlebih dahulu sebelum menguji opsi."
+      "tip": "Rumuskan pola hubungan dari contoh yang tersedia terlebih dahulu sebelum menguji opsi.",
+      "fastTrick": "Pola kelipatan tetap ×4 (2→8→32). Maka hasil ke-4 = 32 × 4 = 128 (kunci E).",
+      "deepExplanation": "Rasio ke-2/ke-1 = 8/2 = 4; rasio ke-3/ke-2 = 32/8 = 4.\nPola geometri ×4, sehingga suku ke-4 = 128.",
+      "commonTrap": "Mengira pola penjumlahan biasa (+6) alih-alih perkalian rasio (×4).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PIND-P13-02",
@@ -27,7 +31,11 @@
         "Opsi D (Vitamin : Tubuh) tidak cocok dengan pola atau syarat soal.",
         "Opsi E (Kilogram : Massa) tidak cocok dengan pola atau syarat soal."
       ],
-      "tip": "Rumuskan pola hubungan dari contoh yang tersedia terlebih dahulu sebelum menguji opsi."
+      "tip": "Rumuskan pola hubungan dari contoh yang tersedia terlebih dahulu sebelum menguji opsi.",
+      "fastTrick": "Buat kalimat penghubung untuk `LAPAR : MAKAN` dengan arah sama → **C** (*Haus : Minum*).",
+      "deepExplanation": "Hubungan keduanya adalah kondisi : solusi. Pasangan setara dengan urutan identik adalah Haus : Minum.\n\nCatatan opsi:\n- A: Opsi A (Guru : Sekolah) tidak cocok dengan pola atau syarat soal.\n- B: Opsi B (Es : Dingin) tidak cocok dengan pola atau syarat soal.\n- C: Opsi C (Haus : Minum) benar — cocok dengan hasil perhitungan/pola pada pembahasan.\n- D: Opsi D (Vitamin : Tubuh) tidak cocok dengan pola atau syarat soal.\n- E: Opsi E (Kilogram : Massa) tidak cocok dengan pola atau syarat soal.\n\nKunci jawaban paling tepat (C): Haus : Minum",
+      "commonTrap": "Memilih pasangan sejenis tetapi **arah hubungannya terbalik** dari `LAPAR : MAKAN`.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PIND-P13-03",
@@ -41,7 +49,11 @@
         "Opsi D (168) meleset +72 dari hasil yang tepat (96).",
         "Opsi E (192) meleset +96 dari hasil yang tepat (96)."
       ],
-      "tip": "Rumuskan pola hubungan dari contoh yang tersedia terlebih dahulu sebelum menguji opsi."
+      "tip": "Rumuskan pola hubungan dari contoh yang tersedia terlebih dahulu sebelum menguji opsi.",
+      "fastTrick": "Pola kelipatan tetap ×2 (12→24→48). Maka hasil ke-4 = 48 × 2 = 96 (kunci A).",
+      "deepExplanation": "Rasio ke-2/ke-1 = 24/12 = 2; rasio ke-3/ke-2 = 48/24 = 2.\nPola geometri ×2, sehingga suku ke-4 = 96.",
+      "commonTrap": "Mengira pola penjumlahan biasa (+12) alih-alih perkalian rasio (×2).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PIND-P13-04",
@@ -55,7 +67,11 @@
         "Opsi D (Nahkoda : Kapal) tidak cocok dengan pola atau syarat soal.",
         "Opsi E (Mata : Melihat) tidak cocok dengan pola atau syarat soal."
       ],
-      "tip": "Rumuskan pola hubungan dari contoh yang tersedia terlebih dahulu sebelum menguji opsi."
+      "tip": "Rumuskan pola hubungan dari contoh yang tersedia terlebih dahulu sebelum menguji opsi.",
+      "fastTrick": "Buat kalimat penghubung untuk `KOMPAS : ARAH` dengan arah sama → **C** (*Jam : Waktu*).",
+      "deepExplanation": "Hubungan keduanya adalah alat : penunjuk. Pasangan setara dengan urutan identik adalah Jam : Waktu.\n\nCatatan opsi:\n- A: Opsi A (Kilogram : Massa) tidak cocok dengan pola atau syarat soal.\n- B: Opsi B (Mikrofon : Rekaman) tidak cocok dengan pola atau syarat soal.\n- C: Opsi C (Jam : Waktu) benar — cocok dengan hasil perhitungan/pola pada pembahasan.\n- D: Opsi D (Nahkoda : Kapal) tidak cocok dengan pola atau syarat soal.\n- E: Opsi E (Mata : Melihat) tidak cocok dengan pola atau syarat soal.\n\nKunci jawaban paling tepat (C): Jam : Waktu",
+      "commonTrap": "Memilih pasangan sejenis tetapi **arah hubungannya terbalik** dari `KOMPAS : ARAH`.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PIND-P13-05",
@@ -69,7 +85,11 @@
         "Opsi D (300) meleset +30 dari hasil yang tepat (270).",
         "Opsi E (420) meleset +150 dari hasil yang tepat (270)."
       ],
-      "tip": "Rumuskan pola hubungan dari contoh yang tersedia terlebih dahulu sebelum menguji opsi."
+      "tip": "Rumuskan pola hubungan dari contoh yang tersedia terlebih dahulu sebelum menguji opsi.",
+      "fastTrick": "Pola kelipatan tetap ×3 (10→30→90). Maka hasil ke-4 = 90 × 3 = 270 (kunci C).",
+      "deepExplanation": "Rasio ke-2/ke-1 = 30/10 = 3; rasio ke-3/ke-2 = 90/30 = 3.\nPola geometri ×3, sehingga suku ke-4 = 270.",
+      "commonTrap": "Mengira pola penjumlahan biasa (+20) alih-alih perkalian rasio (×3).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PIND-P13-06",
@@ -83,7 +103,11 @@
         "Opsi D (Mata : Melihat) tidak cocok dengan pola atau syarat soal.",
         "Opsi E (Obat : Apotek) tidak cocok dengan pola atau syarat soal."
       ],
-      "tip": "Rumuskan pola hubungan dari contoh yang tersedia terlebih dahulu sebelum menguji opsi."
+      "tip": "Rumuskan pola hubungan dari contoh yang tersedia terlebih dahulu sebelum menguji opsi.",
+      "fastTrick": "Buat kalimat penghubung untuk `KAMERA : FOTO` dengan arah sama → **B** (*Mikrofon : Rekaman*).",
+      "deepExplanation": "Hubungan keduanya adalah alat : hasil. Pasangan setara dengan urutan identik adalah Mikrofon : Rekaman.\n\nCatatan opsi:\n- A: Opsi A (Nahkoda : Kapal) tidak cocok dengan pola atau syarat soal.\n- B: Opsi B (Mikrofon : Rekaman) benar — cocok dengan hasil perhitungan/pola pada pembahasan.\n- C: Opsi C (Barometer : Tekanan) tidak cocok dengan pola atau syarat soal.\n- D: Opsi D (Mata : Melihat) tidak cocok dengan pola atau syarat soal.\n- E: Opsi E (Obat : Apotek) tidak cocok dengan pola atau syarat soal.\n\nKunci jawaban paling tepat (B): Mikrofon : Rekaman",
+      "commonTrap": "Memilih pasangan sejenis tetapi **arah hubungannya terbalik** dari `KAMERA : FOTO`.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PIND-P13-07",
@@ -97,7 +121,11 @@
         "Opsi D (14) meleset -42 dari hasil yang tepat (56).",
         "Opsi E (28) meleset -28 dari hasil yang tepat (56)."
       ],
-      "tip": "Rumuskan pola hubungan dari contoh yang tersedia terlebih dahulu sebelum menguji opsi."
+      "tip": "Rumuskan pola hubungan dari contoh yang tersedia terlebih dahulu sebelum menguji opsi.",
+      "fastTrick": "Pola kelipatan tetap ×2 (7→14→28). Maka hasil ke-4 = 28 × 2 = 56 (kunci B).",
+      "deepExplanation": "Rasio ke-2/ke-1 = 14/7 = 2; rasio ke-3/ke-2 = 28/14 = 2.\nPola geometri ×2, sehingga suku ke-4 = 56.",
+      "commonTrap": "Mengira pola penjumlahan biasa (+7) alih-alih perkalian rasio (×2).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PIND-P13-08",
@@ -111,7 +139,11 @@
         "Opsi D (Guru : Sekolah) tidak cocok dengan pola atau syarat soal.",
         "Opsi E (Mata : Melihat) tidak cocok dengan pola atau syarat soal."
       ],
-      "tip": "Rumuskan pola hubungan dari contoh yang tersedia terlebih dahulu sebelum menguji opsi."
+      "tip": "Rumuskan pola hubungan dari contoh yang tersedia terlebih dahulu sebelum menguji opsi.",
+      "fastTrick": "Buat kalimat penghubung untuk `PUPUK : TANAMAN` dengan arah sama → **C** (*Vitamin : Tubuh*).",
+      "deepExplanation": "Hubungan keduanya adalah nutrisi : penerima. Pasangan setara dengan urutan identik adalah Vitamin : Tubuh.\n\nCatatan opsi:\n- A: Opsi A (Kilogram : Massa) tidak cocok dengan pola atau syarat soal.\n- B: Opsi B (Jam : Waktu) tidak cocok dengan pola atau syarat soal.\n- C: Opsi C (Vitamin : Tubuh) benar — cocok dengan hasil perhitungan/pola pada pembahasan.\n- D: Opsi D (Guru : Sekolah) tidak cocok dengan pola atau syarat soal.\n- E: Opsi E (Mata : Melihat) tidak cocok dengan pola atau syarat soal.\n\nKunci jawaban paling tepat (C): Vitamin : Tubuh",
+      "commonTrap": "Memilih pasangan sejenis tetapi **arah hubungannya terbalik** dari `PUPUK : TANAMAN`.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PIND-P13-09",
@@ -125,7 +157,11 @@
         "Opsi D (75) meleset -60 dari hasil yang tepat (135).",
         "Opsi E (180) meleset +45 dari hasil yang tepat (135)."
       ],
-      "tip": "Rumuskan pola hubungan dari contoh yang tersedia terlebih dahulu sebelum menguji opsi."
+      "tip": "Rumuskan pola hubungan dari contoh yang tersedia terlebih dahulu sebelum menguji opsi.",
+      "fastTrick": "Pola kelipatan tetap ×3 (5→15→45). Maka hasil ke-4 = 45 × 3 = 135 (kunci C).",
+      "deepExplanation": "Rasio ke-2/ke-1 = 15/5 = 3; rasio ke-3/ke-2 = 45/15 = 3.\nPola geometri ×3, sehingga suku ke-4 = 135.",
+      "commonTrap": "Mengira pola penjumlahan biasa (+10) alih-alih perkalian rasio (×3).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PIND-P13-10",
@@ -139,7 +175,11 @@
         "Opsi D (Tanah Liat : Genteng) tidak cocok dengan pola atau syarat soal.",
         "Opsi E (Barometer : Tekanan) tidak cocok dengan pola atau syarat soal."
       ],
-      "tip": "Rumuskan pola hubungan dari contoh yang tersedia terlebih dahulu sebelum menguji opsi."
+      "tip": "Rumuskan pola hubungan dari contoh yang tersedia terlebih dahulu sebelum menguji opsi.",
+      "fastTrick": "Buat kalimat penghubung untuk `DOKTER : RUMAH` dengan arah sama → **A** (*Guru : Sekolah*).",
+      "deepExplanation": "Hubungan keduanya adalah profesi : tempat kerja. Pasangan setara dengan urutan identik adalah Guru : Sekolah.\n\nCatatan opsi:\n- A: Opsi A (Guru : Sekolah) benar — cocok dengan hasil perhitungan/pola pada pembahasan.\n- B: Opsi B (Jam : Waktu) tidak cocok dengan pola atau syarat soal.\n- C: Opsi C (Kemarau : Kering) tidak cocok dengan pola atau syarat soal.\n- D: Opsi D (Tanah Liat : Genteng) tidak cocok dengan pola atau syarat soal.\n- E: Opsi E (Barometer : Tekanan) tidak cocok dengan pola atau syarat soal.\n\nKunci jawaban paling tepat (A): Guru : Sekolah",
+      "commonTrap": "Memilih pasangan sejenis tetapi **arah hubungannya terbalik** dari `DOKTER : RUMAH`.",
+      "reviewTier": "curated"
     }
   ]
 }

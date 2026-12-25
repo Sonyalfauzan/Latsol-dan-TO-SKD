@@ -13,7 +13,11 @@
         "Gambar D tepat: memenuhi seluruh aturan sekaligus (segienam, rotasi 330°, isian penuh, 4 titik).",
         "Gambar E keliru karena jumlah titiknya 3 (seharusnya 4)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran.",
+      "fastTrick": "Kunci pola (Figural Serial): Tiap langkah bentuk berputar +105°, isian bergeser siklis (penuh→arsir→kosong), dan jumlah titi… → langsung cocokkan ke opsi D.",
+      "deepExplanation": "Tiap langkah bentuk berputar +105°, isian bergeser siklis (penuh→arsir→kosong), dan jumlah titik berputar mod 6. Gambar ke-5 tepat: segienam, rotasi 330°, isian penuh, 4 titik.\n\nGambar yang memenuhi aturan transformasi tersebut adalah D.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-FIGS-P16-02",
@@ -27,7 +31,11 @@
         "Gambar D keliru karena isiannya penuh (seharusnya kosong).",
         "Gambar E keliru karena sudut rotasinya 345° (seharusnya 255°)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran.",
+      "fastTrick": "Kunci pola (Figural Serial): Tiap langkah bentuk berputar +30°, isian bergeser siklis (penuh→arsir→kosong), dan jumlah titik… → langsung cocokkan ke opsi B.",
+      "deepExplanation": "Tiap langkah bentuk berputar +30°, isian bergeser siklis (penuh→arsir→kosong), dan jumlah titik berputar mod 6. Gambar ke-5 tepat: segienam, rotasi 255°, isian kosong, 0 titik.\n\nGambar yang memenuhi aturan transformasi tersebut adalah B.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-FIGS-P16-03",
@@ -41,7 +49,11 @@
         "Gambar D keliru karena isiannya penuh (seharusnya kosong).",
         "Gambar E keliru karena bentuknya persegi (seharusnya belah ketupat)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran.",
+      "fastTrick": "Kunci pola (Figural Serial): Tiap langkah bentuk berputar +75°, isian bergeser siklis (penuh→arsir→kosong), dan jumlah titik… → langsung cocokkan ke opsi A.",
+      "deepExplanation": "Tiap langkah bentuk berputar +75°, isian bergeser siklis (penuh→arsir→kosong), dan jumlah titik berputar mod 6. Gambar ke-5 tepat: belah ketupat, rotasi 90°, isian kosong, 1 titik.\n\nGambar yang memenuhi aturan transformasi tersebut adalah A.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-FIGS-P16-04",
@@ -55,7 +67,11 @@
         "Gambar D keliru karena bentuknya persegi (seharusnya segilima).",
         "Gambar E tepat: memenuhi seluruh aturan sekaligus (segilima, rotasi 195°, isian penuh, 4 titik)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran.",
+      "fastTrick": "Kunci pola (Figural Serial): Tiap langkah bentuk berputar +165°, isian bergeser siklis (penuh→arsir→kosong), dan jumlah titi… → langsung cocokkan ke opsi E.",
+      "deepExplanation": "Tiap langkah bentuk berputar +165°, isian bergeser siklis (penuh→arsir→kosong), dan jumlah titik berputar mod 6. Gambar ke-5 tepat: segilima, rotasi 195°, isian penuh, 4 titik.\n\nGambar yang memenuhi aturan transformasi tersebut adalah E.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-FIGS-P16-05",
@@ -69,7 +85,11 @@
         "Gambar D tepat: memenuhi seluruh aturan sekaligus (persegi, rotasi 75°, isian arsir, 0 titik).",
         "Gambar E keliru karena sudut rotasinya 165° (seharusnya 75°)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran.",
+      "fastTrick": "Kunci pola (Figural Serial): Tiap langkah bentuk berputar +105°, isian bergeser siklis (penuh→arsir→kosong), dan jumlah titi… → langsung cocokkan ke opsi D.",
+      "deepExplanation": "Tiap langkah bentuk berputar +105°, isian bergeser siklis (penuh→arsir→kosong), dan jumlah titik berputar mod 6. Gambar ke-5 tepat: persegi, rotasi 75°, isian arsir, 0 titik.\n\nGambar yang memenuhi aturan transformasi tersebut adalah D.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-FIGS-P16-06",
@@ -83,7 +103,11 @@
         "Gambar D keliru karena bentuknya segitiga (seharusnya persegi).",
         "Gambar E tepat: memenuhi keempat aturan sekaligus (rotasi 30°, 1 titik)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran.",
+      "fastTrick": "Kunci pola (Figural Serial): Pola berputar +45° searah jarum jam pada tiap langkah sehingga posisi kelima berada pada 30°. J… → langsung cocokkan ke opsi E.",
+      "deepExplanation": "Pola berputar +45° searah jarum jam pada tiap langkah sehingga posisi kelima berada pada 30°. Jadi pada Gambar E, kombinasi akhir harus memiliki sudut 30° dengan 1 titik; opsi lain gugur karena salah satu atributnya meleset.\n\nGambar yang memenuhi aturan transformasi tersebut adalah E.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-FIGS-P16-07",
@@ -97,7 +121,11 @@
         "Gambar D keliru karena sudut rotasinya 315° (seharusnya 225°).",
         "Gambar E keliru karena bentuknya persegi (seharusnya segienam)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran.",
+      "fastTrick": "Kunci pola (Figural Serial): Tiap langkah bentuk berputar +90°, isian bergeser siklis (penuh→arsir→kosong), dan jumlah titik… → langsung cocokkan ke opsi B.",
+      "deepExplanation": "Tiap langkah bentuk berputar +90°, isian bergeser siklis (penuh→arsir→kosong), dan jumlah titik berputar mod 6. Gambar ke-5 tepat: segienam, rotasi 225°, isian arsir, 0 titik.\n\nGambar yang memenuhi aturan transformasi tersebut adalah B.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-FIGS-P16-08",
@@ -111,7 +139,11 @@
         "Gambar D keliru karena sudut rotasinya 195° (seharusnya 105°).",
         "Gambar E keliru karena bentuknya persegi (seharusnya belah ketupat)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran.",
+      "fastTrick": "Kunci pola (Figural Serial): Tiap langkah bentuk berputar +75°, isian bergeser siklis (penuh→arsir→kosong), dan jumlah titik… → langsung cocokkan ke opsi A.",
+      "deepExplanation": "Tiap langkah bentuk berputar +75°, isian bergeser siklis (penuh→arsir→kosong), dan jumlah titik berputar mod 6. Gambar ke-5 tepat: belah ketupat, rotasi 105°, isian arsir, 1 titik.\n\nGambar yang memenuhi aturan transformasi tersebut adalah A.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-FIGS-P16-09",
@@ -125,7 +157,11 @@
         "Gambar D keliru karena jumlah titiknya 3 (seharusnya 4).",
         "Gambar E keliru karena isiannya penuh (seharusnya arsir)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran.",
+      "fastTrick": "Kunci pola (Figural Serial): Tiap langkah bentuk berputar +45°, isian bergeser siklis (penuh→arsir→kosong), dan jumlah titik… → langsung cocokkan ke opsi A.",
+      "deepExplanation": "Tiap langkah bentuk berputar +45°, isian bergeser siklis (penuh→arsir→kosong), dan jumlah titik berputar mod 6. Gambar ke-5 tepat: segitiga, rotasi 315°, isian arsir, 4 titik.\n\nGambar yang memenuhi aturan transformasi tersebut adalah A.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-FIGS-P16-10",
@@ -139,7 +175,11 @@
         "Gambar D keliru karena jumlah titiknya 1 (seharusnya 0).",
         "Gambar E keliru karena bentuknya persegi (seharusnya segilima)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran.",
+      "fastTrick": "Kunci pola (Figural Serial): Tiap langkah bentuk berputar +30°, isian bergeser siklis (penuh→arsir→kosong), dan jumlah titik… → langsung cocokkan ke opsi C.",
+      "deepExplanation": "Tiap langkah bentuk berputar +30°, isian bergeser siklis (penuh→arsir→kosong), dan jumlah titik berputar mod 6. Gambar ke-5 tepat: segilima, rotasi 60°, isian penuh, 0 titik.\n\nGambar yang memenuhi aturan transformasi tersebut adalah C.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     }
   ]
 }

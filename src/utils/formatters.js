@@ -8,6 +8,10 @@ export function formatTime(totalSeconds) {
   return `${pad(minutes)}:${pad(seconds)}`;
 }
 
+export function formatDuration(totalSeconds) {
+  return formatTime(totalSeconds);
+}
+
 export function formatDateId(isoString) {
   if (!isoString) return '-';
   const date = new Date(isoString);
@@ -19,6 +23,10 @@ export function formatDateId(isoString) {
     hour: '2-digit',
     minute: '2-digit'
   }).format(date);
+}
+
+export function formatDateTime(isoString) {
+  return formatDateId(isoString);
 }
 
 export function formatPercent(value, total) {
@@ -34,6 +42,3 @@ export function escapeHtml(str) {
     .replace(/"/g, '&quot;')
     .replace(/'/g, '&#39;');
 }
-
-export function formatDuration(totalSeconds) { return formatTime(totalSeconds); }
-export function formatDateTime(isoString) { return formatDateId(isoString); }

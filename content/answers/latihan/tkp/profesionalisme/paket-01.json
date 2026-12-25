@@ -20,7 +20,11 @@
         "Laporan jujur, dan barangnya diupayakan ditemukan.",
         "Memalsukan catatan demi menutupi kesalahan sendiri."
       ],
-      "tip": "Akuntabilitas: catat kekurangan apa adanya, telusuri barangnya, jangan menutupi tanda tangan sendiri."
+      "tip": "Akuntabilitas: catat kekurangan apa adanya, telusuri barangnya, jangan menutupi tanda tangan sendiri.",
+      "fastTrick": "Indikator **Profesionalisme**: pilih tindakan paling tuntas & sesuai prosedur → **D (5)** (*Mencatat kekurangan itu di laporan apa adanya sambil menelusuri pemin…*), kalahkan **A (4)**.",
+      "deepExplanation": "Situasi inti (Profesionalisme): Jelita, pengelola barang milik negara di kantor kecamatan, sedang menghitung ulang inventaris akhir tahun.\n- **D (5):** Mencatat kekurangan itu di laporan apa adanya sambil menelusuri peminjam terakhir lewat buku pinjam.\n- **A (4):** Mencatat kekurangan apa adanya di laporan tanpa menelusuri ke mana proyektor itu. — sudah baik, namun belum setuntas **D**.\n- **C (3):** Menelusuri keberadaan proyektor ke setiap seksi sebelum memutuskan isi laporan yang nanti akan diserahkan. — cukup aman tetapi kurang proaktif.\n- **B (2):** Menyerahkan laporan seperti tahun lalu, lalu mencari proyektor itu pelan-pelan tahun depan. — kurang tepat/terlalu pasif.\n- **E (1):** Menulis ketiga proyektor dalam kondisi lengkap agar berita acara tahun lalu tidak dipersoalkan. — paling bertentangan dengan nilai **Profesionalisme**.",
+      "commonTrap": "Runner-up **A (4)** (*Mencatat kekurangan apa adanya di laporan tanpa menelusuri ke ma…*) sering mengecoh karena terdengar baik, padahal **D (5)** lebih tuntas. Hindari **E (1)** (*Menulis ketiga proyektor dalam kondisi lengkap agar be…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-PRO-P01-02",
@@ -41,7 +45,11 @@
         "Jujur, tetapi tidak membantu mencari jalan keluar bagi proyek.",
         "Memberi kesempatan kepada pihak yang sudah memalsukan dokumen."
       ],
-      "tip": "Integritas: tolak dokumen palsu, bahas dengan atasan, tawarkan jalan keluar yang sah."
+      "tip": "Integritas: tolak dokumen palsu, bahas dengan atasan, tawarkan jalan keluar yang sah.",
+      "fastTrick": "Indikator **Profesionalisme**: pilih tindakan paling tuntas & sesuai prosedur → **B (5)** (*Menjelaskan bukti pemalsuan kepada atasan dan mengusulkan penyedia pe…*), kalahkan **D (4)**.",
+      "deepExplanation": "Situasi inti (Profesionalisme): Nadira memverifikasi dokumen calon penyedia proyek jembatan desa.\n- **B (5):** Menjelaskan bukti pemalsuan kepada atasan dan mengusulkan penyedia peringkat kedua yang memenuhi syarat.\n- **D (4):** Menolak meloloskan dokumen itu dan mencatat temuan pemalsuan di berita acara verifikasi. — sudah baik, namun belum setuntas **B**.\n- **E (3):** Meminta calon pemenang mengganti surat pengalaman itu dengan dokumen lain dalam dua hari. — cukup aman tetapi kurang proaktif.\n- **A (2):** Menyerahkan keputusan kepada atasan karena dialah yang bertanggung jawab atas jadwal proyek. — kurang tepat/terlalu pasif.\n- **C (1):** Meloloskan dokumen sesuai permintaan atasan agar pembangunan jembatan dapat segera dimulai. — paling bertentangan dengan nilai **Profesionalisme**.",
+      "commonTrap": "Runner-up **D (4)** (*Menolak meloloskan dokumen itu dan mencatat temuan pemalsuan di…*) sering mengecoh karena terdengar baik, padahal **B (5)** lebih tuntas. Hindari **C (1)** (*Meloloskan dokumen sesuai permintaan atasan agar pemba…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-PRO-P01-03",
@@ -62,7 +70,11 @@
         "Meninggalkan layanan genting tanpa pemberitahuan.",
         "Pasien terlayani, tetapi keluarga tidak diberi kabar sejak awal."
       ],
-      "tip": "Komitmen: layanan genting dituntaskan sampai pengganti tiba; keluarga diberi kabar."
+      "tip": "Komitmen: layanan genting dituntaskan sampai pengganti tiba; keluarga diberi kabar.",
+      "fastTrick": "Indikator **Profesionalisme**: pilih tindakan paling tuntas & sesuai prosedur → **C (5)** (*Mengerjakan foto rontgen kelima korban sampai pengganti tiba sambil m…*), kalahkan **E (4)**.",
+      "deepExplanation": "Situasi inti (Profesionalisme): Banyu, radiografer rumah sakit daerah, selesai bertugas pukul 21.\n- **C (5):** Mengerjakan foto rontgen kelima korban sampai pengganti tiba sambil mengabari keluarga akan terlambat.\n- **E (4):** Bertahan di ruang radiologi sampai pengganti datang, lalu bergegas pulang menyusul acara anaknya. — sudah baik, namun belum setuntas **C**.\n- **B (3):** Memotret dua korban yang paling parah, sisanya ditinggalkan untuk radiografer pengganti nanti. — cukup aman tetapi kurang proaktif.\n- **A (2):** Meminta perawat IGD menunggu radiografer pengganti karena jam tugasnya sudah selesai. — kurang tepat/terlalu pasif.\n- **D (1):** Pulang tepat pukul 21.00 tanpa memberi tahu IGD bahwa radiologi akan kosong. — paling bertentangan dengan nilai **Profesionalisme**.",
+      "commonTrap": "Runner-up **E (4)** (*Bertahan di ruang radiologi sampai pengganti datang, lalu bergeg…*) sering mengecoh karena terdengar baik, padahal **C (5)** lebih tuntas. Hindari **D (1)** (*Pulang tepat pukul 21.00 tanpa memberi tahu IGD bahwa…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-PRO-P01-04",
@@ -83,7 +95,11 @@
         "Hanya mengeluh tanpa menawarkan perbaikan.",
         "Ide disampaikan lewat jalur benar, tetapi belum ada contoh yang meyakinkan."
       ],
-      "tip": "Kontribusi: susun contoh perbaikan memakai sarana resmi, lalu ajukan bersama pemilik urusannya."
+      "tip": "Kontribusi: susun contoh perbaikan memakai sarana resmi, lalu ajukan bersama pemilik urusannya.",
+      "fastTrick": "Indikator **Profesionalisme**: pilih tindakan paling tuntas & sesuai prosedur → **A (5)** (*Membuat contoh formulir cuti di aplikasi resmi, lalu mengajukannya be…*), kalahkan **E (4)**.",
+      "deepExplanation": "Situasi inti (Profesionalisme): Embun, staf bagian umum, melihat surat permohonan cuti pegawai masih berupa kertas yang sering terselip.\n- **A (5):** Membuat contoh formulir cuti di aplikasi resmi, lalu mengajukannya bersama bagian kepegawaian.\n- **E (4):** Mengusulkan fitur formulir di aplikasi resmi kepada kepala bagian, lalu menunggu keputusannya. — sudah baik, namun belum setuntas **A**.\n- **B (3):** Menyimpan salinan setiap surat cuti yang lewat mejanya agar tidak ada lagi yang terselip. — cukup aman tetapi kurang proaktif.\n- **C (2):** Membiarkan saja karena urusan cuti pegawai merupakan tanggung jawab bagian kepegawaian. — kurang tepat/terlalu pasif.\n- **D (1):** Menyampaikan keluhan tentang surat cuti yang sering hilang dalam rapat bulanan bagian. — paling bertentangan dengan nilai **Profesionalisme**.",
+      "commonTrap": "Runner-up **E (4)** (*Mengusulkan fitur formulir di aplikasi resmi kepada kepala bagia…*) sering mengecoh karena terdengar baik, padahal **A (5)** lebih tuntas. Hindari **D (1)** (*Menyampaikan keluhan tentang surat cuti yang sering hi…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-PRO-P01-05",
@@ -104,7 +120,11 @@
         "Bertanggung jawab penuh: data, perbaikan, dan keterbukaan.",
         "Menutupi kesalahan pengawasan sendiri."
       ],
-      "tip": "Akuntabilitas: periksa dan catat kerusakan, wajibkan perbaikan dalam masa pemeliharaan, laporkan apa adanya."
+      "tip": "Akuntabilitas: periksa dan catat kerusakan, wajibkan perbaikan dalam masa pemeliharaan, laporkan apa adanya.",
+      "fastTrick": "Indikator **Profesionalisme**: pilih tindakan paling tuntas & sesuai prosedur → **D (5)** (*Memeriksa dan mencatat setiap retakan, menagih perbaikan kontraktor,…*), kalahkan **B (4)**.",
+      "deepExplanation": "Situasi inti (Profesionalisme): Kirana, pengawas teknis saluran irigasi, sudah menandatangani berita acara bahwa pekerjaan kontraktor sesuai spesifikasi.\n- **D (5):** Memeriksa dan mencatat setiap retakan, menagih perbaikan kontraktor, serta melaporkannya kepada atasan.\n- **B (4):** Memanggil kontraktor untuk memperbaiki retakan secepatnya sebelum para petani mulai menanam. — sudah baik, namun belum setuntas **D**.\n- **C (3):** Melaporkan retakan itu kepada atasan dan meminta tim lain memeriksa kualitas saluran. — cukup aman tetapi kurang proaktif.\n- **A (2):** Menunggu laporan resmi dari kelompok tani sebelum memeriksa retakan di saluran itu. — kurang tepat/terlalu pasif.\n- **E (1):** Meminta kontraktor menambal retakan tanpa sepengetahuan atasan agar berita acaranya tidak dipersoalkan. — paling bertentangan dengan nilai **Profesionalisme**.",
+      "commonTrap": "Runner-up **B (4)** (*Memanggil kontraktor untuk memperbaiki retakan secepatnya sebelu…*) sering mengecoh karena terdengar baik, padahal **D (5)** lebih tuntas. Hindari **E (1)** (*Meminta kontraktor menambal retakan tanpa sepengetahua…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-PRO-P01-06",
@@ -125,7 +145,11 @@
         "Akal-akalan; alatnya tetap keliru.",
         "Jujur kepada pembeli, dan pedagang tetap terbantu tanpa biaya."
       ],
-      "tip": "Integritas: jangan sahkan alat yang keliru; bantu lewat layanan resmi yang tersedia."
+      "tip": "Integritas: jangan sahkan alat yang keliru; bantu lewat layanan resmi yang tersedia.",
+      "fastTrick": "Indikator **Profesionalisme**: pilih tindakan paling tuntas & sesuai prosedur → **E (5)** (*Menolak memberi tanda sah dan mendaftarkan timbangan itu ke layanan p…*), kalahkan **A (4)**.",
+      "deepExplanation": "Situasi inti (Profesionalisme): Puspa, penera di dinas perdagangan, sedang menera ulang timbangan pedagang pasar.\n- **E (5):** Menolak memberi tanda sah dan mendaftarkan timbangan itu ke layanan perbaikan gratis hari Kamis.\n- **A (4):** Tidak mengesahkan timbangan itu sambil menjelaskan kerugian yang dialami para pembeli. — sudah baik, namun belum setuntas **E**.\n- **C (3):** Memberi tanda sah sementara dengan syarat timbangan itu diperbaiki paling lambat awal bulan depan. — cukup aman tetapi kurang proaktif.\n- **D (2):** Menyarankan pedagang menambah sedikit timbangan setiap kali menimbang barang untuk pembeli. — kurang tepat/terlalu pasif.\n- **B (1):** Mengesahkan timbangan itu karena kasihan kepada pedagang lansia yang sudah lama berjualan. — paling bertentangan dengan nilai **Profesionalisme**.",
+      "commonTrap": "Runner-up **A (4)** (*Tidak mengesahkan timbangan itu sambil menjelaskan kerugian yang…*) sering mengecoh karena terdengar baik, padahal **E (5)** lebih tuntas. Hindari **B (1)** (*Mengesahkan timbangan itu karena kasihan kepada pedaga…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-PRO-P01-07",
@@ -146,7 +170,11 @@
         "Menyerah pada hambatan yang sebenarnya ada jalan keluarnya.",
         "Tugas terlaksana, dan biayanya tetap dapat dipertanggungjawabkan."
       ],
-      "tip": "Komitmen: hambatan dicari jalan keluarnya yang sah; tugas tetap dilaksanakan."
+      "tip": "Komitmen: hambatan dicari jalan keluarnya yang sah; tugas tetap dilaksanakan.",
+      "fastTrick": "Indikator **Profesionalisme**: pilih tindakan paling tuntas & sesuai prosedur → **E (5)** (*Menyeberang dengan perahu nelayan, meminta kuitansi, dan melaksanakan…*), kalahkan **A (4)**.",
+      "deepExplanation": "Situasi inti (Profesionalisme): Citra, penyuluh perikanan, terjadwal melatih kelompok pembudidaya ikan di desa seberang sungai pagi ini.\n- **E (5):** Menyeberang dengan perahu nelayan, meminta kuitansi, dan melaksanakan pelatihan sesuai jadwal semula.\n- **A (4):** Membayar perahu nelayan dengan uang pribadi tanpa meminta kuitansi, lalu melatih sesuai jadwal. — sudah baik, namun belum setuntas **E**.\n- **C (3):** Melatih peserta lewat panggilan video dari kantor karena perahu umum tidak beroperasi. — cukup aman tetapi kurang proaktif.\n- **D (2):** Menunda pelatihan sampai perahu umum selesai diperbaiki, kemudian mengabari para peserta. — kurang tepat/terlalu pasif.\n- **B (1):** Membatalkan pelatihan tanpa memberi kabar karena urusan penyeberangan bukan tanggung jawab dirinya. — paling bertentangan dengan nilai **Profesionalisme**.",
+      "commonTrap": "Runner-up **A (4)** (*Membayar perahu nelayan dengan uang pribadi tanpa meminta kuitan…*) sering mengecoh karena terdengar baik, padahal **E (5)** lebih tuntas. Hindari **B (1)** (*Membatalkan pelatihan tanpa memberi kabar karena urusa…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-PRO-P01-08",
@@ -167,7 +195,11 @@
         "Mengelak dari kesempatan berkontribusi.",
         "Ilmu tidak dibagi, tim tetap bergantung dan beban menumpuk."
       ],
-      "tip": "Kontribusi: bagikan ilmu pelatihan secara terencana kepada seluruh tim."
+      "tip": "Kontribusi: bagikan ilmu pelatihan secara terencana kepada seluruh tim.",
+      "fastTrick": "Indikator **Profesionalisme**: pilih tindakan paling tuntas & sesuai prosedur → **C (5)** (*Mengadakan sesi belajar singkat bagi keenam rekannya memakai materi p…*), kalahkan **A (4)**.",
+      "deepExplanation": "Situasi inti (Profesionalisme): Fikar, staf dinas pendidikan, baru pulang dari pelatihan aplikasi pemetaan sarana sekolah yang wajib dipakai semua seksi tahun de….\n- **C (5):** Mengadakan sesi belajar singkat bagi keenam rekannya memakai materi pelatihan yang ia terima.\n- **A (4):** Mengirim seluruh materi pelatihan ke grup seksi agar rekan dapat mempelajarinya sendiri. — sudah baik, namun belum setuntas **C**.\n- **B (3):** Bersedia menjawab pertanyaan rekan tentang aplikasi itu kapan pun mereka mendatanginya. — cukup aman tetapi kurang proaktif.\n- **D (2):** Menyarankan atasan mengirim rekan lain ke pelatihan berikutnya agar tidak semua bertanya kepadanya. — kurang tepat/terlalu pasif.\n- **E (1):** Mengerjakan sendiri pendataan seluruh seksi dengan aplikasi baru agar rekannya tidak repot. — paling bertentangan dengan nilai **Profesionalisme**.",
+      "commonTrap": "Runner-up **A (4)** (*Mengirim seluruh materi pelatihan ke grup seksi agar rekan dapat…*) sering mengecoh karena terdengar baik, padahal **C (5)** lebih tuntas. Hindari **E (1)** (*Mengerjakan sendiri pendataan seluruh seksi dengan apl…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-PRO-P01-09",
@@ -188,7 +220,11 @@
         "Memberi keterangan tanpa dasar keahlian dan data.",
         "Melempar tugas tanpa bantuan apa pun."
       ],
-      "tip": "Keahlian: jujur pada batas keahlian, libatkan ahlinya, tetap bantu menyiapkan pekerjaan."
+      "tip": "Keahlian: jujur pada batas keahlian, libatkan ahlinya, tetap bantu menyiapkan pekerjaan.",
+      "fastTrick": "Indikator **Profesionalisme**: pilih tindakan paling tuntas & sesuai prosedur → **D (5)** (*Menyatakan semua sayuran aman agar warga tidak resah sebelum hasil di…*), kalahkan **B (4)**.",
+      "deepExplanation": "Situasi inti (Profesionalisme): Hana, analis mikrobiologi di laboratorium kesehatan daerah, diminta kepala dinas menafsirkan hasil uji residu pestisida pada sayu….\n- **D (5):** Menyatakan semua sayuran aman agar warga tidak resah sebelum hasil diumumkan.\n- **B (4):** Menyampaikan batas keahliannya, merapikan data uji, dan mengirimnya ke analis kimia untuk ditafsirkan. — sudah baik, namun belum setuntas **D**.\n- **C (3):** Menjelaskan kepada kepala dinas bahwa penafsiran sebaiknya menunggu analis kimia kembali bertugas. — cukup aman tetapi kurang proaktif.\n- **A (2):** Membaca buku panduan residu pestisida lalu menafsirkan hasilnya sendiri dengan hati-hati. — kurang tepat/terlalu pasif.\n- **E (1):** Menyerahkan berkas hasil uji kepada kepala dinas agar ditafsirkan oleh pihak yang ia tunjuk. — paling bertentangan dengan nilai **Profesionalisme**.",
+      "commonTrap": "Runner-up **B (4)** (*Menyampaikan batas keahliannya, merapikan data uji, dan mengirim…*) sering mengecoh karena terdengar baik, padahal **D (5)** lebih tuntas. Hindari **E (1)** (*Menyerahkan berkas hasil uji kepada kepala dinas agar…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-PRO-P01-10",
@@ -209,7 +245,11 @@
         "Data jujur, dan laporan tetap lengkap.",
         "Jujur, tetapi analisisnya belum disesuaikan."
       ],
-      "tip": "Integritas: jangan mengarang data; catat yang hilang dan analisis dengan data yang ada."
+      "tip": "Integritas: jangan mengarang data; catat yang hilang dan analisis dengan data yang ada.",
+      "fastTrick": "Indikator **Profesionalisme**: pilih tindakan paling tuntas & sesuai prosedur → **D (5)** (*Mencatat petak yang hilang beserta sebabnya dan menganalisis ulang me…*), kalahkan **E (4)**.",
+      "deepExplanation": "Situasi inti (Profesionalisme): Ardan, peneliti di balai penelitian padi, menguji varietas baru di dua puluh petak.\n- **D (5):** Mencatat petak yang hilang beserta sebabnya dan menganalisis ulang memakai sembilan belas petak.\n- **E (4):** Menolak saran rekannya dan menulis bahwa data satu petak tidak dapat dipakai. — sudah baik, namun belum setuntas **D**.\n- **C (3):** Bertanya kepada kepala balai apakah petak yang hilang boleh diisi dengan angka rata-rata. — cukup aman tetapi kurang proaktif.\n- **A (2):** Menunda laporan sampai musim tanam berikutnya agar semua petak dapat diuji kembali. — kurang tepat/terlalu pasif.\n- **B (1):** Mengisi petak yang hilang dengan angka rata-rata sesuai saran rekan seniornya. — paling bertentangan dengan nilai **Profesionalisme**.",
+      "commonTrap": "Runner-up **E (4)** (*Menolak saran rekannya dan menulis bahwa data satu petak tidak d…*) sering mengecoh karena terdengar baik, padahal **D (5)** lebih tuntas. Hindari **B (1)** (*Mengisi petak yang hilang dengan angka rata-rata sesua…*).",
+      "reviewTier": "curated"
     }
   ]
 }

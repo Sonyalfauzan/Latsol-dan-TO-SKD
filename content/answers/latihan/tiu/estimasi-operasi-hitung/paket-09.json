@@ -13,7 +13,11 @@
         "Opsi D (247) keliru — hasil ini meleset dari nilai yang tepat (277).",
         "Opsi E (277) tepat karena sesuai perhitungan."
       ],
-      "tip": "Trik estimasi cepat: jangan hitung sampai desimal terakhir jika opsi berjarak jauh. Bulatkan faktor ke puluhan/ratusan terdekat lalu cek arah pembulatan (naik/turun) untuk mengunci opsi."
+      "tip": "Trik estimasi cepat: jangan hitung sampai desimal terakhir jika opsi berjarak jauh. Bulatkan faktor ke puluhan/ratusan terdekat lalu cek arah pembulatan (naik/turun) untuk mengunci opsi.",
+      "fastTrick": "Bulatkan dulu: 401≈400, 69≈70 → (400×70) ÷ 100 = 280. Pilih opsi paling dekat (nilai eksak 276,69, kunci E).",
+      "deepExplanation": "Langkah estimasi cepat:\n1. Bulatkan 401 → 400, 69 → 70.\n2. Hitung (400 × 70) ÷ 100 = 28.000 ÷ 100 = 280.\nPengecekan eksak: (401 × 69) ÷ 100 = 27.669 ÷ 100 = 276,69.",
+      "commonTrap": "Menghitung 401 × 69 = 27.669 secara manual penuh — di soal estimasi, pembulatan cepat menghemat ±30 detik.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-EOHT-P09-02",
@@ -27,7 +31,11 @@
         "Opsi D (2150) keliru — hasil ini meleset dari nilai yang tepat (2020).",
         "Opsi E (1900) keliru — hasil ini meleset dari nilai yang tepat (2020)."
       ],
-      "tip": "Trik estimasi cepat: jangan hitung sampai desimal terakhir jika opsi berjarak jauh. Bulatkan faktor ke puluhan/ratusan terdekat lalu cek arah pembulatan (naik/turun) untuk mengunci opsi."
+      "tip": "Trik estimasi cepat: jangan hitung sampai desimal terakhir jika opsi berjarak jauh. Bulatkan faktor ke puluhan/ratusan terdekat lalu cek arah pembulatan (naik/turun) untuk mengunci opsi.",
+      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Estimasi Hasil Operasi Hitung) lalu cocokkan langsung ke **B** (*2020*).",
+      "deepExplanation": "Taksir 39% ≈ 40% dan 5.180 ≈ 5.200. Hasil eksak: 2020.2 ≈ 2.020.\n\nCatatan opsi:\n- A: Opsi A (1945) keliru — hasil ini meleset dari nilai yang tepat (2020).\n- B: Opsi B (2020) tepat karena sesuai perhitungan.\n- C: Opsi C (2080) keliru — hasil ini meleset dari nilai yang tepat (2020).\n- D: Opsi D (2150) keliru — hasil ini meleset dari nilai yang tepat (2020).\n- E: Opsi E (1900) keliru — hasil ini meleset dari nilai yang tepat (2020).\n\nKunci jawaban paling tepat (B): 2020",
+      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**B**: Opsi B (2020) tepat karena sesuai perhitungan.).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-EOHT-P09-03",
@@ -41,7 +49,11 @@
         "Opsi D (115) tepat karena sesuai perhitungan.",
         "Opsi E (110) keliru — hasil ini meleset dari nilai yang tepat (115)."
       ],
-      "tip": "Trik estimasi cepat: jangan hitung sampai desimal terakhir jika opsi berjarak jauh. Bulatkan faktor ke puluhan/ratusan terdekat lalu cek arah pembulatan (naik/turun) untuk mengunci opsi."
+      "tip": "Trik estimasi cepat: jangan hitung sampai desimal terakhir jika opsi berjarak jauh. Bulatkan faktor ke puluhan/ratusan terdekat lalu cek arah pembulatan (naik/turun) untuk mengunci opsi.",
+      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Estimasi Hasil Operasi Hitung) lalu cocokkan langsung ke **D** (*115*).",
+      "deepExplanation": "Cari kuadrat sempurna terdekat: 115² = 13.225. Jadi √13.225 ≈ 115.0 (terdekat: 115).\n\nCatatan opsi:\n- A: Opsi A (120) keliru — hasil ini meleset dari nilai yang tepat (115).\n- B: Opsi B (112) keliru — hasil ini meleset dari nilai yang tepat (115).\n- C: Opsi C (117) keliru — hasil ini meleset dari nilai yang tepat (115).\n- D: Opsi D (115) tepat karena sesuai perhitungan.\n- E: Opsi E (110) keliru — hasil ini meleset dari nilai yang tepat (115).\n\nKunci jawaban paling tepat (D): 115",
+      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**D**: Opsi D (115) tepat karena sesuai perhitungan.).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-EOHT-P09-04",
@@ -55,7 +67,11 @@
         "Opsi D (44) keliru — hasil ini meleset dari nilai yang tepat (38).",
         "Opsi E (51) keliru — hasil ini meleset dari nilai yang tepat (38)."
       ],
-      "tip": "Trik estimasi cepat: jangan hitung sampai desimal terakhir jika opsi berjarak jauh. Bulatkan faktor ke puluhan/ratusan terdekat lalu cek arah pembulatan (naik/turun) untuk mengunci opsi."
+      "tip": "Trik estimasi cepat: jangan hitung sampai desimal terakhir jika opsi berjarak jauh. Bulatkan faktor ke puluhan/ratusan terdekat lalu cek arah pembulatan (naik/turun) untuk mengunci opsi.",
+      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Estimasi Hasil Operasi Hitung) lalu cocokkan langsung ke **B** (*38*).",
+      "deepExplanation": "Bulatkan 1.295 dan 34 ke angka ramah. Hitungan eksak 1.295 ÷ 34 = 38.09. terdekat ke 38.\n\nCatatan opsi:\n- A: Opsi A (31) keliru — hasil ini meleset dari nilai yang tepat (38).\n- B: Opsi B (38) tepat karena sesuai perhitungan.\n- C: Opsi C (26) keliru — hasil ini meleset dari nilai yang tepat (38).\n- D: Opsi D (44) keliru — hasil ini meleset dari nilai yang tepat (38).\n- E: Opsi E (51) keliru — hasil ini meleset dari nilai yang tepat (38).\n\nKunci jawaban paling tepat (B): 38",
+      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**B**: Opsi B (38) tepat karena sesuai perhitungan.).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-EOHT-P09-05",
@@ -69,7 +85,11 @@
         "Opsi D (652) tepat karena sesuai perhitungan.",
         "Opsi E (667) keliru — hasil ini meleset dari nilai yang tepat (652)."
       ],
-      "tip": "Trik estimasi cepat: jangan hitung sampai desimal terakhir jika opsi berjarak jauh. Bulatkan faktor ke puluhan/ratusan terdekat lalu cek arah pembulatan (naik/turun) untuk mengunci opsi."
+      "tip": "Trik estimasi cepat: jangan hitung sampai desimal terakhir jika opsi berjarak jauh. Bulatkan faktor ke puluhan/ratusan terdekat lalu cek arah pembulatan (naik/turun) untuk mengunci opsi.",
+      "fastTrick": "Bulatkan dulu: 598≈600, 109≈110 → (600×110) ÷ 100 = 660. Pilih opsi paling dekat (nilai eksak 651,82, kunci D).",
+      "deepExplanation": "Langkah estimasi cepat:\n1. Bulatkan 598 → 600, 109 → 110.\n2. Hitung (600 × 110) ÷ 100 = 66.000 ÷ 100 = 660.\nPengecekan eksak: (598 × 109) ÷ 100 = 65.182 ÷ 100 = 651,82.",
+      "commonTrap": "Menghitung 598 × 109 = 65.182 secara manual penuh — di soal estimasi, pembulatan cepat menghemat ±30 detik.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-EOHT-P09-06",
@@ -83,7 +103,11 @@
         "Opsi D (3713) keliru — hasil ini meleset dari nilai yang tepat (3788).",
         "Opsi E (3668) keliru — hasil ini meleset dari nilai yang tepat (3788)."
       ],
-      "tip": "Trik estimasi cepat: jangan hitung sampai desimal terakhir jika opsi berjarak jauh. Bulatkan faktor ke puluhan/ratusan terdekat lalu cek arah pembulatan (naik/turun) untuk mengunci opsi."
+      "tip": "Trik estimasi cepat: jangan hitung sampai desimal terakhir jika opsi berjarak jauh. Bulatkan faktor ke puluhan/ratusan terdekat lalu cek arah pembulatan (naik/turun) untuk mengunci opsi.",
+      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Estimasi Hasil Operasi Hitung) lalu cocokkan langsung ke **C** (*3788*).",
+      "deepExplanation": "Taksir 59% ≈ 60% dan 6.420 ≈ 6.400. Hasil eksak: 3787.8 ≈ 3.788.\n\nCatatan opsi:\n- A: Opsi A (3918) keliru — hasil ini meleset dari nilai yang tepat (3788).\n- B: Opsi B (3848) keliru — hasil ini meleset dari nilai yang tepat (3788).\n- C: Opsi C (3788) tepat karena sesuai perhitungan.\n- D: Opsi D (3713) keliru — hasil ini meleset dari nilai yang tepat (3788).\n- E: Opsi E (3668) keliru — hasil ini meleset dari nilai yang tepat (3788).\n\nKunci jawaban paling tepat (C): 3788",
+      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**C**: Opsi C (3788) tepat karena sesuai perhitungan.).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-EOHT-P09-07",
@@ -97,7 +121,11 @@
         "Opsi D (131) keliru — hasil ini meleset dari nilai yang tepat (134).",
         "Opsi E (129) keliru — hasil ini meleset dari nilai yang tepat (134)."
       ],
-      "tip": "Trik estimasi cepat: jangan hitung sampai desimal terakhir jika opsi berjarak jauh. Bulatkan faktor ke puluhan/ratusan terdekat lalu cek arah pembulatan (naik/turun) untuk mengunci opsi."
+      "tip": "Trik estimasi cepat: jangan hitung sampai desimal terakhir jika opsi berjarak jauh. Bulatkan faktor ke puluhan/ratusan terdekat lalu cek arah pembulatan (naik/turun) untuk mengunci opsi.",
+      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Estimasi Hasil Operasi Hitung) lalu cocokkan langsung ke **A** (*134*).",
+      "deepExplanation": "Cari kuadrat sempurna terdekat: 134² = 17.956. Jadi √18.025 ≈ 134.3 (terdekat: 134).\n\nCatatan opsi:\n- A: Opsi A (134) tepat karena sesuai perhitungan.\n- B: Opsi B (136) keliru — hasil ini meleset dari nilai yang tepat (134).\n- C: Opsi C (139) keliru — hasil ini meleset dari nilai yang tepat (134).\n- D: Opsi D (131) keliru — hasil ini meleset dari nilai yang tepat (134).\n- E: Opsi E (129) keliru — hasil ini meleset dari nilai yang tepat (134).\n\nKunci jawaban paling tepat (A): 134",
+      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**A**: Opsi A (134) tepat karena sesuai perhitungan.).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-EOHT-P09-08",
@@ -111,7 +139,11 @@
         "Opsi D (19) keliru — hasil ini meleset dari nilai yang tepat (31).",
         "Opsi E (44) keliru — hasil ini meleset dari nilai yang tepat (31)."
       ],
-      "tip": "Trik estimasi cepat: jangan hitung sampai desimal terakhir jika opsi berjarak jauh. Bulatkan faktor ke puluhan/ratusan terdekat lalu cek arah pembulatan (naik/turun) untuk mengunci opsi."
+      "tip": "Trik estimasi cepat: jangan hitung sampai desimal terakhir jika opsi berjarak jauh. Bulatkan faktor ke puluhan/ratusan terdekat lalu cek arah pembulatan (naik/turun) untuk mengunci opsi.",
+      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Estimasi Hasil Operasi Hitung) lalu cocokkan langsung ke **B** (*31*).",
+      "deepExplanation": "Bulatkan 1.695 dan 54 ke angka ramah. Hitungan eksak 1.695 ÷ 54 = 31.39. terdekat ke 31.\n\nCatatan opsi:\n- A: Opsi A (24) keliru — hasil ini meleset dari nilai yang tepat (31).\n- B: Opsi B (31) tepat karena sesuai perhitungan.\n- C: Opsi C (37) keliru — hasil ini meleset dari nilai yang tepat (31).\n- D: Opsi D (19) keliru — hasil ini meleset dari nilai yang tepat (31).\n- E: Opsi E (44) keliru — hasil ini meleset dari nilai yang tepat (31).\n\nKunci jawaban paling tepat (B): 31",
+      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**B**: Opsi B (31) tepat karena sesuai perhitungan.).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-EOHT-P09-09",
@@ -125,7 +157,11 @@
         "Opsi D (1195) tepat karena sesuai perhitungan.",
         "Opsi E (1177) keliru — hasil ini meleset dari nilai yang tepat (1195)."
       ],
-      "tip": "Trik estimasi cepat: jangan hitung sampai desimal terakhir jika opsi berjarak jauh. Bulatkan faktor ke puluhan/ratusan terdekat lalu cek arah pembulatan (naik/turun) untuk mengunci opsi."
+      "tip": "Trik estimasi cepat: jangan hitung sampai desimal terakhir jika opsi berjarak jauh. Bulatkan faktor ke puluhan/ratusan terdekat lalu cek arah pembulatan (naik/turun) untuk mengunci opsi.",
+      "fastTrick": "Bulatkan dulu: 802≈800, 149≈150 → (800×150) ÷ 100 = 1.200. Pilih opsi paling dekat (nilai eksak 1.194,98, kunci D).",
+      "deepExplanation": "Langkah estimasi cepat:\n1. Bulatkan 802 → 800, 149 → 150.\n2. Hitung (800 × 150) ÷ 100 = 120.000 ÷ 100 = 1.200.\nPengecekan eksak: (802 × 149) ÷ 100 = 119.498 ÷ 100 = 1.194,98.",
+      "commonTrap": "Menghitung 802 × 149 = 119.498 secara manual penuh — di soal estimasi, pembulatan cepat menghemat ±30 detik.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-EOHT-P09-10",
@@ -139,7 +175,11 @@
         "Opsi D (1838) tepat karena sesuai perhitungan.",
         "Opsi E (1898) keliru — hasil ini meleset dari nilai yang tepat (1838)."
       ],
-      "tip": "Trik estimasi cepat: jangan hitung sampai desimal terakhir jika opsi berjarak jauh. Bulatkan faktor ke puluhan/ratusan terdekat lalu cek arah pembulatan (naik/turun) untuk mengunci opsi."
+      "tip": "Trik estimasi cepat: jangan hitung sampai desimal terakhir jika opsi berjarak jauh. Bulatkan faktor ke puluhan/ratusan terdekat lalu cek arah pembulatan (naik/turun) untuk mengunci opsi.",
+      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Estimasi Hasil Operasi Hitung) lalu cocokkan langsung ke **D** (*1838*).",
+      "deepExplanation": "Taksir 24% ≈ 20% dan 7.660 ≈ 7.700. Hasil eksak: 1838.4 ≈ 1.838.\n\nCatatan opsi:\n- A: Opsi A (1968) keliru — hasil ini meleset dari nilai yang tepat (1838).\n- B: Opsi B (1718) keliru — hasil ini meleset dari nilai yang tepat (1838).\n- C: Opsi C (1763) keliru — hasil ini meleset dari nilai yang tepat (1838).\n- D: Opsi D (1838) tepat karena sesuai perhitungan.\n- E: Opsi E (1898) keliru — hasil ini meleset dari nilai yang tepat (1838).\n\nKunci jawaban paling tepat (D): 1838",
+      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**D**: Opsi D (1838) tepat karena sesuai perhitungan.).",
+      "reviewTier": "curated"
     }
   ]
 }

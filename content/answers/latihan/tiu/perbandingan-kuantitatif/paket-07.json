@@ -13,7 +13,11 @@
         "Opsi D (2P = Q) tidak cocok dengan pola atau syarat soal.",
         "Opsi E (Hubungan P dan Q tidak dapat ditentukan) tidak cocok dengan pola atau syarat soal."
       ],
-      "tip": "Trik cepat kuantitatif: substitusi nilai uji sederhana (seperti 0, 1, −1, atau pecahan) jika melibatkan variabel."
+      "tip": "Trik cepat kuantitatif: substitusi nilai uji sederhana (seperti 0, 1, −1, atau pecahan) jika melibatkan variabel.",
+      "fastTrick": "Taksir cepat tanpa hitung penuh: P = 43×6 ≈ 258 sedangkan Q = 89×11 ≈ 979 → jelas P < Q (kunci B).",
+      "deepExplanation": "P = 43 × 6 = 258.\nQ = 89 × 11 = 979.\nSelisih |P − Q| = 721.\nMaka hubungan yang benar adalah P < Q.",
+      "commonTrap": "Terburu-buru mengalikan angka besar padahal cukup menyederhanakan faktor yang sama di kedua sisi (taksiran cepat).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PERB-P07-02",
@@ -27,7 +31,11 @@
         "Opsi D (2P = Q) tidak cocok dengan pola atau syarat soal.",
         "Opsi E (Hubungan P dan Q tidak dapat ditentukan) tidak cocok dengan pola atau syarat soal."
       ],
-      "tip": "Trik cepat kuantitatif: substitusi nilai uji sederhana (seperti 0, 1, −1, atau pecahan) jika melibatkan variabel."
+      "tip": "Trik cepat kuantitatif: substitusi nilai uji sederhana (seperti 0, 1, −1, atau pecahan) jika melibatkan variabel.",
+      "fastTrick": "Jangan dikali penuh! Coret faktor 3 di kanan (dari 6 dan 3): bandingkan 50×2 = 100 vs 46×1 = 46 → langsung P > Q (kunci A).",
+      "deepExplanation": "P = 50 × 6 = 300.\nQ = 46 × 3 = 138.\nSelisih |P − Q| = 162.\nMaka hubungan yang benar adalah P > Q.",
+      "commonTrap": "Terburu-buru mengalikan angka besar padahal cukup menyederhanakan faktor yang sama di kedua sisi (3).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PERB-P07-03",
@@ -41,7 +49,11 @@
         "Opsi D (2P = Q) tidak cocok dengan pola atau syarat soal.",
         "Opsi E (Hubungan P dan Q tidak dapat ditentukan) tidak cocok dengan pola atau syarat soal."
       ],
-      "tip": "Trik cepat kuantitatif: substitusi nilai uji sederhana (seperti 0, 1, −1, atau pecahan) jika melibatkan variabel."
+      "tip": "Trik cepat kuantitatif: substitusi nilai uji sederhana (seperti 0, 1, −1, atau pecahan) jika melibatkan variabel.",
+      "fastTrick": "Taksir cepat tanpa hitung penuh: P = 32×2 ≈ 64 sedangkan Q = 54×11 ≈ 594 → jelas P < Q (kunci B).",
+      "deepExplanation": "P = 32 × 2 = 64.\nQ = 54 × 11 = 594.\nSelisih |P − Q| = 530.\nMaka hubungan yang benar adalah P < Q.",
+      "commonTrap": "Terburu-buru mengalikan angka besar padahal cukup menyederhanakan faktor yang sama di kedua sisi (taksiran cepat).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PERB-P07-04",
@@ -55,7 +67,11 @@
         "Opsi D (2P = Q) tidak cocok dengan pola atau syarat soal.",
         "Opsi E (Hubungan P dan Q tidak dapat ditentukan) tidak cocok dengan pola atau syarat soal."
       ],
-      "tip": "Trik cepat kuantitatif: substitusi nilai uji sederhana (seperti 0, 1, −1, atau pecahan) jika melibatkan variabel."
+      "tip": "Trik cepat kuantitatif: substitusi nilai uji sederhana (seperti 0, 1, −1, atau pecahan) jika melibatkan variabel.",
+      "fastTrick": "Taksir cepat tanpa hitung penuh: P = 51×5 ≈ 255 sedangkan Q = 72×3 ≈ 216 → jelas P > Q (kunci A).",
+      "deepExplanation": "P = 51 × 5 = 255.\nQ = 72 × 3 = 216.\nSelisih |P − Q| = 39.\nMaka hubungan yang benar adalah P > Q.",
+      "commonTrap": "Terburu-buru mengalikan angka besar padahal cukup menyederhanakan faktor yang sama di kedua sisi (taksiran cepat).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PERB-P07-05",
@@ -69,7 +85,11 @@
         "Opsi D (2P = Q) tidak cocok dengan pola atau syarat soal.",
         "Opsi E (Hubungan P dan Q tidak dapat ditentukan) tidak cocok dengan pola atau syarat soal."
       ],
-      "tip": "Trik cepat kuantitatif: substitusi nilai uji sederhana (seperti 0, 1, −1, atau pecahan) jika melibatkan variabel."
+      "tip": "Trik cepat kuantitatif: substitusi nilai uji sederhana (seperti 0, 1, −1, atau pecahan) jika melibatkan variabel.",
+      "fastTrick": "Taksir cepat tanpa hitung penuh: P = 42×14 ≈ 588 sedangkan Q = 33×11 ≈ 363 → jelas P > Q (kunci A).",
+      "deepExplanation": "P = 42 × 14 = 588.\nQ = 33 × 11 = 363.\nSelisih |P − Q| = 225.\nMaka hubungan yang benar adalah P > Q.",
+      "commonTrap": "Terburu-buru mengalikan angka besar padahal cukup menyederhanakan faktor yang sama di kedua sisi (taksiran cepat).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PERB-P07-06",
@@ -83,7 +103,11 @@
         "Opsi D (2P = Q) tidak cocok dengan pola atau syarat soal.",
         "Opsi E (Hubungan P dan Q tidak dapat ditentukan) tidak cocok dengan pola atau syarat soal."
       ],
-      "tip": "Trik cepat kuantitatif: substitusi nilai uji sederhana (seperti 0, 1, −1, atau pecahan) jika melibatkan variabel."
+      "tip": "Trik cepat kuantitatif: substitusi nilai uji sederhana (seperti 0, 1, −1, atau pecahan) jika melibatkan variabel.",
+      "fastTrick": "Taksir cepat tanpa hitung penuh: P = 23×6 ≈ 138 sedangkan Q = 84×13 ≈ 1.092 → jelas P < Q (kunci B).",
+      "deepExplanation": "P = 23 × 6 = 138.\nQ = 84 × 13 = 1.092.\nSelisih |P − Q| = 954.\nMaka hubungan yang benar adalah P < Q.",
+      "commonTrap": "Terburu-buru mengalikan angka besar padahal cukup menyederhanakan faktor yang sama di kedua sisi (taksiran cepat).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PERB-P07-07",
@@ -97,7 +121,11 @@
         "Opsi D (2P = Q) tidak cocok dengan pola atau syarat soal.",
         "Opsi E (Hubungan P dan Q tidak dapat ditentukan) tidak cocok dengan pola atau syarat soal."
       ],
-      "tip": "Trik cepat kuantitatif: substitusi nilai uji sederhana (seperti 0, 1, −1, atau pecahan) jika melibatkan variabel."
+      "tip": "Trik cepat kuantitatif: substitusi nilai uji sederhana (seperti 0, 1, −1, atau pecahan) jika melibatkan variabel.",
+      "fastTrick": "Jangan dikali penuh! Coret faktor 12 di kanan (dari 12 dan 12): bandingkan 52×1 = 52 vs 64×1 = 64 → langsung P < Q (kunci B).",
+      "deepExplanation": "P = 52 × 12 = 624.\nQ = 64 × 12 = 768.\nSelisih |P − Q| = 144.\nMaka hubungan yang benar adalah P < Q.",
+      "commonTrap": "Terburu-buru mengalikan angka besar padahal cukup menyederhanakan faktor yang sama di kedua sisi (12).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PERB-P07-08",
@@ -111,7 +139,11 @@
         "Opsi D (2P = Q) tidak cocok dengan pola atau syarat soal.",
         "Opsi E (Hubungan P dan Q tidak dapat ditentukan) tidak cocok dengan pola atau syarat soal."
       ],
-      "tip": "Trik cepat kuantitatif: substitusi nilai uji sederhana (seperti 0, 1, −1, atau pecahan) jika melibatkan variabel."
+      "tip": "Trik cepat kuantitatif: substitusi nilai uji sederhana (seperti 0, 1, −1, atau pecahan) jika melibatkan variabel.",
+      "fastTrick": "Jangan dikali penuh! Coret faktor 5 di kanan (dari 5 dan 5): bandingkan 95×1 = 95 vs 58×1 = 58 → langsung P > Q (kunci A).",
+      "deepExplanation": "P = 95 × 5 = 475.\nQ = 58 × 5 = 290.\nSelisih |P − Q| = 185.\nMaka hubungan yang benar adalah P > Q.",
+      "commonTrap": "Terburu-buru mengalikan angka besar padahal cukup menyederhanakan faktor yang sama di kedua sisi (5).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PERB-P07-09",
@@ -125,7 +157,11 @@
         "Opsi D (2P = Q) tidak cocok dengan pola atau syarat soal.",
         "Opsi E (Hubungan P dan Q tidak dapat ditentukan) tidak cocok dengan pola atau syarat soal."
       ],
-      "tip": "Trik cepat kuantitatif: substitusi nilai uji sederhana (seperti 0, 1, −1, atau pecahan) jika melibatkan variabel."
+      "tip": "Trik cepat kuantitatif: substitusi nilai uji sederhana (seperti 0, 1, −1, atau pecahan) jika melibatkan variabel.",
+      "fastTrick": "Taksir cepat tanpa hitung penuh: P = 93×3 ≈ 279 sedangkan Q = 35×5 ≈ 175 → jelas P > Q (kunci A).",
+      "deepExplanation": "P = 93 × 3 = 279.\nQ = 35 × 5 = 175.\nSelisih |P − Q| = 104.\nMaka hubungan yang benar adalah P > Q.",
+      "commonTrap": "Terburu-buru mengalikan angka besar padahal cukup menyederhanakan faktor yang sama di kedua sisi (taksiran cepat).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PERB-P07-10",
@@ -139,7 +175,11 @@
         "Opsi D (2P = Q) tidak cocok dengan pola atau syarat soal.",
         "Opsi E (Hubungan P dan Q tidak dapat ditentukan) tidak cocok dengan pola atau syarat soal."
       ],
-      "tip": "Trik cepat kuantitatif: substitusi nilai uji sederhana (seperti 0, 1, −1, atau pecahan) jika melibatkan variabel."
+      "tip": "Trik cepat kuantitatif: substitusi nilai uji sederhana (seperti 0, 1, −1, atau pecahan) jika melibatkan variabel.",
+      "fastTrick": "Taksir cepat tanpa hitung penuh: P = 11×3 ≈ 33 sedangkan Q = 12×11 ≈ 132 → jelas P < Q (kunci B).",
+      "deepExplanation": "P = 11 × 3 = 33.\nQ = 12 × 11 = 132.\nSelisih |P − Q| = 99.\nMaka hubungan yang benar adalah P < Q.",
+      "commonTrap": "Terburu-buru mengalikan angka besar padahal cukup menyederhanakan faktor yang sama di kedua sisi (taksiran cepat).",
+      "reviewTier": "curated"
     }
   ]
 }

@@ -13,7 +13,11 @@
         "Opsi D kurang tepat dibandingkan opsi A.",
         "Opsi E kurang tepat dibandingkan opsi A."
       ],
-      "tip": "Coret suku yang identik sebelum menghitung perkalian."
+      "tip": "Coret suku yang identik sebelum menghitung perkalian.",
+      "fastTrick": "Angka depan sama (5)! Jangan hitung penuh: selisih perkaliannya 5×(5−4) = +5, lalu bandingkan konstanta +12 vs +14 → P > Q (kunci A).",
+      "deepExplanation": "P = (5 × 5) + 12 = 25 + 12 = 37.\nQ = (5 × 4) + 14 = 20 + 14 = 34.\nSelisih P − Q = 3, sehingga P > Q.",
+      "commonTrap": "Menjumlahkan/mengurangkan sebelum mengalikan (melanggar urutan operasi × sebelum +/−).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PERB-P31-02",
@@ -27,7 +31,11 @@
         "Opsi D kurang tepat dibandingkan opsi E.",
         "Opsi E tepat: sesuai prinsip Perbandingan Kuantitatif dan penalaran soal."
       ],
-      "tip": "Coret suku yang identik sebelum menghitung perkalian."
+      "tip": "Coret suku yang identik sebelum menghitung perkalian.",
+      "fastTrick": "Angka depan sama (6)! Jangan hitung penuh: selisih perkaliannya 6×(6−5) = +6, lalu bandingkan konstanta +12 vs +14 → P > Q (kunci E).",
+      "deepExplanation": "P = (6 × 6) + 12 = 36 + 12 = 48.\nQ = (6 × 5) + 14 = 30 + 14 = 44.\nSelisih P − Q = 4, sehingga P > Q.",
+      "commonTrap": "Menjumlahkan/mengurangkan sebelum mengalikan (melanggar urutan operasi × sebelum +/−).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PERB-P31-03",
@@ -41,7 +49,11 @@
         "Opsi D kurang tepat dibandingkan opsi B.",
         "Opsi E kurang tepat dibandingkan opsi B."
       ],
-      "tip": "Coret suku yang identik sebelum menghitung perkalian."
+      "tip": "Coret suku yang identik sebelum menghitung perkalian.",
+      "fastTrick": "Angka depan sama (7)! Jangan hitung penuh: selisih perkaliannya 7×(7−6) = +7, lalu bandingkan konstanta +12 vs +14 → P > Q (kunci B).",
+      "deepExplanation": "P = (7 × 7) + 12 = 49 + 12 = 61.\nQ = (7 × 6) + 14 = 42 + 14 = 56.\nSelisih P − Q = 5, sehingga P > Q.",
+      "commonTrap": "Menjumlahkan/mengurangkan sebelum mengalikan (melanggar urutan operasi × sebelum +/−).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PERB-P31-04",
@@ -55,7 +67,11 @@
         "Opsi D kurang tepat dibandingkan opsi E.",
         "Opsi E tepat: sesuai prinsip Perbandingan Kuantitatif dan penalaran soal."
       ],
-      "tip": "Coret suku yang identik sebelum menghitung perkalian."
+      "tip": "Coret suku yang identik sebelum menghitung perkalian.",
+      "fastTrick": "Angka depan sama (8)! Jangan hitung penuh: selisih perkaliannya 8×(8−7) = +8, lalu bandingkan konstanta +12 vs +14 → P > Q (kunci E).",
+      "deepExplanation": "P = (8 × 8) + 12 = 64 + 12 = 76.\nQ = (8 × 7) + 14 = 56 + 14 = 70.\nSelisih P − Q = 6, sehingga P > Q.",
+      "commonTrap": "Menjumlahkan/mengurangkan sebelum mengalikan (melanggar urutan operasi × sebelum +/−).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PERB-P31-05",
@@ -69,7 +85,11 @@
         "Opsi D kurang tepat dibandingkan opsi B.",
         "Opsi E kurang tepat dibandingkan opsi B."
       ],
-      "tip": "Coret suku yang identik sebelum menghitung perkalian."
+      "tip": "Coret suku yang identik sebelum menghitung perkalian.",
+      "fastTrick": "Angka depan sama (9)! Jangan hitung penuh: selisih perkaliannya 9×(9−8) = +9, lalu bandingkan konstanta +12 vs +14 → P > Q (kunci B).",
+      "deepExplanation": "P = (9 × 9) + 12 = 81 + 12 = 93.\nQ = (9 × 8) + 14 = 72 + 14 = 86.\nSelisih P − Q = 7, sehingga P > Q.",
+      "commonTrap": "Menjumlahkan/mengurangkan sebelum mengalikan (melanggar urutan operasi × sebelum +/−).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PERB-P31-06",
@@ -83,7 +103,11 @@
         "Opsi D kurang tepat dibandingkan opsi E.",
         "Opsi E tepat: sesuai prinsip Perbandingan Kuantitatif dan penalaran soal."
       ],
-      "tip": "Coret suku yang identik sebelum menghitung perkalian."
+      "tip": "Coret suku yang identik sebelum menghitung perkalian.",
+      "fastTrick": "Angka depan sama (10)! Jangan hitung penuh: selisih perkaliannya 10×(10−9) = +10, lalu bandingkan konstanta +13 vs +15 → P > Q (kunci E).",
+      "deepExplanation": "P = (10 × 10) + 13 = 100 + 13 = 113.\nQ = (10 × 9) + 15 = 90 + 15 = 105.\nSelisih P − Q = 8, sehingga P > Q.",
+      "commonTrap": "Menjumlahkan/mengurangkan sebelum mengalikan (melanggar urutan operasi × sebelum +/−).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PERB-P31-07",
@@ -97,7 +121,11 @@
         "Opsi D tepat: sesuai prinsip Perbandingan Kuantitatif dan penalaran soal.",
         "Opsi E kurang tepat dibandingkan opsi D."
       ],
-      "tip": "Coret suku yang identik sebelum menghitung perkalian."
+      "tip": "Coret suku yang identik sebelum menghitung perkalian.",
+      "fastTrick": "Angka depan sama (11)! Jangan hitung penuh: selisih perkaliannya 11×(2−1) = +11, lalu bandingkan konstanta +13 vs +15 → P > Q (kunci D).",
+      "deepExplanation": "P = (11 × 2) + 13 = 22 + 13 = 35.\nQ = (11 × 1) + 15 = 11 + 15 = 26.\nSelisih P − Q = 9, sehingga P > Q.",
+      "commonTrap": "Menjumlahkan/mengurangkan sebelum mengalikan (melanggar urutan operasi × sebelum +/−).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PERB-P31-08",
@@ -111,7 +139,11 @@
         "Opsi D kurang tepat dibandingkan opsi B.",
         "Opsi E kurang tepat dibandingkan opsi B."
       ],
-      "tip": "Coret suku yang identik sebelum menghitung perkalian."
+      "tip": "Coret suku yang identik sebelum menghitung perkalian.",
+      "fastTrick": "Angka depan sama (12)! Jangan hitung penuh: selisih perkaliannya 12×(3−2) = +12, lalu bandingkan konstanta +13 vs +15 → P > Q (kunci B).",
+      "deepExplanation": "P = (12 × 3) + 13 = 36 + 13 = 49.\nQ = (12 × 2) + 15 = 24 + 15 = 39.\nSelisih P − Q = 10, sehingga P > Q.",
+      "commonTrap": "Menjumlahkan/mengurangkan sebelum mengalikan (melanggar urutan operasi × sebelum +/−).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PERB-P31-09",
@@ -125,7 +157,11 @@
         "Opsi D kurang tepat dibandingkan opsi E.",
         "Opsi E tepat: sesuai prinsip Perbandingan Kuantitatif dan penalaran soal."
       ],
-      "tip": "Coret suku yang identik sebelum menghitung perkalian."
+      "tip": "Coret suku yang identik sebelum menghitung perkalian.",
+      "fastTrick": "Angka depan sama (13)! Jangan hitung penuh: selisih perkaliannya 13×(4−3) = +13, lalu bandingkan konstanta +13 vs +15 → P > Q (kunci E).",
+      "deepExplanation": "P = (13 × 4) + 13 = 52 + 13 = 65.\nQ = (13 × 3) + 15 = 39 + 15 = 54.\nSelisih P − Q = 11, sehingga P > Q.",
+      "commonTrap": "Menjumlahkan/mengurangkan sebelum mengalikan (melanggar urutan operasi × sebelum +/−).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PERB-P31-10",
@@ -139,7 +175,11 @@
         "Opsi D kurang tepat dibandingkan opsi A.",
         "Opsi E kurang tepat dibandingkan opsi A."
       ],
-      "tip": "Coret suku yang identik sebelum menghitung perkalian."
+      "tip": "Coret suku yang identik sebelum menghitung perkalian.",
+      "fastTrick": "Angka depan sama (14)! Jangan hitung penuh: selisih perkaliannya 14×(5−4) = +14, lalu bandingkan konstanta +13 vs +15 → P > Q (kunci A).",
+      "deepExplanation": "P = (14 × 5) + 13 = 70 + 13 = 83.\nQ = (14 × 4) + 15 = 56 + 15 = 71.\nSelisih P − Q = 12, sehingga P > Q.",
+      "commonTrap": "Menjumlahkan/mengurangkan sebelum mengalikan (melanggar urutan operasi × sebelum +/−).",
+      "reviewTier": "curated"
     }
   ]
 }

@@ -20,7 +20,11 @@
         "Membiarkan.",
         "Menunggu."
       ],
-      "tip": "Gerak-gerik mencurigakan: catat waktu dan cirinya, laporkan ke kepala regu, jangan bertindak sendiri."
+      "tip": "Gerak-gerik mencurigakan: catat waktu dan cirinya, laporkan ke kepala regu, jangan bertindak sendiri.",
+      "fastTrick": "Indikator **Anti-Radikalisme**: pilih tindakan paling tuntas & sesuai prosedur → **A (5)** (*Mencatat waktu serta ciri orang itu dan segera melaporkannya kepada k…*), kalahkan **B (4)**.",
+      "deepExplanation": "Situasi inti (Anti-Radikalisme): Malik adalah petugas keamanan di kantor pemerintah.\n- **A (5):** Mencatat waktu serta ciri orang itu dan segera melaporkannya kepada kepala regu keamanan.\n- **B (4):** Menyapa orang tersebut dengan sopan untuk menanyakan keperluannya saat ia datang lagi. — sudah baik, namun belum setuntas **A**.\n- **E (3):** Mengawasi orang itu dari pos jaga setiap hari sampai niatnya terlihat lebih jelas. — cukup aman tetapi kurang proaktif.\n- **C (2):** Menahan orang itu dan memeriksa isi ponselnya, lalu menghapus semua foto kantor. — kurang tepat/terlalu pasif.\n- **D (1):** Mengabaikannya karena memotret bagian luar gedung tidak dilarang oleh aturan mana pun. — paling bertentangan dengan nilai **Anti-Radikalisme**.",
+      "commonTrap": "Runner-up **B (4)** (*Menyapa orang tersebut dengan sopan untuk menanyakan keperluanny…*) sering mengecoh karena terdengar baik, padahal **A (5)** lebih tuntas. Hindari **D (1)** (*Mengabaikannya karena memotret bagian luar gedung tida…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-ANT-P08-02",
@@ -41,7 +45,11 @@
         "Tidak ikut, tetapi tidak memberi jalan keluar.",
         "Tidak ikut dan kritik dijawab lewat jalur resmi."
       ],
-      "tip": "Diajak membalas kritik dengan akun samaran: tolak, teruskan keluhan warga ke humas untuk dijawab resmi."
+      "tip": "Diajak membalas kritik dengan akun samaran: tolak, teruskan keluhan warga ke humas untuk dijawab resmi.",
+      "fastTrick": "Indikator **Anti-Radikalisme**: pilih tindakan paling tuntas & sesuai prosedur → **E (5)** (*Menolak ajakan itu dan mengusulkan agar keluhan warga diteruskan kepa…*), kalahkan **D (4)**.",
+      "deepExplanation": "Situasi inti (Anti-Radikalisme): Instansi tempat Sukma bekerja sedang diserang ratusan komentar kasar di media sosial karena sebuah kebijakan.\n- **E (5):** Menolak ajakan itu dan mengusulkan agar keluhan warga diteruskan kepada tim humas.\n- **D (4):** Memilih tidak ikut membalas komentar dengan akun samaran apa pun alasan rekannya. — sudah baik, namun belum setuntas **E**.\n- **A (3):** Meminta rekan-rekannya agar membalas dengan bahasa sopan bila tetap memakai akun samaran. — cukup aman tetapi kurang proaktif.\n- **B (2):** Membalas beberapa komentar dengan akun pribadinya, lalu menyebut para pengkritik tidak paham aturan. — kurang tepat/terlalu pasif.\n- **C (1):** Ikut membuat akun samaran karena nama baik instansi harus dibela bersama-sama. — paling bertentangan dengan nilai **Anti-Radikalisme**.",
+      "commonTrap": "Runner-up **D (4)** (*Memilih tidak ikut membalas komentar dengan akun samaran apa pun…*) sering mengecoh karena terdengar baik, padahal **E (5)** lebih tuntas. Hindari **C (1)** (*Ikut membuat akun samaran karena nama baik instansi ha…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-ANT-P08-03",
@@ -62,7 +70,11 @@
         "Mendukung diskriminasi.",
         "Menolak, tetapi tanpa dasar aturan dan keputusan."
       ],
-      "tip": "Usul membedakan hak karena asal daerah: tolak dengan merujuk anggaran dasar, minta rapat menegaskan hak yang sama."
+      "tip": "Usul membedakan hak karena asal daerah: tolak dengan merujuk anggaran dasar, minta rapat menegaskan hak yang sama.",
+      "fastTrick": "Indikator **Anti-Radikalisme**: pilih tindakan paling tuntas & sesuai prosedur → **E (5)** (*Menyampaikan bahwa ia pribadi tidak setuju dengan usul yang membedaka…*), kalahkan **A (4)**.",
+      "deepExplanation": "Situasi inti (Anti-Radikalisme): Pandu adalah pengurus koperasi pegawai.\n- **E (5):** Menyampaikan bahwa ia pribadi tidak setuju dengan usul yang membedakan asal daerah.\n- **A (4):** Mengusulkan agar pembahasan usul tersebut ditunda sampai rapat anggota tahun berikutnya. — sudah baik, namun belum setuntas **E**.\n- **B (3):** Menyetujui usul itu sebagai uji coba satu tahun, lalu mengevaluasinya pada rapat berikutnya. — cukup aman tetapi kurang proaktif.\n- **C (2):** Menolak usul itu dengan merujuk anggaran dasar dan meminta rapat menegaskan kesetaraan anggota. — kurang tepat/terlalu pasif.\n- **D (1):** Mendukung usul tersebut karena pengurus lebih mengenal pegawai yang berasal dari daerahnya. — paling bertentangan dengan nilai **Anti-Radikalisme**.",
+      "commonTrap": "Runner-up **A (4)** (*Mengusulkan agar pembahasan usul tersebut ditunda sampai rapat a…*) sering mengecoh karena terdengar baik, padahal **E (5)** lebih tuntas. Hindari **D (1)** (*Mendukung usul tersebut karena pengurus lebih mengenal…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-ANT-P08-04",
@@ -83,7 +95,11 @@
         "Menolak dengan baik, tetapi paman tetap dalam kelompok itu.",
         "Tidak ikut, tetap hormat, dan ada penengah yang didengar."
       ],
-      "tip": "Kerabat mengajak meninggalkan pengabdian: tolak dengan hormat, jaga silaturahmi, minta bantuan sesepuh."
+      "tip": "Kerabat mengajak meninggalkan pengabdian: tolak dengan hormat, jaga silaturahmi, minta bantuan sesepuh.",
+      "fastTrick": "Indikator **Anti-Radikalisme**: pilih tindakan paling tuntas & sesuai prosedur → **E (5)** (*Menolak dengan hormat sambil menjelaskan pilihannya, kemudian meminta…*), kalahkan **D (4)**.",
+      "deepExplanation": "Situasi inti (Anti-Radikalisme): Saat pulang kampung, Azam diajak pamannya menghadiri pertemuan rutin sebuah kelompok.\n- **E (5):** Menolak dengan hormat sambil menjelaskan pilihannya, kemudian meminta sesepuh kampung menasihati paman.\n- **D (4):** Menyampaikan kepada pamannya secara santun bahwa ia tetap ingin mengabdi sebagai pegawai negeri. — sudah baik, namun belum setuntas **E**.\n- **A (3):** Mencari alasan harus segera kembali ke kota agar tidak perlu menghadiri pertemuan. — cukup aman tetapi kurang proaktif.\n- **C (2):** Membantah ajaran kelompok itu dengan keras di hadapan paman serta seluruh keluarga besarnya. — kurang tepat/terlalu pasif.\n- **B (1):** Menghadiri pertemuan itu dan mempertimbangkan permintaan paman demi menjaga perasaan beliau. — paling bertentangan dengan nilai **Anti-Radikalisme**.",
+      "commonTrap": "Runner-up **D (4)** (*Menyampaikan kepada pamannya secara santun bahwa ia tetap ingin…*) sering mengecoh karena terdengar baik, padahal **E (5)** lebih tuntas. Hindari **B (1)** (*Menghadiri pertemuan itu dan mempertimbangkan perminta…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-ANT-P08-05",
@@ -104,7 +120,11 @@
         "Berdebat sendiri tanpa wewenang.",
         "Bukti ada dan klarifikasi dibuat yang berwenang."
       ],
-      "tip": "Akun palsu menghasut atas nama instansi: kumpulkan bukti, laporkan ke humas agar ada klarifikasi resmi."
+      "tip": "Akun palsu menghasut atas nama instansi: kumpulkan bukti, laporkan ke humas agar ada klarifikasi resmi.",
+      "fastTrick": "Indikator **Anti-Radikalisme**: pilih tindakan paling tuntas & sesuai prosedur → **E (5)** (*Mengumpulkan bukti unggahan itu dan melaporkannya kepada humas agar s…*), kalahkan **B (4)**.",
+      "deepExplanation": "Situasi inti (Anti-Radikalisme): Rosa menemukan akun media sosial yang memakai nama dan logo instansinya.\n- **E (5):** Mengumpulkan bukti unggahan itu dan melaporkannya kepada humas agar segera dibuat klarifikasi resmi.\n- **B (4):** Melaporkan akun palsu tersebut melalui fitur pelaporan yang tersedia di media sosial itu. — sudah baik, namun belum setuntas **E**.\n- **A (3):** Mengingatkan teman-temannya di grup pribadi agar tidak mempercayai unggahan dari akun itu. — cukup aman tetapi kurang proaktif.\n- **D (2):** Menulis bantahan panjang di kolom komentar akun palsu itu memakai akun pribadinya. — kurang tepat/terlalu pasif.\n- **C (1):** Mendiamkan akun itu karena warga yang cerdas pasti mengetahui bahwa akun tersebut palsu. — paling bertentangan dengan nilai **Anti-Radikalisme**.",
+      "commonTrap": "Runner-up **B (4)** (*Melaporkan akun palsu tersebut melalui fitur pelaporan yang ters…*) sering mengecoh karena terdengar baik, padahal **E (5)** lebih tuntas. Hindari **C (1)** (*Mendiamkan akun itu karena warga yang cerdas pasti men…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-ANT-P08-06",
@@ -125,7 +145,11 @@
         "Membiarkan pelanggaran.",
         "Bertindak sendiri di belakang."
       ],
-      "tip": "Rekan memajang simbol organisasi terlarang: ingatkan, dan laporkan ke atasan sesuai aturan disiplin."
+      "tip": "Rekan memajang simbol organisasi terlarang: ingatkan, dan laporkan ke atasan sesuai aturan disiplin.",
+      "fastTrick": "Indikator **Anti-Radikalisme**: pilih tindakan paling tuntas & sesuai prosedur → **A (5)** (*Mengingatkan rekan itu bahwa lambang tersebut terlarang, lalu melapor…*), kalahkan **C (4)**.",
+      "deepExplanation": "Situasi inti (Anti-Radikalisme): Guntur melihat rekan kerjanya menempelkan lambang organisasi yang sudah dilarang pemerintah di dinding bilik kerjanya.\n- **A (5):** Mengingatkan rekan itu bahwa lambang tersebut terlarang, lalu melaporkannya kepada atasan langsung.\n- **C (4):** Meminta rekannya secara pribadi agar segera melepas lambang itu dari dinding biliknya. — sudah baik, namun belum setuntas **A**.\n- **B (3):** Menyarankan semua rekan di ruangan agar tidak memasang hiasan pribadi di bilik kerja. — cukup aman tetapi kurang proaktif.\n- **E (2):** Mencabut sendiri lambang itu saat rekannya tidak ada, lalu membuangnya ke tempat sampah. — kurang tepat/terlalu pasif.\n- **D (1):** Menganggapnya wajar karena setiap pegawai memang bebas menghias bilik kerjanya sendiri. — paling bertentangan dengan nilai **Anti-Radikalisme**.",
+      "commonTrap": "Runner-up **C (4)** (*Meminta rekannya secara pribadi agar segera melepas lambang itu…*) sering mengecoh karena terdengar baik, padahal **A (5)** lebih tuntas. Hindari **D (1)** (*Menganggapnya wajar karena setiap pegawai memang bebas…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-ANT-P08-07",
@@ -146,7 +170,11 @@
         "Didekati dan keluarga dilibatkan.",
         "Pasif."
       ],
-      "tip": "Teman diputus dari keluarganya oleh pembina: dekati, dengarkan, lalu kabari keluarganya."
+      "tip": "Teman diputus dari keluarganya oleh pembina: dekati, dengarkan, lalu kabari keluarganya.",
+      "fastTrick": "Indikator **Anti-Radikalisme**: pilih tindakan paling tuntas & sesuai prosedur → **D (5)** (*Mengajaknya bercerita dengan sabar tentang perubahannya, serta mengab…*), kalahkan **C (4)**.",
+      "deepExplanation": "Situasi inti (Anti-Radikalisme): Teman satu kontrakan Lia berubah sejak mengikuti bimbingan seorang pembina di luar kampus.\n- **D (5):** Mengajaknya bercerita dengan sabar tentang perubahannya, serta mengabari kakaknya mengenai keadaan itu.\n- **C (4):** Menemaninya mengobrol setiap malam supaya ia tidak merasa sendirian di kontrakan. — sudah baik, namun belum setuntas **D**.\n- **E (3):** Menghormati pilihan temannya dan menunggu sampai ia sendiri yang meminta bantuan. — cukup aman tetapi kurang proaktif.\n- **A (2):** Mendatangi pembina itu sendirian, lalu memarahinya karena telah merusak hubungan keluarga temannya. — kurang tepat/terlalu pasif.\n- **B (1):** Mencari kontrakan lain agar tidak terbawa masalah yang sedang dialami temannya. — paling bertentangan dengan nilai **Anti-Radikalisme**.",
+      "commonTrap": "Runner-up **C (4)** (*Menemaninya mengobrol setiap malam supaya ia tidak merasa sendir…*) sering mengecoh karena terdengar baik, padahal **D (5)** lebih tuntas. Hindari **B (1)** (*Mencari kontrakan lain agar tidak terbawa masalah yang…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-ANT-P08-08",
@@ -167,7 +195,11 @@
         "Menyelamatkan diri sendiri saja.",
         "Orang selamat, tetapi tidak meminta bantuan."
       ],
-      "tip": "Massa mulai melempar: amankan orang, hubungi aparat, tawarkan dialog dengan perwakilan."
+      "tip": "Massa mulai melempar: amankan orang, hubungi aparat, tawarkan dialog dengan perwakilan.",
+      "fastTrick": "Indikator **Anti-Radikalisme**: pilih tindakan paling tuntas & sesuai prosedur → **E (5)** (*Membawa pegawai dan arsip ke ruangan belakang sambil menunggu massa m…*), kalahkan **D (4)**.",
+      "deepExplanation": "Situasi inti (Anti-Radikalisme): Imam adalah perangkat desa.\n- **E (5):** Membawa pegawai dan arsip ke ruangan belakang sambil menunggu massa membubarkan diri.\n- **D (4):** Meninggalkan kantor lewat pintu belakang tanpa memberi tahu kelima pegawai yang lain. — sudah baik, namun belum setuntas **E**.\n- **A (3):** Berbicara lewat pengeras suara meminta massa menyampaikan tuntutan dengan cara yang tertib. — cukup aman tetapi kurang proaktif.\n- **C (2):** Mengamankan para pegawai, menghubungi polisi, lalu menawarkan pertemuan kepada perwakilan massa. — kurang tepat/terlalu pasif.\n- **B (1):** Keluar menghadapi massa sendirian untuk membantah semua tuduhan terhadap kepala desa. — paling bertentangan dengan nilai **Anti-Radikalisme**.",
+      "commonTrap": "Runner-up **D (4)** (*Meninggalkan kantor lewat pintu belakang tanpa memberi tahu keli…*) sering mengecoh karena terdengar baik, padahal **E (5)** lebih tuntas. Hindari **B (1)** (*Keluar menghadapi massa sendirian untuk membantah semu…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-ANT-P08-09",
@@ -188,7 +220,11 @@
         "Melapor tanpa upaya persuasif.",
         "Keluhan dihargai dan dijembatani."
       ],
-      "tip": "Nelayan marah pada aturan: dengarkan, cegah perusakan, dan fasilitasi pertemuan dengan dinas."
+      "tip": "Nelayan marah pada aturan: dengarkan, cegah perusakan, dan fasilitasi pertemuan dengan dinas.",
+      "fastTrick": "Indikator **Anti-Radikalisme**: pilih tindakan paling tuntas & sesuai prosedur → **E (5)** (*Mendengarkan keluhan para nelayan, lalu mengupayakan pertemuan segera…*), kalahkan **A (4)**.",
+      "deepExplanation": "Situasi inti (Anti-Radikalisme): Shinta adalah penyuluh perikanan.\n- **E (5):** Mendengarkan keluhan para nelayan, lalu mengupayakan pertemuan segera antara mereka dengan dinas.\n- **A (4):** Menjelaskan kepada nelayan bahwa membakar pos pengawas dapat membuat mereka dipenjara. — sudah baik, namun belum setuntas **E**.\n- **B (3):** Meminta para nelayan bersabar sampai jadwal pertemuan konsultasi pada bulan berikutnya. — cukup aman tetapi kurang proaktif.\n- **D (2):** Melaporkan nama-nama nelayan itu kepada polisi tanpa berbicara dengan mereka lebih dulu. — kurang tepat/terlalu pasif.\n- **C (1):** Membiarkan rencana itu karena aturan zona tangkap memang dibuat tanpa mendengar nelayan. — paling bertentangan dengan nilai **Anti-Radikalisme**.",
+      "commonTrap": "Runner-up **A (4)** (*Menjelaskan kepada nelayan bahwa membakar pos pengawas dapat mem…*) sering mengecoh karena terdengar baik, padahal **E (5)** lebih tuntas. Hindari **C (1)** (*Membiarkan rencana itu karena aturan zona tangkap mema…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-ANT-P08-10",
@@ -209,7 +245,11 @@
         "Memicu rasa tidak adil.",
         "Kedua pihak dirugikan."
       ],
-      "tip": "Dua kelompok berebut fasilitas: undang keduanya dalam satu pertemuan, sepakati pembagian waktu bersama."
+      "tip": "Dua kelompok berebut fasilitas: undang keduanya dalam satu pertemuan, sepakati pembagian waktu bersama.",
+      "fastTrick": "Indikator **Anti-Radikalisme**: pilih tindakan paling tuntas & sesuai prosedur → **C (5)** (*Mengundang pengurus kedua organisasi dalam satu pertemuan untuk menye…*), kalahkan **B (4)**.",
+      "deepExplanation": "Situasi inti (Anti-Radikalisme): Wisnu adalah camat.\n- **C (5):** Mengundang pengurus kedua organisasi dalam satu pertemuan untuk menyepakati pembagian waktu lapangan.\n- **B (4):** Menetapkan sendiri pembagian jam pemakaian lapangan, lalu mengirimkannya kepada kedua organisasi. — sudah baik, namun belum setuntas **C**.\n- **A (3):** Meminta kepala seksi ketenteraman menghubungi kedua organisasi untuk mencari jalan tengah. — cukup aman tetapi kurang proaktif.\n- **E (2):** Menolak kedua permohonan sekaligus supaya tidak ada pihak yang merasa dikalahkan. — kurang tepat/terlalu pasif.\n- **D (1):** Memberikan izin kepada organisasi yang lebih dulu memasukkan surat tanpa penjelasan apa pun. — paling bertentangan dengan nilai **Anti-Radikalisme**.",
+      "commonTrap": "Runner-up **B (4)** (*Menetapkan sendiri pembagian jam pemakaian lapangan, lalu mengir…*) sering mengecoh karena terdengar baik, padahal **C (5)** lebih tuntas. Hindari **D (1)** (*Memberikan izin kepada organisasi yang lebih dulu mema…*).",
+      "reviewTier": "curated"
     }
   ]
 }

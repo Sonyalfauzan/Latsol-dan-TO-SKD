@@ -13,7 +13,11 @@
         "Opsi D (210) meleset +21 dari hasil yang tepat (189).",
         "Opsi E (294) meleset +105 dari hasil yang tepat (189)."
       ],
-      "tip": "Rumuskan pola hubungan dari contoh yang tersedia terlebih dahulu sebelum menguji opsi."
+      "tip": "Rumuskan pola hubungan dari contoh yang tersedia terlebih dahulu sebelum menguji opsi.",
+      "fastTrick": "Pola kelipatan tetap ×3 (7→21→63). Maka hasil ke-4 = 63 × 3 = 189 (kunci B).",
+      "deepExplanation": "Rasio ke-2/ke-1 = 21/7 = 3; rasio ke-3/ke-2 = 63/21 = 3.\nPola geometri ×3, sehingga suku ke-4 = 189.",
+      "commonTrap": "Mengira pola penjumlahan biasa (+14) alih-alih perkalian rasio (×3).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PIND-P09-02",
@@ -27,7 +31,11 @@
         "Opsi D (Pena : Penulis) tidak cocok dengan pola atau syarat soal.",
         "Opsi E (Obat : Apotek) tidak cocok dengan pola atau syarat soal."
       ],
-      "tip": "Rumuskan pola hubungan dari contoh yang tersedia terlebih dahulu sebelum menguji opsi."
+      "tip": "Rumuskan pola hubungan dari contoh yang tersedia terlebih dahulu sebelum menguji opsi.",
+      "fastTrick": "Buat kalimat penghubung untuk `KAYU : MEJA` dengan arah sama → **B** (*Tanah Liat : Genteng*).",
+      "deepExplanation": "Hubungan keduanya adalah bahan : barang jadi. Pasangan setara dengan urutan identik adalah Tanah Liat : Genteng.\n\nCatatan opsi:\n- A: Opsi A (Mata : Melihat) tidak cocok dengan pola atau syarat soal.\n- B: Opsi B (Tanah Liat : Genteng) benar — cocok dengan hasil perhitungan/pola pada pembahasan.\n- C: Opsi C (Kemarau : Kering) tidak cocok dengan pola atau syarat soal.\n- D: Opsi D (Pena : Penulis) tidak cocok dengan pola atau syarat soal.\n- E: Opsi E (Obat : Apotek) tidak cocok dengan pola atau syarat soal.\n\nKunci jawaban paling tepat (B): Tanah Liat : Genteng",
+      "commonTrap": "Memilih pasangan sejenis tetapi **arah hubungannya terbalik** dari `KAYU : MEJA`.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PIND-P09-03",
@@ -41,7 +49,11 @@
         "Opsi D (44) meleset -44 dari hasil yang tepat (88).",
         "Opsi E (88) benar — cocok dengan hasil perhitungan/pola pada pembahasan."
       ],
-      "tip": "Rumuskan pola hubungan dari contoh yang tersedia terlebih dahulu sebelum menguji opsi."
+      "tip": "Rumuskan pola hubungan dari contoh yang tersedia terlebih dahulu sebelum menguji opsi.",
+      "fastTrick": "Pola kelipatan tetap ×2 (11→22→44). Maka hasil ke-4 = 44 × 2 = 88 (kunci E).",
+      "deepExplanation": "Rasio ke-2/ke-1 = 22/11 = 2; rasio ke-3/ke-2 = 44/22 = 2.\nPola geometri ×2, sehingga suku ke-4 = 88.",
+      "commonTrap": "Mengira pola penjumlahan biasa (+11) alih-alih perkalian rasio (×2).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PIND-P09-04",
@@ -55,7 +67,11 @@
         "Opsi D (Jam : Waktu) tidak cocok dengan pola atau syarat soal.",
         "Opsi E (Mikrofon : Rekaman) tidak cocok dengan pola atau syarat soal."
       ],
-      "tip": "Rumuskan pola hubungan dari contoh yang tersedia terlebih dahulu sebelum menguji opsi."
+      "tip": "Rumuskan pola hubungan dari contoh yang tersedia terlebih dahulu sebelum menguji opsi.",
+      "fastTrick": "Buat kalimat penghubung untuk `IMUNISASI : PENYAKIT` dengan arah sama → **C** (*Reboisasi : Erosi*).",
+      "deepExplanation": "Hubungan keduanya adalah pencegahan : masalah. Pasangan setara dengan urutan identik adalah Reboisasi : Erosi.\n\nCatatan opsi:\n- A: Opsi A (Kilogram : Massa) tidak cocok dengan pola atau syarat soal.\n- B: Opsi B (Kemarau : Kering) tidak cocok dengan pola atau syarat soal.\n- C: Opsi C (Reboisasi : Erosi) benar — cocok dengan hasil perhitungan/pola pada pembahasan.\n- D: Opsi D (Jam : Waktu) tidak cocok dengan pola atau syarat soal.\n- E: Opsi E (Mikrofon : Rekaman) tidak cocok dengan pola atau syarat soal.\n\nKunci jawaban paling tepat (C): Reboisasi : Erosi",
+      "commonTrap": "Memilih pasangan sejenis tetapi **arah hubungannya terbalik** dari `IMUNISASI : PENYAKIT`.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PIND-P09-05",
@@ -69,7 +85,11 @@
         "Opsi D (40) meleset +8 dari hasil yang tepat (32).",
         "Opsi E (64) meleset +32 dari hasil yang tepat (32)."
       ],
-      "tip": "Rumuskan pola hubungan dari contoh yang tersedia terlebih dahulu sebelum menguji opsi."
+      "tip": "Rumuskan pola hubungan dari contoh yang tersedia terlebih dahulu sebelum menguji opsi.",
+      "fastTrick": "Pola kelipatan tetap ×2 (4→8→16). Maka hasil ke-4 = 16 × 2 = 32 (kunci C).",
+      "deepExplanation": "Rasio ke-2/ke-1 = 8/4 = 2; rasio ke-3/ke-2 = 16/8 = 2.\nPola geometri ×2, sehingga suku ke-4 = 32.",
+      "commonTrap": "Mengira pola penjumlahan biasa (+4) alih-alih perkalian rasio (×2).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PIND-P09-06",
@@ -83,7 +103,11 @@
         "Opsi D (Obat : Apotek) tidak cocok dengan pola atau syarat soal.",
         "Opsi E (Guru : Sekolah) tidak cocok dengan pola atau syarat soal."
       ],
-      "tip": "Rumuskan pola hubungan dari contoh yang tersedia terlebih dahulu sebelum menguji opsi."
+      "tip": "Rumuskan pola hubungan dari contoh yang tersedia terlebih dahulu sebelum menguji opsi.",
+      "fastTrick": "Buat kalimat penghubung untuk `HUJAN : BASAH` dengan arah sama → **B** (*Kemarau : Kering*).",
+      "deepExplanation": "Hubungan keduanya adalah peristiwa : akibat. Pasangan setara dengan urutan identik adalah Kemarau : Kering.\n\nCatatan opsi:\n- A: Opsi A (Haus : Minum) tidak cocok dengan pola atau syarat soal.\n- B: Opsi B (Kemarau : Kering) benar — cocok dengan hasil perhitungan/pola pada pembahasan.\n- C: Opsi C (Jam : Waktu) tidak cocok dengan pola atau syarat soal.\n- D: Opsi D (Obat : Apotek) tidak cocok dengan pola atau syarat soal.\n- E: Opsi E (Guru : Sekolah) tidak cocok dengan pola atau syarat soal.\n\nKunci jawaban paling tepat (B): Kemarau : Kering",
+      "commonTrap": "Memilih pasangan sejenis tetapi **arah hubungannya terbalik** dari `HUJAN : BASAH`.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PIND-P09-07",
@@ -97,7 +121,11 @@
         "Opsi D (192) meleset -64 dari hasil yang tepat (256).",
         "Opsi E (272) meleset +16 dari hasil yang tepat (256)."
       ],
-      "tip": "Rumuskan pola hubungan dari contoh yang tersedia terlebih dahulu sebelum menguji opsi."
+      "tip": "Rumuskan pola hubungan dari contoh yang tersedia terlebih dahulu sebelum menguji opsi.",
+      "fastTrick": "Pola kelipatan tetap ×4 (4→16→64). Maka hasil ke-4 = 64 × 4 = 256 (kunci B).",
+      "deepExplanation": "Rasio ke-2/ke-1 = 16/4 = 4; rasio ke-3/ke-2 = 64/16 = 4.\nPola geometri ×4, sehingga suku ke-4 = 256.",
+      "commonTrap": "Mengira pola penjumlahan biasa (+12) alih-alih perkalian rasio (×4).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PIND-P09-08",
@@ -111,7 +139,11 @@
         "Opsi D (Kilogram : Massa) benar — cocok dengan hasil perhitungan/pola pada pembahasan.",
         "Opsi E (Haus : Minum) tidak cocok dengan pola atau syarat soal."
       ],
-      "tip": "Rumuskan pola hubungan dari contoh yang tersedia terlebih dahulu sebelum menguji opsi."
+      "tip": "Rumuskan pola hubungan dari contoh yang tersedia terlebih dahulu sebelum menguji opsi.",
+      "fastTrick": "Buat kalimat penghubung untuk `KILOMETER : JARAK` dengan arah sama → **D** (*Kilogram : Massa*).",
+      "deepExplanation": "Hubungan keduanya adalah satuan : besaran. Pasangan setara dengan urutan identik adalah Kilogram : Massa.\n\nCatatan opsi:\n- A: Opsi A (Tanah Liat : Genteng) tidak cocok dengan pola atau syarat soal.\n- B: Opsi B (Obat : Apotek) tidak cocok dengan pola atau syarat soal.\n- C: Opsi C (Barometer : Tekanan) tidak cocok dengan pola atau syarat soal.\n- D: Opsi D (Kilogram : Massa) benar — cocok dengan hasil perhitungan/pola pada pembahasan.\n- E: Opsi E (Haus : Minum) tidak cocok dengan pola atau syarat soal.\n\nKunci jawaban paling tepat (D): Kilogram : Massa",
+      "commonTrap": "Memilih pasangan sejenis tetapi **arah hubungannya terbalik** dari `KILOMETER : JARAK`.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PIND-P09-09",
@@ -125,7 +157,11 @@
         "Opsi D (147) meleset -42 dari hasil yang tepat (189).",
         "Opsi E (231) meleset +42 dari hasil yang tepat (189)."
       ],
-      "tip": "Rumuskan pola hubungan dari contoh yang tersedia terlebih dahulu sebelum menguji opsi."
+      "tip": "Rumuskan pola hubungan dari contoh yang tersedia terlebih dahulu sebelum menguji opsi.",
+      "fastTrick": "Pola kelipatan tetap ×3 (7→21→63). Maka hasil ke-4 = 63 × 3 = 189 (kunci A).",
+      "deepExplanation": "Rasio ke-2/ke-1 = 21/7 = 3; rasio ke-3/ke-2 = 63/21 = 3.\nPola geometri ×3, sehingga suku ke-4 = 189.",
+      "commonTrap": "Mengira pola penjumlahan biasa (+14) alih-alih perkalian rasio (×3).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PIND-P09-10",
@@ -139,7 +175,11 @@
         "Opsi D (Pena : Penulis) tidak cocok dengan pola atau syarat soal.",
         "Opsi E (Nahkoda : Kapal) tidak cocok dengan pola atau syarat soal."
       ],
-      "tip": "Rumuskan pola hubungan dari contoh yang tersedia terlebih dahulu sebelum menguji opsi."
+      "tip": "Rumuskan pola hubungan dari contoh yang tersedia terlebih dahulu sebelum menguji opsi.",
+      "fastTrick": "Buat kalimat penghubung untuk `TERMOMETER : SUHU` dengan arah sama → **A** (*Barometer : Tekanan*).",
+      "deepExplanation": "Hubungan keduanya adalah alat ukur : besaran. Pasangan setara dengan urutan identik adalah Barometer : Tekanan.\n\nCatatan opsi:\n- A: Opsi A (Barometer : Tekanan) benar — cocok dengan hasil perhitungan/pola pada pembahasan.\n- B: Opsi B (Mikrofon : Rekaman) tidak cocok dengan pola atau syarat soal.\n- C: Opsi C (Kilogram : Massa) tidak cocok dengan pola atau syarat soal.\n- D: Opsi D (Pena : Penulis) tidak cocok dengan pola atau syarat soal.\n- E: Opsi E (Nahkoda : Kapal) tidak cocok dengan pola atau syarat soal.\n\nKunci jawaban paling tepat (A): Barometer : Tekanan",
+      "commonTrap": "Memilih pasangan sejenis tetapi **arah hubungannya terbalik** dari `TERMOMETER : SUHU`.",
+      "reviewTier": "curated"
     }
   ]
 }

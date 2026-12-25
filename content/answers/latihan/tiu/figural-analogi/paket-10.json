@@ -13,7 +13,11 @@
         "Gambar D keliru karena sudut rotasinya 120° (seharusnya 30°).",
         "Gambar E keliru karena jumlah titiknya 2 (seharusnya 3)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran.",
+      "fastTrick": "Kunci pola (Figural Analogi): Aturan transformasi dari (1) ke (2): bentuk tetap, rotasi +15°, isian penuh→kosong, dan titik +… → langsung cocokkan ke opsi A.",
+      "deepExplanation": "Aturan transformasi dari (1) ke (2): bentuk tetap, rotasi +15°, isian penuh→kosong, dan titik +2. Terapkan ke gambar (3) → lingkaran, rotasi 30°, isian kosong, 3 titik.\n\nGambar yang memenuhi aturan transformasi tersebut adalah A.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-FIGA-P10-02",
@@ -27,7 +31,11 @@
         "Gambar D keliru karena sudut rotasinya 225° (seharusnya 135°).",
         "Gambar E keliru karena bentuknya persegi (seharusnya belah ketupat)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran.",
+      "fastTrick": "Kunci pola (Figural Analogi): Aturan transformasi dari (1) ke (2): bentuk tetap, rotasi +30°, isian penuh→kosong, dan titik +… → langsung cocokkan ke opsi A.",
+      "deepExplanation": "Aturan transformasi dari (1) ke (2): bentuk tetap, rotasi +30°, isian penuh→kosong, dan titik +2. Terapkan ke gambar (3) → belah ketupat, rotasi 135°, isian kosong, 5 titik.\n\nGambar yang memenuhi aturan transformasi tersebut adalah A.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-FIGA-P10-03",
@@ -41,7 +49,11 @@
         "Gambar D keliru karena jumlah titiknya 2 (seharusnya 3).",
         "Gambar E keliru karena bentuknya persegi (seharusnya segilima)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran.",
+      "fastTrick": "Kunci pola (Figural Analogi): Aturan transformasi dari (1) ke (2): bentuk tetap, rotasi +105°, isian penuh→kosong, dan titik… → langsung cocokkan ke opsi A.",
+      "deepExplanation": "Aturan transformasi dari (1) ke (2): bentuk tetap, rotasi +105°, isian penuh→kosong, dan titik +1. Terapkan ke gambar (3) → segilima, rotasi 0°, isian kosong, 3 titik.\n\nGambar yang memenuhi aturan transformasi tersebut adalah A.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-FIGA-P10-04",
@@ -55,7 +67,11 @@
         "Gambar D keliru karena sudut rotasinya 210° (seharusnya 120°).",
         "Gambar E keliru karena bentuknya segilima (seharusnya lingkaran)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran.",
+      "fastTrick": "Kunci pola (Figural Analogi): Transformasi: rotasi +180°, isi none→hatch, dan titik +1. Jadi pada Gambar B, kombinasi akhir h… → langsung cocokkan ke opsi B.",
+      "deepExplanation": "Transformasi: rotasi +180°, isi none→hatch, dan titik +1. Jadi pada Gambar B, kombinasi akhir harus memiliki sudut 120° dengan 3 titik; opsi lain gugur karena salah satu atributnya meleset.\n\nGambar yang memenuhi aturan transformasi tersebut adalah B.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-FIGA-P10-05",
@@ -69,7 +85,11 @@
         "Gambar D keliru karena jumlah titiknya 1 (seharusnya 2).",
         "Gambar E tepat: memenuhi seluruh aturan sekaligus (segilima, rotasi 285°, isian arsir, 2 titik)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran.",
+      "fastTrick": "Kunci pola (Figural Analogi): Aturan transformasi dari (1) ke (2): bentuk tetap, rotasi +60°, isian kosong→arsir, dan titik +… → langsung cocokkan ke opsi E.",
+      "deepExplanation": "Aturan transformasi dari (1) ke (2): bentuk tetap, rotasi +60°, isian kosong→arsir, dan titik +1. Terapkan ke gambar (3) → segilima, rotasi 285°, isian arsir, 2 titik.\n\nGambar yang memenuhi aturan transformasi tersebut adalah E.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-FIGA-P10-06",
@@ -83,7 +103,11 @@
         "Gambar D keliru karena bentuknya lingkaran (seharusnya segitiga).",
         "Gambar E tepat: memenuhi keempat aturan sekaligus (rotasi 90°, 2 titik)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran.",
+      "fastTrick": "Kunci pola (Figural Analogi): Transformasi: rotasi +90°, isi none→solid, dan titik +1. Jadi pada Gambar E, kombinasi akhir ha… → langsung cocokkan ke opsi E.",
+      "deepExplanation": "Transformasi: rotasi +90°, isi none→solid, dan titik +1. Jadi pada Gambar E, kombinasi akhir harus memiliki sudut 90° dengan 2 titik; opsi lain gugur karena salah satu atributnya meleset.\n\nGambar yang memenuhi aturan transformasi tersebut adalah E.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-FIGA-P10-07",
@@ -97,7 +121,11 @@
         "Gambar D keliru karena isiannya arsir (seharusnya penuh).",
         "Gambar E keliru karena jumlah titiknya 1 (seharusnya 2)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran.",
+      "fastTrick": "Kunci pola (Figural Analogi): Aturan transformasi dari (1) ke (2): bentuk tetap, rotasi +120°, isian arsir→penuh, dan titik +… → langsung cocokkan ke opsi A.",
+      "deepExplanation": "Aturan transformasi dari (1) ke (2): bentuk tetap, rotasi +120°, isian arsir→penuh, dan titik +1. Terapkan ke gambar (3) → persegi, rotasi 255°, isian penuh, 2 titik.\n\nGambar yang memenuhi aturan transformasi tersebut adalah A.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-FIGA-P10-08",
@@ -111,7 +139,11 @@
         "Gambar D tepat: memenuhi seluruh aturan sekaligus (segilima, rotasi 105°, isian none, 1 titik).",
         "Gambar E keliru karena sudut rotasinya 150° (seharusnya 105°)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran.",
+      "fastTrick": "Kunci pola (Figural Analogi): Transformasi: rotasi +45°, isi none→none, dan titik +1. Jadi pada Gambar D, kombinasi akhir har… → langsung cocokkan ke opsi D.",
+      "deepExplanation": "Transformasi: rotasi +45°, isi none→none, dan titik +1. Jadi pada Gambar D, kombinasi akhir harus memiliki sudut 105° dengan 1 titik; opsi lain gugur karena salah satu atributnya meleset.\n\nGambar yang memenuhi aturan transformasi tersebut adalah D.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-FIGA-P10-09",
@@ -125,7 +157,11 @@
         "Gambar D tepat: memenuhi seluruh aturan sekaligus (segitiga, rotasi 180°, isian penuh, 4 titik).",
         "Gambar E keliru karena jumlah titiknya 3 (seharusnya 4)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran.",
+      "fastTrick": "Kunci pola (Figural Analogi): Aturan transformasi dari (1) ke (2): bentuk tetap, rotasi +120°, isian kosong→penuh, dan titik… → langsung cocokkan ke opsi D.",
+      "deepExplanation": "Aturan transformasi dari (1) ke (2): bentuk tetap, rotasi +120°, isian kosong→penuh, dan titik +1. Terapkan ke gambar (3) → segitiga, rotasi 180°, isian penuh, 4 titik.\n\nGambar yang memenuhi aturan transformasi tersebut adalah D.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-FIGA-P10-10",
@@ -139,7 +175,11 @@
         "Gambar D keliru karena sudut rotasinya 255° (seharusnya 165°).",
         "Gambar E tepat: memenuhi keempat aturan sekaligus (rotasi 165°, 3 titik)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran.",
+      "fastTrick": "Kunci pola (Figural Analogi): Transformasi: rotasi +45°, isi none→hatch, dan titik +1. Jadi pada Gambar E, kombinasi akhir ha… → langsung cocokkan ke opsi E.",
+      "deepExplanation": "Transformasi: rotasi +45°, isi none→hatch, dan titik +1. Jadi pada Gambar E, kombinasi akhir harus memiliki sudut 165° dengan 3 titik; opsi lain gugur karena salah satu atributnya meleset.\n\nGambar yang memenuhi aturan transformasi tersebut adalah E.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     }
   ]
 }

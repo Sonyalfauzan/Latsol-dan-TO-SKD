@@ -13,7 +13,11 @@
         "Gambar D keliru karena bentuknya bintang (seharusnya segilima).",
         "Gambar E keliru karena sudut rotasinya 210° (seharusnya 120°)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran.",
+      "fastTrick": "Kunci pola (Figural Serial): Pola berputar +45° searah jarum jam pada tiap langkah sehingga posisi kelima berada pada 120°.… → langsung cocokkan ke opsi A.",
+      "deepExplanation": "Pola berputar +45° searah jarum jam pada tiap langkah sehingga posisi kelima berada pada 120°. Jadi pada Gambar A, kombinasi akhir harus memiliki sudut 120° dengan 0 titik; opsi lain gugur karena salah satu atributnya meleset.\n\nGambar yang memenuhi aturan transformasi tersebut adalah A.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-FIGS-P01-02",
@@ -27,7 +31,11 @@
         "Gambar D keliru karena bentuknya lingkaran (seharusnya bintang).",
         "Gambar E tepat: memenuhi keempat aturan sekaligus (rotasi 330°, 0 titik)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran.",
+      "fastTrick": "Kunci pola (Figural Serial): Pola berputar +90° searah jarum jam pada tiap langkah sehingga posisi kelima berada pada 330°.… → langsung cocokkan ke opsi E.",
+      "deepExplanation": "Pola berputar +90° searah jarum jam pada tiap langkah sehingga posisi kelima berada pada 330°. Jadi pada Gambar E, kombinasi akhir harus memiliki sudut 330° dengan 0 titik; opsi lain gugur karena salah satu atributnya meleset.\n\nGambar yang memenuhi aturan transformasi tersebut adalah E.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-FIGS-P01-03",
@@ -41,7 +49,11 @@
         "Gambar D tepat: memenuhi keempat aturan sekaligus (rotasi 180°, 0 titik).",
         "Gambar E keliru karena bentuknya persegi (seharusnya lingkaran)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran.",
+      "fastTrick": "Kunci pola (Figural Serial): Pola berputar +135° searah jarum jam pada tiap langkah sehingga posisi kelima berada pada 180°.… → langsung cocokkan ke opsi D.",
+      "deepExplanation": "Pola berputar +135° searah jarum jam pada tiap langkah sehingga posisi kelima berada pada 180°. Jadi pada Gambar D, kombinasi akhir harus memiliki sudut 180° dengan 0 titik; opsi lain gugur karena salah satu atributnya meleset.\n\nGambar yang memenuhi aturan transformasi tersebut adalah D.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-FIGS-P01-04",
@@ -55,7 +67,11 @@
         "Gambar D keliru karena sudut rotasinya 30° (seharusnya 210°).",
         "Gambar E keliru karena sudut rotasinya 300° (seharusnya 210°)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran.",
+      "fastTrick": "Kunci pola (Figural Serial): Pola berputar +45° searah jarum jam pada tiap langkah sehingga posisi kelima berada pada 210°.… → langsung cocokkan ke opsi B.",
+      "deepExplanation": "Pola berputar +45° searah jarum jam pada tiap langkah sehingga posisi kelima berada pada 210°. Jadi pada Gambar B, kombinasi akhir harus memiliki sudut 210° dengan 0 titik; opsi lain gugur karena salah satu atributnya meleset.\n\nGambar yang memenuhi aturan transformasi tersebut adalah B.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-FIGS-P01-05",
@@ -69,7 +85,11 @@
         "Gambar D keliru karena bentuknya belah ketupat (seharusnya segitiga).",
         "Gambar E keliru karena sudut rotasinya 120° (seharusnya 300°)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran.",
+      "fastTrick": "Kunci pola (Figural Serial): Pola berputar +60° searah jarum jam pada tiap langkah sehingga posisi kelima berada pada 300°.… → langsung cocokkan ke opsi B.",
+      "deepExplanation": "Pola berputar +60° searah jarum jam pada tiap langkah sehingga posisi kelima berada pada 300°. Jadi pada Gambar B, kombinasi akhir harus memiliki sudut 300° dengan 0 titik; opsi lain gugur karena salah satu atributnya meleset.\n\nGambar yang memenuhi aturan transformasi tersebut adalah B.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-FIGS-P01-06",
@@ -83,7 +103,11 @@
         "Gambar D tepat: memenuhi keempat aturan sekaligus (rotasi 330°, 0 titik).",
         "Gambar E keliru karena sudut rotasinya 60° (seharusnya 330°)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran.",
+      "fastTrick": "Kunci pola (Figural Serial): Pola berputar +60° searah jarum jam pada tiap langkah sehingga posisi kelima berada pada 330°.… → langsung cocokkan ke opsi D.",
+      "deepExplanation": "Pola berputar +60° searah jarum jam pada tiap langkah sehingga posisi kelima berada pada 330°. Jadi pada Gambar D, kombinasi akhir harus memiliki sudut 330° dengan 0 titik; opsi lain gugur karena salah satu atributnya meleset.\n\nGambar yang memenuhi aturan transformasi tersebut adalah D.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-FIGS-P01-07",
@@ -97,7 +121,11 @@
         "Gambar D tepat: memenuhi keempat aturan sekaligus (rotasi 120°, 0 titik).",
         "Gambar E keliru karena sudut rotasinya 210° (seharusnya 120°)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran.",
+      "fastTrick": "Kunci pola (Figural Serial): Pola berputar +90° searah jarum jam pada tiap langkah sehingga posisi kelima berada pada 120°.… → langsung cocokkan ke opsi D.",
+      "deepExplanation": "Pola berputar +90° searah jarum jam pada tiap langkah sehingga posisi kelima berada pada 120°. Jadi pada Gambar D, kombinasi akhir harus memiliki sudut 120° dengan 0 titik; opsi lain gugur karena salah satu atributnya meleset.\n\nGambar yang memenuhi aturan transformasi tersebut adalah D.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-FIGS-P01-08",
@@ -111,7 +139,11 @@
         "Gambar D keliru karena sudut rotasinya 60° (seharusnya 330°).",
         "Gambar E keliru karena bentuknya lingkaran (seharusnya bintang)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran.",
+      "fastTrick": "Kunci pola (Figural Serial): Pola berputar +135° searah jarum jam pada tiap langkah sehingga posisi kelima berada pada 330°.… → langsung cocokkan ke opsi B.",
+      "deepExplanation": "Pola berputar +135° searah jarum jam pada tiap langkah sehingga posisi kelima berada pada 330°. Jadi pada Gambar B, kombinasi akhir harus memiliki sudut 330° dengan 0 titik; opsi lain gugur karena salah satu atributnya meleset.\n\nGambar yang memenuhi aturan transformasi tersebut adalah B.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-FIGS-P01-09",
@@ -125,7 +157,11 @@
         "Gambar D tepat: memenuhi keempat aturan sekaligus (rotasi 60°, 0 titik).",
         "Gambar E keliru karena sudut rotasinya 150° (seharusnya 60°)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran.",
+      "fastTrick": "Kunci pola (Figural Serial): Pola berputar +60° searah jarum jam pada tiap langkah sehingga posisi kelima berada pada 60°. J… → langsung cocokkan ke opsi D.",
+      "deepExplanation": "Pola berputar +60° searah jarum jam pada tiap langkah sehingga posisi kelima berada pada 60°. Jadi pada Gambar D, kombinasi akhir harus memiliki sudut 60° dengan 0 titik; opsi lain gugur karena salah satu atributnya meleset.\n\nGambar yang memenuhi aturan transformasi tersebut adalah D.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-FIGS-P01-10",
@@ -139,7 +175,11 @@
         "Gambar D tepat: memenuhi keempat aturan sekaligus (rotasi 210°, 0 titik).",
         "Gambar E keliru karena sudut rotasinya 255° (seharusnya 210°)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran.",
+      "fastTrick": "Kunci pola (Figural Serial): Pola berputar +90° searah jarum jam pada tiap langkah sehingga posisi kelima berada pada 210°.… → langsung cocokkan ke opsi D.",
+      "deepExplanation": "Pola berputar +90° searah jarum jam pada tiap langkah sehingga posisi kelima berada pada 210°. Jadi pada Gambar D, kombinasi akhir harus memiliki sudut 210° dengan 0 titik; opsi lain gugur karena salah satu atributnya meleset.\n\nGambar yang memenuhi aturan transformasi tersebut adalah D.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     }
   ]
 }

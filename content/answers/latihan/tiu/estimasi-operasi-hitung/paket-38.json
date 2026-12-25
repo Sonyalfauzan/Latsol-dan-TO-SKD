@@ -13,7 +13,11 @@
         "Opsi D kurang tepat dibandingkan opsi C.",
         "Opsi E kurang tepat dibandingkan opsi C."
       ],
-      "tip": "Bulatkan faktor ke puluhan terdekat lalu koreksi arah pembulatan."
+      "tip": "Bulatkan faktor ke puluhan terdekat lalu koreksi arah pembulatan.",
+      "fastTrick": "Bulatkan dulu: 998≈1000, 118≈120 → (1000×120) ÷ 100 = 1.200. Pilih opsi paling dekat (nilai eksak 1.177,64, kunci C).",
+      "deepExplanation": "Langkah estimasi cepat:\n1. Bulatkan 998 → 1000, 118 → 120.\n2. Hitung (1000 × 120) ÷ 100 = 120.000 ÷ 100 = 1.200.\nPengecekan eksak: (998 × 118) ÷ 100 = 117.764 ÷ 100 = 1.177,64.",
+      "commonTrap": "Menghitung 998 × 118 = 117.764 secara manual penuh — di soal estimasi, pembulatan cepat menghemat ±30 detik.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-EOHT-P38-02",
@@ -27,7 +31,11 @@
         "Opsi D kurang tepat dibandingkan opsi E.",
         "Opsi E tepat: sesuai prinsip Estimasi Hasil Operasi Hitung dan penalaran soal."
       ],
-      "tip": "Bulatkan faktor ke puluhan terdekat lalu koreksi arah pembulatan."
+      "tip": "Bulatkan faktor ke puluhan terdekat lalu koreksi arah pembulatan.",
+      "fastTrick": "Bulatkan dulu: 1038≈1000, 128≈130 → (1000×130) ÷ 100 = 1.300. Pilih opsi paling dekat (nilai eksak 1.328,64, kunci E).",
+      "deepExplanation": "Langkah estimasi cepat:\n1. Bulatkan 1038 → 1000, 128 → 130.\n2. Hitung (1000 × 130) ÷ 100 = 130.000 ÷ 100 = 1.300.\nPengecekan eksak: (1038 × 128) ÷ 100 = 132.864 ÷ 100 = 1.328,64.",
+      "commonTrap": "Menghitung 1038 × 128 = 132.864 secara manual penuh — di soal estimasi, pembulatan cepat menghemat ±30 detik.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-EOHT-P38-03",
@@ -41,7 +49,11 @@
         "Opsi D kurang tepat dibandingkan opsi B.",
         "Opsi E kurang tepat dibandingkan opsi B."
       ],
-      "tip": "Bulatkan faktor ke puluhan terdekat lalu koreksi arah pembulatan."
+      "tip": "Bulatkan faktor ke puluhan terdekat lalu koreksi arah pembulatan.",
+      "fastTrick": "Bulatkan dulu: 1078≈1100, 138≈140 → (1100×140) ÷ 100 = 1.540. Pilih opsi paling dekat (nilai eksak 1.487,64, kunci B).",
+      "deepExplanation": "Langkah estimasi cepat:\n1. Bulatkan 1078 → 1100, 138 → 140.\n2. Hitung (1100 × 140) ÷ 100 = 154.000 ÷ 100 = 1.540.\nPengecekan eksak: (1078 × 138) ÷ 100 = 148.764 ÷ 100 = 1.487,64.",
+      "commonTrap": "Menghitung 1078 × 138 = 148.764 secara manual penuh — di soal estimasi, pembulatan cepat menghemat ±30 detik.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-EOHT-P38-04",
@@ -55,7 +67,11 @@
         "Opsi D kurang tepat dibandingkan opsi C.",
         "Opsi E kurang tepat dibandingkan opsi C."
       ],
-      "tip": "Bulatkan faktor ke puluhan terdekat lalu koreksi arah pembulatan."
+      "tip": "Bulatkan faktor ke puluhan terdekat lalu koreksi arah pembulatan.",
+      "fastTrick": "Bulatkan dulu: 1118≈1100, 148≈150 → (1100×150) ÷ 100 = 1.650. Pilih opsi paling dekat (nilai eksak 1.654,64, kunci C).",
+      "deepExplanation": "Langkah estimasi cepat:\n1. Bulatkan 1118 → 1100, 148 → 150.\n2. Hitung (1100 × 150) ÷ 100 = 165.000 ÷ 100 = 1.650.\nPengecekan eksak: (1118 × 148) ÷ 100 = 165.464 ÷ 100 = 1.654,64.",
+      "commonTrap": "Menghitung 1118 × 148 = 165.464 secara manual penuh — di soal estimasi, pembulatan cepat menghemat ±30 detik.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-EOHT-P38-05",
@@ -69,7 +85,11 @@
         "Opsi D kurang tepat dibandingkan opsi A.",
         "Opsi E kurang tepat dibandingkan opsi A."
       ],
-      "tip": "Bulatkan faktor ke puluhan terdekat lalu koreksi arah pembulatan."
+      "tip": "Bulatkan faktor ke puluhan terdekat lalu koreksi arah pembulatan.",
+      "fastTrick": "Bulatkan dulu: 1158≈1200, 48≈50 → (1200×50) ÷ 100 = 600. Pilih opsi paling dekat (nilai eksak 555,84, kunci A).",
+      "deepExplanation": "Langkah estimasi cepat:\n1. Bulatkan 1158 → 1200, 48 → 50.\n2. Hitung (1200 × 50) ÷ 100 = 60.000 ÷ 100 = 600.\nPengecekan eksak: (1158 × 48) ÷ 100 = 55.584 ÷ 100 = 555,84.",
+      "commonTrap": "Menghitung 1158 × 48 = 55.584 secara manual penuh — di soal estimasi, pembulatan cepat menghemat ±30 detik.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-EOHT-P38-06",
@@ -83,7 +103,11 @@
         "Opsi D kurang tepat dibandingkan opsi E.",
         "Opsi E tepat: sesuai prinsip Estimasi Hasil Operasi Hitung dan penalaran soal."
       ],
-      "tip": "Bulatkan faktor ke puluhan terdekat lalu koreksi arah pembulatan."
+      "tip": "Bulatkan faktor ke puluhan terdekat lalu koreksi arah pembulatan.",
+      "fastTrick": "Bulatkan dulu: 198≈200, 58≈60 → (200×60) ÷ 100 = 120. Pilih opsi paling dekat (nilai eksak 114,84, kunci E).",
+      "deepExplanation": "Langkah estimasi cepat:\n1. Bulatkan 198 → 200, 58 → 60.\n2. Hitung (200 × 60) ÷ 100 = 12.000 ÷ 100 = 120.\nPengecekan eksak: (198 × 58) ÷ 100 = 11.484 ÷ 100 = 114,84.",
+      "commonTrap": "Menghitung 198 × 58 = 11.484 secara manual penuh — di soal estimasi, pembulatan cepat menghemat ±30 detik.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-EOHT-P38-07",
@@ -97,7 +121,11 @@
         "Opsi D kurang tepat dibandingkan opsi C.",
         "Opsi E kurang tepat dibandingkan opsi C."
       ],
-      "tip": "Bulatkan faktor ke puluhan terdekat lalu koreksi arah pembulatan."
+      "tip": "Bulatkan faktor ke puluhan terdekat lalu koreksi arah pembulatan.",
+      "fastTrick": "Bulatkan dulu: 238≈200, 68≈70 → (200×70) ÷ 100 = 140. Pilih opsi paling dekat (nilai eksak 161,84, kunci C).",
+      "deepExplanation": "Langkah estimasi cepat:\n1. Bulatkan 238 → 200, 68 → 70.\n2. Hitung (200 × 70) ÷ 100 = 14.000 ÷ 100 = 140.\nPengecekan eksak: (238 × 68) ÷ 100 = 16.184 ÷ 100 = 161,84.",
+      "commonTrap": "Menghitung 238 × 68 = 16.184 secara manual penuh — di soal estimasi, pembulatan cepat menghemat ±30 detik.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-EOHT-P38-08",
@@ -111,7 +139,11 @@
         "Opsi D kurang tepat dibandingkan opsi C.",
         "Opsi E kurang tepat dibandingkan opsi C."
       ],
-      "tip": "Bulatkan faktor ke puluhan terdekat lalu koreksi arah pembulatan."
+      "tip": "Bulatkan faktor ke puluhan terdekat lalu koreksi arah pembulatan.",
+      "fastTrick": "Bulatkan dulu: 278≈300, 78≈80 → (300×80) ÷ 100 = 240. Pilih opsi paling dekat (nilai eksak 216,84, kunci C).",
+      "deepExplanation": "Langkah estimasi cepat:\n1. Bulatkan 278 → 300, 78 → 80.\n2. Hitung (300 × 80) ÷ 100 = 24.000 ÷ 100 = 240.\nPengecekan eksak: (278 × 78) ÷ 100 = 21.684 ÷ 100 = 216,84.",
+      "commonTrap": "Menghitung 278 × 78 = 21.684 secara manual penuh — di soal estimasi, pembulatan cepat menghemat ±30 detik.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-EOHT-P38-09",
@@ -125,7 +157,11 @@
         "Opsi D tepat: sesuai prinsip Estimasi Hasil Operasi Hitung dan penalaran soal.",
         "Opsi E kurang tepat dibandingkan opsi D."
       ],
-      "tip": "Bulatkan faktor ke puluhan terdekat lalu koreksi arah pembulatan."
+      "tip": "Bulatkan faktor ke puluhan terdekat lalu koreksi arah pembulatan.",
+      "fastTrick": "Bulatkan dulu: 318≈300, 88≈90 → (300×90) ÷ 100 = 270. Pilih opsi paling dekat (nilai eksak 279,84, kunci D).",
+      "deepExplanation": "Langkah estimasi cepat:\n1. Bulatkan 318 → 300, 88 → 90.\n2. Hitung (300 × 90) ÷ 100 = 27.000 ÷ 100 = 270.\nPengecekan eksak: (318 × 88) ÷ 100 = 27.984 ÷ 100 = 279,84.",
+      "commonTrap": "Menghitung 318 × 88 = 27.984 secara manual penuh — di soal estimasi, pembulatan cepat menghemat ±30 detik.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-EOHT-P38-10",
@@ -139,7 +175,11 @@
         "Opsi D kurang tepat dibandingkan opsi A.",
         "Opsi E kurang tepat dibandingkan opsi A."
       ],
-      "tip": "Bulatkan faktor ke puluhan terdekat lalu koreksi arah pembulatan."
+      "tip": "Bulatkan faktor ke puluhan terdekat lalu koreksi arah pembulatan.",
+      "fastTrick": "Bulatkan dulu: 358≈400, 98≈100 → (400×100) ÷ 100 = 400. Pilih opsi paling dekat (nilai eksak 350,84, kunci A).",
+      "deepExplanation": "Langkah estimasi cepat:\n1. Bulatkan 358 → 400, 98 → 100.\n2. Hitung (400 × 100) ÷ 100 = 40.000 ÷ 100 = 400.\nPengecekan eksak: (358 × 98) ÷ 100 = 35.084 ÷ 100 = 350,84.",
+      "commonTrap": "Menghitung 358 × 98 = 35.084 secara manual penuh — di soal estimasi, pembulatan cepat menghemat ±30 detik.",
+      "reviewTier": "curated"
     }
   ]
 }

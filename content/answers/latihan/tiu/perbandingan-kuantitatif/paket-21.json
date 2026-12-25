@@ -13,7 +13,11 @@
         "Opsi D kurang tepat dibandingkan opsi C.",
         "Opsi E kurang tepat dibandingkan opsi C."
       ],
-      "tip": "Coret suku yang identik sebelum menghitung perkalian."
+      "tip": "Coret suku yang identik sebelum menghitung perkalian.",
+      "fastTrick": "Angka depan sama (20)! Jangan hitung penuh: selisih perkaliannya 20×(4−3) = +20, lalu bandingkan konstanta +9 vs +11 → P > Q (kunci C).",
+      "deepExplanation": "P = (20 × 4) + 9 = 80 + 9 = 89.\nQ = (20 × 3) + 11 = 60 + 11 = 71.\nSelisih P − Q = 18, sehingga P > Q.",
+      "commonTrap": "Menjumlahkan/mengurangkan sebelum mengalikan (melanggar urutan operasi × sebelum +/−).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PERB-P21-02",
@@ -27,7 +31,11 @@
         "Opsi D kurang tepat dibandingkan opsi A.",
         "Opsi E kurang tepat dibandingkan opsi A."
       ],
-      "tip": "Coret suku yang identik sebelum menghitung perkalian."
+      "tip": "Coret suku yang identik sebelum menghitung perkalian.",
+      "fastTrick": "Angka depan sama (21)! Jangan hitung penuh: selisih perkaliannya 21×(5−4) = +21, lalu bandingkan konstanta +9 vs +11 → P > Q (kunci A).",
+      "deepExplanation": "P = (21 × 5) + 9 = 105 + 9 = 114.\nQ = (21 × 4) + 11 = 84 + 11 = 95.\nSelisih P − Q = 19, sehingga P > Q.",
+      "commonTrap": "Menjumlahkan/mengurangkan sebelum mengalikan (melanggar urutan operasi × sebelum +/−).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PERB-P21-03",
@@ -41,7 +49,11 @@
         "Opsi D tepat: sesuai prinsip Perbandingan Kuantitatif dan penalaran soal.",
         "Opsi E kurang tepat dibandingkan opsi D."
       ],
-      "tip": "Coret suku yang identik sebelum menghitung perkalian."
+      "tip": "Coret suku yang identik sebelum menghitung perkalian.",
+      "fastTrick": "Angka depan sama (22)! Jangan hitung penuh: selisih perkaliannya 22×(6−5) = +22, lalu bandingkan konstanta +9 vs +11 → P > Q (kunci D).",
+      "deepExplanation": "P = (22 × 6) + 9 = 132 + 9 = 141.\nQ = (22 × 5) + 11 = 110 + 11 = 121.\nSelisih P − Q = 20, sehingga P > Q.",
+      "commonTrap": "Menjumlahkan/mengurangkan sebelum mengalikan (melanggar urutan operasi × sebelum +/−).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PERB-P21-04",
@@ -55,7 +67,11 @@
         "Opsi D tepat: sesuai prinsip Perbandingan Kuantitatif dan penalaran soal.",
         "Opsi E kurang tepat dibandingkan opsi D."
       ],
-      "tip": "Coret suku yang identik sebelum menghitung perkalian."
+      "tip": "Coret suku yang identik sebelum menghitung perkalian.",
+      "fastTrick": "Angka depan sama (23)! Jangan hitung penuh: selisih perkaliannya 23×(7−6) = +23, lalu bandingkan konstanta +9 vs +11 → P > Q (kunci D).",
+      "deepExplanation": "P = (23 × 7) + 9 = 161 + 9 = 170.\nQ = (23 × 6) + 11 = 138 + 11 = 149.\nSelisih P − Q = 21, sehingga P > Q.",
+      "commonTrap": "Menjumlahkan/mengurangkan sebelum mengalikan (melanggar urutan operasi × sebelum +/−).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PERB-P21-05",
@@ -69,7 +85,11 @@
         "Opsi D kurang tepat dibandingkan opsi B.",
         "Opsi E kurang tepat dibandingkan opsi B."
       ],
-      "tip": "Coret suku yang identik sebelum menghitung perkalian."
+      "tip": "Coret suku yang identik sebelum menghitung perkalian.",
+      "fastTrick": "Angka depan sama (24)! Jangan hitung penuh: selisih perkaliannya 24×(8−7) = +24, lalu bandingkan konstanta +9 vs +11 → P > Q (kunci B).",
+      "deepExplanation": "P = (24 × 8) + 9 = 192 + 9 = 201.\nQ = (24 × 7) + 11 = 168 + 11 = 179.\nSelisih P − Q = 22, sehingga P > Q.",
+      "commonTrap": "Menjumlahkan/mengurangkan sebelum mengalikan (melanggar urutan operasi × sebelum +/−).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PERB-P21-06",
@@ -83,7 +103,11 @@
         "Opsi D kurang tepat dibandingkan opsi A.",
         "Opsi E kurang tepat dibandingkan opsi A."
       ],
-      "tip": "Coret suku yang identik sebelum menghitung perkalian."
+      "tip": "Coret suku yang identik sebelum menghitung perkalian.",
+      "fastTrick": "Angka depan sama (25)! Jangan hitung penuh: selisih perkaliannya 25×(9−8) = +25, lalu bandingkan konstanta +10 vs +12 → P > Q (kunci A).",
+      "deepExplanation": "P = (25 × 9) + 10 = 225 + 10 = 235.\nQ = (25 × 8) + 12 = 200 + 12 = 212.\nSelisih P − Q = 23, sehingga P > Q.",
+      "commonTrap": "Menjumlahkan/mengurangkan sebelum mengalikan (melanggar urutan operasi × sebelum +/−).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PERB-P21-07",
@@ -97,7 +121,11 @@
         "Opsi D kurang tepat dibandingkan opsi A.",
         "Opsi E kurang tepat dibandingkan opsi A."
       ],
-      "tip": "Coret suku yang identik sebelum menghitung perkalian."
+      "tip": "Coret suku yang identik sebelum menghitung perkalian.",
+      "fastTrick": "Angka depan sama (26)! Jangan hitung penuh: selisih perkaliannya 26×(10−9) = +26, lalu bandingkan konstanta +10 vs +12 → P > Q (kunci A).",
+      "deepExplanation": "P = (26 × 10) + 10 = 260 + 10 = 270.\nQ = (26 × 9) + 12 = 234 + 12 = 246.\nSelisih P − Q = 24, sehingga P > Q.",
+      "commonTrap": "Menjumlahkan/mengurangkan sebelum mengalikan (melanggar urutan operasi × sebelum +/−).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PERB-P21-08",
@@ -111,7 +139,11 @@
         "Opsi D tepat: sesuai prinsip Perbandingan Kuantitatif dan penalaran soal.",
         "Opsi E kurang tepat dibandingkan opsi D."
       ],
-      "tip": "Coret suku yang identik sebelum menghitung perkalian."
+      "tip": "Coret suku yang identik sebelum menghitung perkalian.",
+      "fastTrick": "Angka depan sama (4)! Jangan hitung penuh: selisih perkaliannya 4×(2−1) = +4, lalu bandingkan konstanta +10 vs +12 → P > Q (kunci D).",
+      "deepExplanation": "P = (4 × 2) + 10 = 8 + 10 = 18.\nQ = (4 × 1) + 12 = 4 + 12 = 16.\nSelisih P − Q = 2, sehingga P > Q.",
+      "commonTrap": "Menjumlahkan/mengurangkan sebelum mengalikan (melanggar urutan operasi × sebelum +/−).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PERB-P21-09",
@@ -125,7 +157,11 @@
         "Opsi D kurang tepat dibandingkan opsi A.",
         "Opsi E kurang tepat dibandingkan opsi A."
       ],
-      "tip": "Coret suku yang identik sebelum menghitung perkalian."
+      "tip": "Coret suku yang identik sebelum menghitung perkalian.",
+      "fastTrick": "Angka depan sama (5)! Jangan hitung penuh: selisih perkaliannya 5×(3−2) = +5, lalu bandingkan konstanta +10 vs +12 → P > Q (kunci A).",
+      "deepExplanation": "P = (5 × 3) + 10 = 15 + 10 = 25.\nQ = (5 × 2) + 12 = 10 + 12 = 22.\nSelisih P − Q = 3, sehingga P > Q.",
+      "commonTrap": "Menjumlahkan/mengurangkan sebelum mengalikan (melanggar urutan operasi × sebelum +/−).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PERB-P21-10",
@@ -139,7 +175,11 @@
         "Opsi D kurang tepat dibandingkan opsi A.",
         "Opsi E kurang tepat dibandingkan opsi A."
       ],
-      "tip": "Coret suku yang identik sebelum menghitung perkalian."
+      "tip": "Coret suku yang identik sebelum menghitung perkalian.",
+      "fastTrick": "Angka depan sama (6)! Jangan hitung penuh: selisih perkaliannya 6×(4−3) = +6, lalu bandingkan konstanta +10 vs +12 → P > Q (kunci A).",
+      "deepExplanation": "P = (6 × 4) + 10 = 24 + 10 = 34.\nQ = (6 × 3) + 12 = 18 + 12 = 30.\nSelisih P − Q = 4, sehingga P > Q.",
+      "commonTrap": "Menjumlahkan/mengurangkan sebelum mengalikan (melanggar urutan operasi × sebelum +/−).",
+      "reviewTier": "curated"
     }
   ]
 }

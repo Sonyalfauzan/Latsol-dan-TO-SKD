@@ -13,7 +13,11 @@
         "Opsi D kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
         "Opsi E kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas."
       ],
-      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup."
+      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup.",
+      "fastTrick": "Uji terpisah: (1) \"Sebuah kendaraan menempuh rute itu selama 4 jam dengan kecepatan…\" vs (2) \"Kendaraan berhenti beristirahat selama 20 menit di tengah perjala…\". Hasil kecukupan: (1) saja cukup, (2) saja tidak cukup (kunci A).",
+      "deepExplanation": "Pernyataan (1) langsung memberi waktu (4 jam) dan kecepatan (47 km/jam), sehingga jarak = 47 × 4 = 188 km. Pernyataan (2) hanya menyebut waktu istirahat tanpa kecepatan/durasi total. Jawaban: (1) SAJA cukup.\n\nRingkasan pernyataan:\n- (1) Sebuah kendaraan menempuh rute itu selama 4 jam dengan kecepatan tetap 47 km/jam.\n- (2) Kendaraan berhenti beristirahat selama 20 menit di tengah perjalanan.\n\nKesimpulan (A): Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-KDJK-P20-02",
@@ -27,7 +31,11 @@
         "Opsi D kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
         "Opsi E kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas."
       ],
-      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup."
+      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup.",
+      "fastTrick": "Uji terpisah: (1) \"Kecepatan rata-rata lebih cepat dari 50 km/jam.\" vs (2) \"Jarak kedua kota 260 km dan kecepatan konstan kendaraan 52 km/jam…\". Hasil kecukupan: (2) saja cukup, (1) saja tidak cukup (kunci B).",
+      "deepExplanation": "Pernyataan (1) tidak memberi jarak maupun kecepatan pasti. Pernyataan (2) lengkap sehingga waktu tempuh = 260/52 = 5 jam. Jawaban: (2) SAJA cukup.\n\nRingkasan pernyataan:\n- (1) Kecepatan rata-rata lebih cepat dari 50 km/jam.\n- (2) Jarak kedua kota 260 km dan kecepatan konstan kendaraan 52 km/jam.\n\nKesimpulan (B): Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-KDJK-P20-03",
@@ -41,7 +49,11 @@
         "Opsi D kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
         "Opsi E kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas."
       ],
-      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup."
+      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup.",
+      "fastTrick": "Uji terpisah: (1) \"Jarak X–Y adalah 114 km dan kendaraan berangkat pukul 07.00.\" vs (2) \"Kecepatan rata-rata kendaraan 57 km/jam tanpa jeda.\". Hasil kecukupan: harus digabung (1) dan (2) bersama-sama (kunci C).",
+      "deepExplanation": "Pernyataan (1) kurang kecepatan; pernyataan (2) kurang jarak dan jam berangkat. Bersama-sama, waktu tempuh 114/57 = 2 jam sehingga jam tiba tunggal pukul 09.00. Jawaban: dua pernyataan bersama-sama cukup.\n\nRingkasan pernyataan:\n- (1) Jarak X–Y adalah 114 km dan kendaraan berangkat pukul 07.00.\n- (2) Kecepatan rata-rata kendaraan 57 km/jam tanpa jeda.\n\nKesimpulan (C): DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-KDJK-P20-04",
@@ -55,7 +67,11 @@
         "Opsi D tepat: Pernyataan (1) memberi v = 186/3 = 62 km/jam. Pernyataan (2) memberi v = 31 / 0,5 = 62 km/jam. Masing-masing pernyataan cukup secara mandiri.",
         "Opsi E kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas."
       ],
-      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup."
+      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup.",
+      "fastTrick": "Uji terpisah: (1) \"Bus menempuh 186 km dalam waktu 3 jam.\" vs (2) \"Setiap 30 menit bus menempuh jarak konstan 31 km.\". Hasil kecukupan: masing-masing (1) atau (2) cukup sendiri (kunci D).",
+      "deepExplanation": "Pernyataan (1) memberi v = 186/3 = 62 km/jam. Pernyataan (2) memberi v = 31 / 0,5 = 62 km/jam. Masing-masing pernyataan cukup secara mandiri.\n\nRingkasan pernyataan:\n- (1) Bus menempuh 186 km dalam waktu 3 jam.\n- (2) Setiap 30 menit bus menempuh jarak konstan 31 km.\n\nKesimpulan (D): Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-KDJK-P20-05",
@@ -69,7 +85,11 @@
         "Opsi D kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
         "Opsi E tepat: Meski selisih kecepatan diketahui, jarak K–L tidak disebutkan di kedua pernyataan sehingga selisih waktu tempuh tidak dapat ditentukan secara unik. Jawaban: tidak cukup."
       ],
-      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup."
+      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup.",
+      "fastTrick": "Uji pernyataan (1) dan (2) secara terpisah sebelum menggabungkannya. Hasil: digabung pun belum cukup (kunci E).",
+      "deepExplanation": "Meski selisih kecepatan diketahui, jarak K–L tidak disebutkan di kedua pernyataan sehingga selisih waktu tempuh tidak dapat ditentukan secara unik. Jawaban: tidak cukup.\n\nKesimpulan (E): Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-KDJK-P20-06",
@@ -83,7 +103,11 @@
         "Opsi D kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
         "Opsi E kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas."
       ],
-      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup."
+      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup.",
+      "fastTrick": "Uji terpisah: (1) \"Sebuah kendaraan menempuh rute itu selama 5 jam dengan kecepatan…\" vs (2) \"Kendaraan berhenti beristirahat selama 20 menit di tengah perjala…\". Hasil kecukupan: (1) saja cukup, (2) saja tidak cukup (kunci A).",
+      "deepExplanation": "Pernyataan (1) langsung memberi waktu (5 jam) dan kecepatan (72 km/jam), sehingga jarak = 72 × 5 = 360 km. Pernyataan (2) hanya menyebut waktu istirahat tanpa kecepatan/durasi total. Jawaban: (1) SAJA cukup.\n\nRingkasan pernyataan:\n- (1) Sebuah kendaraan menempuh rute itu selama 5 jam dengan kecepatan tetap 72 km/jam.\n- (2) Kendaraan berhenti beristirahat selama 20 menit di tengah perjalanan.\n\nKesimpulan (A): Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-KDJK-P20-07",
@@ -97,7 +121,11 @@
         "Opsi D kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
         "Opsi E kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas."
       ],
-      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup."
+      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup.",
+      "fastTrick": "Uji terpisah: (1) \"Kecepatan rata-rata lebih cepat dari 50 km/jam.\" vs (2) \"Jarak kedua kota 154 km dan kecepatan konstan kendaraan 77 km/jam…\". Hasil kecukupan: (2) saja cukup, (1) saja tidak cukup (kunci B).",
+      "deepExplanation": "Pernyataan (1) tidak memberi jarak maupun kecepatan pasti. Pernyataan (2) lengkap sehingga waktu tempuh = 154/77 = 2 jam. Jawaban: (2) SAJA cukup.\n\nRingkasan pernyataan:\n- (1) Kecepatan rata-rata lebih cepat dari 50 km/jam.\n- (2) Jarak kedua kota 154 km dan kecepatan konstan kendaraan 77 km/jam.\n\nKesimpulan (B): Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-KDJK-P20-08",
@@ -111,7 +139,11 @@
         "Opsi D kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
         "Opsi E kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas."
       ],
-      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup."
+      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup.",
+      "fastTrick": "Uji terpisah: (1) \"Jarak X–Y adalah 246 km dan kendaraan berangkat pukul 07.00.\" vs (2) \"Kecepatan rata-rata kendaraan 82 km/jam tanpa jeda.\". Hasil kecukupan: harus digabung (1) dan (2) bersama-sama (kunci C).",
+      "deepExplanation": "Pernyataan (1) kurang kecepatan; pernyataan (2) kurang jarak dan jam berangkat. Bersama-sama, waktu tempuh 246/82 = 3 jam sehingga jam tiba tunggal pukul 10.00. Jawaban: dua pernyataan bersama-sama cukup.\n\nRingkasan pernyataan:\n- (1) Jarak X–Y adalah 246 km dan kendaraan berangkat pukul 07.00.\n- (2) Kecepatan rata-rata kendaraan 82 km/jam tanpa jeda.\n\nKesimpulan (C): DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-KDJK-P20-09",
@@ -125,7 +157,11 @@
         "Opsi D tepat: Pernyataan (1) memberi v = 176/4 = 44 km/jam. Pernyataan (2) memberi v = 22 / 0,5 = 44 km/jam. Masing-masing pernyataan cukup secara mandiri.",
         "Opsi E kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas."
       ],
-      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup."
+      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup.",
+      "fastTrick": "Uji terpisah: (1) \"Bus menempuh 176 km dalam waktu 4 jam.\" vs (2) \"Setiap 30 menit bus menempuh jarak konstan 22 km.\". Hasil kecukupan: masing-masing (1) atau (2) cukup sendiri (kunci D).",
+      "deepExplanation": "Pernyataan (1) memberi v = 176/4 = 44 km/jam. Pernyataan (2) memberi v = 22 / 0,5 = 44 km/jam. Masing-masing pernyataan cukup secara mandiri.\n\nRingkasan pernyataan:\n- (1) Bus menempuh 176 km dalam waktu 4 jam.\n- (2) Setiap 30 menit bus menempuh jarak konstan 22 km.\n\nKesimpulan (D): Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-KDJK-P20-10",
@@ -139,7 +175,11 @@
         "Opsi D kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
         "Opsi E tepat: Meski selisih kecepatan diketahui, jarak K–L tidak disebutkan di kedua pernyataan sehingga selisih waktu tempuh tidak dapat ditentukan secara unik. Jawaban: tidak cukup."
       ],
-      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup."
+      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup.",
+      "fastTrick": "Uji pernyataan (1) dan (2) secara terpisah sebelum menggabungkannya. Hasil: digabung pun belum cukup (kunci E).",
+      "deepExplanation": "Meski selisih kecepatan diketahui, jarak K–L tidak disebutkan di kedua pernyataan sehingga selisih waktu tempuh tidak dapat ditentukan secara unik. Jawaban: tidak cukup.\n\nKesimpulan (E): Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     }
   ]
 }

@@ -13,7 +13,11 @@
         "Opsi D tepat: sesuai prinsip Deret Angka dan penalaran soal.",
         "Opsi E kurang tepat dibandingkan opsi D."
       ],
-      "tip": "Pisahkan suku ganjil dan genap jika deret naik-turun."
+      "tip": "Pisahkan suku ganjil dan genap jika deret naik-turun.",
+      "fastTrick": "Cek selisih langsung: +3, -1, +3, -1, +3 → berulang 2 langkah (+3, -1). Suku berikutnya tinggal 24 -1 = 23 (kunci D).",
+      "deepExplanation": "Suku deret: 17, 20, 19, 22, 21, 24.\nSelisih antar suku: +3, -1, +3, -1, +3.\nTerlihat pola selang-seling dua langkah: +3 lalu -1 secara berulang.\nKarena langkah terakhir adalah +3, langkah berikutnya adalah -1 → 24 -1 = 23.",
+      "commonTrap": "Mengira deret ini acak lalu membuang waktu mencari pola pangkat, atau lupa giliran langkah (+3 vs -1).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-DERE-P46-02",
@@ -27,7 +31,11 @@
         "Opsi D kurang tepat dibandingkan opsi C.",
         "Opsi E kurang tepat dibandingkan opsi C."
       ],
-      "tip": "Pisahkan suku ganjil dan genap jika deret naik-turun."
+      "tip": "Pisahkan suku ganjil dan genap jika deret naik-turun.",
+      "fastTrick": "Cek selisih langsung: +4, -2, +4, -2, +4 → berulang 2 langkah (+4, -2). Suku berikutnya tinggal 26 -2 = 24 (kunci C).",
+      "deepExplanation": "Suku deret: 18, 22, 20, 24, 22, 26.\nSelisih antar suku: +4, -2, +4, -2, +4.\nTerlihat pola selang-seling dua langkah: +4 lalu -2 secara berulang.\nKarena langkah terakhir adalah +4, langkah berikutnya adalah -2 → 26 -2 = 24.",
+      "commonTrap": "Mengira deret ini acak lalu membuang waktu mencari pola pangkat, atau lupa giliran langkah (+4 vs -2).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-DERE-P46-03",
@@ -41,7 +49,11 @@
         "Opsi D kurang tepat dibandingkan opsi C.",
         "Opsi E kurang tepat dibandingkan opsi C."
       ],
-      "tip": "Pisahkan suku ganjil dan genap jika deret naik-turun."
+      "tip": "Pisahkan suku ganjil dan genap jika deret naik-turun.",
+      "fastTrick": "Cek selisih langsung: +5, -3, +5, -3, +5 → berulang 2 langkah (+5, -3). Suku berikutnya tinggal 28 -3 = 25 (kunci C).",
+      "deepExplanation": "Suku deret: 19, 24, 21, 26, 23, 28.\nSelisih antar suku: +5, -3, +5, -3, +5.\nTerlihat pola selang-seling dua langkah: +5 lalu -3 secara berulang.\nKarena langkah terakhir adalah +5, langkah berikutnya adalah -3 → 28 -3 = 25.",
+      "commonTrap": "Mengira deret ini acak lalu membuang waktu mencari pola pangkat, atau lupa giliran langkah (+5 vs -3).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-DERE-P46-04",
@@ -55,7 +67,11 @@
         "Opsi D kurang tepat dibandingkan opsi A.",
         "Opsi E kurang tepat dibandingkan opsi A."
       ],
-      "tip": "Pisahkan suku ganjil dan genap jika deret naik-turun."
+      "tip": "Pisahkan suku ganjil dan genap jika deret naik-turun.",
+      "fastTrick": "Cek selisih langsung: +6, -1, +6, -1, +6 → berulang 2 langkah (+6, -1). Suku berikutnya tinggal 36 -1 = 35 (kunci A).",
+      "deepExplanation": "Suku deret: 20, 26, 25, 31, 30, 36.\nSelisih antar suku: +6, -1, +6, -1, +6.\nTerlihat pola selang-seling dua langkah: +6 lalu -1 secara berulang.\nKarena langkah terakhir adalah +6, langkah berikutnya adalah -1 → 36 -1 = 35.",
+      "commonTrap": "Mengira deret ini acak lalu membuang waktu mencari pola pangkat, atau lupa giliran langkah (+6 vs -1).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-DERE-P46-05",
@@ -69,7 +85,11 @@
         "Opsi D kurang tepat dibandingkan opsi C.",
         "Opsi E kurang tepat dibandingkan opsi C."
       ],
-      "tip": "Pisahkan suku ganjil dan genap jika deret naik-turun."
+      "tip": "Pisahkan suku ganjil dan genap jika deret naik-turun.",
+      "fastTrick": "Cek selisih langsung: +7, -2, +7, -2, +7 → berulang 2 langkah (+7, -2). Suku berikutnya tinggal 38 -2 = 36 (kunci C).",
+      "deepExplanation": "Suku deret: 21, 28, 26, 33, 31, 38.\nSelisih antar suku: +7, -2, +7, -2, +7.\nTerlihat pola selang-seling dua langkah: +7 lalu -2 secara berulang.\nKarena langkah terakhir adalah +7, langkah berikutnya adalah -2 → 38 -2 = 36.",
+      "commonTrap": "Mengira deret ini acak lalu membuang waktu mencari pola pangkat, atau lupa giliran langkah (+7 vs -2).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-DERE-P46-06",
@@ -83,7 +103,11 @@
         "Opsi D kurang tepat dibandingkan opsi A.",
         "Opsi E kurang tepat dibandingkan opsi A."
       ],
-      "tip": "Pisahkan suku ganjil dan genap jika deret naik-turun."
+      "tip": "Pisahkan suku ganjil dan genap jika deret naik-turun.",
+      "fastTrick": "Cek selisih langsung: +8, -3, +8, -3, +8 → berulang 2 langkah (+8, -3). Suku berikutnya tinggal 40 -3 = 37 (kunci A).",
+      "deepExplanation": "Suku deret: 22, 30, 27, 35, 32, 40.\nSelisih antar suku: +8, -3, +8, -3, +8.\nTerlihat pola selang-seling dua langkah: +8 lalu -3 secara berulang.\nKarena langkah terakhir adalah +8, langkah berikutnya adalah -3 → 40 -3 = 37.",
+      "commonTrap": "Mengira deret ini acak lalu membuang waktu mencari pola pangkat, atau lupa giliran langkah (+8 vs -3).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-DERE-P46-07",
@@ -97,7 +121,11 @@
         "Opsi D kurang tepat dibandingkan opsi E.",
         "Opsi E tepat: sesuai prinsip Deret Angka dan penalaran soal."
       ],
-      "tip": "Pisahkan suku ganjil dan genap jika deret naik-turun."
+      "tip": "Pisahkan suku ganjil dan genap jika deret naik-turun.",
+      "fastTrick": "Cek selisih langsung: +3, -1, +3, -1, +3 → berulang 2 langkah (+3, -1). Suku berikutnya tinggal 30 -1 = 29 (kunci E).",
+      "deepExplanation": "Suku deret: 23, 26, 25, 28, 27, 30.\nSelisih antar suku: +3, -1, +3, -1, +3.\nTerlihat pola selang-seling dua langkah: +3 lalu -1 secara berulang.\nKarena langkah terakhir adalah +3, langkah berikutnya adalah -1 → 30 -1 = 29.",
+      "commonTrap": "Mengira deret ini acak lalu membuang waktu mencari pola pangkat, atau lupa giliran langkah (+3 vs -1).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-DERE-P46-08",
@@ -111,7 +139,11 @@
         "Opsi D kurang tepat dibandingkan opsi C.",
         "Opsi E kurang tepat dibandingkan opsi C."
       ],
-      "tip": "Pisahkan suku ganjil dan genap jika deret naik-turun."
+      "tip": "Pisahkan suku ganjil dan genap jika deret naik-turun.",
+      "fastTrick": "Cek selisih langsung: +4, -2, +4, -2, +4 → berulang 2 langkah (+4, -2). Suku berikutnya tinggal 32 -2 = 30 (kunci C).",
+      "deepExplanation": "Suku deret: 24, 28, 26, 30, 28, 32.\nSelisih antar suku: +4, -2, +4, -2, +4.\nTerlihat pola selang-seling dua langkah: +4 lalu -2 secara berulang.\nKarena langkah terakhir adalah +4, langkah berikutnya adalah -2 → 32 -2 = 30.",
+      "commonTrap": "Mengira deret ini acak lalu membuang waktu mencari pola pangkat, atau lupa giliran langkah (+4 vs -2).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-DERE-P46-09",
@@ -125,7 +157,11 @@
         "Opsi D kurang tepat dibandingkan opsi C.",
         "Opsi E kurang tepat dibandingkan opsi C."
       ],
-      "tip": "Pisahkan suku ganjil dan genap jika deret naik-turun."
+      "tip": "Pisahkan suku ganjil dan genap jika deret naik-turun.",
+      "fastTrick": "Cek selisih langsung: +5, -3, +5, -3, +5 → berulang 2 langkah (+5, -3). Suku berikutnya tinggal 34 -3 = 31 (kunci C).",
+      "deepExplanation": "Suku deret: 25, 30, 27, 32, 29, 34.\nSelisih antar suku: +5, -3, +5, -3, +5.\nTerlihat pola selang-seling dua langkah: +5 lalu -3 secara berulang.\nKarena langkah terakhir adalah +5, langkah berikutnya adalah -3 → 34 -3 = 31.",
+      "commonTrap": "Mengira deret ini acak lalu membuang waktu mencari pola pangkat, atau lupa giliran langkah (+5 vs -3).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-DERE-P46-10",
@@ -139,7 +175,11 @@
         "Opsi D tepat: sesuai prinsip Deret Angka dan penalaran soal.",
         "Opsi E kurang tepat dibandingkan opsi D."
       ],
-      "tip": "Pisahkan suku ganjil dan genap jika deret naik-turun."
+      "tip": "Pisahkan suku ganjil dan genap jika deret naik-turun.",
+      "fastTrick": "Cek selisih langsung: +6, -1, +6, -1, +6 → berulang 2 langkah (+6, -1). Suku berikutnya tinggal 42 -1 = 41 (kunci D).",
+      "deepExplanation": "Suku deret: 26, 32, 31, 37, 36, 42.\nSelisih antar suku: +6, -1, +6, -1, +6.\nTerlihat pola selang-seling dua langkah: +6 lalu -1 secara berulang.\nKarena langkah terakhir adalah +6, langkah berikutnya adalah -1 → 42 -1 = 41.",
+      "commonTrap": "Mengira deret ini acak lalu membuang waktu mencari pola pangkat, atau lupa giliran langkah (+6 vs -1).",
+      "reviewTier": "curated"
     }
   ]
 }

@@ -13,7 +13,11 @@
         "Opsi D (2P = Q) keliru karena hasil sebenarnya P = 264 dan Q = 264.",
         "Opsi E (Hubungan P dan Q tidak dapat ditentukan) keliru karena hasil sebenarnya P = 264 dan Q = 264."
       ],
-      "tip": "Trik perbandingan operasi: coret suku yang identik di kedua sisi (sifat distributif/komutatif) sebelum menghitung perkalian besar agar selesai dalam 10 detik."
+      "tip": "Trik perbandingan operasi: coret suku yang identik di kedua sisi (sifat distributif/komutatif) sebelum menghitung perkalian besar agar selesai dalam 10 detik.",
+      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Perbandingan Operasi) lalu cocokkan langsung ke **C** (*P = Q*).",
+      "deepExplanation": "Hitung atau sederhanakan: P = 264 dan Q = 264. Maka hubungan yang benar adalah P = Q.\n\nCatatan opsi:\n- A: Opsi A (P > Q) keliru karena hasil sebenarnya P = 264 dan Q = 264.\n- B: Opsi B (P < Q) keliru karena hasil sebenarnya P = 264 dan Q = 264.\n- C: Opsi C (P = Q) tepat karena P = 264 dan Q = 264.\n- D: Opsi D (2P = Q) keliru karena hasil sebenarnya P = 264 dan Q = 264.\n- E: Opsi E (Hubungan P dan Q tidak dapat ditentukan) keliru karena hasil sebenarnya P = 264 dan Q = 264.\n\nKunci jawaban paling tepat (C): P = Q",
+      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**C**: Opsi C (P = Q) tepat karena P = 264 dan Q = 264.).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-POPS-P06-02",
@@ -27,7 +31,11 @@
         "Opsi D (2P = Q) tepat karena P = 160 dan Q = 320.",
         "Opsi E (Hubungan P dan Q tidak dapat ditentukan) keliru karena hasil sebenarnya P = 160 dan Q = 320."
       ],
-      "tip": "Trik perbandingan operasi: coret suku yang identik di kedua sisi (sifat distributif/komutatif) sebelum menghitung perkalian besar agar selesai dalam 10 detik."
+      "tip": "Trik perbandingan operasi: coret suku yang identik di kedua sisi (sifat distributif/komutatif) sebelum menghitung perkalian besar agar selesai dalam 10 detik.",
+      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Perbandingan Operasi) lalu cocokkan langsung ke **D** (*2P = Q*).",
+      "deepExplanation": "Hitung atau sederhanakan: P = 160 dan Q = 320. Maka hubungan yang benar adalah 2P = Q.\n\nCatatan opsi:\n- A: Opsi A (P > Q) keliru karena hasil sebenarnya P = 160 dan Q = 320.\n- B: Opsi B (P < Q) keliru karena hasil sebenarnya P = 160 dan Q = 320.\n- C: Opsi C (P = Q) keliru karena hasil sebenarnya P = 160 dan Q = 320.\n- D: Opsi D (2P = Q) tepat karena P = 160 dan Q = 320.\n- E: Opsi E (Hubungan P dan Q tidak dapat ditentukan) keliru karena hasil sebenarnya P = 160 dan Q = 320.\n\nKunci jawaban paling tepat (D): 2P = Q",
+      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**D**: Opsi D (2P = Q) tepat karena P = 160 dan Q = 320.).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-POPS-P06-03",
@@ -41,7 +49,11 @@
         "Opsi D (2P = Q) keliru karena hasil sebenarnya P = 163 dan Q = 138.",
         "Opsi E (Hubungan P dan Q tidak dapat ditentukan) keliru karena hasil sebenarnya P = 163 dan Q = 138."
       ],
-      "tip": "Trik perbandingan operasi: coret suku yang identik di kedua sisi (sifat distributif/komutatif) sebelum menghitung perkalian besar agar selesai dalam 10 detik."
+      "tip": "Trik perbandingan operasi: coret suku yang identik di kedua sisi (sifat distributif/komutatif) sebelum menghitung perkalian besar agar selesai dalam 10 detik.",
+      "fastTrick": "Angka depan sama (26)! Jangan hitung penuh: selisih perkaliannya 26×(6−5) = +26, lalu bandingkan konstanta +7 vs +8 → P > Q (kunci A).",
+      "deepExplanation": "P = (26 × 6) + 7 = 156 + 7 = 163.\nQ = (26 × 5) + 8 = 130 + 8 = 138.\nSelisih P − Q = 25, sehingga P > Q.",
+      "commonTrap": "Menjumlahkan/mengurangkan sebelum mengalikan (melanggar urutan operasi × sebelum +/−).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-POPS-P06-04",
@@ -55,7 +67,11 @@
         "Opsi D (2P = Q) keliru karena hasil sebenarnya P = 231 dan Q = 265.",
         "Opsi E (Hubungan P dan Q tidak dapat ditentukan) keliru karena hasil sebenarnya P = 231 dan Q = 265."
       ],
-      "tip": "Trik perbandingan operasi: coret suku yang identik di kedua sisi (sifat distributif/komutatif) sebelum menghitung perkalian besar agar selesai dalam 10 detik."
+      "tip": "Trik perbandingan operasi: coret suku yang identik di kedua sisi (sifat distributif/komutatif) sebelum menghitung perkalian besar agar selesai dalam 10 detik.",
+      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Perbandingan Operasi) lalu cocokkan langsung ke **B** (*P < Q*).",
+      "deepExplanation": "Hitung atau sederhanakan: P = 231 dan Q = 265. Maka hubungan yang benar adalah P < Q.\n\nCatatan opsi:\n- A: Opsi A (P > Q) keliru karena hasil sebenarnya P = 231 dan Q = 265.\n- B: Opsi B (P < Q) tepat karena P = 231 dan Q = 265.\n- C: Opsi C (P = Q) keliru karena hasil sebenarnya P = 231 dan Q = 265.\n- D: Opsi D (2P = Q) keliru karena hasil sebenarnya P = 231 dan Q = 265.\n- E: Opsi E (Hubungan P dan Q tidak dapat ditentukan) keliru karena hasil sebenarnya P = 231 dan Q = 265.\n\nKunci jawaban paling tepat (B): P < Q",
+      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**B**: Opsi B (P < Q) tepat karena P = 231 dan Q = 265.).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-POPS-P06-05",
@@ -69,7 +85,11 @@
         "Opsi D (2P = Q) keliru karena hasil sebenarnya P = 420 dan Q = 420.",
         "Opsi E (Hubungan P dan Q tidak dapat ditentukan) keliru karena hasil sebenarnya P = 420 dan Q = 420."
       ],
-      "tip": "Trik perbandingan operasi: coret suku yang identik di kedua sisi (sifat distributif/komutatif) sebelum menghitung perkalian besar agar selesai dalam 10 detik."
+      "tip": "Trik perbandingan operasi: coret suku yang identik di kedua sisi (sifat distributif/komutatif) sebelum menghitung perkalian besar agar selesai dalam 10 detik.",
+      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Perbandingan Operasi) lalu cocokkan langsung ke **C** (*P = Q*).",
+      "deepExplanation": "Hitung atau sederhanakan: P = 420 dan Q = 420. Maka hubungan yang benar adalah P = Q.\n\nCatatan opsi:\n- A: Opsi A (P > Q) keliru karena hasil sebenarnya P = 420 dan Q = 420.\n- B: Opsi B (P < Q) keliru karena hasil sebenarnya P = 420 dan Q = 420.\n- C: Opsi C (P = Q) tepat karena P = 420 dan Q = 420.\n- D: Opsi D (2P = Q) keliru karena hasil sebenarnya P = 420 dan Q = 420.\n- E: Opsi E (Hubungan P dan Q tidak dapat ditentukan) keliru karena hasil sebenarnya P = 420 dan Q = 420.\n\nKunci jawaban paling tepat (C): P = Q",
+      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**C**: Opsi C (P = Q) tepat karena P = 420 dan Q = 420.).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-POPS-P06-06",
@@ -83,7 +103,11 @@
         "Opsi D (2P = Q) tepat karena P = 324 dan Q = 648.",
         "Opsi E (Hubungan P dan Q tidak dapat ditentukan) keliru karena hasil sebenarnya P = 324 dan Q = 648."
       ],
-      "tip": "Trik perbandingan operasi: coret suku yang identik di kedua sisi (sifat distributif/komutatif) sebelum menghitung perkalian besar agar selesai dalam 10 detik."
+      "tip": "Trik perbandingan operasi: coret suku yang identik di kedua sisi (sifat distributif/komutatif) sebelum menghitung perkalian besar agar selesai dalam 10 detik.",
+      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Perbandingan Operasi) lalu cocokkan langsung ke **D** (*2P = Q*).",
+      "deepExplanation": "Hitung atau sederhanakan: P = 324 dan Q = 648. Maka hubungan yang benar adalah 2P = Q.\n\nCatatan opsi:\n- A: Opsi A (P > Q) keliru karena hasil sebenarnya P = 324 dan Q = 648.\n- B: Opsi B (P < Q) keliru karena hasil sebenarnya P = 324 dan Q = 648.\n- C: Opsi C (P = Q) keliru karena hasil sebenarnya P = 324 dan Q = 648.\n- D: Opsi D (2P = Q) tepat karena P = 324 dan Q = 648.\n- E: Opsi E (Hubungan P dan Q tidak dapat ditentukan) keliru karena hasil sebenarnya P = 324 dan Q = 648.\n\nKunci jawaban paling tepat (D): 2P = Q",
+      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**D**: Opsi D (2P = Q) tepat karena P = 324 dan Q = 648.).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-POPS-P06-07",
@@ -97,7 +121,11 @@
         "Opsi D (2P = Q) keliru karena hasil sebenarnya P = 97 dan Q = 68.",
         "Opsi E (Hubungan P dan Q tidak dapat ditentukan) keliru karena hasil sebenarnya P = 97 dan Q = 68."
       ],
-      "tip": "Trik perbandingan operasi: coret suku yang identik di kedua sisi (sifat distributif/komutatif) sebelum menghitung perkalian besar agar selesai dalam 10 detik."
+      "tip": "Trik perbandingan operasi: coret suku yang identik di kedua sisi (sifat distributif/komutatif) sebelum menghitung perkalian besar agar selesai dalam 10 detik.",
+      "fastTrick": "Angka depan sama (30)! Jangan hitung penuh: selisih perkaliannya 30×(3−2) = +30, lalu bandingkan konstanta +7 vs +8 → P > Q (kunci A).",
+      "deepExplanation": "P = (30 × 3) + 7 = 90 + 7 = 97.\nQ = (30 × 2) + 8 = 60 + 8 = 68.\nSelisih P − Q = 29, sehingga P > Q.",
+      "commonTrap": "Menjumlahkan/mengurangkan sebelum mengalikan (melanggar urutan operasi × sebelum +/−).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-POPS-P06-08",
@@ -111,7 +139,11 @@
         "Opsi D (2P = Q) keliru karena hasil sebenarnya P = 72 dan Q = 92.",
         "Opsi E (Hubungan P dan Q tidak dapat ditentukan) keliru karena hasil sebenarnya P = 72 dan Q = 92."
       ],
-      "tip": "Trik perbandingan operasi: coret suku yang identik di kedua sisi (sifat distributif/komutatif) sebelum menghitung perkalian besar agar selesai dalam 10 detik."
+      "tip": "Trik perbandingan operasi: coret suku yang identik di kedua sisi (sifat distributif/komutatif) sebelum menghitung perkalian besar agar selesai dalam 10 detik.",
+      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Perbandingan Operasi) lalu cocokkan langsung ke **B** (*P < Q*).",
+      "deepExplanation": "Hitung atau sederhanakan: P = 72 dan Q = 92. Maka hubungan yang benar adalah P < Q.\n\nCatatan opsi:\n- A: Opsi A (P > Q) keliru karena hasil sebenarnya P = 72 dan Q = 92.\n- B: Opsi B (P < Q) tepat karena P = 72 dan Q = 92.\n- C: Opsi C (P = Q) keliru karena hasil sebenarnya P = 72 dan Q = 92.\n- D: Opsi D (2P = Q) keliru karena hasil sebenarnya P = 72 dan Q = 92.\n- E: Opsi E (Hubungan P dan Q tidak dapat ditentukan) keliru karena hasil sebenarnya P = 72 dan Q = 92.\n\nKunci jawaban paling tepat (B): P < Q",
+      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**B**: Opsi B (P < Q) tepat karena P = 72 dan Q = 92.).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-POPS-P06-09",
@@ -125,7 +157,11 @@
         "Opsi D (2P = Q) keliru karena hasil sebenarnya P = 169 dan Q = 169.",
         "Opsi E (Hubungan P dan Q tidak dapat ditentukan) keliru karena hasil sebenarnya P = 169 dan Q = 169."
       ],
-      "tip": "Trik perbandingan operasi: coret suku yang identik di kedua sisi (sifat distributif/komutatif) sebelum menghitung perkalian besar agar selesai dalam 10 detik."
+      "tip": "Trik perbandingan operasi: coret suku yang identik di kedua sisi (sifat distributif/komutatif) sebelum menghitung perkalian besar agar selesai dalam 10 detik.",
+      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Perbandingan Operasi) lalu cocokkan langsung ke **C** (*P = Q*).",
+      "deepExplanation": "Hitung atau sederhanakan: P = 169 dan Q = 169. Maka hubungan yang benar adalah P = Q.\n\nCatatan opsi:\n- A: Opsi A (P > Q) keliru karena hasil sebenarnya P = 169 dan Q = 169.\n- B: Opsi B (P < Q) keliru karena hasil sebenarnya P = 169 dan Q = 169.\n- C: Opsi C (P = Q) tepat karena P = 169 dan Q = 169.\n- D: Opsi D (2P = Q) keliru karena hasil sebenarnya P = 169 dan Q = 169.\n- E: Opsi E (Hubungan P dan Q tidak dapat ditentukan) keliru karena hasil sebenarnya P = 169 dan Q = 169.\n\nKunci jawaban paling tepat (C): P = Q",
+      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**C**: Opsi C (P = Q) tepat karena P = 169 dan Q = 169.).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-POPS-P06-10",
@@ -139,7 +175,11 @@
         "Opsi D (2P = Q) tepat karena P = 132 dan Q = 264.",
         "Opsi E (Hubungan P dan Q tidak dapat ditentukan) keliru karena hasil sebenarnya P = 132 dan Q = 264."
       ],
-      "tip": "Trik perbandingan operasi: coret suku yang identik di kedua sisi (sifat distributif/komutatif) sebelum menghitung perkalian besar agar selesai dalam 10 detik."
+      "tip": "Trik perbandingan operasi: coret suku yang identik di kedua sisi (sifat distributif/komutatif) sebelum menghitung perkalian besar agar selesai dalam 10 detik.",
+      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Perbandingan Operasi) lalu cocokkan langsung ke **D** (*2P = Q*).",
+      "deepExplanation": "Hitung atau sederhanakan: P = 132 dan Q = 264. Maka hubungan yang benar adalah 2P = Q.\n\nCatatan opsi:\n- A: Opsi A (P > Q) keliru karena hasil sebenarnya P = 132 dan Q = 264.\n- B: Opsi B (P < Q) keliru karena hasil sebenarnya P = 132 dan Q = 264.\n- C: Opsi C (P = Q) keliru karena hasil sebenarnya P = 132 dan Q = 264.\n- D: Opsi D (2P = Q) tepat karena P = 132 dan Q = 264.\n- E: Opsi E (Hubungan P dan Q tidak dapat ditentukan) keliru karena hasil sebenarnya P = 132 dan Q = 264.\n\nKunci jawaban paling tepat (D): 2P = Q",
+      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**D**: Opsi D (2P = Q) tepat karena P = 132 dan Q = 264.).",
+      "reviewTier": "curated"
     }
   ]
 }

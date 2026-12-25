@@ -13,7 +13,11 @@
         "Opsi D (140) meleset -20 dari hasil yang tepat (160).",
         "Opsi E (260) meleset +100 dari hasil yang tepat (160)."
       ],
-      "tip": "Trik cepat deret: cek selisih berurutan dulu; jika naik-turun, langsung pisahkan suku ganjil (1,3,5) dan suku genap (2,4,6)."
+      "tip": "Trik cepat deret: cek selisih berurutan dulu; jika naik-turun, langsung pisahkan suku ganjil (1,3,5) dan suku genap (2,4,6).",
+      "fastTrick": "Ini deret geometri (rasio tetap ×2) — bukan tambah/kurang! Langsung 80 × 2 = 160 (kunci C).",
+      "deepExplanation": "Suku deret: 5, 10, 20, 40, 80.\nRasio antar suku berurutan konstan: ×2.\nMaka suku berikutnya = 80 × 2 = 160.",
+      "commonTrap": "Mengecek selisih (tambah/kurang) saja sehingga kehilangan waktu saat sebenarnya polanya perkalian tetap (×2).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-DERE-P05-02",
@@ -27,7 +31,11 @@
         "Opsi D (215) meleset +12 dari hasil yang tepat (203).",
         "Opsi E (155) meleset -48 dari hasil yang tepat (203)."
       ],
-      "tip": "Trik cepat deret: cek selisih berurutan dulu; jika naik-turun, langsung pisahkan suku ganjil (1,3,5) dan suku genap (2,4,6)."
+      "tip": "Trik cepat deret: cek selisih berurutan dulu; jika naik-turun, langsung pisahkan suku ganjil (1,3,5) dan suku genap (2,4,6).",
+      "fastTrick": "Selisih tingkat-1 (+19, +21, +23, +25) belum sama, cek tingkat-2 → tetap +2! Tambah selisih berikutnya +27 ke 176 = 203 (kunci A).",
+      "deepExplanation": "Suku deret: 88, 107, 128, 151, 176.\nSelisih tingkat 1: +19, +21, +23, +25.\nSelisih tingkat 2: +2, +2, +2 (konstan +2).\nSelisih berikutnya = 25 +2 = +27, sehingga suku selanjutnya = 176 +27 = 203.",
+      "commonTrap": "Berhenti di selisih tingkat 1 dan menebak +25 sebagai langkah berikutnya, padahal selisihnya ikut berubah +2.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-DERE-P05-03",
@@ -41,7 +49,11 @@
         "Opsi D (164) meleset -9 dari hasil yang tepat (173).",
         "Opsi E (137) meleset -36 dari hasil yang tepat (173)."
       ],
-      "tip": "Trik cepat deret: cek selisih berurutan dulu; jika naik-turun, langsung pisahkan suku ganjil (1,3,5) dan suku genap (2,4,6)."
+      "tip": "Trik cepat deret: cek selisih berurutan dulu; jika naik-turun, langsung pisahkan suku ganjil (1,3,5) dan suku genap (2,4,6).",
+      "fastTrick": "Selisih konstan +19, +19, +19, +19, +19 → pola tetap +19. Langsung hitung 154 +19 = 173 (kunci B).",
+      "deepExplanation": "Suku deret: 59, 78, 97, 116, 135, 154.\nSelisih antar suku berurutan: +19, +19, +19, +19, +19.\nKarena setiap langkah selalu berubah +19, suku berikutnya = 154 +19 = 173.",
+      "commonTrap": "Salah tanda positif/negatif atau salah menjumlahkan pada langkah terakhir (154 +19).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-DERE-P05-04",
@@ -55,7 +67,11 @@
         "Opsi D (88) benar — cocok dengan hasil perhitungan/pola pada pembahasan.",
         "Opsi E (95) meleset +7 dari hasil yang tepat (88)."
       ],
-      "tip": "Trik cepat deret: cek selisih berurutan dulu; jika naik-turun, langsung pisahkan suku ganjil (1,3,5) dan suku genap (2,4,6)."
+      "tip": "Trik cepat deret: cek selisih berurutan dulu; jika naik-turun, langsung pisahkan suku ganjil (1,3,5) dan suku genap (2,4,6).",
+      "fastTrick": "Selisih tingkat-1 (+6, +8, +10, +12, +14) belum sama, cek tingkat-2 → tetap +2! Tambah selisih berikutnya +16 ke 72 = 88 (kunci D).",
+      "deepExplanation": "Suku deret: 22, 28, 36, 46, 58, 72.\nSelisih tingkat 1: +6, +8, +10, +12, +14.\nSelisih tingkat 2: +2, +2, +2, +2 (konstan +2).\nSelisih berikutnya = 14 +2 = +16, sehingga suku selanjutnya = 72 +16 = 88.",
+      "commonTrap": "Berhenti di selisih tingkat 1 dan menebak +14 sebagai langkah berikutnya, padahal selisihnya ikut berubah +2.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-DERE-P05-05",
@@ -69,7 +85,11 @@
         "Opsi D (83) benar — cocok dengan hasil perhitungan/pola pada pembahasan.",
         "Opsi E (101) meleset +18 dari hasil yang tepat (83)."
       ],
-      "tip": "Trik cepat deret: cek selisih berurutan dulu; jika naik-turun, langsung pisahkan suku ganjil (1,3,5) dan suku genap (2,4,6)."
+      "tip": "Trik cepat deret: cek selisih berurutan dulu; jika naik-turun, langsung pisahkan suku ganjil (1,3,5) dan suku genap (2,4,6).",
+      "fastTrick": "Cek selisih langsung: +12, -5, +12, -5, +12 → berulang 2 langkah (+12, -5). Suku berikutnya tinggal 88 -5 = 83 (kunci D).",
+      "deepExplanation": "Suku deret: 62, 74, 69, 81, 76, 88.\nSelisih antar suku: +12, -5, +12, -5, +12.\nTerlihat pola selang-seling dua langkah: +12 lalu -5 secara berulang.\nKarena langkah terakhir adalah +12, langkah berikutnya adalah -5 → 88 -5 = 83.",
+      "commonTrap": "Mengira deret ini acak lalu membuang waktu mencari pola pangkat, atau lupa giliran langkah (+12 vs -5).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-DERE-P05-06",
@@ -83,7 +103,11 @@
         "Opsi D (3.861) meleset +1.19 dari hasil yang tepat (2.673).",
         "Opsi E (2.079) meleset -0.59 dari hasil yang tepat (2.673)."
       ],
-      "tip": "Trik cepat deret: cek selisih berurutan dulu; jika naik-turun, langsung pisahkan suku ganjil (1,3,5) dan suku genap (2,4,6)."
+      "tip": "Trik cepat deret: cek selisih berurutan dulu; jika naik-turun, langsung pisahkan suku ganjil (1,3,5) dan suku genap (2,4,6).",
+      "fastTrick": "Ini deret geometri (rasio tetap ×3) — bukan tambah/kurang! Langsung 891 × 3 = 2.673 (kunci B).",
+      "deepExplanation": "Suku deret: 11, 33, 99, 297, 891.\nRasio antar suku berurutan konstan: ×3.\nMaka suku berikutnya = 891 × 3 = 2.673.",
+      "commonTrap": "Mengecek selisih (tambah/kurang) saja sehingga kehilangan waktu saat sebenarnya polanya perkalian tetap (×3).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-DERE-P05-07",
@@ -97,7 +121,11 @@
         "Opsi D (65) benar — cocok dengan hasil perhitungan/pola pada pembahasan.",
         "Opsi E (59) meleset -6 dari hasil yang tepat (65)."
       ],
-      "tip": "Trik cepat deret: cek selisih berurutan dulu; jika naik-turun, langsung pisahkan suku ganjil (1,3,5) dan suku genap (2,4,6)."
+      "tip": "Trik cepat deret: cek selisih berurutan dulu; jika naik-turun, langsung pisahkan suku ganjil (1,3,5) dan suku genap (2,4,6).",
+      "fastTrick": "Selisih tingkat-1 (+7, +9, +11, +13) belum sama, cek tingkat-2 → tetap +2! Tambah selisih berikutnya +15 ke 50 = 65 (kunci D).",
+      "deepExplanation": "Suku deret: 10, 17, 26, 37, 50.\nSelisih tingkat 1: +7, +9, +11, +13.\nSelisih tingkat 2: +2, +2, +2 (konstan +2).\nSelisih berikutnya = 13 +2 = +15, sehingga suku selanjutnya = 50 +15 = 65.",
+      "commonTrap": "Berhenti di selisih tingkat 1 dan menebak +13 sebagai langkah berikutnya, padahal selisihnya ikut berubah +2.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-DERE-P05-08",
@@ -111,7 +139,11 @@
         "Opsi D (96) benar — cocok dengan hasil perhitungan/pola pada pembahasan.",
         "Opsi E (84) meleset -12 dari hasil yang tepat (96)."
       ],
-      "tip": "Trik cepat deret: cek selisih berurutan dulu; jika naik-turun, langsung pisahkan suku ganjil (1,3,5) dan suku genap (2,4,6)."
+      "tip": "Trik cepat deret: cek selisih berurutan dulu; jika naik-turun, langsung pisahkan suku ganjil (1,3,5) dan suku genap (2,4,6).",
+      "fastTrick": "Selisih konstan +8, +8, +8, +8, +8 → pola tetap +8. Langsung hitung 88 +8 = 96 (kunci D).",
+      "deepExplanation": "Suku deret: 48, 56, 64, 72, 80, 88.\nSelisih antar suku berurutan: +8, +8, +8, +8, +8.\nKarena setiap langkah selalu berubah +8, suku berikutnya = 88 +8 = 96.",
+      "commonTrap": "Salah tanda positif/negatif atau salah menjumlahkan pada langkah terakhir (88 +8).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-DERE-P05-09",
@@ -125,7 +157,11 @@
         "Opsi D (59) meleset -10 dari hasil yang tepat (69).",
         "Opsi E (54) meleset -15 dari hasil yang tepat (69)."
       ],
-      "tip": "Trik cepat deret: cek selisih berurutan dulu; jika naik-turun, langsung pisahkan suku ganjil (1,3,5) dan suku genap (2,4,6)."
+      "tip": "Trik cepat deret: cek selisih berurutan dulu; jika naik-turun, langsung pisahkan suku ganjil (1,3,5) dan suku genap (2,4,6).",
+      "fastTrick": "Selisih tingkat-1 (+7, +8, +9, +10, +11) belum sama, cek tingkat-2 → tetap +1! Tambah selisih berikutnya +12 ke 57 = 69 (kunci C).",
+      "deepExplanation": "Suku deret: 12, 19, 27, 36, 46, 57.\nSelisih tingkat 1: +7, +8, +9, +10, +11.\nSelisih tingkat 2: +1, +1, +1, +1 (konstan +1).\nSelisih berikutnya = 11 +1 = +12, sehingga suku selanjutnya = 57 +12 = 69.",
+      "commonTrap": "Berhenti di selisih tingkat 1 dan menebak +11 sebagai langkah berikutnya, padahal selisihnya ikut berubah +1.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-DERE-P05-10",
@@ -139,7 +175,11 @@
         "Opsi D (97) meleset -24 dari hasil yang tepat (121).",
         "Opsi E (137) meleset +16 dari hasil yang tepat (121)."
       ],
-      "tip": "Trik cepat deret: cek selisih berurutan dulu; jika naik-turun, langsung pisahkan suku ganjil (1,3,5) dan suku genap (2,4,6)."
+      "tip": "Trik cepat deret: cek selisih berurutan dulu; jika naik-turun, langsung pisahkan suku ganjil (1,3,5) dan suku genap (2,4,6).",
+      "fastTrick": "Cek selisih langsung: +17, -4, +17, -4, +17 → berulang 2 langkah (+17, -4). Suku berikutnya tinggal 125 -4 = 121 (kunci C).",
+      "deepExplanation": "Suku deret: 82, 99, 95, 112, 108, 125.\nSelisih antar suku: +17, -4, +17, -4, +17.\nTerlihat pola selang-seling dua langkah: +17 lalu -4 secara berulang.\nKarena langkah terakhir adalah +17, langkah berikutnya adalah -4 → 125 -4 = 121.",
+      "commonTrap": "Mengira deret ini acak lalu membuang waktu mencari pola pangkat, atau lupa giliran langkah (+17 vs -4).",
+      "reviewTier": "curated"
     }
   ]
 }

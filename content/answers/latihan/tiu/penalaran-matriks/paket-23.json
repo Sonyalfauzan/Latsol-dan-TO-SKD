@@ -13,7 +13,11 @@
         "Gambar D keliru karena bentuknya belah ketupat (seharusnya persegi).",
         "Gambar E tepat: memenuhi seluruh aturan sekaligus (persegi, rotasi 135°, isian kosong, 5 titik)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): urutkan dari atribut paling mencolok — bentuk & garis penanda rotasi dulu, lalu jumlah titik, baru arsiran."
+      "tip": "Trik cepat figural (<30 dtk): urutkan dari atribut paling mencolok — bentuk & garis penanda rotasi dulu, lalu jumlah titik, baru arsiran.",
+      "fastTrick": "Kunci pola (Penalaran Matriks): Tiap baris bentuk tetap, rotasi +30° ke kanan, isian bergeser siklis, dan titik +1 tiap kolom.… → langsung cocokkan ke opsi E.",
+      "deepExplanation": "Tiap baris bentuk tetap, rotasi +30° ke kanan, isian bergeser siklis, dan titik +1 tiap kolom. Kotak kanan bawah wajib persegi, rotasi 135°, isian kosong, 5 titik.\n\nGambar yang memenuhi aturan transformasi tersebut adalah E.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PMAT-P23-02",
@@ -27,7 +31,11 @@
         "Gambar D keliru karena isiannya penuh (seharusnya arsir).",
         "Gambar E keliru karena bentuknya persegi (seharusnya lingkaran)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): urutkan dari atribut paling mencolok — bentuk & garis penanda rotasi dulu, lalu jumlah titik, baru arsiran."
+      "tip": "Trik cepat figural (<30 dtk): urutkan dari atribut paling mencolok — bentuk & garis penanda rotasi dulu, lalu jumlah titik, baru arsiran.",
+      "fastTrick": "Kunci pola (Penalaran Matriks): Tiap baris bentuk tetap, rotasi +120° ke kanan, isian bergeser siklis, dan titik +1 per kolom.… → langsung cocokkan ke opsi C.",
+      "deepExplanation": "Tiap baris bentuk tetap, rotasi +120° ke kanan, isian bergeser siklis, dan titik +1 per kolom. Kotak kanan bawah wajib lingkaran, rotasi 255°, isian arsir, 4 titik.\n\nGambar yang memenuhi aturan transformasi tersebut adalah C.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PMAT-P23-03",
@@ -41,7 +49,11 @@
         "Gambar D keliru karena isiannya arsir (seharusnya penuh).",
         "Gambar E keliru karena jumlah titiknya 4 (seharusnya 5)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): urutkan dari atribut paling mencolok — bentuk & garis penanda rotasi dulu, lalu jumlah titik, baru arsiran."
+      "tip": "Trik cepat figural (<30 dtk): urutkan dari atribut paling mencolok — bentuk & garis penanda rotasi dulu, lalu jumlah titik, baru arsiran.",
+      "fastTrick": "Kunci pola (Penalaran Matriks): Tiap baris bentuk tetap, rotasi +90° ke kanan, isian bergeser siklis, dan titik +1 tiap kolom.… → langsung cocokkan ke opsi B.",
+      "deepExplanation": "Tiap baris bentuk tetap, rotasi +90° ke kanan, isian bergeser siklis, dan titik +1 tiap kolom. Kotak kanan bawah wajib segienam, rotasi 285°, isian penuh, 5 titik.\n\nGambar yang memenuhi aturan transformasi tersebut adalah B.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PMAT-P23-04",
@@ -55,7 +67,11 @@
         "Gambar D tepat: memenuhi seluruh aturan sekaligus (segilima, rotasi 195°, isian kosong, 5 titik).",
         "Gambar E keliru karena isiannya penuh (seharusnya kosong)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): urutkan dari atribut paling mencolok — bentuk & garis penanda rotasi dulu, lalu jumlah titik, baru arsiran."
+      "tip": "Trik cepat figural (<30 dtk): urutkan dari atribut paling mencolok — bentuk & garis penanda rotasi dulu, lalu jumlah titik, baru arsiran.",
+      "fastTrick": "Kunci pola (Penalaran Matriks): Tiap baris bentuk tetap, rotasi +60° ke kanan, isian bergeser siklis, dan titik +1 tiap kolom.… → langsung cocokkan ke opsi D.",
+      "deepExplanation": "Tiap baris bentuk tetap, rotasi +60° ke kanan, isian bergeser siklis, dan titik +1 tiap kolom. Kotak kanan bawah wajib segilima, rotasi 195°, isian kosong, 5 titik.\n\nGambar yang memenuhi aturan transformasi tersebut adalah D.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PMAT-P23-05",
@@ -69,7 +85,11 @@
         "Gambar D keliru karena jumlah titiknya 3 (seharusnya 4).",
         "Gambar E keliru karena bentuknya persegi (seharusnya segitiga)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): urutkan dari atribut paling mencolok — bentuk & garis penanda rotasi dulu, lalu jumlah titik, baru arsiran."
+      "tip": "Trik cepat figural (<30 dtk): urutkan dari atribut paling mencolok — bentuk & garis penanda rotasi dulu, lalu jumlah titik, baru arsiran.",
+      "fastTrick": "Kunci pola (Penalaran Matriks): Tiap baris bentuk tetap, rotasi +60° ke kanan, isian bergeser siklis, dan titik +1 per kolom. K… → langsung cocokkan ke opsi C.",
+      "deepExplanation": "Tiap baris bentuk tetap, rotasi +60° ke kanan, isian bergeser siklis, dan titik +1 per kolom. Kotak kanan bawah wajib segitiga, rotasi 225°, isian arsir, 4 titik.\n\nGambar yang memenuhi aturan transformasi tersebut adalah C.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PMAT-P23-06",
@@ -83,7 +103,11 @@
         "Gambar D tepat: memenuhi seluruh aturan sekaligus (belah ketupat, rotasi 165°, isian penuh, 5 titik).",
         "Gambar E keliru karena jumlah titiknya 4 (seharusnya 5)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): urutkan dari atribut paling mencolok — bentuk & garis penanda rotasi dulu, lalu jumlah titik, baru arsiran."
+      "tip": "Trik cepat figural (<30 dtk): urutkan dari atribut paling mencolok — bentuk & garis penanda rotasi dulu, lalu jumlah titik, baru arsiran.",
+      "fastTrick": "Kunci pola (Penalaran Matriks): Tiap baris bentuk tetap, rotasi +45° ke kanan, isian bergeser siklis, dan titik +1 tiap kolom.… → langsung cocokkan ke opsi D.",
+      "deepExplanation": "Tiap baris bentuk tetap, rotasi +45° ke kanan, isian bergeser siklis, dan titik +1 tiap kolom. Kotak kanan bawah wajib belah ketupat, rotasi 165°, isian penuh, 5 titik.\n\nGambar yang memenuhi aturan transformasi tersebut adalah D.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PMAT-P23-07",
@@ -97,7 +121,11 @@
         "Gambar D keliru karena bentuknya belah ketupat (seharusnya persegi).",
         "Gambar E keliru karena jumlah titiknya 3 (seharusnya 4)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): urutkan dari atribut paling mencolok — bentuk & garis penanda rotasi dulu, lalu jumlah titik, baru arsiran."
+      "tip": "Trik cepat figural (<30 dtk): urutkan dari atribut paling mencolok — bentuk & garis penanda rotasi dulu, lalu jumlah titik, baru arsiran.",
+      "fastTrick": "Kunci pola (Penalaran Matriks): Tiap baris bentuk tetap, rotasi +135° ke kanan, isian bergeser siklis, dan titik +1 per kolom.… → langsung cocokkan ke opsi C.",
+      "deepExplanation": "Tiap baris bentuk tetap, rotasi +135° ke kanan, isian bergeser siklis, dan titik +1 per kolom. Kotak kanan bawah wajib persegi, rotasi 345°, isian arsir, 4 titik.\n\nGambar yang memenuhi aturan transformasi tersebut adalah C.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PMAT-P23-08",
@@ -111,7 +139,11 @@
         "Gambar D tepat: memenuhi seluruh aturan sekaligus (lingkaran, rotasi 315°, isian arsir, 5 titik).",
         "Gambar E keliru karena bentuknya persegi (seharusnya lingkaran)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): urutkan dari atribut paling mencolok — bentuk & garis penanda rotasi dulu, lalu jumlah titik, baru arsiran."
+      "tip": "Trik cepat figural (<30 dtk): urutkan dari atribut paling mencolok — bentuk & garis penanda rotasi dulu, lalu jumlah titik, baru arsiran.",
+      "fastTrick": "Kunci pola (Penalaran Matriks): Tiap baris bentuk tetap, rotasi +120° ke kanan, isian bergeser siklis, dan titik +1 tiap kolom.… → langsung cocokkan ke opsi D.",
+      "deepExplanation": "Tiap baris bentuk tetap, rotasi +120° ke kanan, isian bergeser siklis, dan titik +1 tiap kolom. Kotak kanan bawah wajib lingkaran, rotasi 315°, isian arsir, 5 titik.\n\nGambar yang memenuhi aturan transformasi tersebut adalah D.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PMAT-P23-09",
@@ -125,7 +157,11 @@
         "Gambar D keliru karena isiannya arsir (seharusnya penuh).",
         "Gambar E keliru karena jumlah titiknya 4 (seharusnya 5)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): urutkan dari atribut paling mencolok — bentuk & garis penanda rotasi dulu, lalu jumlah titik, baru arsiran."
+      "tip": "Trik cepat figural (<30 dtk): urutkan dari atribut paling mencolok — bentuk & garis penanda rotasi dulu, lalu jumlah titik, baru arsiran.",
+      "fastTrick": "Kunci pola (Penalaran Matriks): Tiap baris bentuk tetap, rotasi +30° ke kanan, isian bergeser siklis, dan titik +1 tiap kolom.… → langsung cocokkan ke opsi B.",
+      "deepExplanation": "Tiap baris bentuk tetap, rotasi +30° ke kanan, isian bergeser siklis, dan titik +1 tiap kolom. Kotak kanan bawah wajib segienam, rotasi 90°, isian penuh, 5 titik.\n\nGambar yang memenuhi aturan transformasi tersebut adalah B.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PMAT-P23-10",
@@ -139,7 +175,11 @@
         "Gambar D tepat: memenuhi seluruh aturan sekaligus (segilima, rotasi 120°, isian kosong, 5 titik).",
         "Gambar E keliru karena jumlah titiknya 4 (seharusnya 5)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): urutkan dari atribut paling mencolok — bentuk & garis penanda rotasi dulu, lalu jumlah titik, baru arsiran."
+      "tip": "Trik cepat figural (<30 dtk): urutkan dari atribut paling mencolok — bentuk & garis penanda rotasi dulu, lalu jumlah titik, baru arsiran.",
+      "fastTrick": "Kunci pola (Penalaran Matriks): Tiap baris bentuk tetap, rotasi +30° ke kanan, isian bergeser siklis, dan titik +1 tiap kolom.… → langsung cocokkan ke opsi D.",
+      "deepExplanation": "Tiap baris bentuk tetap, rotasi +30° ke kanan, isian bergeser siklis, dan titik +1 tiap kolom. Kotak kanan bawah wajib segilima, rotasi 120°, isian kosong, 5 titik.\n\nGambar yang memenuhi aturan transformasi tersebut adalah D.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     }
   ]
 }

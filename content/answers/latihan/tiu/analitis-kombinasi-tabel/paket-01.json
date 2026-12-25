@@ -13,7 +13,11 @@
         "Opsi D (Rp16.500) keliru — hasil ini meleset dari nilai yang tepat (Rp15.000).",
         "Opsi E (Rp18.000) keliru — hasil ini meleset dari nilai yang tepat (Rp15.000)."
       ],
-      "tip": "Trik kehematan tabel: hitung harga per unit (harga ÷ isi) untuk tiap paket. Ambil paket termurah per unit sebanyak mungkin, lalu uji kombinasi sisa agar tidak kelebihan unit."
+      "tip": "Trik kehematan tabel: hitung harga per unit (harga ÷ isi) untuk tiap paket. Ambil paket termurah per unit sebanyak mungkin, lalu uji kombinasi sisa agar tidak kelebihan unit.",
+      "fastTrick": "Jangan lihat harga totalnya — bagi cepat (harga ÷ isi): Paket D termurah di Rp1.050/buah (kunci B).",
+      "deepExplanation": "Bandingkan harga per satuan masing-masing paket:\n- Paket A: Rp2.500 ÷ 2 = Rp1.250/buah\n- Paket B: Rp4.500 ÷ 4 = Rp1.125/buah\n- Paket C: Rp5.500 ÷ 5 = Rp1.100/buah\n- Paket D: Rp10.500 ÷ 10 = Rp1.050/buah\n\nPaket paling hemat adalah Paket D (Rp1.050/buah).",
+      "commonTrap": "Terkecoh memilih paket harga total termurah (Paket A = Rp2.500) padahal harga satuannya Rp1.250/buah — belum tentu paling hemat!",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-AKTB-P01-02",
@@ -27,7 +31,11 @@
         "Opsi D (Toko D) keliru — hasil ini meleset dari nilai yang tepat (Toko E).",
         "Opsi E (Toko C) keliru — hasil ini meleset dari nilai yang tepat (Toko E)."
       ],
-      "tip": "Trik tabel perbandingan: taksir cepat harga ÷ jumlah unit dengan membulatkan ke ratusan terdekat sebelum menghitung eksak."
+      "tip": "Trik tabel perbandingan: taksir cepat harga ÷ jumlah unit dengan membulatkan ke ratusan terdekat sebelum menghitung eksak.",
+      "fastTrick": "Susun garis urutan dari syarat paling pasti di soal lalu cocokkan ke opsi. Opsi tepat: B (\"Toko E\").",
+      "deepExplanation": "Harga per unit: Toko A Rp5.350. Toko B Rp5.150. Toko C Rp4.950. Toko D Rp4.750. Toko E Rp4.600. Yang paling hemat adalah Toko E.\n\nKunci jawaban paling tepat: B — Toko E",
+      "commonTrap": "Terbalik arah 'lebih tinggi/rendah' atau lupa memasukkan syarat penghubung tengah sebelum memilih posisi.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-AKTB-P01-03",
@@ -41,7 +49,11 @@
         "Opsi D (Rp23.500) keliru — hasil ini meleset dari nilai yang tepat (Rp25.500).",
         "Opsi E (Rp25.500) tepat karena sesuai perhitungan."
       ],
-      "tip": "Trik kehematan tabel: hitung harga per unit (harga ÷ isi) untuk tiap paket. Ambil paket termurah per unit sebanyak mungkin, lalu uji kombinasi sisa agar tidak kelebihan unit."
+      "tip": "Trik kehematan tabel: hitung harga per unit (harga ÷ isi) untuk tiap paket. Ambil paket termurah per unit sebanyak mungkin, lalu uji kombinasi sisa agar tidak kelebihan unit.",
+      "fastTrick": "Jangan lihat harga totalnya — bagi cepat (harga ÷ isi): Paket D termurah di Rp1.350/buah (kunci E).",
+      "deepExplanation": "Bandingkan harga per satuan masing-masing paket:\n- Paket A: Rp3.000 ÷ 2 = Rp1.500/buah\n- Paket B: Rp6.000 ÷ 4 = Rp1.500/buah\n- Paket C: Rp7.000 ÷ 5 = Rp1.400/buah\n- Paket D: Rp13.500 ÷ 10 = Rp1.350/buah\n\nPaket paling hemat adalah Paket D (Rp1.350/buah).",
+      "commonTrap": "Terkecoh memilih paket harga total termurah (Paket A = Rp3.000) padahal harga satuannya Rp1.500/buah — belum tentu paling hemat!",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-AKTB-P01-04",
@@ -55,7 +67,11 @@
         "Opsi D (Toko C) keliru — hasil ini meleset dari nilai yang tepat (Toko D).",
         "Opsi E (Toko A) keliru — hasil ini meleset dari nilai yang tepat (Toko D)."
       ],
-      "tip": "Trik tabel perbandingan: taksir cepat harga ÷ jumlah unit dengan membulatkan ke ratusan terdekat sebelum menghitung eksak."
+      "tip": "Trik tabel perbandingan: taksir cepat harga ÷ jumlah unit dengan membulatkan ke ratusan terdekat sebelum menghitung eksak.",
+      "fastTrick": "Susun garis urutan dari syarat paling pasti di soal lalu cocokkan ke opsi. Opsi tepat: B (\"Toko D\").",
+      "deepExplanation": "Harga per unit: Toko A Rp5.450. Toko B Rp5.650. Toko C Rp5.250. Toko D Rp5.100. Toko E Rp5.850. Yang paling hemat adalah Toko D.\n\nKunci jawaban paling tepat: B — Toko D",
+      "commonTrap": "Terbalik arah 'lebih tinggi/rendah' atau lupa memasukkan syarat penghubung tengah sebelum memilih posisi.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-AKTB-P01-05",
@@ -69,7 +85,11 @@
         "Opsi D (Rp35.000) keliru — hasil ini meleset dari nilai yang tepat (Rp37.000).",
         "Opsi E (Rp40.000) keliru — hasil ini meleset dari nilai yang tepat (Rp37.000)."
       ],
-      "tip": "Trik kehematan tabel: hitung harga per unit (harga ÷ isi) untuk tiap paket. Ambil paket termurah per unit sebanyak mungkin, lalu uji kombinasi sisa agar tidak kelebihan unit."
+      "tip": "Trik kehematan tabel: hitung harga per unit (harga ÷ isi) untuk tiap paket. Ambil paket termurah per unit sebanyak mungkin, lalu uji kombinasi sisa agar tidak kelebihan unit.",
+      "fastTrick": "Jangan lihat harga totalnya — bagi cepat (harga ÷ isi): Paket D termurah di Rp1.600/buah (kunci B).",
+      "deepExplanation": "Bandingkan harga per satuan masing-masing paket:\n- Paket A: Rp3.500 ÷ 2 = Rp1.750/buah\n- Paket B: Rp7.000 ÷ 4 = Rp1.750/buah\n- Paket C: Rp8.500 ÷ 5 = Rp1.700/buah\n- Paket D: Rp16.000 ÷ 10 = Rp1.600/buah\n\nPaket paling hemat adalah Paket D (Rp1.600/buah).",
+      "commonTrap": "Terkecoh memilih paket harga total termurah (Paket A = Rp3.500) padahal harga satuannya Rp1.750/buah — belum tentu paling hemat!",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-AKTB-P01-06",
@@ -83,7 +103,11 @@
         "Opsi D (Toko A) keliru — hasil ini meleset dari nilai yang tepat (Toko E).",
         "Opsi E (Toko E) tepat karena sesuai perhitungan."
       ],
-      "tip": "Trik tabel perbandingan: taksir cepat harga ÷ jumlah unit dengan membulatkan ke ratusan terdekat sebelum menghitung eksak."
+      "tip": "Trik tabel perbandingan: taksir cepat harga ÷ jumlah unit dengan membulatkan ke ratusan terdekat sebelum menghitung eksak.",
+      "fastTrick": "Susun garis urutan dari syarat paling pasti di soal lalu cocokkan ke opsi. Opsi tepat: E (\"Toko E\").",
+      "deepExplanation": "Harga per unit: Toko A Rp5.950. Toko B Rp6.350. Toko C Rp6.150. Toko D Rp5.750. Toko E Rp5.600. Yang paling hemat adalah Toko E.\n\nKunci jawaban paling tepat: E — Toko E",
+      "commonTrap": "Terbalik arah 'lebih tinggi/rendah' atau lupa memasukkan syarat penghubung tengah sebelum memilih posisi.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-AKTB-P01-07",
@@ -97,7 +121,11 @@
         "Opsi D (Rp55.000) keliru — hasil ini meleset dari nilai yang tepat (Rp50.500).",
         "Opsi E (Rp48.500) keliru — hasil ini meleset dari nilai yang tepat (Rp50.500)."
       ],
-      "tip": "Trik kehematan tabel: hitung harga per unit (harga ÷ isi) untuk tiap paket. Ambil paket termurah per unit sebanyak mungkin, lalu uji kombinasi sisa agar tidak kelebihan unit."
+      "tip": "Trik kehematan tabel: hitung harga per unit (harga ÷ isi) untuk tiap paket. Ambil paket termurah per unit sebanyak mungkin, lalu uji kombinasi sisa agar tidak kelebihan unit.",
+      "fastTrick": "Jangan lihat harga totalnya — bagi cepat (harga ÷ isi): Paket D termurah di Rp1.850/buah (kunci C).",
+      "deepExplanation": "Bandingkan harga per satuan masing-masing paket:\n- Paket A: Rp4.000 ÷ 2 = Rp2.000/buah\n- Paket B: Rp8.000 ÷ 4 = Rp2.000/buah\n- Paket C: Rp10.000 ÷ 5 = Rp2.000/buah\n- Paket D: Rp18.500 ÷ 10 = Rp1.850/buah\n\nPaket paling hemat adalah Paket D (Rp1.850/buah).",
+      "commonTrap": "Terkecoh memilih paket harga total termurah (Paket A = Rp4.000) padahal harga satuannya Rp2.000/buah — belum tentu paling hemat!",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-AKTB-P01-08",
@@ -111,7 +139,11 @@
         "Opsi D (Toko A) keliru — hasil ini meleset dari nilai yang tepat (Toko C).",
         "Opsi E (Toko C) tepat karena sesuai perhitungan."
       ],
-      "tip": "Trik tabel perbandingan: taksir cepat harga ÷ jumlah unit dengan membulatkan ke ratusan terdekat sebelum menghitung eksak."
+      "tip": "Trik tabel perbandingan: taksir cepat harga ÷ jumlah unit dengan membulatkan ke ratusan terdekat sebelum menghitung eksak.",
+      "fastTrick": "Susun garis urutan dari syarat paling pasti di soal lalu cocokkan ke opsi. Opsi tepat: E (\"Toko C\").",
+      "deepExplanation": "Harga per unit: Toko A Rp6.850. Toko B Rp6.450. Toko C Rp6.100. Toko D Rp6.250. Toko E Rp6.650. Yang paling hemat adalah Toko C.\n\nKunci jawaban paling tepat: E — Toko C",
+      "commonTrap": "Terbalik arah 'lebih tinggi/rendah' atau lupa memasukkan syarat penghubung tengah sebelum memilih posisi.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-AKTB-P01-09",
@@ -125,7 +157,11 @@
         "Opsi D (Rp38.500) keliru — hasil ini meleset dari nilai yang tepat (Rp35.500).",
         "Opsi E (Rp35.500) tepat karena sesuai perhitungan."
       ],
-      "tip": "Trik kehematan tabel: hitung harga per unit (harga ÷ isi) untuk tiap paket. Ambil paket termurah per unit sebanyak mungkin, lalu uji kombinasi sisa agar tidak kelebihan unit."
+      "tip": "Trik kehematan tabel: hitung harga per unit (harga ÷ isi) untuk tiap paket. Ambil paket termurah per unit sebanyak mungkin, lalu uji kombinasi sisa agar tidak kelebihan unit.",
+      "fastTrick": "Jangan lihat harga totalnya — bagi cepat (harga ÷ isi): Paket D termurah di Rp2.150/buah (kunci E).",
+      "deepExplanation": "Bandingkan harga per satuan masing-masing paket:\n- Paket A: Rp5.000 ÷ 2 = Rp2.500/buah\n- Paket B: Rp9.000 ÷ 4 = Rp2.250/buah\n- Paket C: Rp11.000 ÷ 5 = Rp2.200/buah\n- Paket D: Rp21.500 ÷ 10 = Rp2.150/buah\n\nPaket paling hemat adalah Paket D (Rp2.150/buah).",
+      "commonTrap": "Terkecoh memilih paket harga total termurah (Paket A = Rp5.000) padahal harga satuannya Rp2.500/buah — belum tentu paling hemat!",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-AKTB-P01-10",
@@ -139,7 +175,11 @@
         "Opsi D (Toko D) tepat karena sesuai perhitungan.",
         "Opsi E (Toko C) keliru — hasil ini meleset dari nilai yang tepat (Toko D)."
       ],
-      "tip": "Trik tabel perbandingan: taksir cepat harga ÷ jumlah unit dengan membulatkan ke ratusan terdekat sebelum menghitung eksak."
+      "tip": "Trik tabel perbandingan: taksir cepat harga ÷ jumlah unit dengan membulatkan ke ratusan terdekat sebelum menghitung eksak.",
+      "fastTrick": "Susun garis urutan dari syarat paling pasti di soal lalu cocokkan ke opsi. Opsi tepat: D (\"Toko D\").",
+      "deepExplanation": "Harga per unit: Toko A Rp7.150. Toko B Rp6.750. Toko C Rp6.950. Toko D Rp6.600. Toko E Rp7.350. Yang paling hemat adalah Toko D.\n\nKunci jawaban paling tepat: D — Toko D",
+      "commonTrap": "Terbalik arah 'lebih tinggi/rendah' atau lupa memasukkan syarat penghubung tengah sebelum memilih posisi.",
+      "reviewTier": "curated"
     }
   ]
 }

@@ -13,7 +13,11 @@
         "Opsi D (9 hari) meleset +4 dari hasil yang tepat (5 hari).",
         "Opsi E (-1 hari) meleset -6 dari hasil yang tepat (5 hari)."
       ],
-      "tip": "Trik cepat soal cerita: ubah kalimat langsung menjadi persamaan ringkas dan periksa kecocokan satuan (menit/jam, %/rupiah)."
+      "tip": "Trik cepat soal cerita: ubah kalimat langsung menjadi persamaan ringkas dan periksa kecocokan satuan (menit/jam, %/rupiah).",
+      "fastTrick": "Berbalik nilai (makin sedikit orang, makin lama): total kerja = 8×20 = 160 orang-hari → bagi 32 = 5 hari (kunci C).",
+      "deepExplanation": "Total beban kerja konstan = 8 orang × 20 hari = 160 orang-hari.\nJika dikerjakan 32 orang → waktu = 160 ÷ 32 = 5 hari.",
+      "commonTrap": "Memakai perbandingan senilai (×32/8), padahal jumlah pekerja dan hari kerja berbanding terbalik.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-SCER-P19-02",
@@ -27,7 +31,11 @@
         "Opsi D (Rp400.000) meleset +80 dari hasil yang tepat (Rp320.000).",
         "Opsi E (Rp260.000) meleset -60 dari hasil yang tepat (Rp320.000)."
       ],
-      "tip": "Trik cepat soal cerita: ubah kalimat langsung menjadi persamaan ringkas dan periksa kecocokan satuan (menit/jam, %/rupiah)."
+      "tip": "Trik cepat soal cerita: ubah kalimat langsung menjadi persamaan ringkas dan periksa kecocokan satuan (menit/jam, %/rupiah).",
+      "fastTrick": "Diskon 20% artinya cukup bayar 80%. Cari 10%-nya dulu (Rp40.000), lalu kurangi diskon Rp80.000 → bayar Rp320.000 (kunci C).",
+      "deepExplanation": "Harga awal = Rp400.000.\nBesar diskon = 20% × Rp400.000 = Rp80.000.\nHarga bayar = Rp400.000 − Rp80.000 = Rp320.000 (setara 80% × harga awal).",
+      "commonTrap": "Berhenti di besar diskonnya (Rp80.000) lalu memilih itu, padahal yang ditanyakan adalah harga bayar setelah diskon.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-SCER-P19-03",
@@ -41,7 +49,11 @@
         "Opsi D (147) meleset -21 dari hasil yang tepat (168).",
         "Opsi E (273) meleset +105 dari hasil yang tepat (168)."
       ],
-      "tip": "Trik cepat soal cerita: ubah kalimat langsung menjadi persamaan ringkas dan periksa kecocokan satuan (menit/jam, %/rupiah)."
+      "tip": "Trik cepat soal cerita: ubah kalimat langsung menjadi persamaan ringkas dan periksa kecocokan satuan (menit/jam, %/rupiah).",
+      "fastTrick": "Jumlah rasio = **7+8=15**. 1 bagian = **315÷15=21** → bilangan kedua = **8×21=168** (kunci **C**).",
+      "deepExplanation": "1. Total bagian = 7+8 = 15.\n2. 1 bagian = 315 ÷ 15 = 21.\n3. Bilangan kedua = 8 × 21 = **168** → kunci **C (168)**.",
+      "commonTrap": "Menjawab bilangan pertama (**147**) karena lupa soal menanyakan **bilangan kedua**.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-SCER-P19-04",
@@ -55,7 +67,11 @@
         "Opsi D (195 km) meleset -30 dari hasil yang tepat (225 km).",
         "Opsi E (180 km) meleset -45 dari hasil yang tepat (225 km)."
       ],
-      "tip": "Trik cepat soal cerita: ubah kalimat langsung menjadi persamaan ringkas dan periksa kecocokan satuan (menit/jam, %/rupiah)."
+      "tip": "Trik cepat soal cerita: ubah kalimat langsung menjadi persamaan ringkas dan periksa kecocokan satuan (menit/jam, %/rupiah).",
+      "fastTrick": "Rumus jarak S = v × t → langsung 75 × 3 = 225 km (kunci B).",
+      "deepExplanation": "Diketahui kecepatan v = 75 km/jam, waktu t = 3 jam.\nJarak S = v × t = 75 × 3 = 225 km.",
+      "commonTrap": "Salah rumus membagi (75 ÷ 3) alih-alih mengalikan kecepatan dengan waktu.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-SCER-P19-05",
@@ -69,7 +85,11 @@
         "Opsi D (84) meleset +35 dari hasil yang tepat (49).",
         "Opsi E (63) meleset +14 dari hasil yang tepat (49)."
       ],
-      "tip": "Trik cepat soal cerita: ubah kalimat langsung menjadi persamaan ringkas dan periksa kecocokan satuan (menit/jam, %/rupiah)."
+      "tip": "Trik cepat soal cerita: ubah kalimat langsung menjadi persamaan ringkas dan periksa kecocokan satuan (menit/jam, %/rupiah).",
+      "fastTrick": "Jumlah rasio = **6+7=13**. 1 bagian = **91÷13=7** → bilangan kedua = **7×7=49** (kunci **C**).",
+      "deepExplanation": "1. Total bagian = 6+7 = 13.\n2. 1 bagian = 91 ÷ 13 = 7.\n3. Bilangan kedua = 7 × 7 = **49** → kunci **C (49)**.",
+      "commonTrap": "Menjawab bilangan pertama (**42**) karena lupa soal menanyakan **bilangan kedua**.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-SCER-P19-06",
@@ -83,7 +103,11 @@
         "Opsi D (14 hari) meleset +10 dari hasil yang tepat (4 hari).",
         "Opsi E (8 hari) meleset +4 dari hasil yang tepat (4 hari)."
       ],
-      "tip": "Trik cepat soal cerita: ubah kalimat langsung menjadi persamaan ringkas dan periksa kecocokan satuan (menit/jam, %/rupiah)."
+      "tip": "Trik cepat soal cerita: ubah kalimat langsung menjadi persamaan ringkas dan periksa kecocokan satuan (menit/jam, %/rupiah).",
+      "fastTrick": "Berbalik nilai (makin sedikit orang, makin lama): total kerja = 8×12 = 96 orang-hari → bagi 24 = 4 hari (kunci C).",
+      "deepExplanation": "Total beban kerja konstan = 8 orang × 12 hari = 96 orang-hari.\nJika dikerjakan 24 orang → waktu = 96 ÷ 24 = 4 hari.",
+      "commonTrap": "Memakai perbandingan senilai (×24/8), padahal jumlah pekerja dan hari kerja berbanding terbalik.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-SCER-P19-07",
@@ -97,7 +121,11 @@
         "Opsi D (120 km) meleset -30 dari hasil yang tepat (150 km).",
         "Opsi E (150 km) benar — cocok dengan hasil perhitungan/pola pada pembahasan."
       ],
-      "tip": "Trik cepat soal cerita: ubah kalimat langsung menjadi persamaan ringkas dan periksa kecocokan satuan (menit/jam, %/rupiah)."
+      "tip": "Trik cepat soal cerita: ubah kalimat langsung menjadi persamaan ringkas dan periksa kecocokan satuan (menit/jam, %/rupiah).",
+      "fastTrick": "Rumus jarak S = v × t → langsung 50 × 3 = 150 km (kunci E).",
+      "deepExplanation": "Diketahui kecepatan v = 50 km/jam, waktu t = 3 jam.\nJarak S = v × t = 50 × 3 = 150 km.",
+      "commonTrap": "Salah rumus membagi (50 ÷ 3) alih-alih mengalikan kecepatan dengan waktu.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-SCER-P19-08",
@@ -111,7 +139,11 @@
         "Opsi D (83 hari) meleset +8 dari hasil yang tepat (75 hari).",
         "Opsi E (75 hari) benar — cocok dengan hasil perhitungan/pola pada pembahasan."
       ],
-      "tip": "Trik cepat soal cerita: ubah kalimat langsung menjadi persamaan ringkas dan periksa kecocokan satuan (menit/jam, %/rupiah)."
+      "tip": "Trik cepat soal cerita: ubah kalimat langsung menjadi persamaan ringkas dan periksa kecocokan satuan (menit/jam, %/rupiah).",
+      "fastTrick": "Berbalik nilai (makin sedikit orang, makin lama): total kerja = 15×20 = 300 orang-hari → bagi 4 = 75 hari (kunci E).",
+      "deepExplanation": "Total beban kerja konstan = 15 orang × 20 hari = 300 orang-hari.\nJika dikerjakan 4 orang → waktu = 300 ÷ 4 = 75 hari.",
+      "commonTrap": "Memakai perbandingan senilai (×4/15), padahal jumlah pekerja dan hari kerja berbanding terbalik.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-SCER-P19-09",
@@ -125,7 +157,11 @@
         "Opsi D (108) meleset +54 dari hasil yang tepat (54).",
         "Opsi E (81) meleset +27 dari hasil yang tepat (54)."
       ],
-      "tip": "Trik cepat soal cerita: ubah kalimat langsung menjadi persamaan ringkas dan periksa kecocokan satuan (menit/jam, %/rupiah)."
+      "tip": "Trik cepat soal cerita: ubah kalimat langsung menjadi persamaan ringkas dan periksa kecocokan satuan (menit/jam, %/rupiah).",
+      "fastTrick": "Jumlah rasio = **3+2=5**. 1 bagian = **135÷5=27** → bilangan kedua = **2×27=54** (kunci **C**).",
+      "deepExplanation": "1. Total bagian = 3+2 = 5.\n2. 1 bagian = 135 ÷ 5 = 27.\n3. Bilangan kedua = 2 × 27 = **54** → kunci **C (54)**.",
+      "commonTrap": "Menjawab bilangan pertama (**81**) karena lupa soal menanyakan **bilangan kedua**.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-SCER-P19-10",
@@ -139,7 +175,11 @@
         "Opsi D (4 hari) meleset -4 dari hasil yang tepat (8 hari).",
         "Opsi E (6 hari) meleset -2 dari hasil yang tepat (8 hari)."
       ],
-      "tip": "Trik cepat soal cerita: ubah kalimat langsung menjadi persamaan ringkas dan periksa kecocokan satuan (menit/jam, %/rupiah)."
+      "tip": "Trik cepat soal cerita: ubah kalimat langsung menjadi persamaan ringkas dan periksa kecocokan satuan (menit/jam, %/rupiah).",
+      "fastTrick": "Berbalik nilai (makin sedikit orang, makin lama): total kerja = 6×20 = 120 orang-hari → bagi 15 = 8 hari (kunci B).",
+      "deepExplanation": "Total beban kerja konstan = 6 orang × 20 hari = 120 orang-hari.\nJika dikerjakan 15 orang → waktu = 120 ÷ 15 = 8 hari.",
+      "commonTrap": "Memakai perbandingan senilai (×15/6), padahal jumlah pekerja dan hari kerja berbanding terbalik.",
+      "reviewTier": "curated"
     }
   ]
 }

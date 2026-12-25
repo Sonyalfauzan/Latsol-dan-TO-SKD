@@ -13,7 +13,11 @@
         "Opsi D kurang tepat dibandingkan opsi A.",
         "Opsi E kurang tepat dibandingkan opsi A."
       ],
-      "tip": "Jangan hitung sampai akhir; cukup cek apakah nilai unik bisa ditentukan."
+      "tip": "Jangan hitung sampai akhir; cukup cek apakah nilai unik bisa ditentukan.",
+      "fastTrick": "Uji terpisah: (1) \"Harga label Rp250.000 dengan diskon 10%.\" vs (2) \"Potongan di bawah Rp45.000.\". Hasil kecukupan: (1) saja cukup, (2) saja tidak cukup (kunci A).",
+      "deepExplanation": "Uji kecukupan (1) dan (2) menghasilkan opsi A.\n\nRingkasan pernyataan:\n- (1) Harga label Rp250.000 dengan diskon 10%.\n- (2) Potongan di bawah Rp45.000.\n\nKesimpulan (A): Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-KDAS-P44-02",
@@ -27,7 +31,11 @@
         "Opsi D kurang tepat dibandingkan opsi B.",
         "Opsi E kurang tepat dibandingkan opsi B."
       ],
-      "tip": "Jangan hitung sampai akhir; cukup cek apakah nilai unik bisa ditentukan."
+      "tip": "Jangan hitung sampai akhir; cukup cek apakah nilai unik bisa ditentukan.",
+      "fastTrick": "Uji terpisah: (1) \"Untung > 10%.\" vs (2) \"Harga beli Rp265.000 dan harga jual Rp300.000.\". Hasil kecukupan: (2) saja cukup, (1) saja tidak cukup (kunci B).",
+      "deepExplanation": "Uji kecukupan (1) dan (2) menghasilkan opsi B.\n\nRingkasan pernyataan:\n- (1) Untung > 10%.\n- (2) Harga beli Rp265.000 dan harga jual Rp300.000.\n\nKesimpulan (B): Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-KDAS-P44-03",
@@ -41,7 +49,11 @@
         "Opsi D tepat: sesuai prinsip Kecukupan Data — Aritmatika Sosial dan penalaran soal.",
         "Opsi E kurang tepat dibandingkan opsi D."
       ],
-      "tip": "Jangan hitung sampai akhir; cukup cek apakah nilai unik bisa ditentukan."
+      "tip": "Jangan hitung sampai akhir; cukup cek apakah nilai unik bisa ditentukan.",
+      "fastTrick": "Uji terpisah: (1) \"Harga awal Rp280.000.\" vs (2) \"Diskon 20% lalu pajak 10%.\". Hasil kecukupan: masing-masing (1) atau (2) cukup sendiri (kunci D).",
+      "deepExplanation": "Uji kecukupan (1) dan (2) menghasilkan opsi C.\n\nRingkasan pernyataan:\n- (1) Harga awal Rp280.000.\n- (2) Diskon 20% lalu pajak 10%.\n\nKesimpulan (D): DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-KDAS-P44-04",
@@ -55,7 +67,11 @@
         "Opsi D kurang tepat dibandingkan opsi B.",
         "Opsi E kurang tepat dibandingkan opsi B."
       ],
-      "tip": "Jangan hitung sampai akhir; cukup cek apakah nilai unik bisa ditentukan."
+      "tip": "Jangan hitung sampai akhir; cukup cek apakah nilai unik bisa ditentukan.",
+      "fastTrick": "Uji terpisah: (1) \"Label Rp295.000. potong Rp73.750.\" vs (2) \"Bayar Rp221.250 dari label Rp295.000.\". Hasil kecukupan: (2) saja cukup, (1) saja tidak cukup (kunci B).",
+      "deepExplanation": "Uji kecukupan (1) dan (2) menghasilkan opsi D.\n\nRingkasan pernyataan:\n- (1) Label Rp295.000. potong Rp73.750.\n- (2) Bayar Rp221.250 dari label Rp295.000.\n\nKesimpulan (B): Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-KDAS-P44-05",
@@ -69,7 +85,11 @@
         "Opsi D kurang tepat dibandingkan opsi B.",
         "Opsi E kurang tepat dibandingkan opsi B."
       ],
-      "tip": "Jangan hitung sampai akhir; cukup cek apakah nilai unik bisa ditentukan."
+      "tip": "Jangan hitung sampai akhir; cukup cek apakah nilai unik bisa ditentukan.",
+      "fastTrick": "Uji terpisah: (1) \"Untung 30% dari modal.\" vs (2) \"Terjual 2 unit sekaligus.\". Hasil kecukupan: (2) saja cukup, (1) saja tidak cukup (kunci B).",
+      "deepExplanation": "Uji kecukupan (1) dan (2) menghasilkan opsi E.\n\nRingkasan pernyataan:\n- (1) Untung 30% dari modal.\n- (2) Terjual 2 unit sekaligus.\n\nKesimpulan (B): Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-KDAS-P44-06",
@@ -83,7 +103,11 @@
         "Opsi D kurang tepat dibandingkan opsi A.",
         "Opsi E kurang tepat dibandingkan opsi A."
       ],
-      "tip": "Jangan hitung sampai akhir; cukup cek apakah nilai unik bisa ditentukan."
+      "tip": "Jangan hitung sampai akhir; cukup cek apakah nilai unik bisa ditentukan.",
+      "fastTrick": "Uji terpisah: (1) \"Harga label Rp325.000 dengan diskon 10%.\" vs (2) \"Potongan di bawah Rp52.500.\". Hasil kecukupan: (1) saja cukup, (2) saja tidak cukup (kunci A).",
+      "deepExplanation": "Uji kecukupan (1) dan (2) menghasilkan opsi A.\n\nRingkasan pernyataan:\n- (1) Harga label Rp325.000 dengan diskon 10%.\n- (2) Potongan di bawah Rp52.500.\n\nKesimpulan (A): Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-KDAS-P44-07",
@@ -97,7 +121,11 @@
         "Opsi D kurang tepat dibandingkan opsi A.",
         "Opsi E kurang tepat dibandingkan opsi A."
       ],
-      "tip": "Jangan hitung sampai akhir; cukup cek apakah nilai unik bisa ditentukan."
+      "tip": "Jangan hitung sampai akhir; cukup cek apakah nilai unik bisa ditentukan.",
+      "fastTrick": "Uji terpisah: (1) \"Untung > 10%.\" vs (2) \"Harga beli Rp340.000 dan harga jual Rp375.000.\". Hasil kecukupan: (1) saja cukup, (2) saja tidak cukup (kunci A).",
+      "deepExplanation": "Uji kecukupan (1) dan (2) menghasilkan opsi B.\n\nRingkasan pernyataan:\n- (1) Untung > 10%.\n- (2) Harga beli Rp340.000 dan harga jual Rp375.000.\n\nKesimpulan (A): Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-KDAS-P44-08",
@@ -111,7 +139,11 @@
         "Opsi D kurang tepat dibandingkan opsi C.",
         "Opsi E kurang tepat dibandingkan opsi C."
       ],
-      "tip": "Jangan hitung sampai akhir; cukup cek apakah nilai unik bisa ditentukan."
+      "tip": "Jangan hitung sampai akhir; cukup cek apakah nilai unik bisa ditentukan.",
+      "fastTrick": "Uji terpisah: (1) \"Harga awal Rp355.000.\" vs (2) \"Diskon 20% lalu pajak 10%.\". Hasil kecukupan: harus digabung (1) dan (2) bersama-sama (kunci C).",
+      "deepExplanation": "Uji kecukupan (1) dan (2) menghasilkan opsi C.\n\nRingkasan pernyataan:\n- (1) Harga awal Rp355.000.\n- (2) Diskon 20% lalu pajak 10%.\n\nKesimpulan (C): DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-KDAS-P44-09",
@@ -125,7 +157,11 @@
         "Opsi D kurang tepat dibandingkan opsi C.",
         "Opsi E kurang tepat dibandingkan opsi C."
       ],
-      "tip": "Jangan hitung sampai akhir; cukup cek apakah nilai unik bisa ditentukan."
+      "tip": "Jangan hitung sampai akhir; cukup cek apakah nilai unik bisa ditentukan.",
+      "fastTrick": "Uji terpisah: (1) \"Label Rp370.000. potong Rp92.500.\" vs (2) \"Bayar Rp277.500 dari label Rp370.000.\". Hasil kecukupan: harus digabung (1) dan (2) bersama-sama (kunci C).",
+      "deepExplanation": "Uji kecukupan (1) dan (2) menghasilkan opsi D.\n\nRingkasan pernyataan:\n- (1) Label Rp370.000. potong Rp92.500.\n- (2) Bayar Rp277.500 dari label Rp370.000.\n\nKesimpulan (C): Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-KDAS-P44-10",
@@ -139,7 +175,11 @@
         "Opsi D kurang tepat dibandingkan opsi E.",
         "Opsi E tepat: sesuai prinsip Kecukupan Data — Aritmatika Sosial dan penalaran soal."
       ],
-      "tip": "Jangan hitung sampai akhir; cukup cek apakah nilai unik bisa ditentukan."
+      "tip": "Jangan hitung sampai akhir; cukup cek apakah nilai unik bisa ditentukan.",
+      "fastTrick": "Uji terpisah: (1) \"Untung 30% dari modal.\" vs (2) \"Terjual 2 unit sekaligus.\". Hasil kecukupan: digabung pun belum cukup (kunci E).",
+      "deepExplanation": "Uji kecukupan (1) dan (2) menghasilkan opsi E.\n\nRingkasan pernyataan:\n- (1) Untung 30% dari modal.\n- (2) Terjual 2 unit sekaligus.\n\nKesimpulan (E): Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     }
   ]
 }

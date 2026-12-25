@@ -13,7 +13,11 @@
         "Opsi D kurang tepat dibandingkan opsi C.",
         "Opsi E kurang tepat dibandingkan opsi C."
       ],
-      "tip": "Pastikan dua dari tiga variabel (s, v, t) diketahui pasti."
+      "tip": "Pastikan dua dari tiga variabel (s, v, t) diketahui pasti.",
+      "fastTrick": "Uji terpisah: (1) \"Tempuh 4 jam dengan kecepatan 50 km/jam.\" vs (2) \"Istirahat 20 menit di perjalanan.\". Hasil kecukupan: harus digabung (1) dan (2) bersama-sama (kunci C).",
+      "deepExplanation": "Sesuai rumus s = v × t, opsi tepat adalah A.\n\nRingkasan pernyataan:\n- (1) Tempuh 4 jam dengan kecepatan 50 km/jam.\n- (2) Istirahat 20 menit di perjalanan.\n\nKesimpulan (C): Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-KDJK-P38-02",
@@ -27,7 +31,11 @@
         "Opsi D kurang tepat dibandingkan opsi C.",
         "Opsi E kurang tepat dibandingkan opsi C."
       ],
-      "tip": "Pastikan dua dari tiga variabel (s, v, t) diketahui pasti."
+      "tip": "Pastikan dua dari tiga variabel (s, v, t) diketahui pasti.",
+      "fastTrick": "Uji terpisah: (1) \"Kecepatan > 50 km/jam.\" vs (2) \"Jarak 275 km, kecepatan konstan 55 km/jam.\". Hasil kecukupan: harus digabung (1) dan (2) bersama-sama (kunci C).",
+      "deepExplanation": "Sesuai rumus s = v × t, opsi tepat adalah B.\n\nRingkasan pernyataan:\n- (1) Kecepatan > 50 km/jam.\n- (2) Jarak 275 km, kecepatan konstan 55 km/jam.\n\nKesimpulan (C): Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-KDJK-P38-03",
@@ -41,7 +49,11 @@
         "Opsi D kurang tepat dibandingkan opsi E.",
         "Opsi E tepat: sesuai prinsip Kecukupan Data — Jarak, Kecepatan, dan Waktu dan penalaran soal."
       ],
-      "tip": "Pastikan dua dari tiga variabel (s, v, t) diketahui pasti."
+      "tip": "Pastikan dua dari tiga variabel (s, v, t) diketahui pasti.",
+      "fastTrick": "Uji terpisah: (1) \"Jarak 120 km, berangkat 07.00.\" vs (2) \"Kecepatan rata-rata 60 km/jam.\". Hasil kecukupan: digabung pun belum cukup (kunci E).",
+      "deepExplanation": "Sesuai rumus s = v × t, opsi tepat adalah C.\n\nRingkasan pernyataan:\n- (1) Jarak 120 km, berangkat 07.00.\n- (2) Kecepatan rata-rata 60 km/jam.\n\nKesimpulan (E): DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-KDJK-P38-04",
@@ -55,7 +67,11 @@
         "Opsi D kurang tepat dibandingkan opsi C.",
         "Opsi E kurang tepat dibandingkan opsi C."
       ],
-      "tip": "Pastikan dua dari tiga variabel (s, v, t) diketahui pasti."
+      "tip": "Pastikan dua dari tiga variabel (s, v, t) diketahui pasti.",
+      "fastTrick": "Uji terpisah: (1) \"195 km dalam 3 jam.\" vs (2) \"Setiap 30 menit menempuh 32.5 km.\". Hasil kecukupan: harus digabung (1) dan (2) bersama-sama (kunci C).",
+      "deepExplanation": "Sesuai rumus s = v × t, opsi tepat adalah D.\n\nRingkasan pernyataan:\n- (1) 195 km dalam 3 jam.\n- (2) Setiap 30 menit menempuh 32.5 km.\n\nKesimpulan (C): Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-KDJK-P38-05",
@@ -69,7 +85,11 @@
         "Opsi D tepat: sesuai prinsip Kecukupan Data — Jarak, Kecepatan, dan Waktu dan penalaran soal.",
         "Opsi E kurang tepat dibandingkan opsi D."
       ],
-      "tip": "Pastikan dua dari tiga variabel (s, v, t) diketahui pasti."
+      "tip": "Pastikan dua dari tiga variabel (s, v, t) diketahui pasti.",
+      "fastTrick": "Uji terpisah: (1) \"Selisih kecepatan 10 km/jam.\" vs (2) \"Jalur tol yang sama.\". Hasil kecukupan: masing-masing (1) atau (2) cukup sendiri (kunci D).",
+      "deepExplanation": "Sesuai rumus s = v × t, opsi tepat adalah E.\n\nRingkasan pernyataan:\n- (1) Selisih kecepatan 10 km/jam.\n- (2) Jalur tol yang sama.\n\nKesimpulan (D): Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-KDJK-P38-06",
@@ -83,7 +103,11 @@
         "Opsi D kurang tepat dibandingkan opsi A.",
         "Opsi E kurang tepat dibandingkan opsi A."
       ],
-      "tip": "Pastikan dua dari tiga variabel (s, v, t) diketahui pasti."
+      "tip": "Pastikan dua dari tiga variabel (s, v, t) diketahui pasti.",
+      "fastTrick": "Uji terpisah: (1) \"Tempuh 5 jam dengan kecepatan 75 km/jam.\" vs (2) \"Istirahat 20 menit di perjalanan.\". Hasil kecukupan: (1) saja cukup, (2) saja tidak cukup (kunci A).",
+      "deepExplanation": "Sesuai rumus s = v × t, opsi tepat adalah A.\n\nRingkasan pernyataan:\n- (1) Tempuh 5 jam dengan kecepatan 75 km/jam.\n- (2) Istirahat 20 menit di perjalanan.\n\nKesimpulan (A): Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-KDJK-P38-07",
@@ -97,7 +121,11 @@
         "Opsi D kurang tepat dibandingkan opsi C.",
         "Opsi E kurang tepat dibandingkan opsi C."
       ],
-      "tip": "Pastikan dua dari tiga variabel (s, v, t) diketahui pasti."
+      "tip": "Pastikan dua dari tiga variabel (s, v, t) diketahui pasti.",
+      "fastTrick": "Uji terpisah: (1) \"Kecepatan > 50 km/jam.\" vs (2) \"Jarak 80 km, kecepatan konstan 40 km/jam.\". Hasil kecukupan: harus digabung (1) dan (2) bersama-sama (kunci C).",
+      "deepExplanation": "Sesuai rumus s = v × t, opsi tepat adalah B.\n\nRingkasan pernyataan:\n- (1) Kecepatan > 50 km/jam.\n- (2) Jarak 80 km, kecepatan konstan 40 km/jam.\n\nKesimpulan (C): Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-KDJK-P38-08",
@@ -111,7 +139,11 @@
         "Opsi D kurang tepat dibandingkan opsi C.",
         "Opsi E kurang tepat dibandingkan opsi C."
       ],
-      "tip": "Pastikan dua dari tiga variabel (s, v, t) diketahui pasti."
+      "tip": "Pastikan dua dari tiga variabel (s, v, t) diketahui pasti.",
+      "fastTrick": "Uji terpisah: (1) \"Jarak 135 km, berangkat 07.00.\" vs (2) \"Kecepatan rata-rata 45 km/jam.\". Hasil kecukupan: harus digabung (1) dan (2) bersama-sama (kunci C).",
+      "deepExplanation": "Sesuai rumus s = v × t, opsi tepat adalah C.\n\nRingkasan pernyataan:\n- (1) Jarak 135 km, berangkat 07.00.\n- (2) Kecepatan rata-rata 45 km/jam.\n\nKesimpulan (C): DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-KDJK-P38-09",
@@ -125,7 +157,11 @@
         "Opsi D kurang tepat dibandingkan opsi E.",
         "Opsi E tepat: sesuai prinsip Kecukupan Data — Jarak, Kecepatan, dan Waktu dan penalaran soal."
       ],
-      "tip": "Pastikan dua dari tiga variabel (s, v, t) diketahui pasti."
+      "tip": "Pastikan dua dari tiga variabel (s, v, t) diketahui pasti.",
+      "fastTrick": "Uji terpisah: (1) \"200 km dalam 4 jam.\" vs (2) \"Setiap 30 menit menempuh 25 km.\". Hasil kecukupan: digabung pun belum cukup (kunci E).",
+      "deepExplanation": "Sesuai rumus s = v × t, opsi tepat adalah D.\n\nRingkasan pernyataan:\n- (1) 200 km dalam 4 jam.\n- (2) Setiap 30 menit menempuh 25 km.\n\nKesimpulan (E): Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-KDJK-P38-10",
@@ -139,7 +175,11 @@
         "Opsi D kurang tepat dibandingkan opsi E.",
         "Opsi E tepat: sesuai prinsip Kecukupan Data — Jarak, Kecepatan, dan Waktu dan penalaran soal."
       ],
-      "tip": "Pastikan dua dari tiga variabel (s, v, t) diketahui pasti."
+      "tip": "Pastikan dua dari tiga variabel (s, v, t) diketahui pasti.",
+      "fastTrick": "Uji terpisah: (1) \"Selisih kecepatan 10 km/jam.\" vs (2) \"Jalur tol yang sama.\". Hasil kecukupan: digabung pun belum cukup (kunci E).",
+      "deepExplanation": "Sesuai rumus s = v × t, opsi tepat adalah E.\n\nRingkasan pernyataan:\n- (1) Selisih kecepatan 10 km/jam.\n- (2) Jalur tol yang sama.\n\nKesimpulan (E): Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     }
   ]
 }

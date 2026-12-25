@@ -13,7 +13,11 @@
         "Gambar D keliru karena sudut rotasinya 0° (seharusnya 270°).",
         "Gambar E tepat: memenuhi keempat aturan sekaligus (rotasi 270°, 1 titik)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran.",
+      "fastTrick": "Kunci pola (Penalaran Matriks): Setiap baris mempertahankan bentuk sama (square), kolom memutar +45°, arsiran & titik mengikuti… → langsung cocokkan ke opsi E.",
+      "deepExplanation": "Setiap baris mempertahankan bentuk sama (square), kolom memutar +45°, arsiran & titik mengikuti siklus baris+kolom. Jadi pada Gambar E, kombinasi akhir harus memiliki sudut 270° dengan 1 titik; opsi lain gugur karena salah satu atributnya meleset.\n\nGambar yang memenuhi aturan transformasi tersebut adalah E.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PMAT-P04-02",
@@ -27,7 +31,11 @@
         "Gambar D keliru karena sudut rotasinya 30° (seharusnya 300°).",
         "Gambar E keliru karena bentuknya lingkaran (seharusnya segilima)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran.",
+      "fastTrick": "Kunci pola (Penalaran Matriks): Setiap baris mempertahankan bentuk sama (pent), kolom memutar +45°, arsiran & titik mengikuti s… → langsung cocokkan ke opsi B.",
+      "deepExplanation": "Setiap baris mempertahankan bentuk sama (pent), kolom memutar +45°, arsiran & titik mengikuti siklus baris+kolom. Jadi pada Gambar B, kombinasi akhir harus memiliki sudut 300° dengan 1 titik; opsi lain gugur karena salah satu atributnya meleset.\n\nGambar yang memenuhi aturan transformasi tersebut adalah B.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PMAT-P04-03",
@@ -41,7 +49,11 @@
         "Gambar D keliru karena jumlah titiknya 2 (seharusnya 1).",
         "Gambar E tepat: memenuhi keempat aturan sekaligus (rotasi 60°, 1 titik)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran.",
+      "fastTrick": "Kunci pola (Penalaran Matriks): Setiap baris mempertahankan bentuk sama (diamond), kolom memutar +90°, arsiran & titik mengikut… → langsung cocokkan ke opsi E.",
+      "deepExplanation": "Setiap baris mempertahankan bentuk sama (diamond), kolom memutar +90°, arsiran & titik mengikuti siklus baris+kolom. Jadi pada Gambar E, kombinasi akhir harus memiliki sudut 60° dengan 1 titik; opsi lain gugur karena salah satu atributnya meleset.\n\nGambar yang memenuhi aturan transformasi tersebut adalah E.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PMAT-P04-04",
@@ -55,7 +67,11 @@
         "Gambar D keliru karena isiannya arsir (seharusnya penuh).",
         "Gambar E keliru karena bentuknya belah ketupat (seharusnya lingkaran)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran.",
+      "fastTrick": "Kunci pola (Penalaran Matriks): Setiap baris mempertahankan bentuk sama (circle), kolom memutar +45°, arsiran & titik mengikuti… → langsung cocokkan ke opsi B.",
+      "deepExplanation": "Setiap baris mempertahankan bentuk sama (circle), kolom memutar +45°, arsiran & titik mengikuti siklus baris+kolom. Jadi pada Gambar B, kombinasi akhir harus memiliki sudut 0° dengan 1 titik; opsi lain gugur karena salah satu atributnya meleset.\n\nGambar yang memenuhi aturan transformasi tersebut adalah B.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PMAT-P04-05",
@@ -69,7 +85,11 @@
         "Gambar D keliru karena isiannya arsir (seharusnya penuh).",
         "Gambar E keliru karena jumlah titiknya 2 (seharusnya 1)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran.",
+      "fastTrick": "Kunci pola (Penalaran Matriks): Setiap baris mempertahankan bentuk sama (star), kolom memutar +90°, arsiran & titik mengikuti s… → langsung cocokkan ke opsi C.",
+      "deepExplanation": "Setiap baris mempertahankan bentuk sama (star), kolom memutar +90°, arsiran & titik mengikuti siklus baris+kolom. Jadi pada Gambar C, kombinasi akhir harus memiliki sudut 120° dengan 1 titik; opsi lain gugur karena salah satu atributnya meleset.\n\nGambar yang memenuhi aturan transformasi tersebut adalah C.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PMAT-P04-06",
@@ -83,7 +103,11 @@
         "Gambar D keliru karena jumlah titiknya 2 (seharusnya 1).",
         "Gambar E keliru karena isiannya arsir (seharusnya penuh)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran.",
+      "fastTrick": "Kunci pola (Penalaran Matriks): Setiap baris mempertahankan bentuk sama (star), kolom memutar +90°, arsiran & titik mengikuti s… → langsung cocokkan ke opsi C.",
+      "deepExplanation": "Setiap baris mempertahankan bentuk sama (star), kolom memutar +90°, arsiran & titik mengikuti siklus baris+kolom. Jadi pada Gambar C, kombinasi akhir harus memiliki sudut 150° dengan 1 titik; opsi lain gugur karena salah satu atributnya meleset.\n\nGambar yang memenuhi aturan transformasi tersebut adalah C.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PMAT-P04-07",
@@ -97,7 +121,11 @@
         "Gambar D keliru karena sudut rotasinya 180° (seharusnya 90°).",
         "Gambar E keliru karena bentuknya belah ketupat (seharusnya bintang)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran.",
+      "fastTrick": "Kunci pola (Penalaran Matriks): Setiap baris mempertahankan bentuk sama (star), kolom memutar +45°, arsiran & titik mengikuti s… → langsung cocokkan ke opsi C.",
+      "deepExplanation": "Setiap baris mempertahankan bentuk sama (star), kolom memutar +45°, arsiran & titik mengikuti siklus baris+kolom. Jadi pada Gambar C, kombinasi akhir harus memiliki sudut 90° dengan 1 titik; opsi lain gugur karena salah satu atributnya meleset.\n\nGambar yang memenuhi aturan transformasi tersebut adalah C.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PMAT-P04-08",
@@ -111,7 +139,11 @@
         "Gambar D keliru karena jumlah titiknya 2 (seharusnya 1).",
         "Gambar E keliru karena isiannya arsir (seharusnya penuh)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran.",
+      "fastTrick": "Kunci pola (Penalaran Matriks): Setiap baris mempertahankan bentuk sama (star), kolom memutar +45°, arsiran & titik mengikuti s… → langsung cocokkan ke opsi A.",
+      "deepExplanation": "Setiap baris mempertahankan bentuk sama (star), kolom memutar +45°, arsiran & titik mengikuti siklus baris+kolom. Jadi pada Gambar A, kombinasi akhir harus memiliki sudut 120° dengan 1 titik; opsi lain gugur karena salah satu atributnya meleset.\n\nGambar yang memenuhi aturan transformasi tersebut adalah A.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PMAT-P04-09",
@@ -125,7 +157,11 @@
         "Gambar D keliru karena sudut rotasinya 330° (seharusnya 240°).",
         "Gambar E tepat: memenuhi keempat aturan sekaligus (rotasi 240°, 1 titik)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran.",
+      "fastTrick": "Kunci pola (Penalaran Matriks): Setiap baris mempertahankan bentuk sama (square), kolom memutar +90°, arsiran & titik mengikuti… → langsung cocokkan ke opsi E.",
+      "deepExplanation": "Setiap baris mempertahankan bentuk sama (square), kolom memutar +90°, arsiran & titik mengikuti siklus baris+kolom. Jadi pada Gambar E, kombinasi akhir harus memiliki sudut 240° dengan 1 titik; opsi lain gugur karena salah satu atributnya meleset.\n\nGambar yang memenuhi aturan transformasi tersebut adalah E.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-PMAT-P04-10",
@@ -139,7 +175,11 @@
         "Gambar D keliru karena bentuknya belah ketupat (seharusnya segilima).",
         "Gambar E tepat: memenuhi keempat aturan sekaligus (rotasi 180°, 1 titik)."
       ],
-      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran."
+      "tip": "Trik cepat figural (<30 dtk): jangan cek semua atribut sekaligus. Urutkan dari yang paling mudah membedakan opsi — biasanya arah garis penanda rotasi dulu, baru jumlah titik, lalu arsiran.",
+      "fastTrick": "Kunci pola (Penalaran Matriks): Setiap baris mempertahankan bentuk sama (pent), kolom memutar +45°, arsiran & titik mengikuti s… → langsung cocokkan ke opsi E.",
+      "deepExplanation": "Setiap baris mempertahankan bentuk sama (pent), kolom memutar +45°, arsiran & titik mengikuti siklus baris+kolom. Jadi pada Gambar E, kombinasi akhir harus memiliki sudut 180° dengan 1 titik; opsi lain gugur karena salah satu atributnya meleset.\n\nGambar yang memenuhi aturan transformasi tersebut adalah E.",
+      "commonTrap": "Hanya melihat kesamaan bentuk/warna tanpa memverifikasi arah rotasi, pencerminan, atau jumlah elemennya.",
+      "reviewTier": "curated"
     }
   ]
 }

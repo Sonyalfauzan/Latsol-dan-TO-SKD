@@ -13,7 +13,11 @@
         "Opsi D kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
         "Opsi E kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas."
       ],
-      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup."
+      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup.",
+      "fastTrick": "Uji terpisah: (1) \"Selisih bola biru dan merah adalah 76 buah.\" vs (2) \"Jumlah bola merah merupakan bilangan genap.\". Hasil kecukupan: (1) saja cukup, (2) saja tidak cukup (kunci A).",
+      "deepExplanation": "Pernyataan (1) bersama rasio 2:6 menentukan faktor pengali tunggal k = 19, sehingga bola merah = 38. Pernyataan (2) menyisakan tak hingga banyak kemungkinan.\n\nRingkasan pernyataan:\n- (1) Selisih bola biru dan merah adalah 76 buah.\n- (2) Jumlah bola merah merupakan bilangan genap.\n\nKesimpulan (A): Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-KDPR-P15-02",
@@ -27,7 +31,11 @@
         "Opsi D kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
         "Opsi E kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas."
       ],
-      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup."
+      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup.",
+      "fastTrick": "Uji terpisah: (1) \"Raka lebih muda atau lebih tua dibanding Dina.\" vs (2) \"Jumlah usia mereka berdua saat ini 180 tahun.\". Hasil kecukupan: (2) saja cukup, (1) saja tidak cukup (kunci B).",
+      "deepExplanation": "Pernyataan (1) tidak memberi angka apa pun. Pernyataan (2) memberi (3+6)k = 180 sehingga k = 20 dan usia Raka = 60 tahun.\n\nRingkasan pernyataan:\n- (1) Raka lebih muda atau lebih tua dibanding Dina.\n- (2) Jumlah usia mereka berdua saat ini 180 tahun.\n\nKesimpulan (B): Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-KDPR-P15-03",
@@ -41,7 +49,11 @@
         "Opsi D kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
         "Opsi E kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas."
       ],
-      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup."
+      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup.",
+      "fastTrick": "Uji terpisah: (1) \"Rasio pegawai tetap dan kontrak adalah 4 : 6.\" vs (2) \"Total seluruh pegawai di divisi tersebut adalah 210 orang.\". Hasil kecukupan: harus digabung (1) dan (2) bersama-sama (kunci C).",
+      "deepExplanation": "Pernyataan (1) hanya memberi rasio, (2) hanya memberi total. Digabungkan: 210 / (4+6) = 21, sehingga pegawai tetap = 84 orang.\n\nRingkasan pernyataan:\n- (1) Rasio pegawai tetap dan kontrak adalah 4 : 6.\n- (2) Total seluruh pegawai di divisi tersebut adalah 210 orang.\n\nKesimpulan (C): DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-KDPR-P15-04",
@@ -55,7 +67,11 @@
         "Opsi D tepat: Dari (1): x = (5/6) × 66 = 55. Dari (2): x = (5/(5+6)) × 121 = 55. Keduanya masing-masing cukup.",
         "Opsi E kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas."
       ],
-      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup."
+      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup.",
+      "fastTrick": "Uji terpisah: (1) \"Nilai y = 66.\" vs (2) \"Nilai x + y = 121.\". Hasil kecukupan: masing-masing (1) atau (2) cukup sendiri (kunci D).",
+      "deepExplanation": "Dari (1): x = (5/6) × 66 = 55. Dari (2): x = (5/(5+6)) × 121 = 55. Keduanya masing-masing cukup.\n\nRingkasan pernyataan:\n- (1) Nilai y = 66.\n- (2) Nilai x + y = 121.\n\nKesimpulan (D): Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-KDPR-P15-05",
@@ -69,7 +85,11 @@
         "Opsi D kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
         "Opsi E tepat: Kedua pernyataan tidak memberikan nilai pasti panjang maupun lebar P dan Q sehingga rasio luas tidak dapat dihitung."
       ],
-      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup."
+      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup.",
+      "fastTrick": "Uji terpisah: (1) \"Panjang P adalah 9 cm lebih panjang dari panjang Q.\" vs (2) \"Lebar Q lebih dari 7 cm.\". Hasil kecukupan: digabung pun belum cukup (kunci E).",
+      "deepExplanation": "Kedua pernyataan tidak memberikan nilai pasti panjang maupun lebar P dan Q sehingga rasio luas tidak dapat dihitung.\n\nRingkasan pernyataan:\n- (1) Panjang P adalah 9 cm lebih panjang dari panjang Q.\n- (2) Lebar Q lebih dari 7 cm.\n\nKesimpulan (E): Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-KDPR-P15-06",
@@ -83,7 +103,11 @@
         "Opsi D kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
         "Opsi E kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas."
       ],
-      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup."
+      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup.",
+      "fastTrick": "Uji terpisah: (1) \"Selisih bola biru dan merah adalah 65 buah.\" vs (2) \"Jumlah bola merah merupakan bilangan genap.\". Hasil kecukupan: (1) saja cukup, (2) saja tidak cukup (kunci A).",
+      "deepExplanation": "Pernyataan (1) bersama rasio 2:7 menentukan faktor pengali tunggal k = 13, sehingga bola merah = 26. Pernyataan (2) menyisakan tak hingga banyak kemungkinan.\n\nRingkasan pernyataan:\n- (1) Selisih bola biru dan merah adalah 65 buah.\n- (2) Jumlah bola merah merupakan bilangan genap.\n\nKesimpulan (A): Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-KDPR-P15-07",
@@ -97,7 +121,11 @@
         "Opsi D kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
         "Opsi E kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas."
       ],
-      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup."
+      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup.",
+      "fastTrick": "Uji terpisah: (1) \"Raka lebih muda atau lebih tua dibanding Dina.\" vs (2) \"Jumlah usia mereka berdua saat ini 140 tahun.\". Hasil kecukupan: (2) saja cukup, (1) saja tidak cukup (kunci B).",
+      "deepExplanation": "Pernyataan (1) tidak memberi angka apa pun. Pernyataan (2) memberi (3+7)k = 140 sehingga k = 14 dan usia Raka = 42 tahun.\n\nRingkasan pernyataan:\n- (1) Raka lebih muda atau lebih tua dibanding Dina.\n- (2) Jumlah usia mereka berdua saat ini 140 tahun.\n\nKesimpulan (B): Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-KDPR-P15-08",
@@ -111,7 +139,11 @@
         "Opsi D kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
         "Opsi E kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas."
       ],
-      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup."
+      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup.",
+      "fastTrick": "Uji terpisah: (1) \"Rasio pegawai tetap dan kontrak adalah 4 : 7.\" vs (2) \"Total seluruh pegawai di divisi tersebut adalah 165 orang.\". Hasil kecukupan: harus digabung (1) dan (2) bersama-sama (kunci C).",
+      "deepExplanation": "Pernyataan (1) hanya memberi rasio, (2) hanya memberi total. Digabungkan: 165 / (4+7) = 15, sehingga pegawai tetap = 60 orang.\n\nRingkasan pernyataan:\n- (1) Rasio pegawai tetap dan kontrak adalah 4 : 7.\n- (2) Total seluruh pegawai di divisi tersebut adalah 165 orang.\n\nKesimpulan (C): DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-KDPR-P15-09",
@@ -125,7 +157,11 @@
         "Opsi D tepat: Dari (1): x = (5/7) × 112 = 80. Dari (2): x = (5/(5+7)) × 192 = 80. Keduanya masing-masing cukup.",
         "Opsi E kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas."
       ],
-      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup."
+      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup.",
+      "fastTrick": "Uji terpisah: (1) \"Nilai y = 112.\" vs (2) \"Nilai x + y = 192.\". Hasil kecukupan: masing-masing (1) atau (2) cukup sendiri (kunci D).",
+      "deepExplanation": "Dari (1): x = (5/7) × 112 = 80. Dari (2): x = (5/(5+7)) × 192 = 80. Keduanya masing-masing cukup.\n\nRingkasan pernyataan:\n- (1) Nilai y = 112.\n- (2) Nilai x + y = 192.\n\nKesimpulan (D): Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-KDPR-P15-10",
@@ -139,7 +175,11 @@
         "Opsi D kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
         "Opsi E tepat: Kedua pernyataan tidak memberikan nilai pasti panjang maupun lebar P dan Q sehingga rasio luas tidak dapat dihitung."
       ],
-      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup."
+      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup.",
+      "fastTrick": "Uji terpisah: (1) \"Panjang P adalah 9 cm lebih panjang dari panjang Q.\" vs (2) \"Lebar Q lebih dari 7 cm.\". Hasil kecukupan: digabung pun belum cukup (kunci E).",
+      "deepExplanation": "Kedua pernyataan tidak memberikan nilai pasti panjang maupun lebar P dan Q sehingga rasio luas tidak dapat dihitung.\n\nRingkasan pernyataan:\n- (1) Panjang P adalah 9 cm lebih panjang dari panjang Q.\n- (2) Lebar Q lebih dari 7 cm.\n\nKesimpulan (E): Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     }
   ]
 }

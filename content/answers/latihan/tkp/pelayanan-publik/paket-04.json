@@ -20,7 +20,11 @@
         "Hak warga dihormati, dan urusannya selesai hari itu.",
         "Meminta izin untuk hal yang jelas menjadi hak warga."
       ],
-      "tip": "Selama loket belum tutup, warga berhak dilayani penuh."
+      "tip": "Selama loket belum tutup, warga berhak dilayani penuh.",
+      "fastTrick": "Indikator **Pelayanan Publik**: pilih tindakan paling tuntas & sesuai prosedur → **D (5)** (*Menerima warga itu dan memeriksa berkasnya sampai selesai karena loke…*), kalahkan **B (4)**.",
+      "deepExplanation": "Situasi inti (Pelayanan Publik): Loket pelayanan kecamatan tutup pukul 15.\n- **D (5):** Menerima warga itu dan memeriksa berkasnya sampai selesai karena loket belum tutup.\n- **B (4):** Memeriksa kelengkapan berkas itu, lalu meminta warga mengambil hasilnya besok pagi. — sudah baik, namun belum setuntas **D**.\n- **E (3):** Menanyakan kepada koordinator apakah berkas itu masih boleh diterima hari ini. — cukup aman tetapi kurang proaktif.\n- **C (2):** Menjelaskan bahwa loket hampir tutup dan menyarankan warga datang besok pagi. — kurang tepat/terlalu pasif.\n- **A (1):** Ikut merapikan meja dan memberi tahu warga bahwa pelayanan hari ini sudah selesai. — paling bertentangan dengan nilai **Pelayanan Publik**.",
+      "commonTrap": "Runner-up **B (4)** (*Memeriksa kelengkapan berkas itu, lalu meminta warga mengambil h…*) sering mengecoh karena terdengar baik, padahal **D (5)** lebih tuntas. Hindari **A (1)** (*Ikut merapikan meja dan memberi tahu warga bahwa pelay…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-PEL-P04-02",
@@ -41,7 +45,11 @@
         "Anak terdaftar, tetapi meminta dokumen yang sebenarnya tidak diperlukan.",
         "Arahnya benar, tetapi pengecekan dan pendaftarannya belum dilakukan."
       ],
-      "tip": "Kalau aturan menyediakan jalan lain yang sah, pakai jalan itu."
+      "tip": "Kalau aturan menyediakan jalan lain yang sah, pakai jalan itu.",
+      "fastTrick": "Indikator **Pelayanan Publik**: pilih tindakan paling tuntas & sesuai prosedur → **B (5)** (*Mengecek NIK ibu itu melalui sistem kependudukan, lalu melanjutkan pe…*), kalahkan **E (4)**.",
+      "deepExplanation": "Situasi inti (Pelayanan Publik): Seorang ibu ingin mendaftarkan anaknya ke posyandu, tetapi kartu keluarganya tertinggal di rumah yang jauh.\n- **B (5):** Mengecek NIK ibu itu melalui sistem kependudukan, lalu melanjutkan pendaftaran anaknya.\n- **E (4):** Menjelaskan bahwa pendaftaran bisa memakai NIK dan meminta ibu itu menuliskannya. — sudah baik, namun belum setuntas **B**.\n- **D (3):** Mendaftarkan anak itu sementara, lalu meminta salinan kartu keluarga dikirim pekan depan. — cukup aman tetapi kurang proaktif.\n- **C (2):** Meminta ibu itu pulang mengambil kartu keluarga agar datanya lengkap dan benar. — kurang tepat/terlalu pasif.\n- **A (1):** Menolak pendaftaran karena kartu keluarga termasuk syarat yang biasanya dibawa warga. — paling bertentangan dengan nilai **Pelayanan Publik**.",
+      "commonTrap": "Runner-up **E (4)** (*Menjelaskan bahwa pendaftaran bisa memakai NIK dan meminta ibu i…*) sering mengecoh karena terdengar baik, padahal **B (5)** lebih tuntas. Hindari **A (1)** (*Menolak pendaftaran karena kartu keluarga termasuk sya…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-PEL-P04-03",
@@ -62,7 +70,11 @@
         "Jalurnya resmi, tetapi pengecekan yang bisa dilakukan saat itu dilewatkan.",
         "Warga dilempar ke pihak lain sebelum dicek."
       ],
-      "tip": "Urusan uang: cocokkan dulu dengan data, lalu jalankan mekanisme yang benar."
+      "tip": "Urusan uang: cocokkan dulu dengan data, lalu jalankan mekanisme yang benar.",
+      "fastTrick": "Indikator **Pelayanan Publik**: pilih tindakan paling tuntas & sesuai prosedur → **E (5)** (*Menyarankan warga menghubungi banknya sendiri karena pemotongan ganda…*), kalahkan **A (4)**.",
+      "deepExplanation": "Situasi inti (Pelayanan Publik): Seorang warga mengadu kepada Fajar bahwa tagihan pajak bumi dan bangunannya terpotong dua kali melalui bank.\n- **E (5):** Menyarankan warga menghubungi banknya sendiri karena pemotongan ganda terjadi di sana.\n- **A (4):** Meneruskan kedua bukti transfer ke bagian keuangan, lalu meminta warga menunggu kabar. — sudah baik, namun belum setuntas **E**.\n- **D (3):** Meminta warga mengajukan surat permohonan pengembalian tertulis disertai kedua bukti transfer itu. — cukup aman tetapi kurang proaktif.\n- **C (2):** Mencocokkan kedua bukti dengan riwayat pembayaran di sistem, lalu menjelaskan mekanisme pengembaliannya. — kurang tepat/terlalu pasif.\n- **B (1):** Mengembalikan kelebihan bayar dari uang setoran hari itu agar warga puas. — paling bertentangan dengan nilai **Pelayanan Publik**.",
+      "commonTrap": "Runner-up **A (4)** (*Meneruskan kedua bukti transfer ke bagian keuangan, lalu meminta…*) sering mengecoh karena terdengar baik, padahal **E (5)** lebih tuntas. Hindari **B (1)** (*Mengembalikan kelebihan bayar dari uang setoran hari i…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-PEL-P04-04",
@@ -83,7 +95,11 @@
         "Warga harus mengulang proses padahal kesalahan dari kantor.",
         "Membiarkan dokumen resmi tetap salah."
       ],
-      "tip": "Perbaiki bagian yang salah saja, cepat dan tepat sasaran."
+      "tip": "Perbaiki bagian yang salah saja, cepat dan tepat sasaran.",
+      "fastTrick": "Indikator **Pelayanan Publik**: pilih tindakan paling tuntas & sesuai prosedur → **C (5)** (*Memperbaiki halaman alamat yang salah ketik dan memproses penggantian…*), kalahkan **B (4)**.",
+      "deepExplanation": "Situasi inti (Pelayanan Publik): Seorang pelaku usaha menerima kembali dokumen izin usahanya dari loket Gita.\n- **C (5):** Memperbaiki halaman alamat yang salah ketik dan memproses penggantiannya hari itu.\n- **B (4):** Menyampaikan permintaan maaf, mencatat kesalahan itu, dan berjanji mengabari setelah diperbaiki. — sudah baik, namun belum setuntas **C**.\n- **A (3):** Mengulang penerbitan seluruh dokumen agar semua halaman tercetak dalam satu waktu. — cukup aman tetapi kurang proaktif.\n- **D (2):** Meminta warga mengajukan permohonan perbaikan baru melalui alur pengajuan biasa dari awal. — kurang tepat/terlalu pasif.\n- **E (1):** Menyarankan warga memakai dokumen itu dulu karena salahnya hanya pada alamat. — paling bertentangan dengan nilai **Pelayanan Publik**.",
+      "commonTrap": "Runner-up **B (4)** (*Menyampaikan permintaan maaf, mencatat kesalahan itu, dan berjan…*) sering mengecoh karena terdengar baik, padahal **C (5)** lebih tuntas. Hindari **E (1)** (*Menyarankan warga memakai dokumen itu dulu karena sala…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-PEL-P04-05",
@@ -104,7 +120,11 @@
         "Hanya meredam akibat, penyebabnya tidak disentuh.",
         "Membiarkan masalah yang menjadi tugasnya sendiri."
       ],
-      "tip": "Kalau penyebab masalah ada dalam wewenangmu, perbaiki sendiri sekarang."
+      "tip": "Kalau penyebab masalah ada dalam wewenangmu, perbaiki sendiri sekarang.",
+      "fastTrick": "Indikator **Pelayanan Publik**: pilih tindakan paling tuntas & sesuai prosedur → **A (5)** (*Mengganti papan penunjuk itu hari ini agar mengarah ke ruangan di lan…*), kalahkan **C (4)**.",
+      "deepExplanation": "Situasi inti (Pelayanan Publik): Kantor pelayanan Hasan baru pindah ke lantai dua.\n- **A (5):** Mengganti papan penunjuk itu hari ini agar mengarah ke ruangan di lantai dua.\n- **C (4):** Mengantar warga yang tersesat ke lantai dua satu per satu sepanjang hari itu. — sudah baik, namun belum setuntas **A**.\n- **B (3):** Melaporkan papan penunjuk yang keliru itu kepada atasannya agar segera diganti. — cukup aman tetapi kurang proaktif.\n- **D (2):** Meminta petugas loket memaklumi warga yang datang terlambat karena salah ruangan. — kurang tepat/terlalu pasif.\n- **E (1):** Membiarkan papan itu karena warga bisa bertanya kepada petugas keamanan di pintu. — paling bertentangan dengan nilai **Pelayanan Publik**.",
+      "commonTrap": "Runner-up **C (4)** (*Mengantar warga yang tersesat ke lantai dua satu per satu sepanj…*) sering mengecoh karena terdengar baik, padahal **A (5)** lebih tuntas. Hindari **E (1)** (*Membiarkan papan itu karena warga bisa bertanya kepada…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-PEL-P04-06",
@@ -125,7 +145,11 @@
         "Warga terus dirugikan padahal aturannya sudah berubah.",
         "Sampai ke pemilik wewenang, tetapi tanpa dasar aturan yang memperkuat."
       ],
-      "tip": "Bukan wewenangmu: laporkan ke pemilik wewenang dengan dasar aturan dan usulan perbaikan."
+      "tip": "Bukan wewenangmu: laporkan ke pemilik wewenang dengan dasar aturan dan usulan perbaikan.",
+      "fastTrick": "Indikator **Pelayanan Publik**: pilih tindakan paling tuntas & sesuai prosedur → **A (5)** (*Melaporkan ke kepala dinas disertai dasar peraturan baru dan usulan p…*), kalahkan **E (4)**.",
+      "deepExplanation": "Situasi inti (Pelayanan Publik): Formulir pendaftaran bantuan sekolah di loket Intan masih mewajibkan meterai.\n- **A (5):** Melaporkan ke kepala dinas disertai dasar peraturan baru dan usulan perubahan formulir.\n- **E (4):** Menyampaikan keluhan warga tentang meterai itu kepada kepala dinas melalui atasan langsungnya. — sudah baik, namun belum setuntas **A**.\n- **C (3):** Mengumpulkan keluhan warga soal meterai untuk dibahas dalam rapat evaluasi bulanan. — cukup aman tetapi kurang proaktif.\n- **D (2):** Tetap meminta meterai karena formulir yang berlaku masih mencantumkan kewajiban itu. — kurang tepat/terlalu pasif.\n- **B (1):** Mencoret sendiri kolom meterai di seluruh formulir tanpa sepengetahuan kepala dinas. — paling bertentangan dengan nilai **Pelayanan Publik**.",
+      "commonTrap": "Runner-up **E (4)** (*Menyampaikan keluhan warga tentang meterai itu kepada kepala din…*) sering mengecoh karena terdengar baik, padahal **A (5)** lebih tuntas. Hindari **B (1)** (*Mencoret sendiri kolom meterai di seluruh formulir tan…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-PEL-P04-07",
@@ -146,7 +170,11 @@
         "Melapor, tetapi pemberian atas layanan tetap diterima.",
         "Pemberian ditolak, dan petani itu tetap merasa dihargai."
       ],
-      "tip": "Pemberian atas pelayanan ditolak dengan sopan, sambil dijelaskan bahwa melayani adalah kewajiban."
+      "tip": "Pemberian atas pelayanan ditolak dengan sopan, sambil dijelaskan bahwa melayani adalah kewajiban.",
+      "fastTrick": "Indikator **Pelayanan Publik**: pilih tindakan paling tuntas & sesuai prosedur → **E (5)** (*Menolak mangga itu dengan sopan dan menjelaskan bahwa melayani warga…*), kalahkan **C (4)**.",
+      "deepExplanation": "Situasi inti (Pelayanan Publik): Joko membantu seorang petani mengurus surat keterangan usaha tani.\n- **E (5):** Menolak mangga itu dengan sopan dan menjelaskan bahwa melayani warga adalah kewajibannya.\n- **C (4):** Menolak pemberian itu dan menjelaskan bahwa petugas dilarang menerima hadiah dari warga. — sudah baik, namun belum setuntas **E**.\n- **B (3):** Menyarankan mangga itu dibagikan kepada warga lain yang sedang menunggu di ruang tunggu. — cukup aman tetapi kurang proaktif.\n- **D (2):** Menerima mangga itu agar petani tidak tersinggung, lalu melaporkannya kepada atasan. — kurang tepat/terlalu pasif.\n- **A (1):** Mengambil mangga itu dan membaginya dengan rekan kerja di ruang pelayanan. — paling bertentangan dengan nilai **Pelayanan Publik**.",
+      "commonTrap": "Runner-up **C (4)** (*Menolak pemberian itu dan menjelaskan bahwa petugas dilarang men…*) sering mengecoh karena terdengar baik, padahal **E (5)** lebih tuntas. Hindari **A (1)** (*Mengambil mangga itu dan membaginya dengan rekan kerja…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-PEL-P04-08",
@@ -167,7 +195,11 @@
         "Pelayanan setara, tanpa melihat penampilan.",
         "Sikapnya benar, tetapi bapak itu belum dilayani."
       ],
-      "tip": "Setiap warga dilayani setara: ambil nomor antrean dan layani seperti yang lain."
+      "tip": "Setiap warga dilayani setara: ambil nomor antrean dan layani seperti yang lain.",
+      "fastTrick": "Indikator **Pelayanan Publik**: pilih tindakan paling tuntas & sesuai prosedur → **C (5)** (*Meminta bapak itu kembali besok saat ruang tunggu tidak terlalu ramai.*), kalahkan **B (4)**.",
+      "deepExplanation": "Situasi inti (Pelayanan Publik): Seorang pemulung datang ke loket Kirana untuk mengurus kartu identitas anak.\n- **C (5):** Meminta bapak itu kembali besok saat ruang tunggu tidak terlalu ramai.\n- **B (4):** Mengikuti saran rekannya dan berjanji memanggil bapak itu ketika gilirannya tiba. — sudah baik, namun belum setuntas **C**.\n- **A (3):** Melayani bapak itu di meja samping agar tidak perlu ikut menunggu di ruang tunggu. — cukup aman tetapi kurang proaktif.\n- **D (2):** Mempersilakan bapak itu mengambil nomor antrean dan menunggu di dalam seperti warga lain. — kurang tepat/terlalu pasif.\n- **E (1):** Menjelaskan kepada rekannya bahwa semua warga berhak menunggu di dalam ruangan. — paling bertentangan dengan nilai **Pelayanan Publik**.",
+      "commonTrap": "Runner-up **B (4)** (*Mengikuti saran rekannya dan berjanji memanggil bapak itu ketika…*) sering mengecoh karena terdengar baik, padahal **C (5)** lebih tuntas. Hindari **E (1)** (*Menjelaskan kepada rekannya bahwa semua warga berhak m…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-PEL-P04-09",
@@ -188,7 +220,11 @@
         "Warga mendapat jawaban, dan keluhannya ditindaklanjuti.",
         "Menutupi keluhan, bukan menanganinya."
       ],
-      "tip": "Keluhan di ruang publik: jawab di sana dengan informasi nyata, lalu teruskan ke bagian terkait."
+      "tip": "Keluhan di ruang publik: jawab di sana dengan informasi nyata, lalu teruskan ke bagian terkait.",
+      "fastTrick": "Indikator **Pelayanan Publik**: pilih tindakan paling tuntas & sesuai prosedur → **D (5)** (*Membalas komentar itu dengan jadwal terbaru dan meneruskan keluhannya…*), kalahkan **A (4)**.",
+      "deepExplanation": "Situasi inti (Pelayanan Publik): Lukman mengelola akun media sosial puskesmas.\n- **D (5):** Membalas komentar itu dengan jadwal terbaru dan meneruskan keluhannya ke bagian pendaftaran.\n- **A (4):** Menuliskan balasan berisi permintaan maaf dan janji bahwa keluhannya akan ditindaklanjuti. — sudah baik, namun belum setuntas **D**.\n- **B (3):** Meneruskan keluhan itu ke bagian pendaftaran agar segera dievaluasi secara internal oleh mereka. — cukup aman tetapi kurang proaktif.\n- **C (2):** Meminta pemberi komentar mengirim pesan pribadi agar keluhannya ditangani lebih lanjut. — kurang tepat/terlalu pasif.\n- **E (1):** Menyembunyikan komentar itu agar tidak semakin banyak warga yang ikut berkomentar. — paling bertentangan dengan nilai **Pelayanan Publik**.",
+      "commonTrap": "Runner-up **A (4)** (*Menuliskan balasan berisi permintaan maaf dan janji bahwa keluha…*) sering mengecoh karena terdengar baik, padahal **D (5)** lebih tuntas. Hindari **E (1)** (*Menyembunyikan komentar itu agar tidak semakin banyak…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-PEL-P04-10",
@@ -209,7 +245,11 @@
         "Kesulitan dibebankan kepada warga dan keluarganya.",
         "Urusan selesai, dan petani itu siap mendaftar sendiri bulan depan."
       ],
-      "tip": "Dampingi sampai selesai, sambil membiarkan warga mengerjakan sendiri tahap yang ia mampu."
+      "tip": "Dampingi sampai selesai, sambil membiarkan warga mengerjakan sendiri tahap yang ia mampu.",
+      "fastTrick": "Indikator **Pelayanan Publik**: pilih tindakan paling tuntas & sesuai prosedur → **E (5)** (*Mendampingi petani itu mengisi data sampai selesai sambil menjelaskan…*), kalahkan **A (4)**.",
+      "deepExplanation": "Situasi inti (Pelayanan Publik): Mega bertugas di balai penyuluhan pertanian yang kini memakai tablet untuk pendaftaran kartu tani.\n- **E (5):** Mendampingi petani itu mengisi data sampai selesai sambil menjelaskan setiap tahapnya.\n- **A (4):** Mengisikan seluruh data petani itu ke tablet agar pendaftarannya cepat selesai. — sudah baik, namun belum setuntas **E**.\n- **C (3):** Mencontohkan pengisian satu kali, lalu meminta petani itu mencoba kembali sendiri. — cukup aman tetapi kurang proaktif.\n- **B (2):** Memberikan lembar panduan bergambar agar petani itu bisa belajar mengisinya di rumah. — kurang tepat/terlalu pasif.\n- **D (1):** Menyarankan petani itu datang lagi bersama anaknya yang lebih paham teknologi. — paling bertentangan dengan nilai **Pelayanan Publik**.",
+      "commonTrap": "Runner-up **A (4)** (*Mengisikan seluruh data petani itu ke tablet agar pendaftarannya…*) sering mengecoh karena terdengar baik, padahal **E (5)** lebih tuntas. Hindari **D (1)** (*Menyarankan petani itu datang lagi bersama anaknya yan…*).",
+      "reviewTier": "curated"
     }
   ]
 }

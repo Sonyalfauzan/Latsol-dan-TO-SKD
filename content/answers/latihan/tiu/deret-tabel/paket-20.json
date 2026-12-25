@@ -13,7 +13,11 @@
         "Opsi D (49) keliru — hasil ini meleset dari nilai yang tepat (52).",
         "Opsi E (54) keliru — hasil ini meleset dari nilai yang tepat (52)."
       ],
-      "tip": "Trik deret tabel: bandingkan dulu arah baris (kiri→kanan) dan kolom (atas→bawah). Uji operasi sederhana (tambah, kali, kuadrat) pada baris 1 dan langsung verifikasi di baris 2."
+      "tip": "Trik deret tabel: bandingkan dulu arah baris (kiri→kanan) dan kolom (atas→bawah). Uji operasi sederhana (tambah, kali, kuadrat) pada baris 1 dan langsung verifikasi di baris 2.",
+      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Deret Tabel) lalu cocokkan langsung ke **A** (*52*).",
+      "deepExplanation": "Pola tiap baris: kolom 3 = (kolom 1 + kolom 2) × 4. Maka baris 3: (5 + 8) × 4 = 52.\n\nCatatan opsi:\n- A: Opsi A (52) tepat karena sesuai perhitungan.\n- B: Opsi B (46) keliru — hasil ini meleset dari nilai yang tepat (52).\n- C: Opsi C (57) keliru — hasil ini meleset dari nilai yang tepat (52).\n- D: Opsi D (49) keliru — hasil ini meleset dari nilai yang tepat (52).\n- E: Opsi E (54) keliru — hasil ini meleset dari nilai yang tepat (52).\n\nKunci jawaban paling tepat (A): 52",
+      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**A**: Opsi A (52) tepat karena sesuai perhitungan.).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-DTBL-P20-02",
@@ -27,7 +31,11 @@
         "Opsi D (30) keliru — hasil ini meleset dari nilai yang tepat (25).",
         "Opsi E (22) keliru — hasil ini meleset dari nilai yang tepat (25)."
       ],
-      "tip": "Trik deret tabel: bandingkan dulu arah baris (kiri→kanan) dan kolom (atas→bawah). Uji operasi sederhana (tambah, kali, kuadrat) pada baris 1 dan langsung verifikasi di baris 2."
+      "tip": "Trik deret tabel: bandingkan dulu arah baris (kiri→kanan) dan kolom (atas→bawah). Uji operasi sederhana (tambah, kali, kuadrat) pada baris 1 dan langsung verifikasi di baris 2.",
+      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Deret Tabel) lalu cocokkan langsung ke **B** (*25*).",
+      "deepExplanation": "Ke kanan selalu +4 dan ke bawah selalu +6. Dari 21 ditambah 4 diperoleh 25.\n\nCatatan opsi:\n- A: Opsi A (19) keliru — hasil ini meleset dari nilai yang tepat (25).\n- B: Opsi B (25) tepat karena sesuai perhitungan.\n- C: Opsi C (27) keliru — hasil ini meleset dari nilai yang tepat (25).\n- D: Opsi D (30) keliru — hasil ini meleset dari nilai yang tepat (25).\n- E: Opsi E (22) keliru — hasil ini meleset dari nilai yang tepat (25).\n\nKunci jawaban paling tepat (B): 25",
+      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**B**: Opsi B (25) tepat karena sesuai perhitungan.).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-DTBL-P20-03",
@@ -41,7 +49,11 @@
         "Opsi D (45) keliru — hasil ini meleset dari nilai yang tepat (43).",
         "Opsi E (37) keliru — hasil ini meleset dari nilai yang tepat (43)."
       ],
-      "tip": "Trik deret tabel: bandingkan dulu arah baris (kiri→kanan) dan kolom (atas→bawah). Uji operasi sederhana (tambah, kali, kuadrat) pada baris 1 dan langsung verifikasi di baris 2."
+      "tip": "Trik deret tabel: bandingkan dulu arah baris (kiri→kanan) dan kolom (atas→bawah). Uji operasi sederhana (tambah, kali, kuadrat) pada baris 1 dan langsung verifikasi di baris 2.",
+      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Deret Tabel) lalu cocokkan langsung ke **A** (*43*).",
+      "deepExplanation": "Pola tiap baris: kolom 3 = (kolom 1 × kolom 2) + 3. Cek baris 1: (6×2)+3=15. Maka baris 3: (10×4)+3 = 43.\n\nCatatan opsi:\n- A: Opsi A (43) tepat karena sesuai perhitungan.\n- B: Opsi B (48) keliru — hasil ini meleset dari nilai yang tepat (43).\n- C: Opsi C (40) keliru — hasil ini meleset dari nilai yang tepat (43).\n- D: Opsi D (45) keliru — hasil ini meleset dari nilai yang tepat (43).\n- E: Opsi E (37) keliru — hasil ini meleset dari nilai yang tepat (43).\n\nKunci jawaban paling tepat (A): 43",
+      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**A**: Opsi A (43) tepat karena sesuai perhitungan.).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-DTBL-P20-04",
@@ -55,7 +67,11 @@
         "Opsi D (90) keliru — hasil ini meleset dari nilai yang tepat (88).",
         "Opsi E (85) keliru — hasil ini meleset dari nilai yang tepat (88)."
       ],
-      "tip": "Trik deret tabel: bandingkan dulu arah baris (kiri→kanan) dan kolom (atas→bawah). Uji operasi sederhana (tambah, kali, kuadrat) pada baris 1 dan langsung verifikasi di baris 2."
+      "tip": "Trik deret tabel: bandingkan dulu arah baris (kiri→kanan) dan kolom (atas→bawah). Uji operasi sederhana (tambah, kali, kuadrat) pada baris 1 dan langsung verifikasi di baris 2.",
+      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Deret Tabel) lalu cocokkan langsung ke **A** (*88*).",
+      "deepExplanation": "Pola tiap kolom: baris 3 = (baris 1)² + baris 2. Cek kolom 1: 7²+2=51. Kolom 3: 9²+7 = 88.\n\nCatatan opsi:\n- A: Opsi A (88) tepat karena sesuai perhitungan.\n- B: Opsi B (93) keliru — hasil ini meleset dari nilai yang tepat (88).\n- C: Opsi C (82) keliru — hasil ini meleset dari nilai yang tepat (88).\n- D: Opsi D (90) keliru — hasil ini meleset dari nilai yang tepat (88).\n- E: Opsi E (85) keliru — hasil ini meleset dari nilai yang tepat (88).\n\nKunci jawaban paling tepat (A): 88",
+      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**A**: Opsi A (88) tepat karena sesuai perhitungan.).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-DTBL-P20-05",
@@ -69,7 +85,11 @@
         "Opsi D (70) keliru — hasil ini meleset dari nilai yang tepat (68).",
         "Opsi E (62) keliru — hasil ini meleset dari nilai yang tepat (68)."
       ],
-      "tip": "Trik deret tabel: bandingkan dulu arah baris (kiri→kanan) dan kolom (atas→bawah). Uji operasi sederhana (tambah, kali, kuadrat) pada baris 1 dan langsung verifikasi di baris 2."
+      "tip": "Trik deret tabel: bandingkan dulu arah baris (kiri→kanan) dan kolom (atas→bawah). Uji operasi sederhana (tambah, kali, kuadrat) pada baris 1 dan langsung verifikasi di baris 2.",
+      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Deret Tabel) lalu cocokkan langsung ke **A** (*68*).",
+      "deepExplanation": "Pola tiap baris: kolom 3 = (kolom 1 + kolom 2) × 4. Maka baris 3: (9 + 8) × 4 = 68.\n\nCatatan opsi:\n- A: Opsi A (68) tepat karena sesuai perhitungan.\n- B: Opsi B (73) keliru — hasil ini meleset dari nilai yang tepat (68).\n- C: Opsi C (65) keliru — hasil ini meleset dari nilai yang tepat (68).\n- D: Opsi D (70) keliru — hasil ini meleset dari nilai yang tepat (68).\n- E: Opsi E (62) keliru — hasil ini meleset dari nilai yang tepat (68).\n\nKunci jawaban paling tepat (A): 68",
+      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**A**: Opsi A (68) tepat karena sesuai perhitungan.).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-DTBL-P20-06",
@@ -83,7 +103,11 @@
         "Opsi D (31) keliru — hasil ini meleset dari nilai yang tepat (29).",
         "Opsi E (34) keliru — hasil ini meleset dari nilai yang tepat (29)."
       ],
-      "tip": "Trik deret tabel: bandingkan dulu arah baris (kiri→kanan) dan kolom (atas→bawah). Uji operasi sederhana (tambah, kali, kuadrat) pada baris 1 dan langsung verifikasi di baris 2."
+      "tip": "Trik deret tabel: bandingkan dulu arah baris (kiri→kanan) dan kolom (atas→bawah). Uji operasi sederhana (tambah, kali, kuadrat) pada baris 1 dan langsung verifikasi di baris 2.",
+      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Deret Tabel) lalu cocokkan langsung ke **C** (*29*).",
+      "deepExplanation": "Ke kanan selalu +3 dan ke bawah selalu +7. Dari 26 ditambah 3 diperoleh 29.\n\nCatatan opsi:\n- A: Opsi A (26) keliru — hasil ini meleset dari nilai yang tepat (29).\n- B: Opsi B (23) keliru — hasil ini meleset dari nilai yang tepat (29).\n- C: Opsi C (29) tepat karena sesuai perhitungan.\n- D: Opsi D (31) keliru — hasil ini meleset dari nilai yang tepat (29).\n- E: Opsi E (34) keliru — hasil ini meleset dari nilai yang tepat (29).\n\nKunci jawaban paling tepat (C): 29",
+      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**C**: Opsi C (29) tepat karena sesuai perhitungan.).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-DTBL-P20-07",
@@ -97,7 +121,11 @@
         "Opsi D (59) tepat karena sesuai perhitungan.",
         "Opsi E (56) keliru — hasil ini meleset dari nilai yang tepat (59)."
       ],
-      "tip": "Trik deret tabel: bandingkan dulu arah baris (kiri→kanan) dan kolom (atas→bawah). Uji operasi sederhana (tambah, kali, kuadrat) pada baris 1 dan langsung verifikasi di baris 2."
+      "tip": "Trik deret tabel: bandingkan dulu arah baris (kiri→kanan) dan kolom (atas→bawah). Uji operasi sederhana (tambah, kali, kuadrat) pada baris 1 dan langsung verifikasi di baris 2.",
+      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Deret Tabel) lalu cocokkan langsung ke **D** (*59*).",
+      "deepExplanation": "Pola tiap baris: kolom 3 = (kolom 1 × kolom 2) + 3. Cek baris 1: (10×2)+3=23. Maka baris 3: (14×4)+3 = 59.\n\nCatatan opsi:\n- A: Opsi A (61) keliru — hasil ini meleset dari nilai yang tepat (59).\n- B: Opsi B (53) keliru — hasil ini meleset dari nilai yang tepat (59).\n- C: Opsi C (64) keliru — hasil ini meleset dari nilai yang tepat (59).\n- D: Opsi D (59) tepat karena sesuai perhitungan.\n- E: Opsi E (56) keliru — hasil ini meleset dari nilai yang tepat (59).\n\nKunci jawaban paling tepat (D): 59",
+      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**D**: Opsi D (59) tepat karena sesuai perhitungan.).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-DTBL-P20-08",
@@ -111,7 +139,11 @@
         "Opsi D (176) tepat karena sesuai perhitungan.",
         "Opsi E (170) keliru — hasil ini meleset dari nilai yang tepat (176)."
       ],
-      "tip": "Trik deret tabel: bandingkan dulu arah baris (kiri→kanan) dan kolom (atas→bawah). Uji operasi sederhana (tambah, kali, kuadrat) pada baris 1 dan langsung verifikasi di baris 2."
+      "tip": "Trik deret tabel: bandingkan dulu arah baris (kiri→kanan) dan kolom (atas→bawah). Uji operasi sederhana (tambah, kali, kuadrat) pada baris 1 dan langsung verifikasi di baris 2.",
+      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Deret Tabel) lalu cocokkan langsung ke **D** (*176*).",
+      "deepExplanation": "Pola tiap kolom: baris 3 = (baris 1)² + baris 2. Cek kolom 1: 11²+2=123. Kolom 3: 13²+7 = 176.\n\nCatatan opsi:\n- A: Opsi A (173) keliru — hasil ini meleset dari nilai yang tepat (176).\n- B: Opsi B (181) keliru — hasil ini meleset dari nilai yang tepat (176).\n- C: Opsi C (178) keliru — hasil ini meleset dari nilai yang tepat (176).\n- D: Opsi D (176) tepat karena sesuai perhitungan.\n- E: Opsi E (170) keliru — hasil ini meleset dari nilai yang tepat (176).\n\nKunci jawaban paling tepat (D): 176",
+      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**D**: Opsi D (176) tepat karena sesuai perhitungan.).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-DTBL-P20-09",
@@ -125,7 +157,11 @@
         "Opsi D (52) tepat karena sesuai perhitungan.",
         "Opsi E (49) keliru — hasil ini meleset dari nilai yang tepat (52)."
       ],
-      "tip": "Trik deret tabel: bandingkan dulu arah baris (kiri→kanan) dan kolom (atas→bawah). Uji operasi sederhana (tambah, kali, kuadrat) pada baris 1 dan langsung verifikasi di baris 2."
+      "tip": "Trik deret tabel: bandingkan dulu arah baris (kiri→kanan) dan kolom (atas→bawah). Uji operasi sederhana (tambah, kali, kuadrat) pada baris 1 dan langsung verifikasi di baris 2.",
+      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Deret Tabel) lalu cocokkan langsung ke **D** (*52*).",
+      "deepExplanation": "Pola tiap baris: kolom 3 = (kolom 1 + kolom 2) × 4. Maka baris 3: (4 + 9) × 4 = 52.\n\nCatatan opsi:\n- A: Opsi A (54) keliru — hasil ini meleset dari nilai yang tepat (52).\n- B: Opsi B (57) keliru — hasil ini meleset dari nilai yang tepat (52).\n- C: Opsi C (46) keliru — hasil ini meleset dari nilai yang tepat (52).\n- D: Opsi D (52) tepat karena sesuai perhitungan.\n- E: Opsi E (49) keliru — hasil ini meleset dari nilai yang tepat (52).\n\nKunci jawaban paling tepat (D): 52",
+      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**D**: Opsi D (52) tepat karena sesuai perhitungan.).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-DTBL-P20-10",
@@ -139,7 +175,11 @@
         "Opsi D (32) tepat karena sesuai perhitungan.",
         "Opsi E (29) keliru — hasil ini meleset dari nilai yang tepat (32)."
       ],
-      "tip": "Trik deret tabel: bandingkan dulu arah baris (kiri→kanan) dan kolom (atas→bawah). Uji operasi sederhana (tambah, kali, kuadrat) pada baris 1 dan langsung verifikasi di baris 2."
+      "tip": "Trik deret tabel: bandingkan dulu arah baris (kiri→kanan) dan kolom (atas→bawah). Uji operasi sederhana (tambah, kali, kuadrat) pada baris 1 dan langsung verifikasi di baris 2.",
+      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Deret Tabel) lalu cocokkan langsung ke **D** (*32*).",
+      "deepExplanation": "Ke kanan selalu +7 dan ke bawah selalu +7. Dari 25 ditambah 7 diperoleh 32.\n\nCatatan opsi:\n- A: Opsi A (34) keliru — hasil ini meleset dari nilai yang tepat (32).\n- B: Opsi B (26) keliru — hasil ini meleset dari nilai yang tepat (32).\n- C: Opsi C (37) keliru — hasil ini meleset dari nilai yang tepat (32).\n- D: Opsi D (32) tepat karena sesuai perhitungan.\n- E: Opsi E (29) keliru — hasil ini meleset dari nilai yang tepat (32).\n\nKunci jawaban paling tepat (D): 32",
+      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**D**: Opsi D (32) tepat karena sesuai perhitungan.).",
+      "reviewTier": "curated"
     }
   ]
 }

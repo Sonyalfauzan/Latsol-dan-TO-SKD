@@ -1512,3 +1512,59 @@ body {
 .btn-outline{background:transparent;color:var(--text,#0f172a);border:1px solid var(--border,#cbd5e1);border-radius:8px;cursor:pointer;font-weight:600}
 .btn-outline:hover{background:var(--surface-alt,#f8fafc)}
 .modal-wide{max-width:760px;width:95%}
+
+/* === Layered Review: Trik Cepat, Pembahasan Mendalam, Jebakan Umum (v5.2) === */
+.review-layer {
+  margin-top: 10px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border-left: 4px solid var(--border);
+  background: var(--surface-alt);
+}
+
+.review-layer h5 {
+  margin: 0 0 6px;
+  font-size: 13.5px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.review-layer p {
+  margin: 0;
+  white-space: pre-line;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.review-layer-fast {
+  border-left-color: #d97706;
+  background: #fffbeb;
+  color: #78350f;
+}
+
+.review-layer-deep {
+  border-left-color: #2563eb;
+  background: #eff6ff;
+  color: #1e3a8a;
+}
+
+.review-layer-trap {
+  border-left-color: #dc2626;
+  background: #fef2f2;
+  color: #7f1d1d;
+}
+
+[data-theme="dark"] .review-layer-fast {
+  background: rgba(217, 119, 6, 0.14);
+  color: #fde68a;
+}
+
+[data-theme="dark"] .review-layer-deep {
+  background: rgba(37, 99, 235, 0.15);
+  color: #bfdbfe;
+}
+
+[data-theme="dark"] .review-layer-trap {
+  background: rgba(220, 38, 38, 0.14);
+  color: #fecaca;
+}

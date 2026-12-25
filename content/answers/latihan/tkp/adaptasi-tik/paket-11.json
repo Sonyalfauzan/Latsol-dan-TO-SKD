@@ -20,7 +20,11 @@
         "Membebankan kepada pengguna.",
         "Lepas tangan."
       ],
-      "tip": "Ulasan buruk dengan keluhan sama: rangkum polanya untuk pengembang dan tanggapi pengguna."
+      "tip": "Ulasan buruk dengan keluhan sama: rangkum polanya untuk pengembang dan tanggapi pengguna.",
+      "fastTrick": "Indikator **Teknologi Informasi & Komunikasi**: pilih tindakan paling tuntas & sesuai prosedur → **B (5)** (*Merangkum pola keluhan untuk tim pengembang, lalu membalas ulasan pen…*), kalahkan **C (4)**.",
+      "deepExplanation": "Situasi inti (Teknologi Informasi & Komunikasi): Aplikasi layanan yang dikelola tim Lintang mendapat banyak ulasan bintang satu di toko aplikasi.\n- **B (5):** Merangkum pola keluhan untuk tim pengembang, lalu membalas ulasan pengguna dengan informasi perbaikannya.\n- **C (4):** Merangkum keluhan tentang aplikasi keluar sendiri, kemudian mengirimkannya kepada tim pengembang. — sudah baik, namun belum setuntas **B**.\n- **A (3):** Membalas setiap ulasan dengan permintaan maaf dan janji bahwa aplikasi akan segera diperbaiki. — cukup aman tetapi kurang proaktif.\n- **D (2):** Meminta pengguna menghapus lalu memasang ulang aplikasi setiap kali aplikasi keluar sendiri. — kurang tepat/terlalu pasif.\n- **E (1):** Mengabaikan ulasan itu karena pengembang aplikasi berada di dinas lain, bukan di timnya. — paling bertentangan dengan nilai **Teknologi Informasi & Komunikasi**.",
+      "commonTrap": "Runner-up **C (4)** (*Merangkum keluhan tentang aplikasi keluar sendiri, kemudian meng…*) sering mengecoh karena terdengar baik, padahal **B (5)** lebih tuntas. Hindari **E (1)** (*Mengabaikan ulasan itu karena pengembang aplikasi bera…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-ADA-P11-02",
@@ -41,7 +45,11 @@
         "Program tidak tersampaikan.",
         "Membantu, tetapi rapatnya tetap bermasalah."
       ],
-      "tip": "Peserta berinternet lemah: pakai jalur yang ringan dan kirim materi berukuran kecil lebih dulu."
+      "tip": "Peserta berinternet lemah: pakai jalur yang ringan dan kirim materi berukuran kecil lebih dulu.",
+      "fastTrick": "Indikator **Teknologi Informasi & Komunikasi**: pilih tindakan paling tuntas & sesuai prosedur → **A (5)** (*Mengirim materi versi ringan dulu, lalu bersosialisasi lewat telepon…*), kalahkan **E (4)**.",
+      "deepExplanation": "Situasi inti (Teknologi Informasi & Komunikasi): Rosa akan memimpin sosialisasi program pertanian secara daring untuk kelompok tani di desa terpencil.\n- **A (5):** Mengirim materi versi ringan dulu, lalu bersosialisasi lewat telepon dengan pengeras suara.\n- **E (4):** Membagikan materi berukuran kecil lebih dulu agar kelompok tani mempelajarinya sebelum rapat. — sudah baik, namun belum setuntas **A**.\n- **B (3):** Tetap memakai rapat video, lalu meminta peserta mencari lokasi bersinyal lebih kuat. — cukup aman tetapi kurang proaktif.\n- **C (2):** Mengirim tautan rekaman sosialisasi kepada kepala kelompok tani setelah rapat selesai. — kurang tepat/terlalu pasif.\n- **D (1):** Menunda sosialisasi sampai jaringan internet di desa itu sudah diperbaiki oleh pemerintah. — paling bertentangan dengan nilai **Teknologi Informasi & Komunikasi**.",
+      "commonTrap": "Runner-up **E (4)** (*Membagikan materi berukuran kecil lebih dulu agar kelompok tani…*) sering mengecoh karena terdengar baik, padahal **A (5)** lebih tuntas. Hindari **D (1)** (*Menunda sosialisasi sampai jaringan internet di desa i…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-ADA-P11-03",
@@ -62,7 +70,11 @@
         "Lebih lambat padahal ia berwenang.",
         "Membenarkan pelanggaran."
       ],
-      "tip": "Buku bajakan beredar di grup: hapus, jelaskan, dan tawarkan sumber legal yang tersedia."
+      "tip": "Buku bajakan beredar di grup: hapus, jelaskan, dan tawarkan sumber legal yang tersedia.",
+      "fastTrick": "Indikator **Teknologi Informasi & Komunikasi**: pilih tindakan paling tuntas & sesuai prosedur → **D (5)** (*Menegur anggota yang membagikan berkas itu, lalu menunggu ia menghapu…*), kalahkan **C (4)**.",
+      "deepExplanation": "Situasi inti (Teknologi Informasi & Komunikasi): Nugroho mengelola grup diskusi daring para penyuluh se- kabupaten.\n- **D (5):** Menegur anggota yang membagikan berkas itu, lalu menunggu ia menghapusnya sendiri.\n- **C (4):** Menghapus berkas itu dari grup, lalu membagikan tautan buku sejenis di perpustakaan digital. — sudah baik, namun belum setuntas **D**.\n- **B (3):** Mengeluarkan berkas itu dari grup dan menjelaskan bahwa buku bajakan melanggar hak cipta. — cukup aman tetapi kurang proaktif.\n- **A (2):** Ikut mengunduh berkas itu karena buku teknis tersebut memang dibutuhkan untuk pekerjaan. — kurang tepat/terlalu pasif.\n- **E (1):** Membiarkan berkas itu tetap ada asalkan hanya dipakai untuk kepentingan belajar anggota grup. — paling bertentangan dengan nilai **Teknologi Informasi & Komunikasi**.",
+      "commonTrap": "Runner-up **C (4)** (*Menghapus berkas itu dari grup, lalu membagikan tautan buku seje…*) sering mengecoh karena terdengar baik, padahal **D (5)** lebih tuntas. Hindari **E (1)** (*Membiarkan berkas itu tetap ada asalkan hanya dipakai…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-ADA-P11-04",
@@ -83,7 +95,11 @@
         "Melempar tugas memeriksa kepada pimpinan.",
         "Menolak teknologi, padahal yang perlu hanya pengecekan."
       ],
-      "tip": "Alat bantu bisa keliru: tetap dipakai, tetapi cek ulang setiap angka dengan data asli."
+      "tip": "Alat bantu bisa keliru: tetap dipakai, tetapi cek ulang setiap angka dengan data asli.",
+      "fastTrick": "Indikator **Teknologi Informasi & Komunikasi**: pilih tindakan paling tuntas & sesuai prosedur → **C (5)** (*Mencocokkan setiap angka ringkasan dengan laporan asli dan memperbaik…*), kalahkan **B (4)**.",
+      "deepExplanation": "Situasi inti (Teknologi Informasi & Komunikasi): Agni memakai aplikasi kecerdasan buatan untuk meringkas laporan kegiatan setebal enam puluh halaman.\n- **C (5):** Mencocokkan setiap angka ringkasan dengan laporan asli dan memperbaiki yang keliru sebelum dikirim.\n- **B (4):** Menghapus angka-angka yang meragukan dari ringkasan agar pimpinan tidak membacakan data keliru. — sudah baik, namun belum setuntas **C**.\n- **D (3):** Mengirim ringkasan itu dengan catatan bahwa sebagian angka mungkin belum diperiksa kebenarannya. — cukup aman tetapi kurang proaktif.\n- **E (2):** Membuat ulang ringkasan secara manual karena aplikasi seperti itu dianggap tidak bisa dipercaya. — kurang tepat/terlalu pasif.\n- **A (1):** Langsung menyerahkan ringkasan itu karena hasil aplikasi biasanya sudah sangat akurat. — paling bertentangan dengan nilai **Teknologi Informasi & Komunikasi**.",
+      "commonTrap": "Runner-up **B (4)** (*Menghapus angka-angka yang meragukan dari ringkasan agar pimpina…*) sering mengecoh karena terdengar baik, padahal **C (5)** lebih tuntas. Hindari **A (1)** (*Langsung menyerahkan ringkasan itu karena hasil aplika…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-ADA-P11-05",
@@ -104,7 +120,11 @@
         "Tepat waktu, aman, dan atasan tahu di mana mencarinya.",
         "Dilempar ke orang lain."
       ],
-      "tip": "Dokumen rahasia: kirim tepat waktu lewat saluran aman, dan kabari atasan."
+      "tip": "Dokumen rahasia: kirim tepat waktu lewat saluran aman, dan kabari atasan.",
+      "fastTrick": "Indikator **Teknologi Informasi & Komunikasi**: pilih tindakan paling tuntas & sesuai prosedur → **D (5)** (*Mengirim notulen lewat surel dinas dan memberi tahu atasan bahwa doku…*), kalahkan **C (4)**.",
+      "deepExplanation": "Situasi inti (Teknologi Informasi & Komunikasi): Atasan Cici sedang dinas luar kota dan meminta notulen rapat pimpinan yang bersifat rahasia dikirim lewat aplikasi pesan pribadin….\n- **D (5):** Mengirim notulen lewat surel dinas dan memberi tahu atasan bahwa dokumen sudah terkirim.\n- **C (4):** Mengirim notulen itu lewat surel dinas tanpa memberi tahu atasan bahwa salurannya diganti. — sudah baik, namun belum setuntas **D**.\n- **E (3):** Meminta rekan lain yang memutuskan saluran mana yang sebaiknya dipakai untuk mengirim notulen. — cukup aman tetapi kurang proaktif.\n- **B (2):** Menunda pengiriman notulen sampai atasan kembali dari dinas luar kota pekan depan. — kurang tepat/terlalu pasif.\n- **A (1):** Mengirim notulen rahasia itu lewat aplikasi pesan pribadi sesuai permintaan atasannya. — paling bertentangan dengan nilai **Teknologi Informasi & Komunikasi**.",
+      "commonTrap": "Runner-up **C (4)** (*Mengirim notulen itu lewat surel dinas tanpa memberi tahu atasan…*) sering mengecoh karena terdengar baik, padahal **D (5)** lebih tuntas. Hindari **A (1)** (*Mengirim notulen rahasia itu lewat aplikasi pesan prib…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-ADA-P11-06",
@@ -125,7 +145,11 @@
         "Aman untuk diri sendiri saja.",
         "Celah ditutup, tetapi akun tetap belum terlindungi verifikasi dua langkah."
       ],
-      "tip": "Kebiasaan tidak aman di kantor: ingatkan, dan bantu rekan menjalankan pengamanan yang diwajibkan."
+      "tip": "Kebiasaan tidak aman di kantor: ingatkan, dan bantu rekan menjalankan pengamanan yang diwajibkan.",
+      "fastTrick": "Indikator **Teknologi Informasi & Komunikasi**: pilih tindakan paling tuntas & sesuai prosedur → **A (5)** (*Mengingatkan rekan untuk melepas kertas itu dan membantu mereka menga…*), kalahkan **E (4)**.",
+      "deepExplanation": "Situasi inti (Teknologi Informasi & Komunikasi): Eben melihat beberapa rekan menempelkan kertas berisi kata sandi surel kantor di layar monitor mereka.\n- **A (5):** Mengingatkan rekan untuk melepas kertas itu dan membantu mereka mengaktifkan verifikasi dua langkah.\n- **E (4):** Mengingatkan rekan-rekannya agar segera melepas kertas berisi kata sandi dari layar monitor. — sudah baik, namun belum setuntas **A**.\n- **C (3):** Melaporkan kebiasaan rekan-rekan itu kepada bagian teknologi informasi agar mereka yang menegur. — cukup aman tetapi kurang proaktif.\n- **D (2):** Mengamankan akunnya sendiri dan berniat membantu rekan bila mereka meminta bantuan. — kurang tepat/terlalu pasif.\n- **B (1):** Membiarkannya karena kantor mereka dianggap aman dan tidak sembarang orang bisa masuk ke ruangan. — paling bertentangan dengan nilai **Teknologi Informasi & Komunikasi**.",
+      "commonTrap": "Runner-up **E (4)** (*Mengingatkan rekan-rekannya agar segera melepas kertas berisi ka…*) sering mengecoh karena terdengar baik, padahal **A (5)** lebih tuntas. Hindari **B (1)** (*Membiarkannya karena kantor mereka dianggap aman dan t…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-ADA-P11-07",
@@ -146,7 +170,11 @@
         "Benar, tetapi formulirnya belum dilengkapi penjelasan pemakaian data.",
         "Data pribadi terlindungi, dan warga tahu datanya dipakai untuk apa."
       ],
-      "tip": "Formulir daring: minta data seperlunya saja, dan jelaskan pemakaiannya kepada warga."
+      "tip": "Formulir daring: minta data seperlunya saja, dan jelaskan pemakaiannya kepada warga.",
+      "fastTrick": "Indikator **Teknologi Informasi & Komunikasi**: pilih tindakan paling tuntas & sesuai prosedur → **E (5)** (*Tidak mewajibkan NIK dan nomor ponsel serta mencantumkan penjelasan p…*), kalahkan **D (4)**.",
+      "deepExplanation": "Situasi inti (Teknologi Informasi & Komunikasi): Fani ditugasi membuat formulir survei kepuasan layanan secara daring.\n- **E (5):** Tidak mewajibkan NIK dan nomor ponsel serta mencantumkan penjelasan pemakaian data di formulir.\n- **D (4):** Menjelaskan kepada rekannya bahwa survei kepuasan tidak memerlukan NIK dan nomor ponsel warga. — sudah baik, namun belum setuntas **E**.\n- **A (3):** Membuat kolom NIK dan nomor ponsel menjadi pilihan agar warga sendiri yang memutuskan. — cukup aman tetapi kurang proaktif.\n- **B (2):** Menunggu keputusan atasan tentang data apa saja yang perlu diminta dari warga. — kurang tepat/terlalu pasif.\n- **C (1):** Mewajibkan NIK dan nomor ponsel agar data survei lebih lengkap untuk keperluan lain. — paling bertentangan dengan nilai **Teknologi Informasi & Komunikasi**.",
+      "commonTrap": "Runner-up **D (4)** (*Menjelaskan kepada rekannya bahwa survei kepuasan tidak memerluk…*) sering mengecoh karena terdengar baik, padahal **E (5)** lebih tuntas. Hindari **C (1)** (*Mewajibkan NIK dan nomor ponsel agar data survei lebih…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-ADA-P11-08",
@@ -167,7 +195,11 @@
         "Dilempar ke bagian lain.",
         "Menolak pengamanan."
       ],
-      "tip": "Pembaruan keamanan ditunda: cadangkan data, perbarui, dan ajak rekan melakukan hal sama."
+      "tip": "Pembaruan keamanan ditunda: cadangkan data, perbarui, dan ajak rekan melakukan hal sama.",
+      "fastTrick": "Indikator **Teknologi Informasi & Komunikasi**: pilih tindakan paling tuntas & sesuai prosedur → **C (5)** (*Mencadangkan datanya sendiri dan menjalankan pembaruan keamanan pada…*), kalahkan **B (4)**.",
+      "deepExplanation": "Situasi inti (Teknologi Informasi & Komunikasi): Sistem operasi komputer kantor Galang meminta pembaruan keamanan.\n- **C (5):** Mencadangkan datanya sendiri dan menjalankan pembaruan keamanan pada komputer miliknya saat itu.\n- **B (4):** Mencadangkan data, menjalankan pembaruan keamanan, dan mengajak rekan-rekannya melakukan langkah yang sama. — sudah baik, namun belum setuntas **C**.\n- **D (3):** Meminta bagian teknologi informasi datang memperbarui semua komputer di ruangannya satu per satu. — cukup aman tetapi kurang proaktif.\n- **E (2):** Mematikan pemberitahuan pembaruan itu agar pekerjaannya sehari-hari tidak terganggu oleh permintaan tersebut. — kurang tepat/terlalu pasif.\n- **A (1):** Menunda pembaruan sampai ada kabar bahwa komputer di kantornya sendiri benar-benar terancam. — paling bertentangan dengan nilai **Teknologi Informasi & Komunikasi**.",
+      "commonTrap": "Runner-up **B (4)** (*Mencadangkan data, menjalankan pembaruan keamanan, dan mengajak…*) sering mengecoh karena terdengar baik, padahal **C (5)** lebih tuntas. Hindari **A (1)** (*Menunda pembaruan sampai ada kabar bahwa komputer di k…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-ADA-P11-09",
@@ -188,7 +220,11 @@
         "Gangguan berhenti, tetapi tautan lama masih bisa dipakai penyusup lain.",
         "Membiarkan gangguan berlangsung."
       ],
-      "tip": "Rapat daring disusupi: keluarkan penyusup, aktifkan pengaman, kirim tautan baru hanya ke peserta."
+      "tip": "Rapat daring disusupi: keluarkan penyusup, aktifkan pengaman, kirim tautan baru hanya ke peserta.",
+      "fastTrick": "Indikator **Teknologi Informasi & Komunikasi**: pilih tindakan paling tuntas & sesuai prosedur → **C (5)** (*Mengeluarkan penyusup, mengaktifkan ruang tunggu dan kata sandi, sert…*), kalahkan **D (4)**.",
+      "deepExplanation": "Situasi inti (Teknologi Informasi & Komunikasi): Hesa menjadi pengelola rapat daring dengan mitra dari beberapa instansi.\n- **C (5):** Mengeluarkan penyusup, mengaktifkan ruang tunggu dan kata sandi, serta mengirim tautan baru ke peserta.\n- **D (4):** Mengeluarkan akun-akun penyusup itu dari rapat dan mematikan fitur berbagi layar mereka. — sudah baik, namun belum setuntas **C**.\n- **E (3):** Meminta peserta mengabaikan gangguan itu sambil menunggu penyusup bosan dan keluar sendiri. — cukup aman tetapi kurang proaktif.\n- **B (2):** Membubarkan rapat saat itu juga dan menjadwalkan ulang rapat tanpa mengubah pengaturan keamanan aplikasinya. — kurang tepat/terlalu pasif.\n- **A (1):** Menyalahkan peserta yang menyebarkan tautan di depan semua peserta rapat lainnya. — paling bertentangan dengan nilai **Teknologi Informasi & Komunikasi**.",
+      "commonTrap": "Runner-up **D (4)** (*Mengeluarkan akun-akun penyusup itu dari rapat dan mematikan fit…*) sering mengecoh karena terdengar baik, padahal **C (5)** lebih tuntas. Hindari **A (1)** (*Menyalahkan peserta yang menyebarkan tautan di depan s…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-ADA-P11-10",
@@ -209,7 +245,11 @@
         "Data aman di sarana resmi, dan tidak ada salinan yang tertinggal.",
         "Beralih, tetapi salinan data warga masih tersimpan di flashdisk."
       ],
-      "tip": "Data di media pribadi: pindahkan ke penyimpanan resmi, dan hapus salinan lamanya."
+      "tip": "Data di media pribadi: pindahkan ke penyimpanan resmi, dan hapus salinan lamanya.",
+      "fastTrick": "Indikator **Teknologi Informasi & Komunikasi**: pilih tindakan paling tuntas & sesuai prosedur → **D (5)** (*Memindahkan semua dokumen ke penyimpanan awan kantor sesuai panduan d…*), kalahkan **E (4)**.",
+      "deepExplanation": "Situasi inti (Teknologi Informasi & Komunikasi): Kantor Iwan kini memakai penyimpanan awan resmi yang bisa diakses dari mana saja.\n- **D (5):** Memindahkan semua dokumen ke penyimpanan awan kantor sesuai panduan dan menghapus salinannya dari flashdisk.\n- **E (4):** Mengikuti panduan bagian TI untuk memindahkan semua dokumen kerjanya ke penyimpanan awan resmi kantor. — sudah baik, namun belum setuntas **D**.\n- **A (3):** Menyimpan flashdisk itu di laci kantor agar tidak lagi terbawa pulang ke rumah. — cukup aman tetapi kurang proaktif.\n- **C (2):** Berniat memindahkan dokumen bila sudah ada waktu luang di sela pekerjaan rutinnya. — kurang tepat/terlalu pasif.\n- **B (1):** Tetap memakai flashdisk pribadi karena menurutnya lebih praktis daripada penyimpanan awan. — paling bertentangan dengan nilai **Teknologi Informasi & Komunikasi**.",
+      "commonTrap": "Runner-up **E (4)** (*Mengikuti panduan bagian TI untuk memindahkan semua dokumen kerj…*) sering mengecoh karena terdengar baik, padahal **D (5)** lebih tuntas. Hindari **B (1)** (*Tetap memakai flashdisk pribadi karena menurutnya lebi…*).",
+      "reviewTier": "curated"
     }
   ]
 }

@@ -13,7 +13,11 @@
         "Opsi D kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
         "Opsi E kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas."
       ],
-      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup."
+      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup.",
+      "fastTrick": "Uji terpisah: (1) \"dan\" vs (2) \"Besaran diskon berada di bawah Rp35.000.\". Hasil kecukupan: (1) saja cukup, (2) saja tidak cukup (kunci A).",
+      "deepExplanation": "Pernyataan (1) langsung memberi harga awal dan persentase diskon sehingga harga akhir tunggal Rp90.000 dapat dihitung. Pernyataan (2) hanya memberi batas atas diskon tanpa harga awal. jadi tidak cukup. Jawaban: (1) SAJA cukup.\n\nRingkasan pernyataan:\n- (1) dan\n- (2) Besaran diskon berada di bawah Rp35.000.\n\nKesimpulan (A): Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-KDAS-P01-02",
@@ -27,7 +31,11 @@
         "Opsi D kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
         "Opsi E kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas."
       ],
-      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup."
+      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup.",
+      "fastTrick": "Uji terpisah: (1) \"Persentase untung penjualan lebih besar dari 10%.\" vs (2) \"Harga beli Rp115.000 dan harga jual Rp137.750.\". Hasil kecukupan: (2) saja cukup, (1) saja tidak cukup (kunci B).",
+      "deepExplanation": "Pernyataan (1) hanya berupa pertidaksamaan tanpa nilai harga beli. jadi tidak tunggal. Pernyataan (2) memberi harga beli dan harga jual pasti sehingga keuntungan tunggal dapat dihitung (selisihnya Rp22.750). Jawaban: (2) SAJA cukup.\n\nRingkasan pernyataan:\n- (1) Persentase untung penjualan lebih besar dari 10%.\n- (2) Harga beli Rp115.000 dan harga jual Rp137.750.\n\nKesimpulan (B): Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-KDAS-P01-03",
@@ -41,7 +49,11 @@
         "Opsi D kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
         "Opsi E kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas."
       ],
-      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup."
+      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup.",
+      "fastTrick": "Uji terpisah: (1) \"Harga sebelum diskon dan pajak adalah Rp130.000.\" vs (2) \"Barang mendapat diskon 20% lalu dikenai pajak 12% dari harga sete…\". Hasil kecukupan: harus digabung (1) dan (2) bersama-sama (kunci C).",
+      "deepExplanation": "Pernyataan (1) saja tidak menyebut diskon/pajak; pernyataan (2) saja tidak menyebut harga awal. Jika digabung. keduanya menghasilkan nominal akhir tunggal Rp116.480. Jawaban: dua pernyataan bersama-sama cukup.\n\nRingkasan pernyataan:\n- (1) Harga sebelum diskon dan pajak adalah Rp130.000.\n- (2) Barang mendapat diskon 20% lalu dikenai pajak 12% dari harga setelah diskon.\n\nKesimpulan (C): DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-KDAS-P01-04",
@@ -55,7 +67,11 @@
         "Opsi D tepat: Dari (1). persen diskon = 36.250/145.000 × 100% = 25%. Dari (2). potongan = Rp145.000 − Rp108.750 = Rp36.250. sehingga persen diskon juga 25%. Keduanya masing-masing cukup.",
         "Opsi E kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas."
       ],
-      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup."
+      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup.",
+      "fastTrick": "Uji terpisah: (1) \"Harga awal Rp145.000 dan potongan harga sebesar Rp36.250.\" vs (2) \"Pembeli hanya membayar Rp108.750 dari harga label Rp145.000.\". Hasil kecukupan: masing-masing (1) atau (2) cukup sendiri (kunci D).",
+      "deepExplanation": "Dari (1). persen diskon = 36.250/145.000 × 100% = 25%. Dari (2). potongan = Rp145.000 − Rp108.750 = Rp36.250. sehingga persen diskon juga 25%. Keduanya masing-masing cukup.\n\nRingkasan pernyataan:\n- (1) Harga awal Rp145.000 dan potongan harga sebesar Rp36.250.\n- (2) Pembeli hanya membayar Rp108.750 dari harga label Rp145.000.\n\nKesimpulan (D): Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-KDAS-P01-05",
@@ -69,7 +85,11 @@
         "Opsi D kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
         "Opsi E tepat: Pernyataan (1) hanya memuat persentase keuntungan tanpa angka rupiah; pernyataan (2) tidak menyebutkan harga jual maupun modal. Gabungan keduanya tetap tidak menghasilkan nilai modal tunggal."
       ],
-      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup."
+      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup.",
+      "fastTrick": "Uji terpisah: (1) \"Penjual mendapat keuntungan 30% dari modal.\" vs (2) \"Penjual menjual dua unit sekaligus kepada pelanggan tetap.\". Hasil kecukupan: digabung pun belum cukup (kunci E).",
+      "deepExplanation": "Pernyataan (1) hanya memuat persentase keuntungan tanpa angka rupiah; pernyataan (2) tidak menyebutkan harga jual maupun modal. Gabungan keduanya tetap tidak menghasilkan nilai modal tunggal.\n\nRingkasan pernyataan:\n- (1) Penjual mendapat keuntungan 30% dari modal.\n- (2) Penjual menjual dua unit sekaligus kepada pelanggan tetap.\n\nKesimpulan (E): Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-KDAS-P01-06",
@@ -83,7 +103,11 @@
         "Opsi D kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
         "Opsi E kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas."
       ],
-      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup."
+      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup.",
+      "fastTrick": "Uji terpisah: (1) \"dan\" vs (2) \"Besaran diskon berada di bawah Rp86.250.\". Hasil kecukupan: (1) saja cukup, (2) saja tidak cukup (kunci A).",
+      "deepExplanation": "Pernyataan (1) langsung memberi harga awal dan persentase diskon sehingga harga akhir tunggal Rp113.750 dapat dihitung. Pernyataan (2) hanya memberi batas atas diskon tanpa harga awal. jadi tidak cukup. Jawaban: (1) SAJA cukup.\n\nRingkasan pernyataan:\n- (1) dan\n- (2) Besaran diskon berada di bawah Rp86.250.\n\nKesimpulan (A): Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-KDAS-P01-07",
@@ -97,7 +121,11 @@
         "Opsi D kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
         "Opsi E kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas."
       ],
-      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup."
+      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup.",
+      "fastTrick": "Uji terpisah: (1) \"Persentase untung penjualan lebih besar dari 10%.\" vs (2) \"Harga beli Rp190.000 dan harga jual Rp211.000.\". Hasil kecukupan: (2) saja cukup, (1) saja tidak cukup (kunci B).",
+      "deepExplanation": "Pernyataan (1) hanya berupa pertidaksamaan tanpa nilai harga beli. jadi tidak tunggal. Pernyataan (2) memberi harga beli dan harga jual pasti sehingga keuntungan tunggal dapat dihitung (selisihnya Rp21.000). Jawaban: (2) SAJA cukup.\n\nRingkasan pernyataan:\n- (1) Persentase untung penjualan lebih besar dari 10%.\n- (2) Harga beli Rp190.000 dan harga jual Rp211.000.\n\nKesimpulan (B): Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-KDAS-P01-08",
@@ -111,7 +139,11 @@
         "Opsi D kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
         "Opsi E kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas."
       ],
-      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup."
+      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup.",
+      "fastTrick": "Uji terpisah: (1) \"Harga sebelum diskon dan pajak adalah Rp205.000.\" vs (2) \"Barang mendapat diskon 15% lalu dikenai pajak 11% dari harga sete…\". Hasil kecukupan: harus digabung (1) dan (2) bersama-sama (kunci C).",
+      "deepExplanation": "Pernyataan (1) saja tidak menyebut diskon/pajak; pernyataan (2) saja tidak menyebut harga awal. Jika digabung. keduanya menghasilkan nominal akhir tunggal Rp193.417. Jawaban: dua pernyataan bersama-sama cukup.\n\nRingkasan pernyataan:\n- (1) Harga sebelum diskon dan pajak adalah Rp205.000.\n- (2) Barang mendapat diskon 15% lalu dikenai pajak 11% dari harga setelah diskon.\n\nKesimpulan (C): DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-KDAS-P01-09",
@@ -125,7 +157,11 @@
         "Opsi D tepat: Dari (1). persen diskon = 44.000/220.000 × 100% = 20%. Dari (2). potongan = Rp220.000 − Rp176.000 = Rp44.000. sehingga persen diskon juga 20%. Keduanya masing-masing cukup.",
         "Opsi E kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas."
       ],
-      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup."
+      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup.",
+      "fastTrick": "Uji terpisah: (1) \"Harga awal Rp220.000 dan potongan harga sebesar Rp44.000.\" vs (2) \"Pembeli hanya membayar Rp176.000 dari harga label Rp220.000.\". Hasil kecukupan: masing-masing (1) atau (2) cukup sendiri (kunci D).",
+      "deepExplanation": "Dari (1). persen diskon = 44.000/220.000 × 100% = 20%. Dari (2). potongan = Rp220.000 − Rp176.000 = Rp44.000. sehingga persen diskon juga 20%. Keduanya masing-masing cukup.\n\nRingkasan pernyataan:\n- (1) Harga awal Rp220.000 dan potongan harga sebesar Rp44.000.\n- (2) Pembeli hanya membayar Rp176.000 dari harga label Rp220.000.\n\nKesimpulan (D): Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-KDAS-P01-10",
@@ -139,7 +175,11 @@
         "Opsi D kurang tepat karena tidak sesuai uji kecukupan pernyataan (1) dan (2) di atas.",
         "Opsi E tepat: Pernyataan (1) hanya memuat persentase keuntungan tanpa angka rupiah; pernyataan (2) tidak menyebutkan harga jual maupun modal. Gabungan keduanya tetap tidak menghasilkan nilai modal tunggal."
       ],
-      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup."
+      "tip": "Trik Kecukupan Data: jangan buru-buru menghitung hasil akhirnya! Cukup cek apakah masing-masing pernyataan menghasilkan satu nilai unik (tunggal). Uji (1) saja lalu tutup, uji (2) saja, baru gabungkan jika keduanya belum cukup.",
+      "fastTrick": "Uji terpisah: (1) \"Penjual mendapat keuntungan 25% dari modal.\" vs (2) \"Penjual menjual dua unit sekaligus kepada pelanggan tetap.\". Hasil kecukupan: digabung pun belum cukup (kunci E).",
+      "deepExplanation": "Pernyataan (1) hanya memuat persentase keuntungan tanpa angka rupiah; pernyataan (2) tidak menyebutkan harga jual maupun modal. Gabungan keduanya tetap tidak menghasilkan nilai modal tunggal.\n\nRingkasan pernyataan:\n- (1) Penjual mendapat keuntungan 25% dari modal.\n- (2) Penjual menjual dua unit sekaligus kepada pelanggan tetap.\n\nKesimpulan (E): Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "reviewTier": "curated"
     }
   ]
 }

@@ -20,7 +20,11 @@
         "Meredakan keluhan, tetapi kegiatan warga belum dicarikan jalan.",
         "Melempar tanggung jawab kemanusiaan."
       ],
-      "tip": "Sesama kesusahan: utamakan menolong, atur kebutuhan warga sendiri agar tetap jalan."
+      "tip": "Sesama kesusahan: utamakan menolong, atur kebutuhan warga sendiri agar tetap jalan.",
+      "fastTrick": "Indikator **Sosial Budaya**: pilih tindakan paling tuntas & sesuai prosedur → **A (5)** (*Mengajak warga menerima para keluarga itu dan mencarikan tempat latih…*), kalahkan **D (4)**.",
+      "deepExplanation": "Situasi inti (Sosial Budaya): Banjir merendam desa tetangga, dan dua puluh keluarga menumpang sementara di balai desa tempat Oktavia menjadi sekretaris desa.\n- **A (5):** Mengajak warga menerima para keluarga itu dan mencarikan tempat latihan rebana sementara.\n- **D (4):** Menjelaskan kepada warga bahwa para keluarga itu hanya menumpang sekitar dua minggu. — sudah baik, namun belum setuntas **A**.\n- **B (3):** Membagi jadwal pemakaian balai desa antara latihan rebana dan para keluarga korban banjir. — cukup aman tetapi kurang proaktif.\n- **E (2):** Meminta pemerintah desa tetangga segera mencarikan tempat lain untuk warganya sendiri. — kurang tepat/terlalu pasif.\n- **C (1):** Menyetujui keluhan warga dan meminta para keluarga itu pindah dari balai desa. — paling bertentangan dengan nilai **Sosial Budaya**.",
+      "commonTrap": "Runner-up **D (4)** (*Menjelaskan kepada warga bahwa para keluarga itu hanya menumpang…*) sering mengecoh karena terdengar baik, padahal **A (5)** lebih tuntas. Hindari **C (1)** (*Menyetujui keluhan warga dan meminta para keluarga itu…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-SOS-P08-02",
@@ -41,7 +45,11 @@
         "Pemilik tetap boleh memelihara, dan keyakinan tetangga dihormati.",
         "Inti masalah tertangani, tetapi kedua pihak tidak dipertemukan."
       ],
-      "tip": "Dua kepentingan warga bersinggungan: pertemukan dan cari kesepakatan, jangan memihak."
+      "tip": "Dua kepentingan warga bersinggungan: pertemukan dan cari kesepakatan, jangan memihak.",
+      "fastTrick": "Indikator **Sosial Budaya**: pilih tindakan paling tuntas & sesuai prosedur → **D (5)** (*Mempertemukan kedua warga untuk sepakat anjing diikat saat berada di…*), kalahkan **E (4)**.",
+      "deepExplanation": "Situasi inti (Sosial Budaya): Purnama adalah ketua RT di lingkungan yang warganya beragam agama.\n- **D (5):** Mempertemukan kedua warga untuk sepakat anjing diikat saat berada di luar rumah.\n- **E (4):** Mendatangi pemilik anjing dan memintanya dengan sopan agar tidak melepas anjing di gang. — sudah baik, namun belum setuntas **D**.\n- **B (3):** Menyarankan tetangga yang keberatan lebih berhati-hati setiap kali melewati jalan gang itu. — cukup aman tetapi kurang proaktif.\n- **C (2):** Menyerahkan urusan itu agar diselesaikan sendiri oleh kedua warga yang bertetangga. — kurang tepat/terlalu pasif.\n- **A (1):** Meminta warga baru itu tidak memelihara anjing, karena mayoritas warga tidak menyukainya. — paling bertentangan dengan nilai **Sosial Budaya**.",
+      "commonTrap": "Runner-up **E (4)** (*Mendatangi pemilik anjing dan memintanya dengan sopan agar tidak…*) sering mengecoh karena terdengar baik, padahal **D (5)** lebih tuntas. Hindari **A (1)** (*Meminta warga baru itu tidak memelihara anjing, karena…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-SOS-P08-03",
@@ -62,7 +70,11 @@
         "Pengucilan dihentikan dan kebersamaan warga dipulihkan.",
         "Ikut mengucilkan karena perbedaan pilihan."
       ],
-      "tip": "Beda pilihan politik setelah pemilihan selesai: rangkul kembali, hentikan pengucilan."
+      "tip": "Beda pilihan politik setelah pemilihan selesai: rangkul kembali, hentikan pengucilan.",
+      "fastTrick": "Indikator **Sosial Budaya**: pilih tindakan paling tuntas & sesuai prosedur → **A (5)** (*Mengundang warga itu ikut serta sebagai peserta lomba tujuh belasan b…*), kalahkan **B (4)**.",
+      "deepExplanation": "Situasi inti (Sosial Budaya): Pemilihan kepala desa di kampung Qori baru saja selesai.\n- **A (5):** Mengundang warga itu ikut serta sebagai peserta lomba tujuh belasan bersama para pemuda lain.\n- **B (4):** Menunggu suasana setelah pemilihan mereda sebelum mengajak warga itu ikut kegiatan lagi. — sudah baik, namun belum setuntas **A**.\n- **C (3):** Menyarankan warga itu meminta maaf kepada pendukung kepala desa terpilih agar diterima lagi. — cukup aman tetapi kurang proaktif.\n- **D (2):** Mengajak warga itu menjadi panitia lomba dan mengingatkan pemuda bahwa pemilihan sudah selesai. — kurang tepat/terlalu pasif.\n- **E (1):** Tidak mengajak warga itu, agar persiapan lomba tidak terganggu oleh perselisihan pemilihan. — paling bertentangan dengan nilai **Sosial Budaya**.",
+      "commonTrap": "Runner-up **B (4)** (*Menunggu suasana setelah pemilihan mereda sebelum mengajak warga…*) sering mengecoh karena terdengar baik, padahal **A (5)** lebih tuntas. Hindari **E (1)** (*Tidak mengajak warga itu, agar persiapan lomba tidak t…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-SOS-P08-04",
@@ -83,7 +95,11 @@
         "Meminta kelompok meninggalkan budayanya sendiri.",
         "Menutup ruang karena prasangka yang belum terbukti."
       ],
-      "tip": "Kelompok warga ingin tampil di acara bersama: beri ruang yang sama, jangan larang karena dugaan."
+      "tip": "Kelompok warga ingin tampil di acara bersama: beri ruang yang sama, jangan larang karena dugaan.",
+      "fastTrick": "Indikator **Sosial Budaya**: pilih tindakan paling tuntas & sesuai prosedur → **A (5)** (*Mendukung penampilan barongsai sebagai bagian festival yang menampilk…*), kalahkan **C (4)**.",
+      "deepExplanation": "Situasi inti (Sosial Budaya): Rahayu menjadi panitia festival budaya kelurahan.\n- **A (5):** Mendukung penampilan barongsai sebagai bagian festival yang menampilkan budaya seluruh warga kelurahan.\n- **C (4):** Menerima pendaftaran itu, asalkan penampilannya dijadwalkan paling akhir setelah acara utama selesai. — sudah baik, namun belum setuntas **A**.\n- **B (3):** Mengedarkan angket kepada warga untuk menanyakan apakah barongsai boleh tampil dalam festival. — cukup aman tetapi kurang proaktif.\n- **D (2):** Menyarankan komunitas itu menampilkan kesenian lain yang lebih umum, misalnya paduan suara. — kurang tepat/terlalu pasif.\n- **E (1):** Menolak pendaftaran itu agar festival berjalan tenang, tanpa menimbulkan perasaan tidak nyaman. — paling bertentangan dengan nilai **Sosial Budaya**.",
+      "commonTrap": "Runner-up **C (4)** (*Menerima pendaftaran itu, asalkan penampilannya dijadwalkan pali…*) sering mengecoh karena terdengar baik, padahal **A (5)** lebih tuntas. Hindari **E (1)** (*Menolak pendaftaran itu agar festival berjalan tenang,…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-SOS-P08-05",
@@ -104,7 +120,11 @@
         "Tamu diminta menyesuaikan, padahal ia tidak salah.",
         "Sikap merendahkan dihentikan dan tamu merasa dihargai kembali."
       ],
-      "tip": "Kebiasaan orang lain ditertawakan: hentikan halus dan buat orangnya nyaman kembali."
+      "tip": "Kebiasaan orang lain ditertawakan: hentikan halus dan buat orangnya nyaman kembali.",
+      "fastTrick": "Indikator **Sosial Budaya**: pilih tindakan paling tuntas & sesuai prosedur → **E (5)** (*Memberi isyarat agar kedua rekannya berhenti, sambil mengajak tamu be…*), kalahkan **C (4)**.",
+      "deepExplanation": "Situasi inti (Sosial Budaya): Sadewa makan siang bersama tamu dinas dari Sumatra di sebuah rumah makan.\n- **E (5):** Memberi isyarat agar kedua rekannya berhenti, sambil mengajak tamu berbincang dengan hangat.\n- **C (4):** Ikut makan memakai tangan agar tamu tidak merasa berbeda dari orang lain di meja. — sudah baik, namun belum setuntas **E**.\n- **B (3):** Menegur kedua rekannya setelah acara makan siang selesai dan tamu sudah kembali. — cukup aman tetapi kurang proaktif.\n- **D (2):** Menawarkan sendok dan garpu kepada tamu itu agar suasana di meja lebih nyaman. — kurang tepat/terlalu pasif.\n- **A (1):** Pura-pura tidak melihat agar suasana makan siang tetap santai bagi semua orang. — paling bertentangan dengan nilai **Sosial Budaya**.",
+      "commonTrap": "Runner-up **C (4)** (*Ikut makan memakai tangan agar tamu tidak merasa berbeda dari or…*) sering mengecoh karena terdengar baik, padahal **E (5)** lebih tuntas. Hindari **A (1)** (*Pura-pura tidak melihat agar suasana makan siang tetap…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-SOS-P08-06",
@@ -125,7 +145,11 @@
         "Melempar tanggung jawab kepada orang yang jauh.",
         "Menunda pertolongan."
       ],
-      "tip": "Tetangga sakit tanpa pendamping: tolong segera, beda agama dan hari raya bukan halangan."
+      "tip": "Tetangga sakit tanpa pendamping: tolong segera, beda agama dan hari raya bukan halangan.",
+      "fastTrick": "Indikator **Sosial Budaya**: pilih tindakan paling tuntas & sesuai prosedur → **B (5)** (*Segera menjenguk nenek itu untuk memastikan kondisinya sebelum melanj…*), kalahkan **A (4)**.",
+      "deepExplanation": "Situasi inti (Sosial Budaya): Tamara tinggal bersebelahan dengan seorang nenek yang tinggal sendirian dan berbeda agama.\n- **B (5):** Segera menjenguk nenek itu untuk memastikan kondisinya sebelum melanjutkan persiapan hari raya.\n- **A (4):** Mengantarkan makanan dan obat ringan kepada nenek itu sebelum berangkat merayakan hari raya. — sudah baik, namun belum setuntas **B**.\n- **D (3):** Mengabari anak-anak nenek melalui telepon agar mereka segera menjenguk ibunya hari itu. — cukup aman tetapi kurang proaktif.\n- **E (2):** Berencana menjenguk nenek itu esok hari setelah seluruh rangkaian hari raya selesai. — kurang tepat/terlalu pasif.\n- **C (1):** Melanjutkan persiapan hari raya karena nenek itu berbeda agama dan bukan kerabatnya. — paling bertentangan dengan nilai **Sosial Budaya**.",
+      "commonTrap": "Runner-up **A (4)** (*Mengantarkan makanan dan obat ringan kepada nenek itu sebelum be…*) sering mengecoh karena terdengar baik, padahal **B (5)** lebih tuntas. Hindari **C (1)** (*Melanjutkan persiapan hari raya karena nenek itu berbe…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-SOS-P08-07",
@@ -146,7 +170,11 @@
         "Menyesuaikan, tetapi menambah beban warga yang lelah.",
         "Memaksa warga mengorbankan kegiatan adatnya."
       ],
-      "tip": "Program pendatang bentrok dengan adat setempat: sesuaikan programnya, jangan paksa warganya."
+      "tip": "Program pendatang bentrok dengan adat setempat: sesuaikan programnya, jangan paksa warganya.",
+      "fastTrick": "Indikator **Sosial Budaya**: pilih tindakan paling tuntas & sesuai prosedur → **C (5)** (*Menggeser jadwal pelatihan ke waktu yang disarankan kepala desa setel…*), kalahkan **D (4)**.",
+      "deepExplanation": "Situasi inti (Sosial Budaya): Usman memimpin kelompok mahasiswa KKN di sebuah desa pertanian.\n- **C (5):** Menggeser jadwal pelatihan ke waktu yang disarankan kepala desa setelah musim tanam selesai.\n- **D (4):** Memindahkan pelatihan ke malam hari agar warga tetap bisa ikut setelah pulang dari sawah. — sudah baik, namun belum setuntas **C**.\n- **B (3):** Melanjutkan pelatihan sesuai jadwal dengan peserta seadanya dari warga yang tidak ke sawah. — cukup aman tetapi kurang proaktif.\n- **E (2):** Meminta kepala desa membujuk sebagian warga meninggalkan sawah selama pelatihan berlangsung. — kurang tepat/terlalu pasif.\n- **A (1):** Tetap memakai jadwal semula, karena jadwal kampus sudah tidak bisa diubah lagi. — paling bertentangan dengan nilai **Sosial Budaya**.",
+      "commonTrap": "Runner-up **D (4)** (*Memindahkan pelatihan ke malam hari agar warga tetap bisa ikut s…*) sering mengecoh karena terdengar baik, padahal **C (5)** lebih tuntas. Hindari **A (1)** (*Tetap memakai jadwal semula, karena jadwal kampus suda…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-SOS-P08-08",
@@ -167,7 +195,11 @@
         "Membantu, tetapi warga tidak bisa ikut berdiskusi.",
         "Beban disampaikan ke keluarga, dan isi bisa berubah."
       ],
-      "tip": "Ada yang tidak bisa menerima informasi: sediakan cara lain agar semua menerima hal yang sama."
+      "tip": "Ada yang tidak bisa menerima informasi: sediakan cara lain agar semua menerima hal yang sama.",
+      "fastTrick": "Indikator **Sosial Budaya**: pilih tindakan paling tuntas & sesuai prosedur → **A (5)** (*Melanjutkan rencana penyampaian lisan, karena sebagian besar warga da…*), kalahkan **C (4)**.",
+      "deepExplanation": "Situasi inti (Sosial Budaya): Vera menjadi panitia sosialisasi program kesehatan di balai desa.\n- **A (5):** Melanjutkan rencana penyampaian lisan, karena sebagian besar warga dapat mendengar dengan baik.\n- **C (4):** Menyarankan warga dengan gangguan pendengaran mengikuti sosialisasi lain yang lebih sesuai. — sudah baik, namun belum setuntas **A**.\n- **B (3):** Mengajak guru itu menjadi juru bahasa isyarat selama sosialisasi berlangsung di balai desa. — cukup aman tetapi kurang proaktif.\n- **D (2):** Menyiapkan lembar ringkasan materi untuk dibagikan kepada warga dengan gangguan pendengaran. — kurang tepat/terlalu pasif.\n- **E (1):** Meminta keluarga warga tersebut menjelaskan ulang materi itu setelah mereka sampai di rumah. — paling bertentangan dengan nilai **Sosial Budaya**.",
+      "commonTrap": "Runner-up **C (4)** (*Menyarankan warga dengan gangguan pendengaran mengikuti sosialis…*) sering mengecoh karena terdengar baik, padahal **A (5)** lebih tuntas. Hindari **E (1)** (*Meminta keluarga warga tersebut menjelaskan ulang mate…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-SOS-P08-09",
@@ -188,7 +220,11 @@
         "Beban menghentikan candaan diletakkan pada korban.",
         "Ikut merendahkan rekan sendiri."
       ],
-      "tip": "Fisik rekan jadi bahan candaan: hentikan candaannya, dukung orangnya."
+      "tip": "Fisik rekan jadi bahan candaan: hentikan candaannya, dukung orangnya.",
+      "fastTrick": "Indikator **Sosial Budaya**: pilih tindakan paling tuntas & sesuai prosedur → **C (5)** (*Mengingatkan rekan-rekan agar berhenti mengomentari tubuh orang dan m…*), kalahkan **B (4)**.",
+      "deepExplanation": "Situasi inti (Sosial Budaya): Rekan satu ruangan Wirawan bertubuh besar.\n- **C (5):** Mengingatkan rekan-rekan agar berhenti mengomentari tubuh orang dan menemani rekannya berbincang.\n- **B (4):** Mengajak rekan itu makan siang berdua di luar kantor supaya ia merasa lebih tenang. — sudah baik, namun belum setuntas **C**.\n- **D (3):** Menyarankan rekan itu menyampaikan sendiri keberatannya kepada pegawai yang sering berkomentar. — cukup aman tetapi kurang proaktif.\n- **A (2):** Menganggap komentar itu wajar karena rekan tersebut selama ini tidak pernah marah. — kurang tepat/terlalu pasif.\n- **E (1):** Ikut melontarkan candaan ringan supaya suasana makan bersama di kantor tetap ramai. — paling bertentangan dengan nilai **Sosial Budaya**.",
+      "commonTrap": "Runner-up **B (4)** (*Mengajak rekan itu makan siang berdua di luar kantor supaya ia m…*) sering mengecoh karena terdengar baik, padahal **C (5)** lebih tuntas. Hindari **E (1)** (*Ikut melontarkan candaan ringan supaya suasana makan b…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-SOS-P08-10",
@@ -209,7 +245,11 @@
         "Merangkul, tetapi ejekan dibiarkan.",
         "Ejekan dihentikan, dan keyakinan rekan dihormati."
       ],
-      "tip": "Keyakinan yang kurang dikenal diejek: hormati, hentikan ejekan, rangkul orangnya."
+      "tip": "Keyakinan yang kurang dikenal diejek: hormati, hentikan ejekan, rangkul orangnya.",
+      "fastTrick": "Indikator **Sosial Budaya**: pilih tindakan paling tuntas & sesuai prosedur → **E (5)** (*Mengingatkan rekan-rekan agar menghormati keyakinannya tanpa menjadik…*), kalahkan **D (4)**.",
+      "deepExplanation": "Situasi inti (Sosial Budaya): Yohanes bekerja di kantor dinas yang pegawainya beragam keyakinan.\n- **E (5):** Mengingatkan rekan-rekan agar menghormati keyakinannya tanpa menjadikannya bahan ejekan di kantor.\n- **D (4):** Mengajak rekan baru itu berbincang tentang hal lain agar ia tidak lagi menyendiri. — sudah baik, namun belum setuntas **E**.\n- **C (3):** Bertanya sendiri kepada rekan itu tentang kepercayaannya agar bisa menjelaskan kepada pegawai lain. — cukup aman tetapi kurang proaktif.\n- **B (2):** Membiarkan pertanyaan itu, karena wajar orang ingin tahu tentang kepercayaan yang jarang ditemui. — kurang tepat/terlalu pasif.\n- **A (1):** Menjaga jarak dari rekan itu agar tidak ikut dianggap aneh oleh pegawai lain. — paling bertentangan dengan nilai **Sosial Budaya**.",
+      "commonTrap": "Runner-up **D (4)** (*Mengajak rekan baru itu berbincang tentang hal lain agar ia tida…*) sering mengecoh karena terdengar baik, padahal **E (5)** lebih tuntas. Hindari **A (1)** (*Menjaga jarak dari rekan itu agar tidak ikut dianggap…*).",
+      "reviewTier": "curated"
     }
   ]
 }

@@ -13,7 +13,11 @@
         "Opsi D (2.720) benar — cocok dengan hasil perhitungan/pola pada pembahasan.",
         "Opsi E (2.116) meleset -0.60 dari hasil yang tepat (2.720)."
       ],
-      "tip": "Trik cepat berhitung: bulatkan angka untuk mengeliminasi opsi yang terlalu jauh sebelum menghitung eksak."
+      "tip": "Trik cepat berhitung: bulatkan angka untuk mengeliminasi opsi yang terlalu jauh sebelum menghitung eksak.",
+      "fastTrick": "Pakai rumus selisih kuadrat a²−b² = (a−b)(a+b): (54−14)(54+14) = 40 × 68. Cek digit satuan: (0×8) berakhir 0 → hasil 2.720 (kunci D).",
+      "deepExplanation": "Hindari mengkuadratkan 54² dan 14² satu per satu!\nGunakan identitas aljabar:\n54² − 14² = (54 − 14) × (54 + 14)\n= 40 × 68\n= 2.720.\nPengecekan cepat: 54² = 2.916, 14² = 196, selisihnya 2.720.",
+      "commonTrap": "Menghitung (54−14)² = 40² = 1.600 (salah rumus! a²−b² ≠ (a−b)²).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-BERH-P02-02",
@@ -27,7 +31,11 @@
         "Opsi D (1.884) meleset +0.27 dari hasil yang tepat (1.617).",
         "Opsi E (1.261) meleset -0.36 dari hasil yang tepat (1.617)."
       ],
-      "tip": "Trik cepat berhitung: bulatkan angka untuk mengeliminasi opsi yang terlalu jauh sebelum menghitung eksak."
+      "tip": "Trik cepat berhitung: bulatkan angka untuk mengeliminasi opsi yang terlalu jauh sebelum menghitung eksak.",
+      "fastTrick": "Perkalian dulu (KABATAKU): **43×33 = 1.419**. lalu **+198 = 1.617** (kunci **A**).",
+      "deepExplanation": "Langkah 1: 43 × 33 = 1.419.\nLangkah 2: 1.419 + 198 = **1.617** → kunci **A (1.617)**.",
+      "commonTrap": "Salah urutan operasi (menjumlahkan 33+198 dulu lalu dikali 43 → 9.933).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-BERH-P02-03",
@@ -41,7 +49,11 @@
         "Opsi D (30) meleset +10 dari hasil yang tepat (20).",
         "Opsi E (18) meleset -2 dari hasil yang tepat (20)."
       ],
-      "tip": "Trik cepat berhitung: bulatkan angka untuk mengeliminasi opsi yang terlalu jauh sebelum menghitung eksak."
+      "tip": "Trik cepat berhitung: bulatkan angka untuk mengeliminasi opsi yang terlalu jauh sebelum menghitung eksak.",
+      "fastTrick": "Patok 10% dulu: 10% dari 100 = 10. Kalikan 2 → 20 (kunci C).",
+      "deepExplanation": "20% × 100 = (20/100) × 100 = 2.000 ÷ 100 = 20.",
+      "commonTrap": "Salah geser koma desimal 10× (menghasilkan 2 atau 200).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-BERH-P02-04",
@@ -55,7 +67,11 @@
         "Opsi D (82) benar — cocok dengan hasil perhitungan/pola pada pembahasan.",
         "Opsi E (78) meleset -4 dari hasil yang tepat (82)."
       ],
-      "tip": "Trik cepat berhitung: bulatkan angka untuk mengeliminasi opsi yang terlalu jauh sebelum menghitung eksak."
+      "tip": "Trik cepat berhitung: bulatkan angka untuk mengeliminasi opsi yang terlalu jauh sebelum menghitung eksak.",
+      "fastTrick": "Kerjakan dalam kurung dulu: 297 ÷ 11 = 27, lalu + 55 = 82 (kunci D).",
+      "deepExplanation": "Langkah 1: 297 ÷ 11 = 27.\nLangkah 2: 27 + 55 = 82.",
+      "commonTrap": "Lupa urutan kurung sehingga membagi setelah + 55.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-BERH-P02-05",
@@ -69,7 +85,11 @@
         "Opsi D (1.099) meleset -941.90 dari hasil yang tepat (943).",
         "Opsi E (1.047) meleset -941.95 dari hasil yang tepat (943)."
       ],
-      "tip": "Trik cepat berhitung: bulatkan angka untuk mengeliminasi opsi yang terlalu jauh sebelum menghitung eksak."
+      "tip": "Trik cepat berhitung: bulatkan angka untuk mengeliminasi opsi yang terlalu jauh sebelum menghitung eksak.",
+      "fastTrick": "Pakai rumus selisih kuadrat a²−b² = (a−b)(a+b): (32−9)(32+9) = 23 × 41. Cek digit satuan: (3×1) berakhir 3 → hasil 943 (kunci A).",
+      "deepExplanation": "Hindari mengkuadratkan 32² dan 9² satu per satu!\nGunakan identitas aljabar:\n32² − 9² = (32 − 9) × (32 + 9)\n= 23 × 41\n= 943.\nPengecekan cepat: 32² = 1.024, 9² = 81, selisihnya 943.",
+      "commonTrap": "Menghitung (32−9)² = 23² = 529 (salah rumus! a²−b² ≠ (a−b)²).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-BERH-P02-06",
@@ -83,7 +103,11 @@
         "Opsi D (286) meleset +15 dari hasil yang tepat (271).",
         "Opsi E (241) meleset -30 dari hasil yang tepat (271)."
       ],
-      "tip": "Trik cepat berhitung: bulatkan angka untuk mengeliminasi opsi yang terlalu jauh sebelum menghitung eksak."
+      "tip": "Trik cepat berhitung: bulatkan angka untuk mengeliminasi opsi yang terlalu jauh sebelum menghitung eksak.",
+      "fastTrick": "Perkalian dulu (KABATAKU): **16×14 = 224**. lalu **+47 = 271** (kunci **B**).",
+      "deepExplanation": "Langkah 1: 16 × 14 = 224.\nLangkah 2: 224 + 47 = **271** → kunci **B (271)**.",
+      "commonTrap": "Salah urutan operasi (menjumlahkan 14+47 dulu lalu dikali 16 → 976).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-BERH-P02-07",
@@ -97,7 +121,11 @@
         "Opsi D (128) meleset -7 dari hasil yang tepat (135).",
         "Opsi E (114) meleset -21 dari hasil yang tepat (135)."
       ],
-      "tip": "Trik cepat berhitung: bulatkan angka untuk mengeliminasi opsi yang terlalu jauh sebelum menghitung eksak."
+      "tip": "Trik cepat berhitung: bulatkan angka untuk mengeliminasi opsi yang terlalu jauh sebelum menghitung eksak.",
+      "fastTrick": "Patok 10% dulu: 10% dari 1.350 = 135. Kalikan 1 → 135 (kunci B).",
+      "deepExplanation": "10% × 1.350 = (10/100) × 1.350 = 13.500 ÷ 100 = 135.",
+      "commonTrap": "Salah geser koma desimal 10× (menghasilkan 13,50 atau 1.350).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-BERH-P02-08",
@@ -111,7 +139,11 @@
         "Opsi D (81) meleset -15 dari hasil yang tepat (96).",
         "Opsi E (91) meleset -5 dari hasil yang tepat (96)."
       ],
-      "tip": "Trik cepat berhitung: bulatkan angka untuk mengeliminasi opsi yang terlalu jauh sebelum menghitung eksak."
+      "tip": "Trik cepat berhitung: bulatkan angka untuk mengeliminasi opsi yang terlalu jauh sebelum menghitung eksak.",
+      "fastTrick": "Bagi dalam kurung dulu: **1.020÷15 = 68**. lalu **+28 = 96** (kunci **A**).",
+      "deepExplanation": "Langkah 1: 1.020 ÷ 15 = 68.\nLangkah 2: 68 + 28 = **96** → kunci **A (96)**.",
+      "commonTrap": "Salah membagi 1.020 dengan (15+28) alih-alih menyelesaikan dalam kurung terlebih dahulu.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-BERH-P02-09",
@@ -125,7 +157,11 @@
         "Opsi D (4.459) meleset -0.56 dari hasil yang tepat (5.015).",
         "Opsi E (5.849) meleset +0.83 dari hasil yang tepat (5.015)."
       ],
-      "tip": "Trik cepat berhitung: bulatkan angka untuk mengeliminasi opsi yang terlalu jauh sebelum menghitung eksak."
+      "tip": "Trik cepat berhitung: bulatkan angka untuk mengeliminasi opsi yang terlalu jauh sebelum menghitung eksak.",
+      "fastTrick": "Pakai rumus selisih kuadrat a²−b² = (a−b)(a+b): (72−13)(72+13) = 59 × 85. Cek digit satuan: (9×5) berakhir 5 → hasil 5.015 (kunci C).",
+      "deepExplanation": "Hindari mengkuadratkan 72² dan 13² satu per satu!\nGunakan identitas aljabar:\n72² − 13² = (72 − 13) × (72 + 13)\n= 59 × 85\n= 5.015.\nPengecekan cepat: 72² = 5.184, 13² = 169, selisihnya 5.015.",
+      "commonTrap": "Menghitung (72−13)² = 59² = 3.481 (salah rumus! a²−b² ≠ (a−b)²).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-BERH-P02-10",
@@ -139,7 +175,11 @@
         "Opsi D (337) meleset +48 dari hasil yang tepat (289).",
         "Opsi E (225) meleset -64 dari hasil yang tepat (289)."
       ],
-      "tip": "Trik cepat berhitung: bulatkan angka untuk mengeliminasi opsi yang terlalu jauh sebelum menghitung eksak."
+      "tip": "Trik cepat berhitung: bulatkan angka untuk mengeliminasi opsi yang terlalu jauh sebelum menghitung eksak.",
+      "fastTrick": "Perkalian dulu (KABATAKU): **20×12 = 240**. lalu **+49 = 289** (kunci **C**).",
+      "deepExplanation": "Langkah 1: 20 × 12 = 240.\nLangkah 2: 240 + 49 = **289** → kunci **C (289)**.",
+      "commonTrap": "Salah urutan operasi (menjumlahkan 12+49 dulu lalu dikali 20 → 1.220).",
+      "reviewTier": "curated"
     }
   ]
 }

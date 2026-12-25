@@ -13,7 +13,11 @@
         "Opsi D (Sebagian pegawai tim Adi wajib bekerja akuntabel.) benar — cocok dengan hasil perhitungan/pola pada pembahasan.",
         "Opsi E (Semua yang bekerja akuntabel adalah pegawai tim Adi.) tidak cocok dengan pola atau syarat soal."
       ],
-      "tip": "Terapkan kaidah modus ponens, modus tollens, dan silogisme kategoris tanpa menambah asumsi."
+      "tip": "Terapkan kaidah modus ponens, modus tollens, dan silogisme kategoris tanpa menambah asumsi.",
+      "fastTrick": "Cek kuantor **Semua + Sebagian → Sebagian** (irisan pasti): pilih **D** (*Sebagian pegawai tim Adi wajib bekerja akuntabel.*).",
+      "deepExplanation": "Silogisme kategoris: dari 'Semua A adalah B' dan 'Sebagian C adalah A' ditarik 'Sebagian C adalah B'.\n\nCatatan opsi:\n- A: Opsi A (Tidak ada pegawai tim Adi yang bekerja akuntabel.) tidak cocok dengan pola atau syarat soal.\n- B: Opsi B (Semua pegawai tim Adi wajib bekerja akuntabel.) tidak cocok dengan pola atau syarat soal.\n- C: Opsi C (Tidak dapat disimpulkan.) tidak cocok dengan pola atau syarat soal.\n- D: Opsi D (Sebagian pegawai tim Adi wajib bekerja akuntabel.) benar — cocok dengan hasil perhitungan/pola pada pembahasan.\n- E: Opsi E (Semua yang bekerja akuntabel adalah pegawai tim Adi.) tidak cocok dengan pola atau syarat soal.\n\nKunci jawaban paling tepat (D): Sebagian pegawai tim Adi wajib bekerja akuntabel.",
+      "commonTrap": "Menarik simpulan **semua** dari premis *sebagian*, atau membalik arah implikasi `Semua A adalah B`.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-SILO-P05-02",
@@ -27,7 +31,11 @@
         "Opsi D (Intan memberi solusi efektif.) benar — cocok dengan hasil perhitungan/pola pada pembahasan.",
         "Opsi E (Semua yang memberi solusi efektif adalah auditor.) tidak cocok dengan pola atau syarat soal."
       ],
-      "tip": "Terapkan kaidah modus ponens, modus tollens, dan silogisme kategoris tanpa menambah asumsi."
+      "tip": "Terapkan kaidah modus ponens, modus tollens, dan silogisme kategoris tanpa menambah asumsi.",
+      "fastTrick": "Pola Modus Ponens (P→Q, P ⇒ Q): Premis 2 memenuhi syarat P → langsung tarik akibat Q. Jawaban cocok: D (\"Intan memberi solusi efektif.\").",
+      "deepExplanation": "Struktur premis:\n- P: seorang auditor menjaga keamanan dokumen\n- Q: ia memberi solusi efektif\n- Premis 2: Intan adalah seorang auditor yang menjaga keamanan dokumen\n\nKesimpulan sah (D): Intan memberi solusi efektif.",
+      "commonTrap": "Hati-hati sesat pikir (affirming the consequent): dari P→Q dan Q benar tidak otomatis berarti P benar; dari ¬P tidak otomatis ¬Q.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-SILO-P05-03",
@@ -41,7 +49,11 @@
         "Opsi D (Putri tidak mengikuti pelatihan digital.) benar — cocok dengan hasil perhitungan/pola pada pembahasan.",
         "Opsi E (Tidak dapat disimpulkan.) tidak cocok dengan pola atau syarat soal."
       ],
-      "tip": "Terapkan kaidah modus ponens, modus tollens, dan silogisme kategoris tanpa menambah asumsi."
+      "tip": "Terapkan kaidah modus ponens, modus tollens, dan silogisme kategoris tanpa menambah asumsi.",
+      "fastTrick": "Pola Modus Tollens (P→Q, ¬Q ⇒ ¬P): Premis 2 menegasi akibat/syarat → tarik kesimpulan negatifnya. Jawaban cocok: D (\"Putri tidak mengikuti pelatihan digital.\").",
+      "deepExplanation": "Struktur premis:\n- P: seorang analis mengikuti pelatihan digital\n- Q: ia memenuhi standar kinerja\n- Premis 2: Putri (analis) tidak memenuhi standar kinerja\n\nKesimpulan sah (D): Putri tidak mengikuti pelatihan digital.",
+      "commonTrap": "Hati-hati sesat pikir (affirming the consequent): dari P→Q dan Q benar tidak otomatis berarti P benar; dari ¬P tidak otomatis ¬Q.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-SILO-P05-04",
@@ -55,7 +67,11 @@
         "Opsi D (Tidak ada pegawai tim Zahra yang menguasai literasi data.) tidak cocok dengan pola atau syarat soal.",
         "Opsi E (Semua pegawai tim Zahra wajib menguasai literasi data.) tidak cocok dengan pola atau syarat soal."
       ],
-      "tip": "Terapkan kaidah modus ponens, modus tollens, dan silogisme kategoris tanpa menambah asumsi."
+      "tip": "Terapkan kaidah modus ponens, modus tollens, dan silogisme kategoris tanpa menambah asumsi.",
+      "fastTrick": "Cek kuantor **Semua + Sebagian → Sebagian** (irisan pasti): pilih **C** (*Sebagian pegawai tim Zahra wajib menguasai literasi data.*).",
+      "deepExplanation": "Silogisme kategoris: dari 'Semua A adalah B' dan 'Sebagian C adalah A' ditarik 'Sebagian C adalah B'.\n\nCatatan opsi:\n- A: Opsi A (Semua yang menguasai literasi data adalah pegawai tim Zahra.) tidak cocok dengan pola atau syarat soal.\n- B: Opsi B (Tidak dapat disimpulkan.) tidak cocok dengan pola atau syarat soal.\n- C: Opsi C (Sebagian pegawai tim Zahra wajib menguasai literasi data.) benar — cocok dengan hasil perhitungan/pola pada pembahasan.\n- D: Opsi D (Tidak ada pegawai tim Zahra yang menguasai literasi data.) tidak cocok dengan pola atau syarat soal.\n- E: Opsi E (Semua pegawai tim Zahra wajib menguasai literasi data.) tidak cocok dengan pola atau syarat soal.\n\nKunci jawaban paling tepat (C): Sebagian pegawai tim Zahra wajib menguasai literasi data.",
+      "commonTrap": "Menarik simpulan **semua** dari premis *sebagian*, atau membalik arah implikasi `Semua A adalah B`.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-SILO-P05-05",
@@ -69,7 +85,11 @@
         "Opsi D (Sebagian guru tidak menjaga kepercayaan publik.) tidak cocok dengan pola atau syarat soal.",
         "Opsi E (Adi tidak menjaga kepercayaan publik.) tidak cocok dengan pola atau syarat soal."
       ],
-      "tip": "Terapkan kaidah modus ponens, modus tollens, dan silogisme kategoris tanpa menambah asumsi."
+      "tip": "Terapkan kaidah modus ponens, modus tollens, dan silogisme kategoris tanpa menambah asumsi.",
+      "fastTrick": "Pola Modus Ponens (P→Q, P ⇒ Q): Premis 2 memenuhi syarat P → langsung tarik akibat Q. Jawaban cocok: C (\"Adi menjaga kepercayaan publik.\").",
+      "deepExplanation": "Struktur premis:\n- P: seorang guru menyusun laporan tepat waktu\n- Q: ia menjaga kepercayaan publik\n- Premis 2: Adi adalah seorang guru yang menyusun laporan tepat waktu\n\nKesimpulan sah (C): Adi menjaga kepercayaan publik.",
+      "commonTrap": "Hati-hati sesat pikir (affirming the consequent): dari P→Q dan Q benar tidak otomatis berarti P benar; dari ¬P tidak otomatis ¬Q.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-SILO-P05-06",
@@ -83,7 +103,11 @@
         "Opsi D (Tidak dapat disimpulkan.) tidak cocok dengan pola atau syarat soal.",
         "Opsi E (Hadi tidak berintegritas tinggi.) benar — cocok dengan hasil perhitungan/pola pada pembahasan."
       ],
-      "tip": "Terapkan kaidah modus ponens, modus tollens, dan silogisme kategoris tanpa menambah asumsi."
+      "tip": "Terapkan kaidah modus ponens, modus tollens, dan silogisme kategoris tanpa menambah asumsi.",
+      "fastTrick": "Pola Modus Tollens (P→Q, ¬Q ⇒ ¬P): Premis 2 menegasi akibat/syarat → tarik kesimpulan negatifnya. Jawaban cocok: E (\"Hadi tidak berintegritas tinggi.\").",
+      "deepExplanation": "Struktur premis:\n- P: seorang arsitek berintegritas tinggi\n- Q: ia memberi solusi efektif\n- Premis 2: Hadi (arsitek) tidak memberi solusi efektif\n\nKesimpulan sah (E): Hadi tidak berintegritas tinggi.",
+      "commonTrap": "Hati-hati sesat pikir (affirming the consequent): dari P→Q dan Q benar tidak otomatis berarti P benar; dari ¬P tidak otomatis ¬Q.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-SILO-P05-07",
@@ -97,7 +121,11 @@
         "Opsi D (Semua pegawai tim Oki wajib memahami SOP resmi.) tidak cocok dengan pola atau syarat soal.",
         "Opsi E (Tidak ada pegawai tim Oki yang memahami SOP resmi.) tidak cocok dengan pola atau syarat soal."
       ],
-      "tip": "Terapkan kaidah modus ponens, modus tollens, dan silogisme kategoris tanpa menambah asumsi."
+      "tip": "Terapkan kaidah modus ponens, modus tollens, dan silogisme kategoris tanpa menambah asumsi.",
+      "fastTrick": "Cek kuantor **Semua + Sebagian → Sebagian** (irisan pasti): pilih **B** (*Sebagian pegawai tim Oki wajib memahami SOP resmi.*).",
+      "deepExplanation": "Silogisme kategoris: dari 'Semua A adalah B' dan 'Sebagian C adalah A' ditarik 'Sebagian C adalah B'.\n\nCatatan opsi:\n- A: Opsi A (Semua yang memahami SOP resmi adalah pegawai tim Oki.) tidak cocok dengan pola atau syarat soal.\n- B: Opsi B (Sebagian pegawai tim Oki wajib memahami SOP resmi.) benar — cocok dengan hasil perhitungan/pola pada pembahasan.\n- C: Opsi C (Tidak dapat disimpulkan.) tidak cocok dengan pola atau syarat soal.\n- D: Opsi D (Semua pegawai tim Oki wajib memahami SOP resmi.) tidak cocok dengan pola atau syarat soal.\n- E: Opsi E (Tidak ada pegawai tim Oki yang memahami SOP resmi.) tidak cocok dengan pola atau syarat soal.\n\nKunci jawaban paling tepat (B): Sebagian pegawai tim Oki wajib memahami SOP resmi.",
+      "commonTrap": "Menarik simpulan **semua** dari premis *sebagian*, atau membalik arah implikasi `Semua A adalah B`.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-SILO-P05-08",
@@ -111,7 +139,11 @@
         "Opsi D (Zahra mendapat apresiasi pimpinan.) benar — cocok dengan hasil perhitungan/pola pada pembahasan.",
         "Opsi E (Tidak dapat disimpulkan.) tidak cocok dengan pola atau syarat soal."
       ],
-      "tip": "Terapkan kaidah modus ponens, modus tollens, dan silogisme kategoris tanpa menambah asumsi."
+      "tip": "Terapkan kaidah modus ponens, modus tollens, dan silogisme kategoris tanpa menambah asumsi.",
+      "fastTrick": "Pola Modus Ponens (P→Q, P ⇒ Q): Premis 2 memenuhi syarat P → langsung tarik akibat Q. Jawaban cocok: D (\"Zahra mendapat apresiasi pimpinan.\").",
+      "deepExplanation": "Struktur premis:\n- P: seorang penyuluh menjunjung etika profesi\n- Q: ia mendapat apresiasi pimpinan\n- Premis 2: Zahra adalah seorang penyuluh yang menjunjung etika profesi\n\nKesimpulan sah (D): Zahra mendapat apresiasi pimpinan.",
+      "commonTrap": "Hati-hati sesat pikir (affirming the consequent): dari P→Q dan Q benar tidak otomatis berarti P benar; dari ¬P tidak otomatis ¬Q.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-SILO-P05-09",
@@ -125,7 +157,11 @@
         "Opsi D (Tidak dapat disimpulkan.) tidak cocok dengan pola atau syarat soal.",
         "Opsi E (Dimas tetap berorientasi layanan publik.) tidak cocok dengan pola atau syarat soal."
       ],
-      "tip": "Terapkan kaidah modus ponens, modus tollens, dan silogisme kategoris tanpa menambah asumsi."
+      "tip": "Terapkan kaidah modus ponens, modus tollens, dan silogisme kategoris tanpa menambah asumsi.",
+      "fastTrick": "Pola Modus Tollens (P→Q, ¬Q ⇒ ¬P): Premis 2 menegasi akibat/syarat → tarik kesimpulan negatifnya. Jawaban cocok: C (\"Dimas tidak berorientasi layanan publik.\").",
+      "deepExplanation": "Struktur premis:\n- P: seorang pranata komputer berorientasi layanan publik\n- Q: ia menjaga kepercayaan publik\n- Premis 2: Dimas (pranata komputer) tidak menjaga kepercayaan publik\n\nKesimpulan sah (C): Dimas tidak berorientasi layanan publik.",
+      "commonTrap": "Hati-hati sesat pikir (affirming the consequent): dari P→Q dan Q benar tidak otomatis berarti P benar; dari ¬P tidak otomatis ¬Q.",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-SILO-P05-10",
@@ -139,7 +175,11 @@
         "Opsi D (Tidak dapat disimpulkan.) tidak cocok dengan pola atau syarat soal.",
         "Opsi E (Semua pegawai tim Gita wajib disiplin waktu.) tidak cocok dengan pola atau syarat soal."
       ],
-      "tip": "Terapkan kaidah modus ponens, modus tollens, dan silogisme kategoris tanpa menambah asumsi."
+      "tip": "Terapkan kaidah modus ponens, modus tollens, dan silogisme kategoris tanpa menambah asumsi.",
+      "fastTrick": "Cek kuantor **Semua + Sebagian → Sebagian** (irisan pasti): pilih **B** (*Sebagian pegawai tim Gita wajib disiplin waktu.*).",
+      "deepExplanation": "Silogisme kategoris: dari 'Semua A adalah B' dan 'Sebagian C adalah A' ditarik 'Sebagian C adalah B'.\n\nCatatan opsi:\n- A: Opsi A (Semua yang disiplin waktu adalah pegawai tim Gita.) tidak cocok dengan pola atau syarat soal.\n- B: Opsi B (Sebagian pegawai tim Gita wajib disiplin waktu.) benar — cocok dengan hasil perhitungan/pola pada pembahasan.\n- C: Opsi C (Tidak ada pegawai tim Gita yang disiplin waktu.) tidak cocok dengan pola atau syarat soal.\n- D: Opsi D (Tidak dapat disimpulkan.) tidak cocok dengan pola atau syarat soal.\n- E: Opsi E (Semua pegawai tim Gita wajib disiplin waktu.) tidak cocok dengan pola atau syarat soal.\n\nKunci jawaban paling tepat (B): Sebagian pegawai tim Gita wajib disiplin waktu.",
+      "commonTrap": "Menarik simpulan **semua** dari premis *sebagian*, atau membalik arah implikasi `Semua A adalah B`.",
+      "reviewTier": "curated"
     }
   ]
 }

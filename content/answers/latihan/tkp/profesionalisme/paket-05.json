@@ -20,7 +20,11 @@
         "Tugas selesai, tetapi ia tidak belajar.",
         "Menerima teknologi dan memakainya untuk tugas."
       ],
-      "tip": "Penerimaan: pelajari teknologi baru dengan sungguh-sungguh dan pakai untuk tugas."
+      "tip": "Penerimaan: pelajari teknologi baru dengan sungguh-sungguh dan pakai untuk tugas.",
+      "fastTrick": "Indikator **Profesionalisme**: pilih tindakan paling tuntas & sesuai prosedur → **E (5)** (*Mengikuti pelatihan itu sampai selesai dan langsung mempraktikkannya…*), kalahkan **C (4)**.",
+      "deepExplanation": "Situasi inti (Profesionalisme): Nadir, staf dinas lingkungan hidup, diminta mulai membuat peta sebaran titik rawan banjir memakai aplikasi pemetaan digital.\n- **E (5):** Mengikuti pelatihan itu sampai selesai dan langsung mempraktikkannya untuk membuat peta rawan banjir.\n- **C (4):** Mengikuti pelatihan daring itu sambil tetap menyiapkan tabel daftar lokasi sebagai cadangan. — sudah baik, namun belum setuntas **E**.\n- **D (3):** Meminta rekan yang sudah mahir pemetaan untuk membuatkan peta itu sementara ia mengumpulkan data. — cukup aman tetapi kurang proaktif.\n- **B (2):** Mengusulkan agar tabel daftar lokasi saja yang dipakai karena lebih mudah dibaca warga. — kurang tepat/terlalu pasif.\n- **A (1):** Menolak mengikuti pelatihan karena merasa tabel daftar lokasi sudah cukup selama ini. — paling bertentangan dengan nilai **Profesionalisme**.",
+      "commonTrap": "Runner-up **C (4)** (*Mengikuti pelatihan daring itu sambil tetap menyiapkan tabel daf…*) sering mengecoh karena terdengar baik, padahal **E (5)** lebih tuntas. Hindari **A (1)** (*Menolak mengikuti pelatihan karena merasa tabel daftar…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-PRO-P05-02",
@@ -41,7 +45,11 @@
         "Menghindari tanggung jawab.",
         "Jujur dan menjalankan tugas pencatatan."
       ],
-      "tip": "Profesional: catat sesuai kenyataan dan ingatkan rekan yang menyalahgunakan aset."
+      "tip": "Profesional: catat sesuai kenyataan dan ingatkan rekan yang menyalahgunakan aset.",
+      "fastTrick": "Indikator **Profesionalisme**: pilih tindakan paling tuntas & sesuai prosedur → **B (5)** (*Menuruti permintaan rekannya karena mudik dengan mobil dinas dianggap…*), kalahkan **E (4)**.",
+      "deepExplanation": "Situasi inti (Profesionalisme): Oskar, staf bagian umum, mengetahui seorang rekannya memakai mobil dinas untuk mudik ke kampung halaman selama libur panjang.\n- **B (5):** Menuruti permintaan rekannya karena mudik dengan mobil dinas dianggap hal yang biasa.\n- **E (4):** Mengingatkan rekannya dan mencatat pemakaian mobil itu sesuai kenyataan untuk dilaporkan kepada atasan. — sudah baik, namun belum setuntas **B**.\n- **D (3):** Tidak mencatat apa pun dan berharap atasan tidak menanyakan pemakaian mobil itu. — cukup aman tetapi kurang proaktif.\n- **C (2):** Mengingatkan rekannya agar tidak mengulangi dan meminta ia mengganti biaya pemakaian mobil itu. — kurang tepat/terlalu pasif.\n- **A (1):** Mencatat pemakaian mobil itu sesuai kenyataan tanpa membicarakannya dengan rekannya terlebih dulu. — paling bertentangan dengan nilai **Profesionalisme**.",
+      "commonTrap": "Runner-up **E (4)** (*Mengingatkan rekannya dan mencatat pemakaian mobil itu sesuai ke…*) sering mengecoh karena terdengar baik, padahal **B (5)** lebih tuntas. Hindari **A (1)** (*Mencatat pemakaian mobil itu sesuai kenyataan tanpa me…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-PRO-P05-03",
@@ -62,7 +70,11 @@
         "Menunda perbaikan dan tetap berisiko.",
         "Menghindari TIK dan memperlambat kerja."
       ],
-      "tip": "Bijak: pakai saluran resmi untuk dokumen kantor dan atasi kendalanya lewat jalur resmi."
+      "tip": "Bijak: pakai saluran resmi untuk dokumen kantor dan atasi kendalanya lewat jalur resmi.",
+      "fastTrick": "Indikator **Profesionalisme**: pilih tindakan paling tuntas & sesuai prosedur → **C (5)** (*Meminta penambahan kapasitas surel dinas dan mengirim dokumen lewat s…*), kalahkan **B (4)**.",
+      "deepExplanation": "Situasi inti (Profesionalisme): Bunga, staf perencanaan, sering mengirim dokumen anggaran kantor lewat surel pribadinya karena kotak surel dinas sering penuh.\n- **C (5):** Meminta penambahan kapasitas surel dinas dan mengirim dokumen lewat surel dinas.\n- **B (4):** Mengosongkan kotak surel dinasnya dan mengirim dokumen baru siang ini lewat surel dinas. — sudah baik, namun belum setuntas **C**.\n- **D (3):** Mengirim dokumen baru lewat surel pribadi sekali lagi dan berjanji memperbaikinya minggu depan. — cukup aman tetapi kurang proaktif.\n- **E (2):** Mencetak dokumen itu dan mengantarnya sendiri agar tidak perlu memakai surel apa pun. — kurang tepat/terlalu pasif.\n- **A (1):** Tetap memakai surel pribadi karena dianggap lebih praktis dan belum pernah ada masalah. — paling bertentangan dengan nilai **Profesionalisme**.",
+      "commonTrap": "Runner-up **B (4)** (*Mengosongkan kotak surel dinasnya dan mengirim dokumen baru sian…*) sering mengecoh karena terdengar baik, padahal **C (5)** lebih tuntas. Hindari **A (1)** (*Tetap memakai surel pribadi karena dianggap lebih prak…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-PRO-P05-04",
@@ -83,7 +95,11 @@
         "Lepas tanggung jawab.",
         "Objektif, tetapi bawahan tidak dibina."
       ],
-      "tip": "Profesional: nilai sesuai kinerja nyata dan sampaikan dengan baik."
+      "tip": "Profesional: nilai sesuai kinerja nyata dan sampaikan dengan baik.",
+      "fastTrick": "Indikator **Profesionalisme**: pilih tindakan paling tuntas & sesuai prosedur → **C (5)** (*Menilai sesuai kinerja nyata, menjelaskan alasannya kepada atasan, da…*), kalahkan **E (4)**.",
+      "deepExplanation": "Situasi inti (Profesionalisme): Candra, kepala seksi, diminta atasannya memberi nilai sangat baik kepada semua bawahannya dalam penilaian kinerja tahunan.\n- **C (5):** Menilai sesuai kinerja nyata, menjelaskan alasannya kepada atasan, dan membimbing dua bawahan itu.\n- **E (4):** Memberi nilai sesuai kinerja nyata dan menjelaskan alasannya kepada atasan secara sopan. — sudah baik, namun belum setuntas **C**.\n- **A (3):** Memberi nilai baik kepada dua bawahan itu dengan catatan khusus tentang kekurangan mereka. — cukup aman tetapi kurang proaktif.\n- **D (2):** Meminta atasan mengisi sendiri nilai kinerja bawahannya agar ia tidak ikut bertanggung jawab. — kurang tepat/terlalu pasif.\n- **B (1):** Menuruti atasan dan memberi nilai sangat baik kepada semua bawahannya tahun ini. — paling bertentangan dengan nilai **Profesionalisme**.",
+      "commonTrap": "Runner-up **E (4)** (*Memberi nilai sesuai kinerja nyata dan menjelaskan alasannya kep…*) sering mengecoh karena terdengar baik, padahal **C (5)** lebih tuntas. Hindari **B (1)** (*Menuruti atasan dan memberi nilai sangat baik kepada s…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-PRO-P05-05",
@@ -104,7 +120,11 @@
         "Menjaga kemitraan dan tetap taat aturan.",
         "Taat aturan, tetapi kurang menjaga mitra."
       ],
-      "tip": "Jejaring: jaga kemitraan, taat aturan, tawarkan bentuk penghargaan yang sah."
+      "tip": "Jejaring: jaga kemitraan, taat aturan, tawarkan bentuk penghargaan yang sah.",
+      "fastTrick": "Indikator **Profesionalisme**: pilih tindakan paling tuntas & sesuai prosedur → **D (5)** (*Menjelaskan aturan ukuran logo dan menawarkan bentuk penghargaan lain…*), kalahkan **E (4)**.",
+      "deepExplanation": "Situasi inti (Profesionalisme): Dimara, staf bappeda, menyusun rencana pembangunan bersama perusahaan yang ingin menyalurkan dana tanggung jawab sosial untuk tam….\n- **D (5):** Menjelaskan aturan ukuran logo dan menawarkan bentuk penghargaan lain yang sah.\n- **E (4):** Meminta perusahaan itu menyesuaikan permintaan logonya karena ukurannya dibatasi aturan daerah. — sudah baik, namun belum setuntas **D**.\n- **C (3):** Menyetujui logo besar itu dan berencana mengecilkannya setelah taman selesai dibangun. — cukup aman tetapi kurang proaktif.\n- **B (2):** Menyerahkan urusan logo kepada atasannya tanpa memberi pertimbangan apa pun dari dirinya. — kurang tepat/terlalu pasif.\n- **A (1):** Menyetujui permintaan logo besar itu agar perusahaan tidak membatalkan dana kerja sama mereka. — paling bertentangan dengan nilai **Profesionalisme**.",
+      "commonTrap": "Runner-up **E (4)** (*Meminta perusahaan itu menyesuaikan permintaan logonya karena uk…*) sering mengecoh karena terdengar baik, padahal **D (5)** lebih tuntas. Hindari **A (1)** (*Menyetujui permintaan logo besar itu agar perusahaan t…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-PRO-P05-06",
@@ -125,7 +145,11 @@
         "Tidak menghargai ibadah warga lain.",
         "Melempar persoalan."
       ],
-      "tip": "Sosbud: hargai ibadah warga lain, hentikan sindiran, dan cari jalan tengah."
+      "tip": "Sosbud: hargai ibadah warga lain, hentikan sindiran, dan cari jalan tengah.",
+      "fastTrick": "Indikator **Profesionalisme**: pilih tindakan paling tuntas & sesuai prosedur → **B (5)** (*Membiarkan perdebatan di grup karena urusan ibadah dianggap terlalu s…*), kalahkan **E (4)**.",
+      "deepExplanation": "Situasi inti (Profesionalisme): Erlin tinggal di kompleks perumahan yang warganya beragam.\n- **B (5):** Membiarkan perdebatan di grup karena urusan ibadah dianggap terlalu sensitif untuk dibahas.\n- **E (4):** Meminta warga yang mengeluh menyampaikan sendiri keberatannya kepada tetangga baru itu. — sudah baik, namun belum setuntas **B**.\n- **A (3):** Mengingatkan warga agar tidak menyindir keyakinan dan mengajak tetangga baru itu membicarakan letak altar. — cukup aman tetapi kurang proaktif.\n- **D (2):** Meminta tetangga baru itu berhenti menyalakan dupa karena dianggap mengganggu kenyamanan mayoritas warga kompleks. — kurang tepat/terlalu pasif.\n- **C (1):** Mendatangi tetangga baru itu dan menyampaikan keluhan asap dengan bahasa yang sopan. — paling bertentangan dengan nilai **Profesionalisme**.",
+      "commonTrap": "Runner-up **E (4)** (*Meminta warga yang mengeluh menyampaikan sendiri keberatannya ke…*) sering mengecoh karena terdengar baik, padahal **B (5)** lebih tuntas. Hindari **C (1)** (*Mendatangi tetangga baru itu dan menyampaikan keluhan…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-PRO-P05-07",
@@ -146,7 +170,11 @@
         "Memakai jalur yang tepat, tetapi jamaah tidak diluruskan.",
         "Ikut menerima paham anti-negara."
       ],
-      "tip": "Antiradikal: jangan terpancing, sampaikan lewat jalur yang tepat agar diluruskan."
+      "tip": "Antiradikal: jangan terpancing, sampaikan lewat jalur yang tepat agar diluruskan.",
+      "fastTrick": "Indikator **Profesionalisme**: pilih tindakan paling tuntas & sesuai prosedur → **A (5)** (*Menyampaikan isi ceramah itu kepada pengurus masjid agar penceramah d…*), kalahkan **D (4)**.",
+      "deepExplanation": "Situasi inti (Profesionalisme): Fauzan mengikuti pengajian rutin di masjid kantornya.\n- **A (5):** Menyampaikan isi ceramah itu kepada pengurus masjid agar penceramah dievaluasi dan jamaah diluruskan.\n- **D (4):** Melaporkan isi ceramah itu kepada pengurus masjid agar penceramah tersebut tidak diundang lagi. — sudah baik, namun belum setuntas **A**.\n- **B (3):** Meninggalkan pengajian itu dan memilih tidak datang lagi ke pengajian rutin kantor. — cukup aman tetapi kurang proaktif.\n- **C (2):** Menyanggah penceramah itu dengan keras di depan jamaah saat pengajian masih berlangsung. — kurang tepat/terlalu pasif.\n- **E (1):** Ikut mengangguk karena penceramah tamu dianggap lebih paham agama daripada dirinya. — paling bertentangan dengan nilai **Profesionalisme**.",
+      "commonTrap": "Runner-up **D (4)** (*Melaporkan isi ceramah itu kepada pengurus masjid agar pencerama…*) sering mengecoh karena terdengar baik, padahal **A (5)** lebih tuntas. Hindari **E (1)** (*Ikut mengangguk karena penceramah tamu dianggap lebih…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-PRO-P05-08",
@@ -167,7 +195,11 @@
         "Menolak tanpa mencari jalan.",
         "Taat aturan dan memudahkan warga."
       ],
-      "tip": "Pelayanan: jelaskan aturan, bantu urus izin, dan atur waktu agar semua berjalan."
+      "tip": "Pelayanan: jelaskan aturan, bantu urus izin, dan atur waktu agar semua berjalan.",
+      "fastTrick": "Indikator **Profesionalisme**: pilih tindakan paling tuntas & sesuai prosedur → **E (5)** (*Membantu pasangan itu mengurus izin hari ini dan menawarkan waktu pem…*), kalahkan **C (4)**.",
+      "deepExplanation": "Situasi inti (Profesionalisme): Galuh, pengelola taman kota, didatangi pasangan yang ingin melakukan pemotretan pranikah di taman pada hari Minggu.\n- **E (5):** Membantu pasangan itu mengurus izin hari ini dan menawarkan waktu pemotretan setelah senam selesai.\n- **C (4):** Menjelaskan cara mengurus izin dan memberi tahu bahwa taman dipakai senam sampai pukul sepuluh. — sudah baik, namun belum setuntas **E**.\n- **A (3):** Mengizinkan pemotretan secara lisan asalkan pasangan itu tidak mengganggu acara senam massal. — cukup aman tetapi kurang proaktif.\n- **B (2):** Menyarankan pasangan itu mencari taman lain yang tidak memerlukan surat izin pemotretan. — kurang tepat/terlalu pasif.\n- **D (1):** Menolak permintaan itu karena taman sudah dipakai acara senam massal pada hari Minggu. — paling bertentangan dengan nilai **Profesionalisme**.",
+      "commonTrap": "Runner-up **C (4)** (*Menjelaskan cara mengurus izin dan memberi tahu bahwa taman dipa…*) sering mengecoh karena terdengar baik, padahal **E (5)** lebih tuntas. Hindari **D (1)** (*Menolak permintaan itu karena taman sudah dipakai acar…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-PRO-P05-09",
@@ -188,7 +220,11 @@
         "Beradaptasi dan membantu rekan.",
         "Menunda kewajiban tanpa alasan kuat."
       ],
-      "tip": "Adaptasi: perbarui sistem dan dampingi rekan menyesuaikan diri."
+      "tip": "Adaptasi: perbarui sistem dan dampingi rekan menyesuaikan diri.",
+      "fastTrick": "Indikator **Profesionalisme**: pilih tindakan paling tuntas & sesuai prosedur → **D (5)** (*Memperbarui aplikasi itu dan mendampingi rekan seniornya mempelajari…*), kalahkan **A (4)**.",
+      "deepExplanation": "Situasi inti (Profesionalisme): Hamdan, staf dinas kesehatan, harus memperbarui aplikasi pencatatan imun anak ke versi baru yang diwajibkan kementerian.\n- **D (5):** Memperbarui aplikasi itu dan mendampingi rekan seniornya mempelajari tampilan baru memakai panduan yang ada.\n- **A (4):** Menjalankan pembaruan itu sesuai kewajiban dan memberikan panduan versi baru itu kepada rekan seniornya. — sudah baik, namun belum setuntas **D**.\n- **B (3):** Memperbarui aplikasi di komputernya sendiri dan membiarkan rekan seniornya memakai versi lama. — cukup aman tetapi kurang proaktif.\n- **E (2):** Menunda pembaruan sampai bulan depan agar rekan seniornya punya waktu lebih lama. — kurang tepat/terlalu pasif.\n- **C (1):** Menuruti rekan seniornya tetap memakai versi lama karena tampilannya sudah sangat dikenal. — paling bertentangan dengan nilai **Profesionalisme**.",
+      "commonTrap": "Runner-up **A (4)** (*Menjalankan pembaruan itu sesuai kewajiban dan memberikan pandua…*) sering mengecoh karena terdengar baik, padahal **D (5)** lebih tuntas. Hindari **C (1)** (*Menuruti rekan seniornya tetap memakai versi lama kare…*).",
+      "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-PRO-P05-10",
@@ -209,7 +245,11 @@
         "Memperbaiki, tetapi tidak terbuka.",
         "Terbuka, tetapi perbaikan tertunda."
       ],
-      "tip": "Profesional: akui kesalahan, beri tahu atasan, dan segera ralat ke semua penerima."
+      "tip": "Profesional: akui kesalahan, beri tahu atasan, dan segera ralat ke semua penerima.",
+      "fastTrick": "Indikator **Profesionalisme**: pilih tindakan paling tuntas & sesuai prosedur → **A (5)** (*Memberi tahu atasannya dan segera mengirim surat ralat kepada tiga pu…*), kalahkan **D (4)**.",
+      "deepExplanation": "Situasi inti (Profesionalisme): Indah, staf sekretariat, mengirim surat undangan rapat kepada tiga puluh kepala desa kemarin sore.\n- **A (5):** Memberi tahu atasannya dan segera mengirim surat ralat kepada tiga puluh kepala desa.\n- **D (4):** Segera mengirim surat ralat kepada tiga puluh kepala desa tanpa memberi tahu atasannya. — sudah baik, namun belum setuntas **A**.\n- **E (3):** Melapor kepada atasannya dan menunggu keputusan apakah perlu mengirim surat ralat. — cukup aman tetapi kurang proaktif.\n- **B (2):** Mengabari beberapa kepala desa yang ia kenal lewat pesan agar mereka saling memberi tahu. — kurang tepat/terlalu pasif.\n- **C (1):** Membiarkan saja karena kepala desa diperkirakan akan menelepon bila tanggalnya terasa janggal. — paling bertentangan dengan nilai **Profesionalisme**.",
+      "commonTrap": "Runner-up **D (4)** (*Segera mengirim surat ralat kepada tiga puluh kepala desa tanpa…*) sering mengecoh karena terdengar baik, padahal **A (5)** lebih tuntas. Hindari **C (1)** (*Membiarkan saja karena kepala desa diperkirakan akan m…*).",
+      "reviewTier": "curated"
     }
   ]
 }
