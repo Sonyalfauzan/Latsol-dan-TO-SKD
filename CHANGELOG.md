@@ -1,3 +1,6 @@
+## [5.7.2] - 2026-12-25
+- Memperbaiki bug timer diam pada mode **Latihan Materi** dan **Latihan Kustom** di `src/main.js` (sebelumnya `createCountdownTimer` hanya dijalankan ketika `state.mode === 'tryout'`, kini aktif di seluruh mode berdurasi).
+
 ## [5.7.1] - 2026-12-25
 - Menghapus **41 frasa sisa pengantar PDF** (`cocokkan di bagian pembahasan setelah soal 15.`, `bagian pembahasan setelah soal 15.`, dll.) di seluruh `19.500` soal (Tryout + Latihan).
 

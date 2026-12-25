@@ -397,17 +397,24 @@ async function startSessionFromState(state) {
       }
     };
 
-    if (state.mode === 'tryout') {
+    const initialDuration = state.remainingSeconds ?? state.durationSeconds ?? (state.mode === 'tryout' ? 6000 : 600);
+    if (initialDuration > 0) {
+      state.remainingSeconds = initialDuration;
       currentTimer = createCountdownTimer({
-        durationSeconds: state.remainingSeconds ?? state.durationSeconds,
+        durationSeconds: initialDuration,
         onTick: (sec) => {
           state.remainingSeconds = sec;
           if (sec % 5 === 0) saveActiveExamState(state);
           const el = document.getElementById('exam-timer');
-          if (el) el.textContent = formatTime(sec);
+          if (el) {
+            el.textContent = formatTime(sec);
+            el.classList.toggle('is-danger', sec <= 60);
+          }
         },
         onExpire: () => {
-          showToast('Waktu ujian habis. Mengakhiri ujian secara otomatis.');
+          showToast(state.mode === 'tryout'
+            ? 'Waktu ujian habis. Mengakhiri ujian secara otomatis.'
+            : 'Waktu latihan habis. Mengakhiri latihan secara otomatis.');
           handleFinish();
         }
       });
