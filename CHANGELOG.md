@@ -1,3 +1,6 @@
+## [5.7.1] - 2026-12-25
+- Menghapus **41 frasa sisa pengantar PDF** (`cocokkan di bagian pembahasan setelah soal 15.`, `bagian pembahasan setelah soal 15.`, dll.) di seluruh `19.500` soal (Tryout + Latihan).
+
 ## [5.7.0] - 2026-12-25
 - Menajamkan seluruh **1.400 paket latihan (`14.000` soal)**: `2.500` TWK (eliminasi opsi A–E & pasangan baku/tidak baku KBBI), `2.505` TIU yang sebelumnya masih generik (mempertahankan `5.995` pembahasan hitung/logika TIU yang sudah tajam), dan `3.000` TKP (urutan penuh `5 → 4 → 3 → 2 → 1` beserta teks asli opsi).
 - Verifikasi global lintas **seluruh 19.500 soal (`50` Tryout + `1.400` Latihan)**: **`0` kolom kosong**, **`0` `fastTrick` generik**, **`0` `commonTrap` generik**, dan seluruh `19.500` butir berstatus `curated`.
