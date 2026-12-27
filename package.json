@@ -12,7 +12,7 @@
     "validate": "node scripts/validate-questions.js",
     "check-duplicates": "node scripts/check-duplicates.js",
     "build-index": "node scripts/build-content-index.js",
-    "test": "node --test tests/question-validation/schema.test.js tests/scoring/scoring.test.js tests/timer/timer.test.js tests/analytics/analytics.test.js tests/analytics/package-status.test.js tests/analytics/custom-practice.test.js tests/integration/content-integrity.test.js tests/cloud/cloud-sync.test.js",
+    "test": "node --test tests/question-validation/schema.test.js tests/scoring/scoring.test.js tests/timer/timer.test.js tests/analytics/analytics.test.js tests/analytics/package-status.test.js tests/analytics/custom-practice.test.js tests/integration/content-integrity.test.js tests/cloud/cloud-sync.test.js tests/cloud/session-detail.test.js",
     "check": "npm run validate && npm run check-duplicates && npm test"
   },
   "keywords": [

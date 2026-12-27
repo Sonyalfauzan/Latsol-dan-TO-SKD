@@ -36,6 +36,10 @@ import { renderDashboardPage } from './pages/dashboardPage.js';
 import { renderTryoutPage } from './pages/tryoutPage.js';
 import { renderLatihanPage } from './pages/latihanPage.js';
 import { renderPlannerPage } from './pages/plannerPage.js';
+import { renderDrillPage, renderDrillHistory } from './pages/drillPage.js';
+import { drawRefs, encodeRefs, isCustomFile, loadCustomSet } from './features/practice/customSession.js';
+import { showConfirmModal } from './components/modal.js';
+import { renderCatPage } from './pages/catPage.js';
 import { renderExamPage } from './pages/examPage.js';
 import { renderResultPage } from './pages/resultPage.js';
 import { renderStatistikPage } from './pages/statistikPage.js';
@@ -193,10 +197,12 @@ async function openHistoricalSession(sessionId) {
   }
   try {
     pageRoot.innerHTML = '<p class="empty-state">Membuka kembali analisis sesi…</p>';
-    const [qPacket, aPacket] = await Promise.all([
-      loadQuestionPacket(rec.file),
-      loadAnswerPacket(rec.answerFile)
-    ]);
+    let qPacket, aPacket;
+    if (isCustomFile(rec.file)) {
+      qPacket = aPacket = await loadCustomSet(contentIndex, rec.file);
+    } else {
+      [qPacket, aPacket] = await Promise.all([loadQuestionPacket(rec.file), loadAnswerPacket(rec.answerFile)]);
+    }
     const result = calculateScore({
       questions: qPacket.questions || [],
       answerList: aPacket.answers || [],
@@ -321,19 +327,7 @@ function navigate(route) {
       }
     });
   } else if (route === ROUTES.LATIHAN) {
-    renderLatihanPage(pageRoot, {
-      index: contentIndex,
-      onStartPractice: (pkg, { practiceMode }) => {
-        const state = createInitialExamState({
-          mode: 'latihan',
-          practiceMode,
-          packageMeta: pkg,
-          durationSeconds: 10 * 60
-        });
-        saveActiveExamState(state);
-        startSessionFromState(state);
-      }
-    });
+    renderLatihanHub();
   } else if (route === ROUTES.PLANNER) {
     renderPlannerPage(pageRoot, {
       history,
@@ -356,15 +350,69 @@ function navigate(route) {
   }
 }
 
+function renderLatihanHub(tab = 'drill') {
+  const active = loadActiveExamState();
+  pageRoot.innerHTML = `
+    <section class="section-header"><h1>Latihan materi</h1><p>Susun sesi sendiri: pilih topik, jumlah soal, dan durasinya.</p></section>
+    ${active ? '<section class="resume-banner"><p>Ada sesi yang belum selesai.</p><button type="button" class="btn btn-primary" id="d-resume">Lanjutkan sesi</button></section>' : ''}
+    <nav class="d-tabs">${[['drill', 'Buat sesi'], ['history', 'Riwayat'], ['packets', 'Paket materi']]
+      .map(([k, l]) => `<button type="button" data-tab="${k}" aria-current="${k === tab}">${l}</button>`).join('')}</nav>
+    <div id="latihan-body"></div>`;
+  pageRoot.querySelectorAll('[data-tab]').forEach((b) => b.addEventListener('click', () => renderLatihanHub(b.dataset.tab)));
+  pageRoot.querySelector('#d-resume')?.addEventListener('click', () => startSessionFromState(active));
+  const body = pageRoot.querySelector('#latihan-body');
+  if (tab === 'drill') return renderDrillPage(body, { index: contentIndex, onStart: startDrill });
+  if (tab === 'history') return renderDrillHistory(body, { history: getHistory(), onOpenSession: openHistoricalSession });
+    renderLatihanPage(body, {
+      activeSession: loadActiveExamState(),
+      onResumeSession: startSessionFromState,
+      onOpenSession: openHistoricalSession,
+      index: contentIndex,
+      onStartPractice: (pkg, { practiceMode }) => {
+        const state = createInitialExamState({
+          mode: 'latihan',
+          practiceMode,
+          packageMeta: pkg,
+          durationSeconds: 10 * 60
+        });
+        saveActiveExamState(state);
+        startSessionFromState(state);
+      }
+    });
+}
+
+async function startDrill(config) {
+  const begin = async () => {
+    try {
+      const refs = await drawRefs(contentIndex, { ...config, count: config.questionCount }, getHistory());
+      if (currentRoute !== ROUTES.LATIHAN) return;
+      const state = createInitialExamState({
+        mode: 'latihan',
+        practiceMode: config.practiceMode,
+        packageMeta: { packageId: `CUSTOM-${Date.now()}`, title: `Sesi custom, ${refs.length} soal`, file: encodeRefs(refs), answerFile: 'custom' },
+        durationSeconds: config.timerMode === 'per_question' ? refs.length * config.perQuestionSeconds : config.totalMinutes * 60
+      });
+      Object.assign(state, { timerMode: config.timerMode, perQuestionSeconds: config.perQuestionSeconds, locked: {} });
+      saveActiveExamState(state);
+      await startSessionFromState(state);
+    } catch (err) {
+      showToast(err.message || 'Gagal menyiapkan sesi.', 'error');
+    }
+  };
+  if (!loadActiveExamState()) return begin();
+  showConfirmModal({ title: 'Ganti sesi aktif?', message: 'Progres sesi yang belum selesai akan hilang.', confirmText: 'Mulai sesi baru', onConfirm: begin });
+}
+
 async function startSessionFromState(state) {
   try {
     pageRoot.innerHTML = '<p class="empty-state">Memuat paket soal…</p>';
-    const qPacket = await loadQuestionPacket(state.file);
+    const custom = isCustomFile(state.file) ? await loadCustomSet(contentIndex, state.file) : null;
+    const qPacket = custom || await loadQuestionPacket(state.file);
     const questions = qPacket.questions || [];
 
     let answerMap = null;
     if (state.mode === 'latihan' && state.practiceMode === PRACTICE_MODES.LEARN) {
-      const aPacket = await loadAnswerPacket(state.answerFile);
+      const aPacket = custom || await loadAnswerPacket(state.answerFile);
       answerMap = new Map((aPacket.answers || []).map((a) => [a.id, a]));
     }
 
@@ -372,10 +420,14 @@ async function startSessionFromState(state) {
     currentRoute = ROUTES.EXAM;
     renderNav(true);
 
+    let finished = false; // cegah riwayat ganda (timer habis saat dialog terbuka)
     const handleFinish = async () => {
+      if (finished) return;
+      finished = true;
+      document.getElementById('modal-root').innerHTML = '';
       stopActiveTimer();
       try {
-        const aPacket = await loadAnswerPacket(state.answerFile);
+        const aPacket = custom || await loadAnswerPacket(state.answerFile);
         const { result, analysis, sessionRecord } = finalizeExam({ state, questions, answerList: aPacket.answers || [] });
         if (sessionRecord?.sessionId) {
           enqueueSessionSync(sessionRecord.sessionId);
@@ -393,12 +445,14 @@ async function startSessionFromState(state) {
           onBack: () => navigate(ROUTES.DASHBOARD)
         });
       } catch (err) {
+        finished = false;
         showToast(err.message || 'Gagal memuat kunci jawaban.', 'error');
       }
     };
 
     const initialDuration = state.remainingSeconds ?? state.durationSeconds ?? (state.mode === 'tryout' ? 6000 : 600);
-    if (initialDuration > 0) {
+    const perQuestion = state.timerMode === 'per_question';
+    if (!perQuestion && initialDuration > 0) {
       state.remainingSeconds = initialDuration;
       currentTimer = createCountdownTimer({
         durationSeconds: initialDuration,
@@ -421,7 +475,8 @@ async function startSessionFromState(state) {
       currentTimer.start();
     }
 
-    renderExamPage(pageRoot, {
+    const view = (state.mode === 'tryout' ? renderCatPage : renderExamPage)(pageRoot, {
+      participant: getActiveProfile()?.name || 'Peserta',
       questions,
       state,
       answerMap,
@@ -433,6 +488,7 @@ async function startSessionFromState(state) {
         navigate(ROUTES.LATIHAN);
       }
     });
+    if (perQuestion) currentTimer = { stop: view.destroy };
   } catch (err) {
     showToast(err.message || 'Gagal memuat paket soal.', 'error');
     navigate(ROUTES.DASHBOARD);

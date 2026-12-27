@@ -57,6 +57,10 @@ export function clearSyncedFromQueue(syncedIds = []) {
   return next;
 }
 
+// Detail laporan ikut disimpan di kolom jsonb score_summary (tanpa ubah skema)
+const DETAIL_KEYS = ['scores', 'maxTotal', 'totalQuestions', 'totalCorrect', 'totalWrong', 'totalBlank', 'accuracyPercent', 'topicStats', 'breakdown', 'passingGrade', 'totalDurationSec', 'questionTimes', 'subtest', 'materi'];
+const pickDetail = (src = {}) => Object.fromEntries(DETAIL_KEYS.filter((k) => src[k] !== undefined).map((k) => [k, src[k]]));
+
 export function toRemoteSessionRow(entry, userId) {
   const sessionId = entry.sessionId || `SES-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`;
   return {
@@ -72,6 +76,7 @@ export function toRemoteSessionRow(entry, userId) {
     answer_file: entry.answerFile || null,
     answers: entry.answers || {},
     score_summary: {
+      detail: pickDetail(entry),
       total: entry.total ?? entry.score ?? null,
       twk: entry.twk ?? null,
       tiu: entry.tiu ?? null,
@@ -90,6 +95,7 @@ export function toRemoteSessionRow(entry, userId) {
 export function fromRemoteSessionRow(row) {
   const summary = row.score_summary || {};
   return {
+    ...pickDetail(summary.detail),
     sessionId: row.session_id,
     participantId: row.participant_id || row.user_id,
     packageId: row.package_id || undefined,

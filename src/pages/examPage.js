@@ -7,12 +7,51 @@ import { answerQuestion, toggleFlagQuestion } from '../features/examination/exam
 import { saveActiveExamState, recordQuestionTime } from '../hooks/useExamState.js';
 import { showConfirmModal } from '../components/modal.js';
 
+let activeKeyHandler = null;
+
 export function renderExamPage(container, { questions, state, answerMap, timer, onFinish, onAbort }) {
   const isTryout = state.mode === 'tryout';
   const showInstantFeedback = !isTryout && state.practiceMode === PRACTICE_MODES.LEARN;
   state.questionEnteredAt = Date.now();
 
   let gridOpenMobile = false;
+
+  const perQ = state.timerMode === 'per_question';
+  state.locked = state.locked || {};
+  let tick = null;
+  const frozen = (q) => perQ && showInstantFeedback && Number.isInteger(state.answers[q.id]);
+  const destroy = () => { clearInterval(tick); window.removeEventListener('keydown', activeKeyHandler); };
+
+  function advance() {
+    state.locked[questions[state.currentIndex].id] = true;
+    state.questionDeadline = null;
+    if (state.currentIndex < questions.length - 1) return moveTo(state.currentIndex + 1);
+    destroy();
+    onFinish();
+  }
+
+  function startQuestionClock() {
+    clearInterval(tick);
+    const q = questions[state.currentIndex];
+    if (frozen(q)) return;
+    if (!state.questionDeadline) state.questionDeadline = Date.now() + state.perQuestionSeconds * 1000;
+    const update = () => {
+      if (!container.querySelector('.exam-layout')) return destroy();
+      const left = Math.max(0, Math.ceil((state.questionDeadline - Date.now()) / 1000));
+      const el = container.querySelector('#exam-timer');
+      el.textContent = formatTime(left);
+      el.classList.toggle('is-danger', left <= 10);
+      if (!left) { clearInterval(tick); advance(); }
+    };
+    tick = setInterval(update, 250);
+    update();
+  }
+
+  function choose(q, idx) {
+    if (frozen(q)) return;
+    answerQuestion(state, q.id, idx);
+    draw();
+  }
 
   function moveTo(nextIdx) {
     const currentQ = questions[state.currentIndex];
@@ -45,10 +84,10 @@ export function renderExamPage(container, { questions, state, answerMap, timer, 
 
     if (chosenIdx !== -1 && chosenIdx < q.options.length) {
       e.preventDefault();
-      answerQuestion(state, q.id, chosenIdx);
-      draw();
+      choose(q, chosenIdx);
       return;
     }
+    if (perQ) return;
     if (e.key === 'ArrowRight' && state.currentIndex < questions.length - 1) {
       e.preventDefault();
       moveTo(state.currentIndex + 1);
@@ -62,7 +101,8 @@ export function renderExamPage(container, { questions, state, answerMap, timer, 
     }
   }
 
-  window.removeEventListener('keydown', handleKeydown);
+  window.removeEventListener('keydown', activeKeyHandler);
+  activeKeyHandler = handleKeydown;
   window.addEventListener('keydown', handleKeydown);
 
   function draw() {
@@ -148,17 +188,26 @@ export function renderExamPage(container, { questions, state, answerMap, timer, 
 
     container.querySelectorAll('[data-opt]').forEach((btn) => {
       btn.addEventListener('click', () => {
-        answerQuestion(state, q.id, Number(btn.dataset.opt));
-        draw();
+        choose(q, Number(btn.dataset.opt));
       });
     });
+
+    if (perQ) {
+      container.querySelector('#btn-prev').hidden = true;
+      container.querySelector('#btn-flag').hidden = true;
+      const next = container.querySelector('#btn-next');
+      next.disabled = false;
+      next.textContent = state.currentIndex === questions.length - 1 ? 'Selesai' : 'Kunci & lanjut';
+      next.addEventListener('click', advance);
+      startQuestionClock();
+    }
 
     container.querySelector('#btn-prev').addEventListener('click', () => {
       if (state.currentIndex > 0) moveTo(state.currentIndex - 1);
     });
 
     container.querySelector('#btn-next').addEventListener('click', () => {
-      if (state.currentIndex < questions.length - 1) moveTo(state.currentIndex + 1);
+      if (!perQ && state.currentIndex < questions.length - 1) moveTo(state.currentIndex + 1);
     });
 
     container.querySelector('#btn-flag').addEventListener('click', () => {
@@ -175,6 +224,7 @@ export function renderExamPage(container, { questions, state, answerMap, timer, 
     }
 
     container.querySelectorAll('[data-idx]').forEach((btn) => {
+      btn.disabled = perQ;
       btn.addEventListener('click', () => {
         gridOpenMobile = false;
         moveTo(Number(btn.dataset.idx));
@@ -193,6 +243,7 @@ export function renderExamPage(container, { questions, state, answerMap, timer, 
         confirmText: 'Akhiri & Lihat Hasil',
         onConfirm: () => {
           window.removeEventListener('keydown', handleKeydown);
+          destroy();
           onFinish();
         }
       });
@@ -215,4 +266,5 @@ export function renderExamPage(container, { questions, state, answerMap, timer, 
   }
 
   draw();
+  return { destroy };
 }

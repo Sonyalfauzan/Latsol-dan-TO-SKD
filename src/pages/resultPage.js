@@ -42,7 +42,7 @@ export function renderResultPage(container, { title, mode = 'tryout', result, an
         <div class="score-card">
           <span>Skor Total</span>
           <strong>${result.scores.total} / ${result.maxTotal}</strong>
-          ${pg ? `<small>Kategori: ${escapeHtml(pg.categoryLabel)}</small>` : '<small>Mode latihan tanpa batas waktu</small>'}
+          ${pg ? `<small>Kategori: ${escapeHtml(pg.categoryLabel)}</small>` : '<small>Sesi latihan</small>'}
         </div>
         ${['TWK', 'TIU', 'TKP']
           .map((sub) => {
