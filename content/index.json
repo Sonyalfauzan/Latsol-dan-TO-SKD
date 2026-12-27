@@ -1,13 +1,13 @@
 {
   "regulasi": "KepmenPANRB Nomor 674 Tahun 2026 (20 November 2026)",
-  "generatedAt": "2026-12-27T11:04:12.062Z",
+  "generatedAt": "2026-12-27T11:53:26.278Z",
   "totals": {
     "tryoutPackets": 51,
     "tryoutQuestions": 5610,
     "latihanMaterials": 28,
-    "latihanPackets": 1575,
-    "latihanQuestions": 15750,
-    "grandTotalQuestions": 21360,
+    "latihanPackets": 1581,
+    "latihanQuestions": 15810,
+    "grandTotalQuestions": 21420,
     "figuralSvgAssets": 1800
   },
   "tryout": {
@@ -682,15 +682,15 @@
   },
   "latihan": {
     "materials": 28,
-    "packetsPerMaterial": 56.25,
-    "totalPackets": 1575,
-    "totalQuestions": 15750,
+    "packetsPerMaterial": 56.464285714285715,
+    "totalPackets": 1581,
+    "totalQuestions": 15810,
     "breakdown": {
       "TWK": {
         "bahasa-indonesia": {
           "name": "Bahasa Indonesia",
-          "packets": 50,
-          "questions": 500,
+          "packets": 51,
+          "questions": 510,
           "items": [
             {
               "packageId": "LAT-TWK-bahasa-indonesia-P01",
@@ -1040,6 +1040,13 @@
               "difficulty": "HOTS",
               "file": "content/latihan/twk/bahasa-indonesia/paket-50.json",
               "answerFile": "content/answers/latihan/twk/bahasa-indonesia/paket-50.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TWK-BAH-P51",
+              "difficulty": "Menengah",
+              "file": "content/latihan/twk/bahasa-indonesia/paket-51.json",
+              "answerFile": "content/answers/latihan/twk/bahasa-indonesia/paket-51.json",
               "questionCount": 10
             }
           ]
@@ -2833,8 +2840,8 @@
         },
         "berhitung": {
           "name": "Berhitung",
-          "packets": 70,
-          "questions": 700,
+          "packets": 75,
+          "questions": 750,
           "items": [
             {
               "packageId": "LAT-TIU-berhitung-P01",
@@ -3324,6 +3331,41 @@
               "difficulty": "HOTS",
               "file": "content/latihan/tiu/berhitung/paket-70.json",
               "answerFile": "content/answers/latihan/tiu/berhitung/paket-70.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-KSBG-P71",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/berhitung/paket-71.json",
+              "answerFile": "content/answers/latihan/tiu/berhitung/paket-71.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-KSBG-P72",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/berhitung/paket-72.json",
+              "answerFile": "content/answers/latihan/tiu/berhitung/paket-72.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-KSBG-P73",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/berhitung/paket-73.json",
+              "answerFile": "content/answers/latihan/tiu/berhitung/paket-73.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-KSBG-P74",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/berhitung/paket-74.json",
+              "answerFile": "content/answers/latihan/tiu/berhitung/paket-74.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-KSBG-P75",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/berhitung/paket-75.json",
+              "answerFile": "content/answers/latihan/tiu/berhitung/paket-75.json",
               "questionCount": 10
             }
           ]

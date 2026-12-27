@@ -7,14 +7,14 @@ import { fileURLToPath } from 'node:url';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '../..');
 
-test('content/index.json sesuai target 51 tryout, 1.575 latihan, 21.360 soal, dan 1.800 SVG', () => {
+test('content/index.json sesuai target 51 tryout, 1.581 latihan, 21.420 soal, dan 1.800 SVG', () => {
   const index = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/index.json'), 'utf8'));
   assert.equal(index.totals.tryoutPackets, 51);
   assert.equal(index.totals.tryoutQuestions, 5610);
   assert.equal(index.totals.latihanMaterials, 28);
-  assert.equal(index.totals.latihanPackets, 1575);
-  assert.equal(index.totals.latihanQuestions, 15750);
-  assert.equal(index.totals.grandTotalQuestions, 21360);
+  assert.equal(index.totals.latihanPackets, 1581);
+  assert.equal(index.totals.latihanQuestions, 15810);
+  assert.equal(index.totals.grandTotalQuestions, 21420);
   assert.equal(index.totals.figuralSvgAssets, 1800);
 });
 

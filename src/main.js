@@ -34,6 +34,7 @@ import { showToast } from './components/toast.js';
 import { renderLoginPage } from './pages/loginPage.js';
 import { renderDashboardPage } from './pages/dashboardPage.js';
 import { renderTryoutPage } from './pages/tryoutPage.js';
+import { materiRingkasHtml } from './components/materiRingkas.js';
 import { renderLatihanPage } from './pages/latihanPage.js';
 import { renderPlannerPage } from './pages/plannerPage.js';
 import { renderDrillPage, renderDrillHistory } from './pages/drillPage.js';
@@ -362,7 +363,8 @@ function renderLatihanHub(tab = 'drill') {
     <div id="latihan-body"></div>`;
   pageRoot.querySelectorAll('[data-tab]').forEach((b) => b.addEventListener('click', () => renderLatihanHub(b.dataset.tab)));
   pageRoot.querySelector('#d-resume')?.addEventListener('click', () => startSessionFromState(active));
-  const body = pageRoot.querySelector('#latihan-body');
+  pageRoot.querySelector('#latihan-body').insertAdjacentHTML('beforebegin', materiRingkasHtml());
+    const body = pageRoot.querySelector('#latihan-body');
   if (tab === 'drill') return renderDrillPage(body, { index: contentIndex, onStart: startDrill });
   if (tab === 'history') return renderDrillHistory(body, { history: getHistory(), onOpenSession: openHistoricalSession });
     renderLatihanPage(body, {

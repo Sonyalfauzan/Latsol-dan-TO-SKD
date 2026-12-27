@@ -797,17 +797,17 @@
       "id": "TO17-TIU-015",
       "answerIndex": 3,
       "answerLetter": "D",
-      "explanation": "(25/100) × 850 = 212. Cek ulang pada opsi D (212) — seluruh opsi pengecoh meleset dari hasil akhir.",
+      "explanation": "25% x 850 = 212,5.",
       "optionExplanations": [
-        "Opsi A (190) meleset -22 dari hasil yang tepat (212).",
-        "Opsi B (234) meleset +22 dari hasil yang tepat (212).",
-        "Opsi C (201) meleset -11 dari hasil yang tepat (212).",
-        "Opsi D (212) benar — cocok dengan hasil perhitungan/pola pada pembahasan.",
-        "Opsi E (256) meleset +44 dari hasil yang tepat (212)."
+        "Bukan hasil yang tepat. 25% x 850 = 212,5.",
+        "Bukan hasil yang tepat. 25% x 850 = 212,5.",
+        "Bukan hasil yang tepat. 25% x 850 = 212,5.",
+        "25% x 850 = 212,5.",
+        "Bukan hasil yang tepat. 25% x 850 = 212,5."
       ],
       "tip": "Prioritaskan urutan operasi hitung dan gunakan sifat aljabar sederhana.",
-      "fastTrick": "Patok 10% dulu: 10% dari 850 = 85. Kalikan 2.5 → 212,50 (kunci D).",
-      "deepExplanation": "25% × 850 = (25/100) × 850 = 21.250 ÷ 100 = 212,50.\n\nCatatan ketelitian: nilai eksak 25% × 850 = 212,5; karena seluruh opsi pada paket soal berupa bilangan bulat, kunci resmi mengambil pembulatan ke bawah (212).",
+      "fastTrick": "25% x 850 = 212,5.",
+      "deepExplanation": "25% x 850 = 212,5.",
       "commonTrap": "Salah geser koma desimal 10× (menghasilkan 21,25 atau 2.125).",
       "reviewTier": "curated"
     },
