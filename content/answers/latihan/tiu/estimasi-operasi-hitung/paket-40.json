@@ -113,36 +113,36 @@
       "id": "LAT-TIU-EOHT-P40-07",
       "answerIndex": 4,
       "answerLetter": "E",
-      "explanation": "(1038×48)÷100 = 498.24 ≈ 498.",
+      "explanation": "Bulatkan 33% ≈ 35% dan 3.970 ≈ 4.000, sehingga estimasinya sekitar 1.400. Nilai eksak = 1.310,1, paling dekat ke 1.310.",
       "optionExplanations": [
-        "Opsi A kurang tepat dibandingkan opsi E.",
-        "Opsi B kurang tepat dibandingkan opsi E.",
-        "Opsi C kurang tepat dibandingkan opsi E.",
-        "Opsi D kurang tepat dibandingkan opsi E.",
-        "Opsi E tepat: sesuai prinsip Estimasi Hasil Operasi Hitung dan penalaran soal."
+        "Opsi A (996) keliru — lebih jauh dari nilai eksak dibandingkan 1.310.",
+        "Opsi B (1.467) keliru — lebih jauh dari nilai eksak dibandingkan 1.310.",
+        "Opsi C (1.153) keliru — lebih jauh dari nilai eksak dibandingkan 1.310.",
+        "Opsi D (1.624) keliru — lebih jauh dari nilai eksak dibandingkan 1.310.",
+        "Opsi E (1.310) paling dekat dengan hasil perhitungan eksak."
       ],
-      "tip": "Bulatkan faktor ke puluhan terdekat lalu koreksi arah pembulatan.",
-      "fastTrick": "Bulatkan dulu: 1038≈1000, 48≈50 → (1000×50) ÷ 100 = 500. Pilih opsi paling dekat (nilai eksak 498,24, kunci E).",
-      "deepExplanation": "Langkah estimasi cepat:\n1. Bulatkan 1038 → 1000, 48 → 50.\n2. Hitung (1000 × 50) ÷ 100 = 50.000 ÷ 100 = 500.\nPengecekan eksak: (1038 × 48) ÷ 100 = 49.824 ÷ 100 = 498,24.",
-      "commonTrap": "Menghitung 1038 × 48 = 49.824 secara manual penuh — di soal estimasi, pembulatan cepat menghemat ±30 detik.",
+      "tip": "Bulatkan faktor ke kelipatan puluhan/ratusan mudah terlebih dahulu untuk mengunci opsi tanpa menghitung penuh.",
+      "fastTrick": "Bulatkan: 33%≈35%, 3.970≈4.000 → ≈ 1.400 (eksak 1.310,1). Kunci **E** (1.310).",
+      "deepExplanation": "1. Pendekatan persen mudah: 33% → 35%, 3.970 → 4.000.\n2. Estimasi: 35% × 4.000 = 1.400.\n3. Eksak: 33/100 × 3.970 = 1.310,1 → **1.310**.",
+      "commonTrap": "Salah menempatkan koma desimal saat mengubah persen ke pecahan per seratus.",
       "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-EOHT-P40-08",
-      "answerIndex": 0,
-      "answerLetter": "A",
-      "explanation": "(1078×58)÷100 = 625.24 ≈ 625.",
+      "answerIndex": 1,
+      "answerLetter": "B",
+      "explanation": "Bulatkan ke ratusan terdekat: 2.700 + 1.800 − 1.800 = 2.700. Nilai eksak = 2.671.",
       "optionExplanations": [
-        "Opsi A tepat: sesuai prinsip Estimasi Hasil Operasi Hitung dan penalaran soal.",
-        "Opsi B kurang tepat dibandingkan opsi A.",
-        "Opsi C kurang tepat dibandingkan opsi A.",
-        "Opsi D kurang tepat dibandingkan opsi A.",
-        "Opsi E kurang tepat dibandingkan opsi A."
+        "Opsi A (2.457) keliru — lebih jauh dari nilai eksak dibandingkan 2.671.",
+        "Opsi B (2.671) paling dekat dengan hasil perhitungan eksak.",
+        "Opsi C (2.885) keliru — lebih jauh dari nilai eksak dibandingkan 2.671.",
+        "Opsi D (2.243) keliru — lebih jauh dari nilai eksak dibandingkan 2.671.",
+        "Opsi E (3.099) keliru — lebih jauh dari nilai eksak dibandingkan 2.671."
       ],
-      "tip": "Bulatkan faktor ke puluhan terdekat lalu koreksi arah pembulatan.",
-      "fastTrick": "Bulatkan dulu: 1078≈1100, 58≈60 → (1100×60) ÷ 100 = 660. Pilih opsi paling dekat (nilai eksak 625,24, kunci A).",
-      "deepExplanation": "Langkah estimasi cepat:\n1. Bulatkan 1078 → 1100, 58 → 60.\n2. Hitung (1100 × 60) ÷ 100 = 66.000 ÷ 100 = 660.\nPengecekan eksak: (1078 × 58) ÷ 100 = 62.524 ÷ 100 = 625,24.",
-      "commonTrap": "Menghitung 1078 × 58 = 62.524 secara manual penuh — di soal estimasi, pembulatan cepat menghemat ±30 detik.",
+      "tip": "Bulatkan faktor ke kelipatan puluhan/ratusan mudah terlebih dahulu untuk mengunci opsi tanpa menghitung penuh.",
+      "fastTrick": "Ratusan terdekat: 2.700 + 1.800 − 1.800 = 2.700 (eksak **2.671**). Kunci **B** (2.671).",
+      "deepExplanation": "1. 2.739 ≈ 2.700, 1.763 ≈ 1.800, 1.831 ≈ 1.800.\n2. Estimasi = 2.700.\n3. Eksak = 4.502 − 1.831 = **2.671**.",
+      "commonTrap": "Keliru menjumlahkan suku pengurang alih-alih menguranginya.",
       "reviewTier": "curated"
     },
     {

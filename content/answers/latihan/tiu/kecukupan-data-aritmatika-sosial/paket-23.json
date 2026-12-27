@@ -75,20 +75,20 @@
     },
     {
       "id": "LAT-TIU-KDAS-P23-05",
-      "answerIndex": 1,
-      "answerLetter": "B",
-      "explanation": "Uji kecukupan (1) dan (2) menghasilkan opsi E.",
+      "answerIndex": 3,
+      "answerLetter": "D",
+      "explanation": "(1) menentukan harga akhir Rp396.000, dan (2) secara mandiri juga menentukan harga akhir Rp396.000.",
       "optionExplanations": [
-        "Opsi A kurang tepat dibandingkan opsi B.",
-        "Opsi B tepat: sesuai prinsip Kecukupan Data — Aritmatika Sosial dan penalaran soal.",
-        "Opsi C kurang tepat dibandingkan opsi B.",
-        "Opsi D kurang tepat dibandingkan opsi B.",
-        "Opsi E kurang tepat dibandingkan opsi B."
+        "Opsi A keliru — tidak sesuai status kecukupan masing-masing pernyataan.",
+        "Opsi B keliru — tidak sesuai status kecukupan masing-masing pernyataan.",
+        "Opsi C keliru — tidak sesuai status kecukupan masing-masing pernyataan.",
+        "Opsi D benar — sesuai analisis kecukupan pernyataan (1) dan (2).",
+        "Opsi E keliru — tidak sesuai status kecukupan masing-masing pernyataan."
       ],
-      "tip": "Jangan hitung sampai akhir; cukup cek apakah nilai unik bisa ditentukan.",
-      "fastTrick": "Uji terpisah: (1) \"Untung 30% dari modal.\" vs (2) \"Terjual 2 unit sekaligus.\". Hasil kecukupan: (2) saja cukup, (1) saja tidak cukup (kunci B).",
-      "deepExplanation": "Uji kecukupan (1) dan (2) menghasilkan opsi E.\n\nRingkasan pernyataan:\n- (1) Untung 30% dari modal.\n- (2) Terjual 2 unit sekaligus.\n\nKesimpulan (B): Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
-      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "tip": "Uji kecukupan pernyataan (1) secara terpisah, lalu (2) secara terpisah, baru gabungkan jika keduanya belum cukup.",
+      "fastTrick": "Baik (1) maupun (2) sendiri-sendiri sudah menghasilkan **Rp396.000**. Kunci **D**.",
+      "deepExplanation": "- Cek (1): Rp450.000 − 12%×Rp450.000 = **Rp396.000** (CUKUP).\n- Cek (2): Rp450.000 − Rp54.000 = **Rp396.000** (CUKUP).",
+      "commonTrap": "Banyak peserta berhenti setelah mengecek (1) dan lupa memverifikasi bahwa (2) juga cukup sendiri.",
       "reviewTier": "curated"
     },
     {
@@ -165,20 +165,20 @@
     },
     {
       "id": "LAT-TIU-KDAS-P23-10",
-      "answerIndex": 1,
-      "answerLetter": "B",
-      "explanation": "Uji kecukupan (1) dan (2) menghasilkan opsi E.",
+      "answerIndex": 4,
+      "answerLetter": "E",
+      "explanation": "Baik (1) maupun (2), bahkan saat digabungkan, hanya berupa rentang/batas sehingga tidak menghasilkan satu harga jual akhir tunggal.",
       "optionExplanations": [
-        "Opsi A kurang tepat dibandingkan opsi B.",
-        "Opsi B tepat: sesuai prinsip Kecukupan Data — Aritmatika Sosial dan penalaran soal.",
-        "Opsi C kurang tepat dibandingkan opsi B.",
-        "Opsi D kurang tepat dibandingkan opsi B.",
-        "Opsi E kurang tepat dibandingkan opsi B."
+        "Opsi A keliru — tidak sesuai status kecukupan masing-masing pernyataan.",
+        "Opsi B keliru — tidak sesuai status kecukupan masing-masing pernyataan.",
+        "Opsi C keliru — tidak sesuai status kecukupan masing-masing pernyataan.",
+        "Opsi D keliru — tidak sesuai status kecukupan masing-masing pernyataan.",
+        "Opsi E benar — sesuai analisis kecukupan pernyataan (1) dan (2)."
       ],
-      "tip": "Jangan hitung sampai akhir; cukup cek apakah nilai unik bisa ditentukan.",
-      "fastTrick": "Uji terpisah: (1) \"Untung 30% dari modal.\" vs (2) \"Terjual 2 unit sekaligus.\". Hasil kecukupan: (2) saja cukup, (1) saja tidak cukup (kunci B).",
-      "deepExplanation": "Uji kecukupan (1) dan (2) menghasilkan opsi E.\n\nRingkasan pernyataan:\n- (1) Untung 30% dari modal.\n- (2) Terjual 2 unit sekaligus.\n\nKesimpulan (B): Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
-      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "tip": "Uji kecukupan pernyataan (1) secara terpisah, lalu (2) secara terpisah, baru gabungkan jika keduanya belum cukup.",
+      "fastTrick": "Keduanya hanya memberi rentang → **tidak ada nilai tunggal**. Kunci **E**.",
+      "deepExplanation": "- (1): rentang diskon 35%–45%.\n- (2): batas atas harga awal < Rp1.125.000.\n- Gabungan pun masih menyisakan banyak kemungkinan harga akhir.",
+      "commonTrap": "Jangan memaksakan memilih C hanya karena kedua pernyataan membahas harga dan diskon.",
       "reviewTier": "curated"
     }
   ]

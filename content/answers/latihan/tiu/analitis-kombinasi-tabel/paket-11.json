@@ -21,20 +21,20 @@
     },
     {
       "id": "LAT-TIU-AKTB-P11-02",
-      "answerIndex": 0,
-      "answerLetter": "A",
-      "explanation": "Harga per unit: Toko A Rp4.600. Toko B Rp5.350. Toko C Rp5.150. Toko D Rp4.950. Toko E Rp4.750. Yang paling hemat adalah Toko A.",
+      "answerIndex": 4,
+      "answerLetter": "E",
+      "explanation": "Kombinasi paling hemat untuk tepat 19 unit adalah 1 Paket D + 1 Paket C + 1 Paket B dengan total biaya Rp19.000.",
       "optionExplanations": [
-        "Opsi A (Toko A) tepat karena sesuai perhitungan.",
-        "Opsi B (Toko C) keliru — hasil ini meleset dari nilai yang tepat (Toko A).",
-        "Opsi C (Toko E) keliru — hasil ini meleset dari nilai yang tepat (Toko A).",
-        "Opsi D (Toko D) keliru — hasil ini meleset dari nilai yang tepat (Toko A).",
-        "Opsi E (Toko B) keliru — hasil ini meleset dari nilai yang tepat (Toko A)."
+        "Opsi A (Rp20.500) keliru — meleset dari biaya minimum (Rp19.000).",
+        "Opsi B (Rp21.000) keliru — meleset dari biaya minimum (Rp19.000).",
+        "Opsi C (Rp20.000) keliru — meleset dari biaya minimum (Rp19.000).",
+        "Opsi D (Rp18.000) keliru — meleset dari biaya minimum (Rp19.000).",
+        "Opsi E (Rp19.000) tepat karena sesuai kombinasi biaya minimum."
       ],
-      "tip": "Trik tabel perbandingan: taksir cepat harga ÷ jumlah unit dengan membulatkan ke ratusan terdekat sebelum menghitung eksak.",
-      "fastTrick": "Susun garis urutan dari syarat paling pasti di soal lalu cocokkan ke opsi. Opsi tepat: A (\"Toko A\").",
-      "deepExplanation": "Harga per unit: Toko A Rp4.600. Toko B Rp5.350. Toko C Rp5.150. Toko D Rp4.950. Toko E Rp4.750. Yang paling hemat adalah Toko A.\n\nKunci jawaban paling tepat: A — Toko A",
-      "commonTrap": "Terbalik arah 'lebih tinggi/rendah' atau lupa memasukkan syarat penghubung tengah sebelum memilih posisi.",
+      "tip": "Hitung harga per unit tiap paket terlebih dahulu, lalu cari kombinasi tepat yang meminimalkan total biaya.",
+      "fastTrick": "Cek harga satuan (A: Rp1.250/unit | B: Rp1.167/unit | C: Rp1.000/unit | D: Rp950/unit) → prioritaskan paket termurah per unit → 1 Paket D + 1 Paket C + 1 Paket B = **Rp19.000** (kunci E).",
+      "deepExplanation": "Harga per unit: A: Rp1.250/unit | B: Rp1.167/unit | C: Rp1.000/unit | D: Rp950/unit.\nKombinasi tepat 19 unit berbiaya minimum (terverifikasi DP): **1 Paket D + 1 Paket C + 1 Paket B** = **Rp19.000**.",
+      "commonTrap": "Membeli hanya dari paket terbesar tanpa menyesuaikan sisa unit justru sering melebihi target atau menghasilkan biaya lebih mahal.",
       "reviewTier": "curated"
     },
     {
@@ -57,20 +57,20 @@
     },
     {
       "id": "LAT-TIU-AKTB-P11-04",
-      "answerIndex": 0,
-      "answerLetter": "A",
-      "explanation": "Harga per unit: Toko A Rp5.250. Toko B Rp5.100. Toko C Rp5.850. Toko D Rp5.450. Toko E Rp5.650. Yang paling hemat adalah Toko B.",
+      "answerIndex": 1,
+      "answerLetter": "B",
+      "explanation": "Kombinasi paling hemat untuk tepat 11 unit adalah 1 Paket D + 1 Paket A dengan total biaya Rp21.500.",
       "optionExplanations": [
-        "Opsi A (Toko B) tepat karena sesuai perhitungan.",
-        "Opsi B (Toko C) keliru — hasil ini meleset dari nilai yang tepat (Toko B).",
-        "Opsi C (Toko D) keliru — hasil ini meleset dari nilai yang tepat (Toko B).",
-        "Opsi D (Toko A) keliru — hasil ini meleset dari nilai yang tepat (Toko B).",
-        "Opsi E (Toko E) keliru — hasil ini meleset dari nilai yang tepat (Toko B)."
+        "Opsi A (Rp23.000) keliru — meleset dari biaya minimum (Rp21.500).",
+        "Opsi B (Rp21.500) tepat karena sesuai kombinasi biaya minimum.",
+        "Opsi C (Rp21.000) keliru — meleset dari biaya minimum (Rp21.500).",
+        "Opsi D (Rp23.500) keliru — meleset dari biaya minimum (Rp21.500).",
+        "Opsi E (Rp20.500) keliru — meleset dari biaya minimum (Rp21.500)."
       ],
-      "tip": "Trik tabel perbandingan: taksir cepat harga ÷ jumlah unit dengan membulatkan ke ratusan terdekat sebelum menghitung eksak.",
-      "fastTrick": "Susun garis urutan dari syarat paling pasti di soal lalu cocokkan ke opsi. Opsi tepat: A (\"Toko B\").",
-      "deepExplanation": "Harga per unit: Toko A Rp5.250. Toko B Rp5.100. Toko C Rp5.850. Toko D Rp5.450. Toko E Rp5.650. Yang paling hemat adalah Toko B.\n\nKunci jawaban paling tepat: A — Toko B",
-      "commonTrap": "Terbalik arah 'lebih tinggi/rendah' atau lupa memasukkan syarat penghubung tengah sebelum memilih posisi.",
+      "tip": "Hitung harga per unit tiap paket terlebih dahulu, lalu cari kombinasi tepat yang meminimalkan total biaya.",
+      "fastTrick": "Cek harga satuan (A: Rp2.500/unit | B: Rp2.167/unit | C: Rp2.083/unit | D: Rp1.900/unit) → prioritaskan paket termurah per unit → 1 Paket D + 1 Paket A = **Rp21.500** (kunci B).",
+      "deepExplanation": "Harga per unit: A: Rp2.500/unit | B: Rp2.167/unit | C: Rp2.083/unit | D: Rp1.900/unit.\nKombinasi tepat 11 unit berbiaya minimum (terverifikasi DP): **1 Paket D + 1 Paket A** = **Rp21.500**.",
+      "commonTrap": "Membeli hanya dari paket terbesar tanpa menyesuaikan sisa unit justru sering melebihi target atau menghasilkan biaya lebih mahal.",
       "reviewTier": "curated"
     },
     {
@@ -93,20 +93,20 @@
     },
     {
       "id": "LAT-TIU-AKTB-P11-06",
-      "answerIndex": 2,
-      "answerLetter": "C",
-      "explanation": "Harga per unit: Toko A Rp5.600. Toko B Rp5.750. Toko C Rp5.950. Toko D Rp6.350. Toko E Rp6.150. Yang paling hemat adalah Toko A.",
+      "answerIndex": 0,
+      "answerLetter": "A",
+      "explanation": "Kombinasi paling hemat untuk tepat 19 unit adalah 1 Paket D + 3 Paket B dengan total biaya Rp38.500.",
       "optionExplanations": [
-        "Opsi A (Toko E) keliru — hasil ini meleset dari nilai yang tepat (Toko A).",
-        "Opsi B (Toko C) keliru — hasil ini meleset dari nilai yang tepat (Toko A).",
-        "Opsi C (Toko A) tepat karena sesuai perhitungan.",
-        "Opsi D (Toko B) keliru — hasil ini meleset dari nilai yang tepat (Toko A).",
-        "Opsi E (Toko D) keliru — hasil ini meleset dari nilai yang tepat (Toko A)."
+        "Opsi A (Rp38.500) tepat karena sesuai kombinasi biaya minimum.",
+        "Opsi B (Rp39.000) keliru — meleset dari biaya minimum (Rp38.500).",
+        "Opsi C (Rp40.000) keliru — meleset dari biaya minimum (Rp38.500).",
+        "Opsi D (Rp38.000) keliru — meleset dari biaya minimum (Rp38.500).",
+        "Opsi E (Rp40.500) keliru — meleset dari biaya minimum (Rp38.500)."
       ],
-      "tip": "Trik tabel perbandingan: taksir cepat harga ÷ jumlah unit dengan membulatkan ke ratusan terdekat sebelum menghitung eksak.",
-      "fastTrick": "Susun garis urutan dari syarat paling pasti di soal lalu cocokkan ke opsi. Opsi tepat: C (\"Toko A\").",
-      "deepExplanation": "Harga per unit: Toko A Rp5.600. Toko B Rp5.750. Toko C Rp5.950. Toko D Rp6.350. Toko E Rp6.150. Yang paling hemat adalah Toko A.\n\nKunci jawaban paling tepat: C — Toko A",
-      "commonTrap": "Terbalik arah 'lebih tinggi/rendah' atau lupa memasukkan syarat penghubung tengah sebelum memilih posisi.",
+      "tip": "Hitung harga per unit tiap paket terlebih dahulu, lalu cari kombinasi tepat yang meminimalkan total biaya.",
+      "fastTrick": "Cek harga satuan (A: Rp2.500/unit | B: Rp2.167/unit | C: Rp2.100/unit | D: Rp1.900/unit) → prioritaskan paket termurah per unit → 1 Paket D + 3 Paket B = **Rp38.500** (kunci A).",
+      "deepExplanation": "Harga per unit: A: Rp2.500/unit | B: Rp2.167/unit | C: Rp2.100/unit | D: Rp1.900/unit.\nKombinasi tepat 19 unit berbiaya minimum (terverifikasi DP): **1 Paket D + 3 Paket B** = **Rp38.500**.",
+      "commonTrap": "Membeli hanya dari paket terbesar tanpa menyesuaikan sisa unit justru sering melebihi target atau menghasilkan biaya lebih mahal.",
       "reviewTier": "curated"
     },
     {
@@ -129,56 +129,56 @@
     },
     {
       "id": "LAT-TIU-AKTB-P11-08",
-      "answerIndex": 0,
-      "answerLetter": "A",
-      "explanation": "Harga per unit: Toko A Rp6.650. Toko B Rp6.250. Toko C Rp6.450. Toko D Rp6.850. Toko E Rp6.100. Yang paling hemat adalah Toko E.",
+      "answerIndex": 3,
+      "answerLetter": "D",
+      "explanation": "Kombinasi paling hemat untuk tepat 35 unit adalah 4 Paket D + 1 Paket B dengan total biaya Rp51.000.",
       "optionExplanations": [
-        "Opsi A (Toko E) tepat karena sesuai perhitungan.",
-        "Opsi B (Toko A) keliru — hasil ini meleset dari nilai yang tepat (Toko E).",
-        "Opsi C (Toko B) keliru — hasil ini meleset dari nilai yang tepat (Toko E).",
-        "Opsi D (Toko D) keliru — hasil ini meleset dari nilai yang tepat (Toko E).",
-        "Opsi E (Toko C) keliru — hasil ini meleset dari nilai yang tepat (Toko E)."
+        "Opsi A (Rp52.000) keliru — meleset dari biaya minimum (Rp51.000).",
+        "Opsi B (Rp50.500) keliru — meleset dari biaya minimum (Rp51.000).",
+        "Opsi C (Rp52.500) keliru — meleset dari biaya minimum (Rp51.000).",
+        "Opsi D (Rp51.000) tepat karena sesuai kombinasi biaya minimum.",
+        "Opsi E (Rp53.000) keliru — meleset dari biaya minimum (Rp51.000)."
       ],
-      "tip": "Trik tabel perbandingan: taksir cepat harga ÷ jumlah unit dengan membulatkan ke ratusan terdekat sebelum menghitung eksak.",
-      "fastTrick": "Susun garis urutan dari syarat paling pasti di soal lalu cocokkan ke opsi. Opsi tepat: A (\"Toko E\").",
-      "deepExplanation": "Harga per unit: Toko A Rp6.650. Toko B Rp6.250. Toko C Rp6.450. Toko D Rp6.850. Toko E Rp6.100. Yang paling hemat adalah Toko E.\n\nKunci jawaban paling tepat: A — Toko E",
-      "commonTrap": "Terbalik arah 'lebih tinggi/rendah' atau lupa memasukkan syarat penghubung tengah sebelum memilih posisi.",
+      "tip": "Hitung harga per unit tiap paket terlebih dahulu, lalu cari kombinasi tepat yang meminimalkan total biaya.",
+      "fastTrick": "Cek harga satuan (A: Rp2.000/unit | B: Rp1.667/unit | C: Rp1.583/unit | D: Rp1.438/unit) → prioritaskan paket termurah per unit → 4 Paket D + 1 Paket B = **Rp51.000** (kunci D).",
+      "deepExplanation": "Harga per unit: A: Rp2.000/unit | B: Rp1.667/unit | C: Rp1.583/unit | D: Rp1.438/unit.\nKombinasi tepat 35 unit berbiaya minimum (terverifikasi DP): **4 Paket D + 1 Paket B** = **Rp51.000**.",
+      "commonTrap": "Membeli hanya dari paket terbesar tanpa menyesuaikan sisa unit justru sering melebihi target atau menghasilkan biaya lebih mahal.",
       "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-AKTB-P11-09",
-      "answerIndex": 2,
-      "answerLetter": "C",
-      "explanation": "Kombinasi paling hemat untuk tepat 20 unit adalah 1 paket isi 10 + 1 paket isi 4 + 3 paket isi 2 dengan total biaya Rp36.500. Prioritaskan paket dengan harga per unit paling rendah (Paket D isi 10) baru tutup sisanya dengan paket yang pas.",
+      "answerIndex": 3,
+      "answerLetter": "D",
+      "explanation": "Kombinasi paling hemat untuk tepat 38 unit adalah 3 Paket D + 1 Paket C + 1 Paket A dengan total biaya Rp44.500.",
       "optionExplanations": [
-        "Opsi A (Rp38.000) keliru — hasil ini meleset dari nilai yang tepat (Rp36.500).",
-        "Opsi B (Rp41.000) keliru — hasil ini meleset dari nilai yang tepat (Rp36.500).",
-        "Opsi C (Rp36.500) tepat karena sesuai perhitungan.",
-        "Opsi D (Rp39.500) keliru — hasil ini meleset dari nilai yang tepat (Rp36.500).",
-        "Opsi E (Rp34.500) keliru — hasil ini meleset dari nilai yang tepat (Rp36.500)."
+        "Opsi A (Rp52.500) keliru — meleset dari biaya minimum (Rp44.500).",
+        "Opsi B (Rp50.500) keliru — meleset dari biaya minimum (Rp44.500).",
+        "Opsi C (Rp40.500) keliru — meleset dari biaya minimum (Rp44.500).",
+        "Opsi D (Rp44.500) tepat karena sesuai kombinasi biaya minimum.",
+        "Opsi E (Rp48.500) keliru — meleset dari biaya minimum (Rp44.500)."
       ],
-      "tip": "Trik kehematan tabel: hitung harga per unit (harga ÷ isi) untuk tiap paket. Ambil paket termurah per unit sebanyak mungkin, lalu uji kombinasi sisa agar tidak kelebihan unit.",
-      "fastTrick": "Jangan lihat harga totalnya — bagi cepat (harga ÷ isi): Paket D termurah di Rp1.700/buah (kunci C).",
-      "deepExplanation": "Bandingkan harga per satuan masing-masing paket:\n- Paket A: Rp4.000 ÷ 2 = Rp2.000/buah\n- Paket B: Rp7.500 ÷ 4 = Rp1.875/buah\n- Paket C: Rp9.000 ÷ 5 = Rp1.800/buah\n- Paket D: Rp17.000 ÷ 10 = Rp1.700/buah\n\nPaket paling hemat adalah Paket D (Rp1.700/buah).",
-      "commonTrap": "Terkecoh memilih paket harga total termurah (Paket A = Rp4.000) padahal harga satuannya Rp2.000/buah — belum tentu paling hemat!",
+      "tip": "Hitung harga per unit tiap paket terlebih dahulu, lalu cari kombinasi tepat yang meminimalkan total biaya.",
+      "fastTrick": "Cek harga satuan (A: Rp1.500/unit | B: Rp1.375/unit | C: Rp1.214/unit | D: Rp1.150/unit) → prioritaskan paket termurah per unit → 3 Paket D + 1 Paket C + 1 Paket A = **Rp44.500** (kunci D).",
+      "deepExplanation": "Harga per unit: A: Rp1.500/unit | B: Rp1.375/unit | C: Rp1.214/unit | D: Rp1.150/unit.\nKombinasi tepat 38 unit berbiaya minimum (terverifikasi DP): **3 Paket D + 1 Paket C + 1 Paket A** = **Rp44.500**.",
+      "commonTrap": "Membeli hanya dari paket terbesar tanpa menyesuaikan sisa unit justru sering melebihi target atau menghasilkan biaya lebih mahal.",
       "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-AKTB-P11-10",
-      "answerIndex": 4,
-      "answerLetter": "E",
-      "explanation": "Harga per unit: Toko A Rp6.600. Toko B Rp6.750. Toko C Rp7.350. Toko D Rp7.150. Toko E Rp6.950. Yang paling hemat adalah Toko A.",
+      "answerIndex": 1,
+      "answerLetter": "B",
+      "explanation": "Kombinasi paling hemat untuk tepat 34 unit adalah 3 Paket D + 4 Paket A dengan total biaya Rp59.000.",
       "optionExplanations": [
-        "Opsi A (Toko E) keliru — hasil ini meleset dari nilai yang tepat (Toko A).",
-        "Opsi B (Toko C) keliru — hasil ini meleset dari nilai yang tepat (Toko A).",
-        "Opsi C (Toko D) keliru — hasil ini meleset dari nilai yang tepat (Toko A).",
-        "Opsi D (Toko B) keliru — hasil ini meleset dari nilai yang tepat (Toko A).",
-        "Opsi E (Toko A) tepat karena sesuai perhitungan."
+        "Opsi A (Rp69.000) keliru — meleset dari biaya minimum (Rp59.000).",
+        "Opsi B (Rp59.000) tepat karena sesuai kombinasi biaya minimum.",
+        "Opsi C (Rp61.500) keliru — meleset dari biaya minimum (Rp59.000).",
+        "Opsi D (Rp64.000) keliru — meleset dari biaya minimum (Rp59.000).",
+        "Opsi E (Rp66.500) keliru — meleset dari biaya minimum (Rp59.000)."
       ],
-      "tip": "Trik tabel perbandingan: taksir cepat harga ÷ jumlah unit dengan membulatkan ke ratusan terdekat sebelum menghitung eksak.",
-      "fastTrick": "Susun garis urutan dari syarat paling pasti di soal lalu cocokkan ke opsi. Opsi tepat: E (\"Toko A\").",
-      "deepExplanation": "Harga per unit: Toko A Rp6.600. Toko B Rp6.750. Toko C Rp7.350. Toko D Rp7.150. Toko E Rp6.950. Yang paling hemat adalah Toko A.\n\nKunci jawaban paling tepat: E — Toko A",
-      "commonTrap": "Terbalik arah 'lebih tinggi/rendah' atau lupa memasukkan syarat penghubung tengah sebelum memilih posisi.",
+      "tip": "Hitung harga per unit tiap paket terlebih dahulu, lalu cari kombinasi tepat yang meminimalkan total biaya.",
+      "fastTrick": "Cek harga satuan (A: Rp2.000/unit | B: Rp2.000/unit | C: Rp1.857/unit | D: Rp1.700/unit) → prioritaskan paket termurah per unit → 3 Paket D + 4 Paket A = **Rp59.000** (kunci B).",
+      "deepExplanation": "Harga per unit: A: Rp2.000/unit | B: Rp2.000/unit | C: Rp1.857/unit | D: Rp1.700/unit.\nKombinasi tepat 34 unit berbiaya minimum (terverifikasi DP): **3 Paket D + 4 Paket A** = **Rp59.000**.",
+      "commonTrap": "Membeli hanya dari paket terbesar tanpa menyesuaikan sisa unit justru sering melebihi target atau menghasilkan biaya lebih mahal.",
       "reviewTier": "curated"
     }
   ]

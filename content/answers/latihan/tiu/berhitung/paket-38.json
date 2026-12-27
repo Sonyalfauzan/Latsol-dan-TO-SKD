@@ -93,20 +93,20 @@
     },
     {
       "id": "LAT-TIU-BERH-P38-06",
-      "answerIndex": 0,
-      "answerLetter": "A",
-      "explanation": "Hitung perkalian terlebih dahulu: 110 + 56 + 11 = 177.",
+      "answerIndex": 2,
+      "answerLetter": "C",
+      "explanation": "38 × 29 = 1.102, lalu 1.102 − 273 = 829.",
       "optionExplanations": [
-        "Opsi A tepat: sesuai prinsip Berhitung dan penalaran soal.",
-        "Opsi B kurang tepat dibandingkan opsi A.",
-        "Opsi C kurang tepat dibandingkan opsi A.",
-        "Opsi D kurang tepat dibandingkan opsi A.",
-        "Opsi E kurang tepat dibandingkan opsi A."
+        "Opsi A (819) keliru — meleset dari hasil yang tepat (829).",
+        "Opsi B (839) keliru — meleset dari hasil yang tepat (829).",
+        "Opsi C (829) tepat karena sesuai perhitungan atau deduksi.",
+        "Opsi D (849) keliru — meleset dari hasil yang tepat (829).",
+        "Opsi E (809) keliru — meleset dari hasil yang tepat (829)."
       ],
-      "tip": "Dahulukan kali/bagi sebelum tambah/kurang.",
-      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Berhitung) lalu cocokkan langsung ke **A** (*177*).",
-      "deepExplanation": "Hitung perkalian terlebih dahulu: 110 + 56 + 11 = 177.\n\nCatatan opsi:\n- A: Opsi A tepat: sesuai prinsip Berhitung dan penalaran soal.\n- B: Opsi B kurang tepat dibandingkan opsi A.\n- C: Opsi C kurang tepat dibandingkan opsi A.\n- D: Opsi D kurang tepat dibandingkan opsi A.\n- E: Opsi E kurang tepat dibandingkan opsi A.\n\nKunci jawaban paling tepat (A): 177",
-      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**A**: Opsi A tepat: sesuai prinsip Berhitung dan penalaran soal.).",
+      "tip": "Kerjakan operasi dalam kurung, pangkat, serta kali/bagi lebih dulu sebelum tambah/kurang.",
+      "fastTrick": "Kali dulu: 1.102 − 273 = **829**. (kunci **C**).",
+      "deepExplanation": "1. 38 × 29 = 1.102.\n2. 1.102 − 273 = **829**.",
+      "commonTrap": "Mengurangi sebelum mengalikan menghasilkan jawaban jauh berbeda.",
       "reviewTier": "curated"
     },
     {

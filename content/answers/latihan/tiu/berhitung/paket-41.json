@@ -3,20 +3,20 @@
   "answers": [
     {
       "id": "LAT-TIU-BERH-P41-01",
-      "answerIndex": 1,
-      "answerLetter": "B",
-      "explanation": "Hitung perkalian terlebih dahulu: 195 + 42 + 10 = 247.",
+      "answerIndex": 4,
+      "answerLetter": "E",
+      "explanation": "1.343 ÷ 17 = 79, lalu 79 + 84 = 163.",
       "optionExplanations": [
-        "Opsi A kurang tepat dibandingkan opsi B.",
-        "Opsi B tepat: sesuai prinsip Berhitung dan penalaran soal.",
-        "Opsi C kurang tepat dibandingkan opsi B.",
-        "Opsi D kurang tepat dibandingkan opsi B.",
-        "Opsi E kurang tepat dibandingkan opsi B."
+        "Opsi A (157) keliru — meleset dari hasil yang tepat (163).",
+        "Opsi B (175) keliru — meleset dari hasil yang tepat (163).",
+        "Opsi C (169) keliru — meleset dari hasil yang tepat (163).",
+        "Opsi D (151) keliru — meleset dari hasil yang tepat (163).",
+        "Opsi E (163) tepat karena sesuai perhitungan atau deduksi."
       ],
-      "tip": "Dahulukan kali/bagi sebelum tambah/kurang.",
-      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Berhitung) lalu cocokkan langsung ke **B** (*247*).",
-      "deepExplanation": "Hitung perkalian terlebih dahulu: 195 + 42 + 10 = 247.\n\nCatatan opsi:\n- A: Opsi A kurang tepat dibandingkan opsi B.\n- B: Opsi B tepat: sesuai prinsip Berhitung dan penalaran soal.\n- C: Opsi C kurang tepat dibandingkan opsi B.\n- D: Opsi D kurang tepat dibandingkan opsi B.\n- E: Opsi E kurang tepat dibandingkan opsi B.\n\nKunci jawaban paling tepat (B): 247",
-      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**B**: Opsi B tepat: sesuai prinsip Berhitung dan penalaran soal.).",
+      "tip": "Kerjakan operasi dalam kurung, pangkat, serta kali/bagi lebih dulu sebelum tambah/kurang.",
+      "fastTrick": "Bagi dulu: 79 + 84 = **163**. (kunci **E**).",
+      "deepExplanation": "Prioritas tanda kurung:\n1. 1.343 ÷ 17 = 79\n2. 79 + 84 = **163**.",
+      "commonTrap": "Menjumlahkan pembagi dengan konstanta sebelum melakukan pembagian.",
       "reviewTier": "curated"
     },
     {
@@ -57,56 +57,56 @@
     },
     {
       "id": "LAT-TIU-BERH-P41-04",
-      "answerIndex": 4,
-      "answerLetter": "E",
-      "explanation": "Hitung perkalian terlebih dahulu: 240 + 63 + 0 = 303.",
+      "answerIndex": 1,
+      "answerLetter": "B",
+      "explanation": "Gunakan identitas a² − b² = (a + b)(a − b) = (84+80)(84−80) = 164 × 4 = 656.",
       "optionExplanations": [
-        "Opsi A kurang tepat dibandingkan opsi E.",
-        "Opsi B kurang tepat dibandingkan opsi E.",
-        "Opsi C kurang tepat dibandingkan opsi E.",
-        "Opsi D kurang tepat dibandingkan opsi E.",
-        "Opsi E tepat: sesuai prinsip Berhitung dan penalaran soal."
+        "Opsi A (672) keliru — meleset dari hasil yang tepat (656).",
+        "Opsi B (656) tepat karena sesuai perhitungan atau deduksi.",
+        "Opsi C (624) keliru — meleset dari hasil yang tepat (656).",
+        "Opsi D (640) keliru — meleset dari hasil yang tepat (656).",
+        "Opsi E (688) keliru — meleset dari hasil yang tepat (656)."
       ],
-      "tip": "Dahulukan kali/bagi sebelum tambah/kurang.",
-      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Berhitung) lalu cocokkan langsung ke **E** (*303*).",
-      "deepExplanation": "Hitung perkalian terlebih dahulu: 240 + 63 + 0 = 303.\n\nCatatan opsi:\n- A: Opsi A kurang tepat dibandingkan opsi E.\n- B: Opsi B kurang tepat dibandingkan opsi E.\n- C: Opsi C kurang tepat dibandingkan opsi E.\n- D: Opsi D kurang tepat dibandingkan opsi E.\n- E: Opsi E tepat: sesuai prinsip Berhitung dan penalaran soal.\n\nKunci jawaban paling tepat (E): 303",
-      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**E**: Opsi E tepat: sesuai prinsip Berhitung dan penalaran soal.).",
+      "tip": "Kerjakan operasi dalam kurung, pangkat, serta kali/bagi lebih dulu sebelum tambah/kurang.",
+      "fastTrick": "(84+80)(84−80) = 164 × 4 = **656**. (kunci **B**).",
+      "deepExplanation": "Identitas selisih kuadrat menghemat waktu:\n84² − 80² = (164) × (4) = **656**.",
+      "commonTrap": "Keliru menghitung (84 − 80)² alih-alih selisih dua kuadrat.",
       "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-BERH-P41-05",
-      "answerIndex": 3,
-      "answerLetter": "D",
-      "explanation": "Hitung perkalian terlebih dahulu: 255 + 70 + 1 = 326.",
+      "answerIndex": 1,
+      "answerLetter": "B",
+      "explanation": "18 × 34 = 612, lalu 612 − 78 = 534.",
       "optionExplanations": [
-        "Opsi A kurang tepat dibandingkan opsi D.",
-        "Opsi B kurang tepat dibandingkan opsi D.",
-        "Opsi C kurang tepat dibandingkan opsi D.",
-        "Opsi D tepat: sesuai prinsip Berhitung dan penalaran soal.",
-        "Opsi E kurang tepat dibandingkan opsi D."
+        "Opsi A (570) keliru — meleset dari hasil yang tepat (534).",
+        "Opsi B (534) tepat karena sesuai perhitungan atau deduksi.",
+        "Opsi C (552) keliru — meleset dari hasil yang tepat (534).",
+        "Opsi D (516) keliru — meleset dari hasil yang tepat (534).",
+        "Opsi E (498) keliru — meleset dari hasil yang tepat (534)."
       ],
-      "tip": "Dahulukan kali/bagi sebelum tambah/kurang.",
-      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Berhitung) lalu cocokkan langsung ke **D** (*326*).",
-      "deepExplanation": "Hitung perkalian terlebih dahulu: 255 + 70 + 1 = 326.\n\nCatatan opsi:\n- A: Opsi A kurang tepat dibandingkan opsi D.\n- B: Opsi B kurang tepat dibandingkan opsi D.\n- C: Opsi C kurang tepat dibandingkan opsi D.\n- D: Opsi D tepat: sesuai prinsip Berhitung dan penalaran soal.\n- E: Opsi E kurang tepat dibandingkan opsi D.\n\nKunci jawaban paling tepat (D): 326",
-      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**D**: Opsi D tepat: sesuai prinsip Berhitung dan penalaran soal.).",
+      "tip": "Kerjakan operasi dalam kurung, pangkat, serta kali/bagi lebih dulu sebelum tambah/kurang.",
+      "fastTrick": "Kali dulu: 612 − 78 = **534**. (kunci **B**).",
+      "deepExplanation": "1. 18 × 34 = 612.\n2. 612 − 78 = **534**.",
+      "commonTrap": "Mengurangi sebelum mengalikan menghasilkan jawaban jauh berbeda.",
       "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-BERH-P41-06",
-      "answerIndex": 1,
-      "answerLetter": "B",
-      "explanation": "Hitung perkalian terlebih dahulu: 288 + 14 + 2 = 304.",
+      "answerIndex": 4,
+      "answerLetter": "E",
+      "explanation": "418 ÷ 11 = 38, lalu 38 + 85 = 123.",
       "optionExplanations": [
-        "Opsi A kurang tepat dibandingkan opsi B.",
-        "Opsi B tepat: sesuai prinsip Berhitung dan penalaran soal.",
-        "Opsi C kurang tepat dibandingkan opsi B.",
-        "Opsi D kurang tepat dibandingkan opsi B.",
-        "Opsi E kurang tepat dibandingkan opsi B."
+        "Opsi A (126) keliru — meleset dari hasil yang tepat (123).",
+        "Opsi B (129) keliru — meleset dari hasil yang tepat (123).",
+        "Opsi C (117) keliru — meleset dari hasil yang tepat (123).",
+        "Opsi D (120) keliru — meleset dari hasil yang tepat (123).",
+        "Opsi E (123) tepat karena sesuai perhitungan atau deduksi."
       ],
-      "tip": "Dahulukan kali/bagi sebelum tambah/kurang.",
-      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Berhitung) lalu cocokkan langsung ke **B** (*304*).",
-      "deepExplanation": "Hitung perkalian terlebih dahulu: 288 + 14 + 2 = 304.\n\nCatatan opsi:\n- A: Opsi A kurang tepat dibandingkan opsi B.\n- B: Opsi B tepat: sesuai prinsip Berhitung dan penalaran soal.\n- C: Opsi C kurang tepat dibandingkan opsi B.\n- D: Opsi D kurang tepat dibandingkan opsi B.\n- E: Opsi E kurang tepat dibandingkan opsi B.\n\nKunci jawaban paling tepat (B): 304",
-      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**B**: Opsi B tepat: sesuai prinsip Berhitung dan penalaran soal.).",
+      "tip": "Kerjakan operasi dalam kurung, pangkat, serta kali/bagi lebih dulu sebelum tambah/kurang.",
+      "fastTrick": "Bagi dulu: 38 + 85 = **123**. (kunci **E**).",
+      "deepExplanation": "Prioritas tanda kurung:\n1. 418 ÷ 11 = 38\n2. 38 + 85 = **123**.",
+      "commonTrap": "Menjumlahkan pembagi dengan konstanta sebelum melakukan pembagian.",
       "reviewTier": "curated"
     },
     {

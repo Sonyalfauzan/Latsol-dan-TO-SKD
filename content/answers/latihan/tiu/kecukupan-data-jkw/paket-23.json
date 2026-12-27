@@ -75,20 +75,20 @@
     },
     {
       "id": "LAT-TIU-KDJK-P23-05",
-      "answerIndex": 1,
-      "answerLetter": "B",
-      "explanation": "Sesuai rumus s = v × t, opsi tepat adalah E.",
+      "answerIndex": 3,
+      "answerLetter": "D",
+      "explanation": "(1) menghasilkan jarak 37 × 9 = 333 km, dan (2) secara langsung juga memastikan jarak 333 km.",
       "optionExplanations": [
-        "Opsi A kurang tepat dibandingkan opsi B.",
-        "Opsi B tepat: sesuai prinsip Kecukupan Data — Jarak, Kecepatan, dan Waktu dan penalaran soal.",
-        "Opsi C kurang tepat dibandingkan opsi B.",
-        "Opsi D kurang tepat dibandingkan opsi B.",
-        "Opsi E kurang tepat dibandingkan opsi B."
+        "Opsi A keliru — tidak sesuai status kecukupan masing-masing pernyataan.",
+        "Opsi B keliru — tidak sesuai status kecukupan masing-masing pernyataan.",
+        "Opsi C keliru — tidak sesuai status kecukupan masing-masing pernyataan.",
+        "Opsi D benar — sesuai analisis kecukupan pernyataan (1) dan (2).",
+        "Opsi E keliru — tidak sesuai status kecukupan masing-masing pernyataan."
       ],
-      "tip": "Pastikan dua dari tiga variabel (s, v, t) diketahui pasti.",
-      "fastTrick": "Uji terpisah: (1) \"Selisih kecepatan 10 km/jam.\" vs (2) \"Jalur tol yang sama.\". Hasil kecukupan: (2) saja cukup, (1) saja tidak cukup (kunci B).",
-      "deepExplanation": "Sesuai rumus s = v × t, opsi tepat adalah E.\n\nRingkasan pernyataan:\n- (1) Selisih kecepatan 10 km/jam.\n- (2) Jalur tol yang sama.\n\nKesimpulan (B): Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
-      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "tip": "Gunakan rumus S = v × t; kedua variabel harus bernilai pasti (atau S diketahui langsung) agar cukup.",
+      "fastTrick": "Masing-masing pernyataan sudah memberi jarak tunggal **333 km**. Kunci **D**.",
+      "deepExplanation": "- Cek (1): S = 37 × 9 = **333 km** (CUKUP).\n- Cek (2): menyatakan langsung S = **333 km** (CUKUP).",
+      "commonTrap": "Jangan mengabaikan (2) hanya karena bentuk kalimatnya berbeda dari (1).",
       "reviewTier": "curated"
     },
     {
@@ -165,20 +165,20 @@
     },
     {
       "id": "LAT-TIU-KDJK-P23-10",
-      "answerIndex": 0,
-      "answerLetter": "A",
-      "explanation": "Sesuai rumus s = v × t, opsi tepat adalah E.",
+      "answerIndex": 4,
+      "answerLetter": "E",
+      "explanation": "Baik (1) maupun (2) hanya memuat batas atas (pertidaksamaan), sehingga jarak tidak dapat ditentukan secara tunggal.",
       "optionExplanations": [
-        "Opsi A tepat: sesuai prinsip Kecukupan Data — Jarak, Kecepatan, dan Waktu dan penalaran soal.",
-        "Opsi B kurang tepat dibandingkan opsi A.",
-        "Opsi C kurang tepat dibandingkan opsi A.",
-        "Opsi D kurang tepat dibandingkan opsi A.",
-        "Opsi E kurang tepat dibandingkan opsi A."
+        "Opsi A keliru — tidak sesuai status kecukupan masing-masing pernyataan.",
+        "Opsi B keliru — tidak sesuai status kecukupan masing-masing pernyataan.",
+        "Opsi C keliru — tidak sesuai status kecukupan masing-masing pernyataan.",
+        "Opsi D keliru — tidak sesuai status kecukupan masing-masing pernyataan.",
+        "Opsi E benar — sesuai analisis kecukupan pernyataan (1) dan (2)."
       ],
-      "tip": "Pastikan dua dari tiga variabel (s, v, t) diketahui pasti.",
-      "fastTrick": "Uji terpisah: (1) \"Selisih kecepatan 10 km/jam.\" vs (2) \"Jalur tol yang sama.\". Hasil kecukupan: (1) saja cukup, (2) saja tidak cukup (kunci A).",
-      "deepExplanation": "Sesuai rumus s = v × t, opsi tepat adalah E.\n\nRingkasan pernyataan:\n- (1) Selisih kecepatan 10 km/jam.\n- (2) Jalur tol yang sama.\n\nKesimpulan (A): Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
-      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "tip": "Gunakan rumus S = v × t; kedua variabel harus bernilai pasti (atau S diketahui langsung) agar cukup.",
+      "fastTrick": "Keduanya pertidaksamaan batas atas → **tidak cukup**. Kunci **E**.",
+      "deepExplanation": "- (1): v < 64 km/jam.\n- (2): t < 9 jam.\n- Gabungan hanya memberi batas S < 576 km, bukan satu angka pasti.",
+      "commonTrap": "Batas atas v dan t tidak pernah menghasilkan jarak tunggal.",
       "reviewTier": "curated"
     }
   ]

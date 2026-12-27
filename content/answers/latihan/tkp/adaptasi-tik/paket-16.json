@@ -4,80 +4,180 @@
     {
       "id": "LAT-TKP-ADA-P16-01",
       "scores": [
+        1,
         2,
         5,
-        1,
         4,
         3
       ],
-      "bestIndex": 1,
-      "bestLetter": "B",
-      "explanation": "Kompetensi Adaptasi TIK mengutamakan tindakan paling proaktif, solutif, akuntabel, dan sesuai prosedur resmi ASN.",
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Akuntabilitas end-to-end pada layanan pembayaran digital membangun kepercayaan rakyat pada sistem nontunai. Jawaban bernilai tertinggi (5) adalah C.",
       "optionExplanations": [
-        "Skor 2/5.",
-        "Skor 5/5.",
-        "Skor 1/5.",
-        "Skor 4/5.",
-        "Skor 3/5."
+        "Skor 1/5 — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+        "Skor 2/5 — kurang kooperatif atau berpotensi menimbulkan kendala baru.",
+        "Skor 5/5 — paling solutif, tuntas, dan selaras dengan etika ASN.",
+        "Skor 4/5 — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.",
+        "Skor 3/5 — cenderung pasif atau baru menyelesaikan sebagian kecil masalah."
       ],
-      "tip": "Pada soal Adaptasi TIK, pilih jawaban yang langsung menuntaskan akar masalah tanpa menunda atau menyalahkan pihak lain.",
-      "fastTrick": "Indikator **Adaptasi TIK**: pilih tindakan paling tuntas & sesuai prosedur → **B (5)** (*Mempelajari panduan resmi, segera menerapkan fitur baru secara aman,…*), kalahkan **D (4)**.",
-      "deepExplanation": "Situasi inti (Adaptasi TIK): Eka menghadapi situasi ketika diterapkan pembaruan aplikasi kerja dan protokol keamanan data baru.\n- **B (5):** Mempelajari panduan resmi, segera menerapkan fitur baru secara aman, dan menjaga kerahasiaan data.\n- **D (4):** Menguji fitur baru secara bertahap sembari berkonsultasi dengan tim ti. — sudah baik, namun belum setuntas **B**.\n- **E (3):** Tetap memakai cara manual hingga seluruh rekan beralih. — cukup aman tetapi kurang proaktif.\n- **A (2):** Menyerahkan seluruh pekerjaan digital kepada rekan yang lebih muda. — kurang tepat/terlalu pasif.\n- **C (1):** Mengabaikan protokol keamanan agar pekerjaan cepat selesai. — paling bertentangan dengan nilai **Adaptasi TIK**.",
-      "commonTrap": "Runner-up **D (4)** (*Menguji fitur baru secara bertahap sembari berkonsultasi dengan…*) sering mengecoh karena terdengar baik, padahal **B (5)** lebih tuntas. Hindari **C (1)** (*Mengabaikan protokol keamanan agar pekerjaan cepat sel…*).",
+      "tip": "Pada TKP Adaptasi TIK, utamakan tindakan paling proaktif, adil, taat prosedur, dan tuntas bagi kepentingan publik.",
+      "fastTrick": "Indikator **Adaptasi TIK**: cari opsi paling tuntas & sesuai prosedur → **C** (bobot 5).",
+      "deepExplanation": "Aspek **Adaptasi TIK** — Akuntabilitas end-to-end pada layanan pembayaran digital membangun kepercayaan rakyat pada sistem nontunai.\n- **C (5):** Menenangkan warga ramah, memeriksa bukti referensi sistem bersama tim keuangan, memastikan tidak ada bayar ganda, dan mengawal penyelesaian status tuntas. — paling solutif, tuntas, dan selaras dengan etika ASN.\n- **D (4):** Mencatat nomor transaksi serta kontak warga untuk segera diverifikasi statusnya ke bank mitra. — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.\n- **E (3):** Menyarankan warga membayar tunai ulang saja lalu mengurus pengembalian saldo sendiri nanti. — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.\n- **B (2):** Menyatakan gangguan tersebut murni kesalahan aplikasi bank sehingga di luar urusan loket. — kurang kooperatif atau berpotensi menimbulkan kendala baru.\n- **A (1):** Meminta warga datang kembali minggu depan tanpa mencatat bukti transaksi awal. — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+      "commonTrap": "Menyarankan bayar dua kali (3) membebani keuangan warga kecil dan merusak citra layanan digital.",
       "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-ADA-P16-02",
       "scores": [
-        2,
-        1,
         5,
+        3,
         4,
-        3
+        2,
+        1
       ],
-      "bestIndex": 2,
-      "bestLetter": "C",
-      "explanation": "Kompetensi Adaptasi TIK mengutamakan tindakan paling proaktif, solutif, akuntabel, dan sesuai prosedur resmi ASN.",
+      "bestIndex": 0,
+      "bestLetter": "A",
+      "explanation": "Kesadaran ancaman jaringan terbuka menjaga keutuhan transaksi dan data negara di mana pun bekerja. Jawaban bernilai tertinggi (5) adalah A.",
       "optionExplanations": [
-        "Skor 2/5.",
-        "Skor 1/5.",
-        "Skor 5/5.",
-        "Skor 4/5.",
-        "Skor 3/5."
+        "Skor 5/5 — paling solutif, tuntas, dan selaras dengan etika ASN.",
+        "Skor 3/5 — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.",
+        "Skor 4/5 — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.",
+        "Skor 2/5 — kurang kooperatif atau berpotensi menimbulkan kendala baru.",
+        "Skor 1/5 — bertentangan dengan prinsip dasar pelayanan dan integritas ASN."
       ],
-      "tip": "Pada soal Adaptasi TIK, pilih jawaban yang langsung menuntaskan akar masalah tanpa menunda atau menyalahkan pihak lain.",
-      "fastTrick": "Indikator **Adaptasi TIK**: pilih tindakan paling tuntas & sesuai prosedur → **C (5)** (*Mempelajari panduan resmi, segera menerapkan fitur baru secara aman,…*), kalahkan **D (4)**.",
-      "deepExplanation": "Situasi inti (Adaptasi TIK): Intan menghadapi situasi ketika diterapkan pembaruan aplikasi kerja dan protokol keamanan data baru.\n- **C (5):** Mempelajari panduan resmi, segera menerapkan fitur baru secara aman, dan menjaga kerahasiaan data.\n- **D (4):** Menguji fitur baru secara bertahap sembari berkonsultasi dengan tim ti. — sudah baik, namun belum setuntas **C**.\n- **E (3):** Tetap memakai cara manual hingga seluruh rekan beralih. — cukup aman tetapi kurang proaktif.\n- **A (2):** Menyerahkan seluruh pekerjaan digital kepada rekan yang lebih muda. — kurang tepat/terlalu pasif.\n- **B (1):** Mengabaikan protokol keamanan agar pekerjaan cepat selesai. — paling bertentangan dengan nilai **Adaptasi TIK**.",
-      "commonTrap": "Runner-up **D (4)** (*Menguji fitur baru secara bertahap sembari berkonsultasi dengan…*) sering mengecoh karena terdengar baik, padahal **C (5)** lebih tuntas. Hindari **B (1)** (*Mengabaikan protokol keamanan agar pekerjaan cepat sel…*).",
+      "tip": "Pada TKP Adaptasi TIK, utamakan tindakan paling proaktif, adil, taat prosedur, dan tuntas bagi kepentingan publik.",
+      "fastTrick": "Indikator **Adaptasi TIK**: cari opsi paling tuntas & sesuai prosedur → **A** (bobot 5).",
+      "deepExplanation": "Aspek **Adaptasi TIK** — Kesadaran ancaman jaringan terbuka menjaga keutuhan transaksi dan data negara di mana pun bekerja.\n- **A (5):** Memakai jaringan pribadi aman atau VPN resmi instansi, mengaktifkan pengaman layar, dan menghindari membuka data warga sensitif di jaringan terbuka. — paling solutif, tuntas, dan selaras dengan etika ASN.\n- **C (4):** Menggunakan koneksi tethering ponsel pribadi dibanding Wi-Fi publik kedai untuk akses sistem kantor. — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.\n- **B (3):** Tetap memakai Wi-Fi publik karena merasa situs web kantor sudah cukup aman. — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.\n- **D (2):** Mematikan seluruh perlindungan firewall agar sambungan internet terasa lebih cepat. — kurang kooperatif atau berpotensi menimbulkan kendala baru.\n- **E (1):** Meminta rekan mengirimkan kata sandi cadangan lewat pesan terbuka agar cepat masuk. — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+      "commonTrap": "Tethering pribadi (4) sudah bagus, apalagi dipadukan VPN resmi dan privasi layar.",
       "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-ADA-P16-03",
       "scores": [
-        2,
-        1,
-        5,
         4,
-        3
+        2,
+        5,
+        3,
+        1
       ],
       "bestIndex": 2,
       "bestLetter": "C",
-      "explanation": "Kompetensi Adaptasi TIK mengutamakan tindakan paling proaktif, solutif, akuntabel, dan sesuai prosedur resmi ASN.",
+      "explanation": "Edukasi luring hangat ditambah jaringan pendamping lokal mempercepat adopsi digital merata. Jawaban bernilai tertinggi (5) adalah C.",
       "optionExplanations": [
-        "Skor 2/5.",
-        "Skor 1/5.",
-        "Skor 5/5.",
-        "Skor 4/5.",
-        "Skor 3/5."
+        "Skor 4/5 — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.",
+        "Skor 2/5 — kurang kooperatif atau berpotensi menimbulkan kendala baru.",
+        "Skor 5/5 — paling solutif, tuntas, dan selaras dengan etika ASN.",
+        "Skor 3/5 — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.",
+        "Skor 1/5 — bertentangan dengan prinsip dasar pelayanan dan integritas ASN."
       ],
-      "tip": "Pada soal Adaptasi TIK, pilih jawaban yang langsung menuntaskan akar masalah tanpa menunda atau menyalahkan pihak lain.",
-      "fastTrick": "Indikator **Adaptasi TIK**: pilih tindakan paling tuntas & sesuai prosedur → **C (5)** (*Mempelajari panduan resmi, segera menerapkan fitur baru secara aman,…*), kalahkan **D (4)**.",
-      "deepExplanation": "Situasi inti (Adaptasi TIK): Laras menghadapi situasi ketika diterapkan pembaruan aplikasi kerja dan protokol keamanan data baru.\n- **C (5):** Mempelajari panduan resmi, segera menerapkan fitur baru secara aman, dan menjaga kerahasiaan data.\n- **D (4):** Menguji fitur baru secara bertahap sembari berkonsultasi dengan tim ti. — sudah baik, namun belum setuntas **C**.\n- **E (3):** Tetap memakai cara manual hingga seluruh rekan beralih. — cukup aman tetapi kurang proaktif.\n- **A (2):** Menyerahkan seluruh pekerjaan digital kepada rekan yang lebih muda. — kurang tepat/terlalu pasif.\n- **B (1):** Mengabaikan protokol keamanan agar pekerjaan cepat selesai. — paling bertentangan dengan nilai **Adaptasi TIK**.",
-      "commonTrap": "Runner-up **D (4)** (*Menguji fitur baru secara bertahap sembari berkonsultasi dengan…*) sering mengecoh karena terdengar baik, padahal **C (5)** lebih tuntas. Hindari **B (1)** (*Mengabaikan protokol keamanan agar pekerjaan cepat sel…*).",
+      "tip": "Pada TKP Adaptasi TIK, utamakan tindakan paling proaktif, adil, taat prosedur, dan tuntas bagi kepentingan publik.",
+      "fastTrick": "Indikator **Adaptasi TIK**: cari opsi paling tuntas & sesuai prosedur → **C** (bobot 5).",
+      "deepExplanation": "Aspek **Adaptasi TIK** — Edukasi luring hangat ditambah jaringan pendamping lokal mempercepat adopsi digital merata.\n- **C (5):** Mengadakan demo langsung sederhana di balai desa, menempel poster langkah bergambar jelas gratis, serta mengajak pemuda desa menjadi pendamping warga. — paling solutif, tuntas, dan selaras dengan etika ASN.\n- **A (4):** Menyebarkan video panduan singkat langkah demi langkah melalui grup warga desa resmi. — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.\n- **D (3):** Menaruh brosur aplikasi di meja kelurahan dan menunggu warga membacanya sendiri. — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.\n- **B (2):** Membiarkan warga tetap mengantre manual tanpa mengenalkan kemudahan kanal digital. — kurang kooperatif atau berpotensi menimbulkan kendala baru.\n- **E (1):** Memaksa warga memakai aplikasi langsung sambil menutup seluruh layanan tatap muka. — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+      "commonTrap": "Video panduan saja (4) baik, namun demo tatap muka langsung efektif bagi warga yang masih ragu.",
       "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-ADA-P16-04",
+      "scores": [
+        5,
+        2,
+        1,
+        3,
+        4
+      ],
+      "bestIndex": 0,
+      "bestLetter": "A",
+      "explanation": "Manajemen siklus akses mencegah kebocoran informasi internal tanpa mengurangi rasa hormat pribadi. Jawaban bernilai tertinggi (5) adalah A.",
+      "optionExplanations": [
+        "Skor 5/5 — paling solutif, tuntas, dan selaras dengan etika ASN.",
+        "Skor 2/5 — kurang kooperatif atau berpotensi menimbulkan kendala baru.",
+        "Skor 1/5 — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+        "Skor 3/5 — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.",
+        "Skor 4/5 — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan."
+      ],
+      "tip": "Pada TKP Adaptasi TIK, utamakan tindakan paling proaktif, adil, taat prosedur, dan tuntas bagi kepentingan publik.",
+      "fastTrick": "Indikator **Adaptasi TIK**: cari opsi paling tuntas & sesuai prosedur → **A** (bobot 5).",
+      "deepExplanation": "Aspek **Adaptasi TIK** — Manajemen siklus akses mencegah kebocoran informasi internal tanpa mengurangi rasa hormat pribadi.\n- **A (5):** Segera melapor kepada admin/koordinator untuk mencabut akses sesuai prosedur serah terima secara sopan dan berterima kasih atas kontribusinya. — paling solutif, tuntas, dan selaras dengan etika ASN.\n- **E (4):** Menghapus akses folder bersama secara tertib sambil mengonfirmasi kepada pimpinan unit. — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.\n- **D (3):** Membiarkan akses tetap aktif beberapa bulan dengan alasan mungkin masih perlu bertanya. — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.\n- **B (2):** Menunggu pegawai tersebut sadar sendiri dan meminta keluar dari grup kerja. — kurang kooperatif atau berpotensi menimbulkan kendala baru.\n- **C (1):** Menyebarkan daftar akun seluruh pegawai lama secara terbuka ke luar kantor. — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+      "commonTrap": "Menghapus sepihak tanpa prosedur/koordinasi (4) bisa memutus akses arsip transisi yang masih sah.",
+      "reviewTier": "curated"
+    },
+    {
+      "id": "LAT-TKP-ADA-P16-05",
+      "scores": [
+        2,
+        3,
+        1,
+        4,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Penggunaan kanal formal tepat menjaga keterlacakan keputusan sekaligus efisiensi pembaca. Jawaban bernilai tertinggi (5) adalah E.",
+      "optionExplanations": [
+        "Skor 2/5 — kurang kooperatif atau berpotensi menimbulkan kendala baru.",
+        "Skor 3/5 — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.",
+        "Skor 1/5 — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+        "Skor 4/5 — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.",
+        "Skor 5/5 — paling solutif, tuntas, dan selaras dengan etika ASN."
+      ],
+      "tip": "Pada TKP Adaptasi TIK, utamakan tindakan paling proaktif, adil, taat prosedur, dan tuntas bagi kepentingan publik.",
+      "fastTrick": "Indikator **Adaptasi TIK**: cari opsi paling tuntas & sesuai prosedur → **E** (bobot 5).",
+      "deepExplanation": "Aspek **Adaptasi TIK** — Penggunaan kanal formal tepat menjaga keterlacakan keputusan sekaligus efisiensi pembaca.\n- **E (5):** Mengirim lewat surel resmi berstruktur dengan subjek jelas, tautan dokumen terkontrol akses, dan ringkasan poin persetujuan agar mudah ditelusuri audit. — paling solutif, tuntas, dan selaras dengan etika ASN.\n- **D (4):** Mengirim berkas PDF melalui surel dinas disertai pemberitahuan singkat di grup agar segera dibaca. — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.\n- **B (3):** Mengirimkan berkas besar satu per satu lewat pesan singkat pribadi ke tiap pimpinan. — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.\n- **A (2):** Meminta pimpinan mencari sendiri file evaluasi di dalam tumpukan folder proyek. — kurang kooperatif atau berpotensi menimbulkan kendala baru.\n- **C (1):** Menjelaskan seluruh isi sepuluh halaman lewat pesan suara panjang tanpa dokumen. — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+      "commonTrap": "Pesan suara panjang (1) sulit dirujuk kembali dan tidak sah sebagai jejak persetujuan.",
+      "reviewTier": "curated"
+    },
+    {
+      "id": "LAT-TKP-ADA-P16-06",
+      "scores": [
+        2,
+        4,
+        1,
+        3,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Pendekatan ganda (PDF baca + file sumber kompatibel) menjaga estetika sekaligus kemudahan sunting. Jawaban bernilai tertinggi (5) adalah E.",
+      "optionExplanations": [
+        "Skor 2/5 — kurang kooperatif atau berpotensi menimbulkan kendala baru.",
+        "Skor 4/5 — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.",
+        "Skor 1/5 — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+        "Skor 3/5 — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.",
+        "Skor 5/5 — paling solutif, tuntas, dan selaras dengan etika ASN."
+      ],
+      "tip": "Pada TKP Adaptasi TIK, utamakan tindakan paling proaktif, adil, taat prosedur, dan tuntas bagi kepentingan publik.",
+      "fastTrick": "Indikator **Adaptasi TIK**: cari opsi paling tuntas & sesuai prosedur → **E** (bobot 5).",
+      "deepExplanation": "Aspek **Adaptasi TIK** — Pendekatan ganda (PDF baca + file sumber kompatibel) menjaga estetika sekaligus kemudahan sunting.\n- **E (5):** Mengirim versi PDF tetap rapi untuk dibaca sekaligus berkas sumber berformat kompatibel luas, serta menyepakati standar versi bersama tim. — paling solutif, tuntas, dan selaras dengan etika ASN.\n- **B (4):** Mengonversi berkas akhir menjadi PDF agar tata letak tabel tetap rapi di perangkat mana pun. — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.\n- **D (3):** Meminta pimpinan memasang ulang aplikasi komputer sesuai versi yang Anda gunakan. — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.\n- **A (2):** Mengirimkan berkas apa adanya dengan catatan tampilan mungkin bergeser. — kurang kooperatif atau berpotensi menimbulkan kendala baru.\n- **C (1):** Mencetak seluruh tabel menjadi foto buram agar posisinya tidak berubah. — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+      "commonTrap": "PDF saja (4) rapi dibaca namun menyulitkan bila pimpinan ingin langsung menyalin angka.",
+      "reviewTier": "curated"
+    },
+    {
+      "id": "LAT-TKP-ADA-P16-07",
+      "scores": [
+        2,
+        1,
+        3,
+        4,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Umpan balik uji coba realistis menyelamatkan ribuan warga dari frustrasi saat aplikasi resmi diluncurkan. Jawaban bernilai tertinggi (5) adalah E.",
+      "optionExplanations": [
+        "Skor 2/5 — kurang kooperatif atau berpotensi menimbulkan kendala baru.",
+        "Skor 1/5 — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+        "Skor 3/5 — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.",
+        "Skor 4/5 — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.",
+        "Skor 5/5 — paling solutif, tuntas, dan selaras dengan etika ASN."
+      ],
+      "tip": "Pada TKP Adaptasi TIK, utamakan tindakan paling proaktif, adil, taat prosedur, dan tuntas bagi kepentingan publik.",
+      "fastTrick": "Indikator **Adaptasi TIK**: cari opsi paling tuntas & sesuai prosedur → **E** (bobot 5).",
+      "deepExplanation": "Aspek **Adaptasi TIK** — Umpan balik uji coba realistis menyelamatkan ribuan warga dari frustrasi saat aplikasi resmi diluncurkan.\n- **E (5):** Mencoba berbagai alur penggunaan termasuk sudut pandang warga awam, mencatat bukti tangkapan layar tiap bug, dan mengusulkan penyederhanaan tampilan. — paling solutif, tuntas, dan selaras dengan etika ASN.\n- **D (4):** Menguji fungsi utama pendaftaran serta mengirim daftar kendala yang berhasil ditemukan. — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.\n- **C (3):** Membuka sekilas halaman beranda lalu melaporkan aplikasi sudah siap diluncurkan. — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.\n- **A (2):** Membiarkan tim IT menguji sendiri karena merasa pengujian teknis bukan bidang Anda. — kurang kooperatif atau berpotensi menimbulkan kendala baru.\n- **B (1):** Menyebarluaskan kekurangan versi uji coba ke media sosial untuk bahan candaan. — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+      "commonTrap": "Menguji alur utama saja (4) berisiko melewatkan celah kebingungan yang sering dialami pemohon awam.",
+      "reviewTier": "curated"
+    },
+    {
+      "id": "LAT-TKP-ADA-P16-08",
       "scores": [
         3,
         5,
@@ -87,168 +187,68 @@
       ],
       "bestIndex": 1,
       "bestLetter": "B",
-      "explanation": "Kompetensi Adaptasi TIK mengutamakan tindakan paling proaktif, solutif, akuntabel, dan sesuai prosedur resmi ASN.",
+      "explanation": "Transisi perangkat yang rapi menjamin nol kehilangan data sekaligus mematuhi keamanan informasi. Jawaban bernilai tertinggi (5) adalah B.",
       "optionExplanations": [
-        "Skor 3/5.",
-        "Skor 5/5.",
-        "Skor 2/5.",
-        "Skor 1/5.",
-        "Skor 4/5."
+        "Skor 3/5 — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.",
+        "Skor 5/5 — paling solutif, tuntas, dan selaras dengan etika ASN.",
+        "Skor 2/5 — kurang kooperatif atau berpotensi menimbulkan kendala baru.",
+        "Skor 1/5 — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+        "Skor 4/5 — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan."
       ],
-      "tip": "Pada soal Adaptasi TIK, pilih jawaban yang langsung menuntaskan akar masalah tanpa menunda atau menyalahkan pihak lain.",
-      "fastTrick": "Indikator **Adaptasi TIK**: pilih tindakan paling tuntas & sesuai prosedur → **B (5)** (*Mempelajari panduan resmi, segera menerapkan fitur baru secara aman,…*), kalahkan **E (4)**.",
-      "deepExplanation": "Situasi inti (Adaptasi TIK): Oki menghadapi situasi ketika diterapkan pembaruan aplikasi kerja dan protokol keamanan data baru.\n- **B (5):** Mempelajari panduan resmi, segera menerapkan fitur baru secara aman, dan menjaga kerahasiaan data.\n- **E (4):** Menguji fitur baru secara bertahap sembari berkonsultasi dengan tim ti. — sudah baik, namun belum setuntas **B**.\n- **A (3):** Tetap memakai cara manual hingga seluruh rekan beralih. — cukup aman tetapi kurang proaktif.\n- **C (2):** Menyerahkan seluruh pekerjaan digital kepada rekan yang lebih muda. — kurang tepat/terlalu pasif.\n- **D (1):** Mengabaikan protokol keamanan agar pekerjaan cepat selesai. — paling bertentangan dengan nilai **Adaptasi TIK**.",
-      "commonTrap": "Runner-up **E (4)** (*Menguji fitur baru secara bertahap sembari berkonsultasi dengan…*) sering mengecoh karena terdengar baik, padahal **B (5)** lebih tuntas. Hindari **D (1)** (*Mengabaikan protokol keamanan agar pekerjaan cepat sel…*).",
-      "reviewTier": "curated"
-    },
-    {
-      "id": "LAT-TKP-ADA-P16-05",
-      "scores": [
-        1,
-        4,
-        2,
-        3,
-        5
-      ],
-      "bestIndex": 4,
-      "bestLetter": "E",
-      "explanation": "Kompetensi Adaptasi TIK mengutamakan tindakan paling proaktif, solutif, akuntabel, dan sesuai prosedur resmi ASN.",
-      "optionExplanations": [
-        "Skor 1/5.",
-        "Skor 4/5.",
-        "Skor 2/5.",
-        "Skor 3/5.",
-        "Skor 5/5."
-      ],
-      "tip": "Pada soal Adaptasi TIK, pilih jawaban yang langsung menuntaskan akar masalah tanpa menunda atau menyalahkan pihak lain.",
-      "fastTrick": "Indikator **Adaptasi TIK**: pilih tindakan paling tuntas & sesuai prosedur → **E (5)** (*Mempelajari panduan resmi, segera menerapkan fitur baru secara aman,…*), kalahkan **B (4)**.",
-      "deepExplanation": "Situasi inti (Adaptasi TIK): Sinta menghadapi situasi ketika diterapkan pembaruan aplikasi kerja dan protokol keamanan data baru.\n- **E (5):** Mempelajari panduan resmi, segera menerapkan fitur baru secara aman, dan menjaga kerahasiaan data.\n- **B (4):** Menguji fitur baru secara bertahap sembari berkonsultasi dengan tim ti. — sudah baik, namun belum setuntas **E**.\n- **D (3):** Tetap memakai cara manual hingga seluruh rekan beralih. — cukup aman tetapi kurang proaktif.\n- **C (2):** Menyerahkan seluruh pekerjaan digital kepada rekan yang lebih muda. — kurang tepat/terlalu pasif.\n- **A (1):** Mengabaikan protokol keamanan agar pekerjaan cepat selesai. — paling bertentangan dengan nilai **Adaptasi TIK**.",
-      "commonTrap": "Runner-up **B (4)** (*Menguji fitur baru secara bertahap sembari berkonsultasi dengan…*) sering mengecoh karena terdengar baik, padahal **E (5)** lebih tuntas. Hindari **A (1)** (*Mengabaikan protokol keamanan agar pekerjaan cepat sel…*).",
-      "reviewTier": "curated"
-    },
-    {
-      "id": "LAT-TKP-ADA-P16-06",
-      "scores": [
-        5,
-        4,
-        3,
-        2,
-        1
-      ],
-      "bestIndex": 0,
-      "bestLetter": "A",
-      "explanation": "Kompetensi Adaptasi TIK mengutamakan tindakan paling proaktif, solutif, akuntabel, dan sesuai prosedur resmi ASN.",
-      "optionExplanations": [
-        "Skor 5/5.",
-        "Skor 4/5.",
-        "Skor 3/5.",
-        "Skor 2/5.",
-        "Skor 1/5."
-      ],
-      "tip": "Pada soal Adaptasi TIK, pilih jawaban yang langsung menuntaskan akar masalah tanpa menunda atau menyalahkan pihak lain.",
-      "fastTrick": "Indikator **Adaptasi TIK**: pilih tindakan paling tuntas & sesuai prosedur → **A (5)** (*Mempelajari panduan resmi, segera menerapkan fitur baru secara aman,…*), kalahkan **B (4)**.",
-      "deepExplanation": "Situasi inti (Adaptasi TIK): Yuda menghadapi situasi ketika diterapkan pembaruan aplikasi kerja dan protokol keamanan data baru.\n- **A (5):** Mempelajari panduan resmi, segera menerapkan fitur baru secara aman, dan menjaga kerahasiaan data.\n- **B (4):** Menguji fitur baru secara bertahap sembari berkonsultasi dengan tim ti. — sudah baik, namun belum setuntas **A**.\n- **C (3):** Tetap memakai cara manual hingga seluruh rekan beralih. — cukup aman tetapi kurang proaktif.\n- **D (2):** Menyerahkan seluruh pekerjaan digital kepada rekan yang lebih muda. — kurang tepat/terlalu pasif.\n- **E (1):** Mengabaikan protokol keamanan agar pekerjaan cepat selesai. — paling bertentangan dengan nilai **Adaptasi TIK**.",
-      "commonTrap": "Runner-up **B (4)** (*Menguji fitur baru secara bertahap sembari berkonsultasi dengan…*) sering mengecoh karena terdengar baik, padahal **A (5)** lebih tuntas. Hindari **E (1)** (*Mengabaikan protokol keamanan agar pekerjaan cepat sel…*).",
-      "reviewTier": "curated"
-    },
-    {
-      "id": "LAT-TKP-ADA-P16-07",
-      "scores": [
-        5,
-        4,
-        2,
-        3,
-        1
-      ],
-      "bestIndex": 0,
-      "bestLetter": "A",
-      "explanation": "Kompetensi Adaptasi TIK mengutamakan tindakan paling proaktif, solutif, akuntabel, dan sesuai prosedur resmi ASN.",
-      "optionExplanations": [
-        "Skor 5/5.",
-        "Skor 4/5.",
-        "Skor 2/5.",
-        "Skor 3/5.",
-        "Skor 1/5."
-      ],
-      "tip": "Pada soal Adaptasi TIK, pilih jawaban yang langsung menuntaskan akar masalah tanpa menunda atau menyalahkan pihak lain.",
-      "fastTrick": "Indikator **Adaptasi TIK**: pilih tindakan paling tuntas & sesuai prosedur → **A (5)** (*Mempelajari panduan resmi, segera menerapkan fitur baru secara aman,…*), kalahkan **B (4)**.",
-      "deepExplanation": "Situasi inti (Adaptasi TIK): Dewi menghadapi situasi ketika diterapkan pembaruan aplikasi kerja dan protokol keamanan data baru.\n- **A (5):** Mempelajari panduan resmi, segera menerapkan fitur baru secara aman, dan menjaga kerahasiaan data.\n- **B (4):** Menguji fitur baru secara bertahap sembari berkonsultasi dengan tim ti. — sudah baik, namun belum setuntas **A**.\n- **D (3):** Tetap memakai cara manual hingga seluruh rekan beralih. — cukup aman tetapi kurang proaktif.\n- **C (2):** Menyerahkan seluruh pekerjaan digital kepada rekan yang lebih muda. — kurang tepat/terlalu pasif.\n- **E (1):** Mengabaikan protokol keamanan agar pekerjaan cepat selesai. — paling bertentangan dengan nilai **Adaptasi TIK**.",
-      "commonTrap": "Runner-up **B (4)** (*Menguji fitur baru secara bertahap sembari berkonsultasi dengan…*) sering mengecoh karena terdengar baik, padahal **A (5)** lebih tuntas. Hindari **E (1)** (*Mengabaikan protokol keamanan agar pekerjaan cepat sel…*).",
-      "reviewTier": "curated"
-    },
-    {
-      "id": "LAT-TKP-ADA-P16-08",
-      "scores": [
-        4,
-        2,
-        3,
-        1,
-        5
-      ],
-      "bestIndex": 4,
-      "bestLetter": "E",
-      "explanation": "Kompetensi Adaptasi TIK mengutamakan tindakan paling proaktif, solutif, akuntabel, dan sesuai prosedur resmi ASN.",
-      "optionExplanations": [
-        "Skor 4/5.",
-        "Skor 2/5.",
-        "Skor 3/5.",
-        "Skor 1/5.",
-        "Skor 5/5."
-      ],
-      "tip": "Pada soal Adaptasi TIK, pilih jawaban yang langsung menuntaskan akar masalah tanpa menunda atau menyalahkan pihak lain.",
-      "fastTrick": "Indikator **Adaptasi TIK**: pilih tindakan paling tuntas & sesuai prosedur → **E (5)** (*Mempelajari panduan resmi, segera menerapkan fitur baru secara aman,…*), kalahkan **A (4)**.",
-      "deepExplanation": "Situasi inti (Adaptasi TIK): Naufal menghadapi situasi ketika diterapkan pembaruan aplikasi kerja dan protokol keamanan data baru.\n- **E (5):** Mempelajari panduan resmi, segera menerapkan fitur baru secara aman, dan menjaga kerahasiaan data.\n- **A (4):** Menguji fitur baru secara bertahap sembari berkonsultasi dengan tim ti. — sudah baik, namun belum setuntas **E**.\n- **C (3):** Tetap memakai cara manual hingga seluruh rekan beralih. — cukup aman tetapi kurang proaktif.\n- **B (2):** Menyerahkan seluruh pekerjaan digital kepada rekan yang lebih muda. — kurang tepat/terlalu pasif.\n- **D (1):** Mengabaikan protokol keamanan agar pekerjaan cepat selesai. — paling bertentangan dengan nilai **Adaptasi TIK**.",
-      "commonTrap": "Runner-up **A (4)** (*Menguji fitur baru secara bertahap sembari berkonsultasi dengan…*) sering mengecoh karena terdengar baik, padahal **E (5)** lebih tuntas. Hindari **D (1)** (*Mengabaikan protokol keamanan agar pekerjaan cepat sel…*).",
+      "tip": "Pada TKP Adaptasi TIK, utamakan tindakan paling proaktif, adil, taat prosedur, dan tuntas bagi kepentingan publik.",
+      "fastTrick": "Indikator **Adaptasi TIK**: cari opsi paling tuntas & sesuai prosedur → **B** (bobot 5).",
+      "deepExplanation": "Aspek **Adaptasi TIK** — Transisi perangkat yang rapi menjamin nol kehilangan data sekaligus mematuhi keamanan informasi.\n- **B (5):** Memindahkan seluruh berkas kerja ke penyimpanan awan resmi, memverifikasi kelengkapan buka file, mencatat daftar aplikasi penting, dan menghapus aman data lokal. — paling solutif, tuntas, dan selaras dengan etika ASN.\n- **E (4):** Menyalin seluruh dokumen pekerjaan ke folder cadangan resmi sebelum menyerahkan laptop lama. — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.\n- **A (3):** Menyerahkan laptop lama langsung lalu berharap tim IT memindahkan semua file otomatis. — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.\n- **C (2):** Menyalin seluruh isi komputer kantor termasuk data warga ke laptop pribadi rumah. — kurang kooperatif atau berpotensi menimbulkan kendala baru.\n- **D (1):** Mengembalikan laptop tanpa memeriksa apakah masih ada laporan aktif belum tersimpan. — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+      "commonTrap": "Menyalin data warga ke laptop pribadi (2) melanggar kebijakan keamanan data instansi.",
       "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-ADA-P16-09",
       "scores": [
-        3,
-        2,
         1,
+        3,
         4,
+        2,
         5
       ],
       "bestIndex": 4,
       "bestLetter": "E",
-      "explanation": "Kompetensi Adaptasi TIK mengutamakan tindakan paling proaktif, solutif, akuntabel, dan sesuai prosedur resmi ASN.",
+      "explanation": "Moderasi objektif menjaga kebersihan ruang aduan tanpa membungkam aspirasi kritis masyarakat. Jawaban bernilai tertinggi (5) adalah E.",
       "optionExplanations": [
-        "Skor 3/5.",
-        "Skor 2/5.",
-        "Skor 1/5.",
-        "Skor 4/5.",
-        "Skor 5/5."
+        "Skor 1/5 — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+        "Skor 3/5 — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.",
+        "Skor 4/5 — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.",
+        "Skor 2/5 — kurang kooperatif atau berpotensi menimbulkan kendala baru.",
+        "Skor 5/5 — paling solutif, tuntas, dan selaras dengan etika ASN."
       ],
-      "tip": "Pada soal Adaptasi TIK, pilih jawaban yang langsung menuntaskan akar masalah tanpa menunda atau menyalahkan pihak lain.",
-      "fastTrick": "Indikator **Adaptasi TIK**: pilih tindakan paling tuntas & sesuai prosedur → **E (5)** (*Mempelajari panduan resmi, segera menerapkan fitur baru secara aman,…*), kalahkan **D (4)**.",
-      "deepExplanation": "Situasi inti (Adaptasi TIK): Adi menghadapi situasi ketika diterapkan pembaruan aplikasi kerja dan protokol keamanan data baru.\n- **E (5):** Mempelajari panduan resmi, segera menerapkan fitur baru secara aman, dan menjaga kerahasiaan data.\n- **D (4):** Menguji fitur baru secara bertahap sembari berkonsultasi dengan tim ti. — sudah baik, namun belum setuntas **E**.\n- **A (3):** Tetap memakai cara manual hingga seluruh rekan beralih. — cukup aman tetapi kurang proaktif.\n- **B (2):** Menyerahkan seluruh pekerjaan digital kepada rekan yang lebih muda. — kurang tepat/terlalu pasif.\n- **C (1):** Mengabaikan protokol keamanan agar pekerjaan cepat selesai. — paling bertentangan dengan nilai **Adaptasi TIK**.",
-      "commonTrap": "Runner-up **D (4)** (*Menguji fitur baru secara bertahap sembari berkonsultasi dengan…*) sering mengecoh karena terdengar baik, padahal **E (5)** lebih tuntas. Hindari **C (1)** (*Mengabaikan protokol keamanan agar pekerjaan cepat sel…*).",
+      "tip": "Pada TKP Adaptasi TIK, utamakan tindakan paling proaktif, adil, taat prosedur, dan tuntas bagi kepentingan publik.",
+      "fastTrick": "Indikator **Adaptasi TIK**: cari opsi paling tuntas & sesuai prosedur → **E** (bobot 5).",
+      "deepExplanation": "Aspek **Adaptasi TIK** — Moderasi objektif menjaga kebersihan ruang aduan tanpa membungkam aspirasi kritis masyarakat.\n- **E (5):** Mengaktifkan filter otomatis proporsional, menyembunyikan spam sesuai prosedur tanpa menghapus kritik sah, serta memastikan warga asli tetap terlayani cepat. — paling solutif, tuntas, dan selaras dengan etika ASN.\n- **C (4):** Membersihkan komentar promosi secara berkala sambil tetap membalas seluruh aduan warga nyata. — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.\n- **B (3):** Menutup sementara kolom komentar publik agar tampilan portal selalu bersih. — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.\n- **D (2):** Membiarkan komentar promosi menumpuk hingga warga kesulitan melihat jawaban resmi. — kurang kooperatif atau berpotensi menimbulkan kendala baru.\n- **A (1):** Menghapus komentar kritik pedas bersamaan dengan komentar spam promosi. — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+      "commonTrap": "Menghapus kritik sah bersama spam (1) mencederai keterbukaan layanan publik.",
       "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-ADA-P16-10",
       "scores": [
+        4,
+        1,
         5,
         3,
-        2,
-        1,
-        4
+        2
       ],
-      "bestIndex": 0,
-      "bestLetter": "A",
-      "explanation": "Kompetensi Adaptasi TIK mengutamakan tindakan paling proaktif, solutif, akuntabel, dan sesuai prosedur resmi ASN.",
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Desain dokumen inklusif memberdayakan seluruh talenta ASN bekerja setara dan produktif. Jawaban bernilai tertinggi (5) adalah C.",
       "optionExplanations": [
-        "Skor 5/5.",
-        "Skor 3/5.",
-        "Skor 2/5.",
-        "Skor 1/5.",
-        "Skor 4/5."
+        "Skor 4/5 — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.",
+        "Skor 1/5 — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+        "Skor 5/5 — paling solutif, tuntas, dan selaras dengan etika ASN.",
+        "Skor 3/5 — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.",
+        "Skor 2/5 — kurang kooperatif atau berpotensi menimbulkan kendala baru."
       ],
-      "tip": "Pada soal Adaptasi TIK, pilih jawaban yang langsung menuntaskan akar masalah tanpa menunda atau menyalahkan pihak lain.",
-      "fastTrick": "Indikator **Adaptasi TIK**: pilih tindakan paling tuntas & sesuai prosedur → **A (5)** (*Mempelajari panduan resmi, segera menerapkan fitur baru secara aman,…*), kalahkan **E (4)**.",
-      "deepExplanation": "Situasi inti (Adaptasi TIK): Eka menghadapi situasi ketika diterapkan pembaruan aplikasi kerja dan protokol keamanan data baru.\n- **A (5):** Mempelajari panduan resmi, segera menerapkan fitur baru secara aman, dan menjaga kerahasiaan data.\n- **E (4):** Menguji fitur baru secara bertahap sembari berkonsultasi dengan tim ti. — sudah baik, namun belum setuntas **A**.\n- **B (3):** Tetap memakai cara manual hingga seluruh rekan beralih. — cukup aman tetapi kurang proaktif.\n- **C (2):** Menyerahkan seluruh pekerjaan digital kepada rekan yang lebih muda. — kurang tepat/terlalu pasif.\n- **D (1):** Mengabaikan protokol keamanan agar pekerjaan cepat selesai. — paling bertentangan dengan nilai **Adaptasi TIK**.",
-      "commonTrap": "Runner-up **E (4)** (*Menguji fitur baru secara bertahap sembari berkonsultasi dengan…*) sering mengecoh karena terdengar baik, padahal **A (5)** lebih tuntas. Hindari **D (1)** (*Mengabaikan protokol keamanan agar pekerjaan cepat sel…*).",
+      "tip": "Pada TKP Adaptasi TIK, utamakan tindakan paling proaktif, adil, taat prosedur, dan tuntas bagi kepentingan publik.",
+      "fastTrick": "Indikator **Adaptasi TIK**: cari opsi paling tuntas & sesuai prosedur → **C** (bobot 5).",
+      "deepExplanation": "Aspek **Adaptasi TIK** — Desain dokumen inklusif memberdayakan seluruh talenta ASN bekerja setara dan produktif.\n- **C (5):** Menyusun dokumen dengan judul terstruktur rapi, teks alternatif pada gambar, kontras jelas, dan menghindari mengirim hasil pindaian gambar tanpa teks. — paling solutif, tuntas, dan selaras dengan etika ASN.\n- **A (4):** Memastikan berkas teks yang dibagikan memakai format terbaca jelas dan mudah dinavigasi. — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.\n- **D (3):** Tetap mengirim berkas pindaian gambar seperti biasa sambil membiarkan rekan mencari bantuan. — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.\n- **E (2):** Mengurangi pembagian dokumen penting kepadanya karena khawatir menyulitkan. — kurang kooperatif atau berpotensi menimbulkan kendala baru.\n- **B (1):** Menganggap kebutuhan aksesibilitas hanya tanggung jawab pengembang aplikasi luar. — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+      "commonTrap": "Memastikan format terbaca (4) baik, apalagi dilengkapi judul terstruktur dan teks alternatif gambar.",
       "reviewTier": "curated"
     }
   ]

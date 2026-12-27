@@ -57,20 +57,20 @@
     },
     {
       "id": "LAT-TIU-BERH-P29-04",
-      "answerIndex": 0,
-      "answerLetter": "A",
-      "explanation": "Hitung perkalian terlebih dahulu: 88 + 42 + 10 = 140.",
+      "answerIndex": 1,
+      "answerLetter": "B",
+      "explanation": "456 ÷ 12 = 38, lalu 38 + 49 = 87.",
       "optionExplanations": [
-        "Opsi A tepat: sesuai prinsip Berhitung dan penalaran soal.",
-        "Opsi B kurang tepat dibandingkan opsi A.",
-        "Opsi C kurang tepat dibandingkan opsi A.",
-        "Opsi D kurang tepat dibandingkan opsi A.",
-        "Opsi E kurang tepat dibandingkan opsi A."
+        "Opsi A (91) keliru — meleset dari hasil yang tepat (87).",
+        "Opsi B (87) tepat karena sesuai perhitungan atau deduksi.",
+        "Opsi C (95) keliru — meleset dari hasil yang tepat (87).",
+        "Opsi D (83) keliru — meleset dari hasil yang tepat (87).",
+        "Opsi E (79) keliru — meleset dari hasil yang tepat (87)."
       ],
-      "tip": "Dahulukan kali/bagi sebelum tambah/kurang.",
-      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Berhitung) lalu cocokkan langsung ke **A** (*140*).",
-      "deepExplanation": "Hitung perkalian terlebih dahulu: 88 + 42 + 10 = 140.\n\nCatatan opsi:\n- A: Opsi A tepat: sesuai prinsip Berhitung dan penalaran soal.\n- B: Opsi B kurang tepat dibandingkan opsi A.\n- C: Opsi C kurang tepat dibandingkan opsi A.\n- D: Opsi D kurang tepat dibandingkan opsi A.\n- E: Opsi E kurang tepat dibandingkan opsi A.\n\nKunci jawaban paling tepat (A): 140",
-      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**A**: Opsi A tepat: sesuai prinsip Berhitung dan penalaran soal.).",
+      "tip": "Kerjakan operasi dalam kurung, pangkat, serta kali/bagi lebih dulu sebelum tambah/kurang.",
+      "fastTrick": "Bagi dulu: 38 + 49 = **87**. (kunci **B**).",
+      "deepExplanation": "Prioritas tanda kurung:\n1. 456 ÷ 12 = 38\n2. 38 + 49 = **87**.",
+      "commonTrap": "Menjumlahkan pembagi dengan konstanta sebelum melakukan pembagian.",
       "reviewTier": "curated"
     },
     {

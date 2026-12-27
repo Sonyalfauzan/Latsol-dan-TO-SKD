@@ -21,20 +21,20 @@
     },
     {
       "id": "LAT-TIU-EOHT-P33-02",
-      "answerIndex": 1,
-      "answerLetter": "B",
-      "explanation": "(1038×68)÷100 = 705.84 ≈ 706.",
+      "answerIndex": 0,
+      "answerLetter": "A",
+      "explanation": "Bulatkan ke ratusan terdekat: 2.500 + 2.100 − 2.000 = 2.600. Nilai eksak = 2.590.",
       "optionExplanations": [
-        "Opsi A kurang tepat dibandingkan opsi B.",
-        "Opsi B tepat: sesuai prinsip Estimasi Hasil Operasi Hitung dan penalaran soal.",
-        "Opsi C kurang tepat dibandingkan opsi B.",
-        "Opsi D kurang tepat dibandingkan opsi B.",
-        "Opsi E kurang tepat dibandingkan opsi B."
+        "Opsi A (2.590) paling dekat dengan hasil perhitungan eksak.",
+        "Opsi B (2.176) keliru — lebih jauh dari nilai eksak dibandingkan 2.590.",
+        "Opsi C (2.383) keliru — lebih jauh dari nilai eksak dibandingkan 2.590.",
+        "Opsi D (3.004) keliru — lebih jauh dari nilai eksak dibandingkan 2.590.",
+        "Opsi E (2.797) keliru — lebih jauh dari nilai eksak dibandingkan 2.590."
       ],
-      "tip": "Bulatkan faktor ke puluhan terdekat lalu koreksi arah pembulatan.",
-      "fastTrick": "Bulatkan dulu: 1038≈1000, 68≈70 → (1000×70) ÷ 100 = 700. Pilih opsi paling dekat (nilai eksak 705,84, kunci B).",
-      "deepExplanation": "Langkah estimasi cepat:\n1. Bulatkan 1038 → 1000, 68 → 70.\n2. Hitung (1000 × 70) ÷ 100 = 70.000 ÷ 100 = 700.\nPengecekan eksak: (1038 × 68) ÷ 100 = 70.584 ÷ 100 = 705,84.",
-      "commonTrap": "Menghitung 1038 × 68 = 70.584 secara manual penuh — di soal estimasi, pembulatan cepat menghemat ±30 detik.",
+      "tip": "Bulatkan faktor ke kelipatan puluhan/ratusan mudah terlebih dahulu untuk mengunci opsi tanpa menghitung penuh.",
+      "fastTrick": "Ratusan terdekat: 2.500 + 2.100 − 2.000 = 2.600 (eksak **2.590**). Kunci **A** (2.590).",
+      "deepExplanation": "1. 2.514 ≈ 2.500, 2.055 ≈ 2.100, 1.979 ≈ 2.000.\n2. Estimasi = 2.600.\n3. Eksak = 4.569 − 1.979 = **2.590**.",
+      "commonTrap": "Keliru menjumlahkan suku pengurang alih-alih menguranginya.",
       "reviewTier": "curated"
     },
     {

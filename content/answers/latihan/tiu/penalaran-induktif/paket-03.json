@@ -39,20 +39,20 @@
     },
     {
       "id": "LAT-TIU-PIND-P03-03",
-      "answerIndex": 4,
-      "answerLetter": "E",
-      "explanation": "Setiap tahap dikalikan 2, sehingga nilai ke-4 = 36 × 2 = 72. Cek ulang pada opsi E (72) — seluruh opsi pengecoh meleset dari hasil akhir.",
+      "answerIndex": 0,
+      "answerLetter": "A",
+      "explanation": "Setiap tahap bertambah tetap +9 (18→27→36→45), sehingga nilai ke-5 = 45 + 9 = 54.",
       "optionExplanations": [
-        "Opsi A (144) meleset +72 dari hasil yang tepat (72).",
-        "Opsi B (126) meleset +54 dari hasil yang tepat (72).",
-        "Opsi C (18) meleset -54 dari hasil yang tepat (72).",
-        "Opsi D (162) meleset +90 dari hasil yang tepat (72).",
-        "Opsi E (72) benar — cocok dengan hasil perhitungan/pola pada pembahasan."
+        "Opsi A (54) benar — cocok dengan pola induktif pada pembahasan.",
+        "Opsi B (42) tidak cocok dengan pola atau bukti pengamatan soal.",
+        "Opsi C (48) tidak cocok dengan pola atau bukti pengamatan soal.",
+        "Opsi D (60) tidak cocok dengan pola atau bukti pengamatan soal.",
+        "Opsi E (66) tidak cocok dengan pola atau bukti pengamatan soal."
       ],
-      "tip": "Rumuskan pola hubungan dari contoh yang tersedia terlebih dahulu sebelum menguji opsi.",
-      "fastTrick": "Pola kelipatan tetap ×2 (9→18→36). Maka hasil ke-4 = 36 × 2 = 72 (kunci E).",
-      "deepExplanation": "Rasio ke-2/ke-1 = 18/9 = 2; rasio ke-3/ke-2 = 36/18 = 2.\nPola geometri ×2, sehingga suku ke-4 = 72.",
-      "commonTrap": "Mengira pola penjumlahan biasa (+9) alih-alih perkalian rasio (×2).",
+      "tip": "Rumuskan pola hubungan dari seluruh contoh pengamatan sebelum memilih jawaban.",
+      "fastTrick": "Selisih tetap **+9** tiap tahap → 45 + 9 = **54**. (kunci A).",
+      "deepExplanation": "Cek selisih antar-suku:\n- 27 − 18 = +9\n- 36 − 27 = +9\n- 45 − 36 = +9\n\nMaka nilai ke-5 = 45 + 9 = **54**.",
+      "commonTrap": "Jangan mengira pola perkalian atau salah menjumlahkan satu langkah selisih.",
       "reviewTier": "curated"
     },
     {
@@ -77,18 +77,18 @@
       "id": "LAT-TIU-PIND-P03-05",
       "answerIndex": 1,
       "answerLetter": "B",
-      "explanation": "Setiap tahap dikalikan 4, sehingga nilai ke-4 = 48 × 4 = 192. Cek ulang pada opsi B (192) — seluruh opsi pengecoh meleset dari hasil akhir.",
+      "explanation": "Selisih antarsuku bertambah +6 setiap langkah (+9, +15, +21). Maka selisih berikutnya +27, sehingga 72 + 27 = 99.",
       "optionExplanations": [
-        "Opsi A (156) meleset -36 dari hasil yang tepat (192).",
-        "Opsi B (192) benar — cocok dengan hasil perhitungan/pola pada pembahasan.",
-        "Opsi C (168) meleset -24 dari hasil yang tepat (192).",
-        "Opsi D (228) meleset +36 dari hasil yang tepat (192).",
-        "Opsi E (216) meleset +24 dari hasil yang tepat (192)."
+        "Opsi A (83) tidak cocok dengan pola atau bukti pengamatan soal.",
+        "Opsi B (99) benar — cocok dengan pola induktif pada pembahasan.",
+        "Opsi C (115) tidak cocok dengan pola atau bukti pengamatan soal.",
+        "Opsi D (107) tidak cocok dengan pola atau bukti pengamatan soal.",
+        "Opsi E (91) tidak cocok dengan pola atau bukti pengamatan soal."
       ],
-      "tip": "Rumuskan pola hubungan dari contoh yang tersedia terlebih dahulu sebelum menguji opsi.",
-      "fastTrick": "Pola kelipatan tetap ×4 (3→12→48). Maka hasil ke-4 = 48 × 4 = 192 (kunci B).",
-      "deepExplanation": "Rasio ke-2/ke-1 = 12/3 = 4; rasio ke-3/ke-2 = 48/12 = 4.\nPola geometri ×4, sehingga suku ke-4 = 192.",
-      "commonTrap": "Mengira pola penjumlahan biasa (+9) alih-alih perkalian rasio (×4).",
+      "tip": "Rumuskan pola hubungan dari seluruh contoh pengamatan sebelum memilih jawaban.",
+      "fastTrick": "Pola **bertingkat** (selisih naik +6): lanjutkan +27 → 72 + 27 = **99**. (kunci B).",
+      "deepExplanation": "Analisis dua tingkat:\n- Tingkat 1: +9, +15, +21\n- Tingkat 2: +6 konstan\n\nSuku ke-5 = 72 + 27 = **99**.",
+      "commonTrap": "Kesalahan umum: memakai selisih terakhir (+21) tanpa menaikkannya +6 lagi.",
       "reviewTier": "curated"
     },
     {
@@ -113,18 +113,18 @@
       "id": "LAT-TIU-PIND-P03-07",
       "answerIndex": 2,
       "answerLetter": "C",
-      "explanation": "Setiap tahap dikalikan 2, sehingga nilai ke-4 = 36 × 2 = 72. Cek ulang pada opsi C (72) — seluruh opsi pengecoh meleset dari hasil akhir.",
+      "explanation": "Setiap tahap mengikuti aturan ×3 + 10: 19×3+10=67, 67×3+10=211. Nilai ke-4 = 211×3+10 = 643.",
       "optionExplanations": [
-        "Opsi A (54) meleset -18 dari hasil yang tepat (72).",
-        "Opsi B (144) meleset +72 dari hasil yang tepat (72).",
-        "Opsi C (72) benar — cocok dengan hasil perhitungan/pola pada pembahasan.",
-        "Opsi D (162) meleset +90 dari hasil yang tepat (72).",
-        "Opsi E (126) meleset +54 dari hasil yang tepat (72)."
+        "Opsi A (681) tidak cocok dengan pola atau bukti pengamatan soal.",
+        "Opsi B (624) tidak cocok dengan pola atau bukti pengamatan soal.",
+        "Opsi C (643) benar — cocok dengan pola induktif pada pembahasan.",
+        "Opsi D (662) tidak cocok dengan pola atau bukti pengamatan soal.",
+        "Opsi E (605) tidak cocok dengan pola atau bukti pengamatan soal."
       ],
-      "tip": "Rumuskan pola hubungan dari contoh yang tersedia terlebih dahulu sebelum menguji opsi.",
-      "fastTrick": "Pola kelipatan tetap ×2 (9→18→36). Maka hasil ke-4 = 36 × 2 = 72 (kunci C).",
-      "deepExplanation": "Rasio ke-2/ke-1 = 18/9 = 2; rasio ke-3/ke-2 = 36/18 = 2.\nPola geometri ×2, sehingga suku ke-4 = 72.",
-      "commonTrap": "Mengira pola penjumlahan biasa (+9) alih-alih perkalian rasio (×2).",
+      "tip": "Rumuskan pola hubungan dari seluruh contoh pengamatan sebelum memilih jawaban.",
+      "fastTrick": "Aturan **×3 + 10** → 211×3 + 10 = **643**. (kunci C).",
+      "deepExplanation": "Verifikasi pola:\n- 19 × 3 + 10 = 67\n- 67 × 3 + 10 = 211\n\nMaka suku ke-4 = 211 × 3 + 10 = **643**.",
+      "commonTrap": "Pastikan tidak hanya mengalikan ×3 lalu lupa menambahkan konstanta +10.",
       "reviewTier": "curated"
     },
     {

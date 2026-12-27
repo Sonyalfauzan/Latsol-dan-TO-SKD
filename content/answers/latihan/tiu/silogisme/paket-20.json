@@ -21,20 +21,20 @@
     },
     {
       "id": "LAT-TIU-SILO-P20-02",
-      "answerIndex": 4,
-      "answerLetter": "E",
-      "explanation": "Modus ponens (P→Q, P ⟹ Q): karena Sari memenuhi bekerja akuntabel, maka Sari pasti mendapat apresiasi pimpinan.",
+      "answerIndex": 2,
+      "answerLetter": "C",
+      "explanation": "Kontraposisi (P → Q ≡ ¬Q → ¬P): membalik posisi sekaligus menegasi kedua pernyataan menjaga nilai kebenaran tetap sama.",
       "optionExplanations": [
-        "Opsi A (Sebagian akuntan tidak mendapat apresiasi pimpinan.) tidak cocok dengan pola atau syarat soal.",
-        "Opsi B (Semua yang mendapat apresiasi pimpinan adalah akuntan.) tidak cocok dengan pola atau syarat soal.",
-        "Opsi C (Sari tidak mendapat apresiasi pimpinan.) tidak cocok dengan pola atau syarat soal.",
-        "Opsi D (Tidak dapat disimpulkan.) tidak cocok dengan pola atau syarat soal.",
-        "Opsi E (Sari mendapat apresiasi pimpinan.) benar — cocok dengan hasil perhitungan/pola pada pembahasan."
+        "Opsi A (Seorang penyuluh memakai bahasa daerah yang santun dan tidak membangun kedekatan dengan tokoh warga.) tidak sah — tidak dapat diturunkan secara logis dari premis.",
+        "Opsi B (Jika seorang penyuluh membangun kedekatan dengan tokoh warga, maka ia memakai bahasa daerah yang santun.) tidak sah — tidak dapat diturunkan secara logis dari premis.",
+        "Opsi C (Jika seorang penyuluh tidak membangun kedekatan dengan tokoh warga, maka ia tidak memakai bahasa daerah yang santun.) benar — sesuai kaidah penalaran logis pada pembahasan.",
+        "Opsi D (Jika seorang penyuluh tidak memakai bahasa daerah yang santun, maka ia tidak membangun kedekatan dengan tokoh warga.) tidak sah — tidak dapat diturunkan secara logis dari premis.",
+        "Opsi E (Seorang penyuluh tidak mungkin membangun kedekatan dengan tokoh warga.) tidak sah — tidak dapat diturunkan secara logis dari premis."
       ],
-      "tip": "Terapkan kaidah modus ponens, modus tollens, dan silogisme kategoris tanpa menambah asumsi.",
-      "fastTrick": "Pola Modus Ponens (P→Q, P ⇒ Q): Premis 2 memenuhi syarat P → langsung tarik akibat Q. Jawaban cocok: E (\"Sari mendapat apresiasi pimpinan.\").",
-      "deepExplanation": "Struktur premis:\n- P: seorang akuntan bekerja akuntabel\n- Q: ia mendapat apresiasi pimpinan\n- Premis 2: Sari adalah seorang akuntan yang bekerja akuntabel\n\nKesimpulan sah (E): Sari mendapat apresiasi pimpinan.",
-      "commonTrap": "Hati-hati sesat pikir (affirming the consequent): dari P→Q dan Q benar tidak otomatis berarti P benar; dari ¬P tidak otomatis ¬Q.",
+      "tip": "Tarik kesimpulan hanya dari premis yang tersedia; jangan menambahkan asumsi di luar soal.",
+      "fastTrick": "Rumus **Kontraposisi**: P→Q setara dengan **¬Q → ¬P** (balik + negasi keduanya). Jawaban cocok: **C** (\"Jika seorang penyuluh tidak membangun kedekatan dengan tokoh warga, maka ia tidak memakai bahasa daerah yang santun.\").",
+      "deepExplanation": "Uji ekuivalensi:\n- Konvers (Q→P): tidak setara.\n- Invers (¬P→¬Q): tidak setara.\n- Kontraposisi (¬Q→¬P): **setara penuh** → **Jika seorang penyuluh tidak membangun kedekatan dengan tokoh warga, maka ia tidak memakai bahasa daerah yang santun.**",
+      "commonTrap": "Konvers (Q → P) dan invers (¬P → ¬Q) sering tampak meyakinkan padahal tidak ekuivalen dengan implikasi asal.",
       "reviewTier": "curated"
     },
     {
@@ -75,20 +75,20 @@
     },
     {
       "id": "LAT-TIU-SILO-P20-05",
-      "answerIndex": 2,
-      "answerLetter": "C",
-      "explanation": "Modus ponens (P→Q, P ⟹ Q): karena Wulan memenuhi menguasai literasi data, maka Wulan pasti memenuhi standar kinerja.",
+      "answerIndex": 3,
+      "answerLetter": "D",
+      "explanation": "Ingkaran implikasi: ¬(P → Q) ≡ P ∧ ¬Q. Syarat tetap terjadi, tetapi akibatnya gagal terwujud.",
       "optionExplanations": [
-        "Opsi A (Wulan tidak memenuhi standar kinerja.) tidak cocok dengan pola atau syarat soal.",
-        "Opsi B (Semua yang memenuhi standar kinerja adalah kurator.) tidak cocok dengan pola atau syarat soal.",
-        "Opsi C (Wulan memenuhi standar kinerja.) benar — cocok dengan hasil perhitungan/pola pada pembahasan.",
-        "Opsi D (Sebagian kurator tidak memenuhi standar kinerja.) tidak cocok dengan pola atau syarat soal.",
-        "Opsi E (Tidak dapat disimpulkan.) tidak cocok dengan pola atau syarat soal."
+        "Opsi A (Jika seorang humas merilis klarifikasi resmi segera, maka ia tidak meredam kabar simpang siur.) tidak sah — tidak dapat diturunkan secara logis dari premis.",
+        "Opsi B (Seorang humas tidak merilis klarifikasi resmi segera dan ia meredam kabar simpang siur.) tidak sah — tidak dapat diturunkan secara logis dari premis.",
+        "Opsi C (Seorang humas tidak merilis klarifikasi resmi segera, tetapi ia tidak meredam kabar simpang siur.) tidak sah — tidak dapat diturunkan secara logis dari premis.",
+        "Opsi D (Seorang humas merilis klarifikasi resmi segera, tetapi ia tidak meredam kabar simpang siur.) benar — sesuai kaidah penalaran logis pada pembahasan.",
+        "Opsi E (Jika seorang humas tidak merilis klarifikasi resmi segera, maka ia tidak meredam kabar simpang siur.) tidak sah — tidak dapat diturunkan secara logis dari premis."
       ],
-      "tip": "Terapkan kaidah modus ponens, modus tollens, dan silogisme kategoris tanpa menambah asumsi.",
-      "fastTrick": "Pola Modus Ponens (P→Q, P ⇒ Q): Premis 2 memenuhi syarat P → langsung tarik akibat Q. Jawaban cocok: C (\"Wulan memenuhi standar kinerja.\").",
-      "deepExplanation": "Struktur premis:\n- P: seorang kurator menguasai literasi data\n- Q: ia memenuhi standar kinerja\n- Premis 2: Wulan adalah seorang kurator yang menguasai literasi data\n\nKesimpulan sah (C): Wulan memenuhi standar kinerja.",
-      "commonTrap": "Hati-hati sesat pikir (affirming the consequent): dari P→Q dan Q benar tidak otomatis berarti P benar; dari ¬P tidak otomatis ¬Q.",
+      "tip": "Tarik kesimpulan hanya dari premis yang tersedia; jangan menambahkan asumsi di luar soal.",
+      "fastTrick": "Rumus **Ingkaran Implikasi**: ¬(P→Q) ≡ **P dan ¬Q** (hilangkan kata 'jika-maka'). Jawaban cocok: **D** (\"Seorang humas merilis klarifikasi resmi segera, tetapi ia tidak meredam kabar simpang siur.\").",
+      "deepExplanation": "Pernyataan asal hanya bernilai salah ketika P benar dan Q salah sekaligus:\n- P: merilis klarifikasi resmi segera\n- ¬Q: tidak meredam kabar simpang siur\n\nNegasi sah: **Seorang humas merilis klarifikasi resmi segera, tetapi ia tidak meredam kabar simpang siur.**",
+      "commonTrap": "Negasi dari 'jika P maka Q' bukan 'jika P maka tidak Q' dan bukan pula kalimat berbentuk 'jika-maka'.",
       "reviewTier": "curated"
     },
     {
@@ -129,20 +129,20 @@
     },
     {
       "id": "LAT-TIU-SILO-P20-08",
-      "answerIndex": 4,
-      "answerLetter": "E",
-      "explanation": "Modus ponens (P→Q, P ⟹ Q): karena Mahesa memenuhi memahami SOP resmi, maka Mahesa pasti memberi solusi efektif.",
+      "answerIndex": 3,
+      "answerLetter": "D",
+      "explanation": "Silogisme Kategorik Barbara (A ⊂ B, B ⊂ C ⊢ A ⊂ C): himpunan penjaga mercusuar seluruhnya termuat di dalam pengawas keselamatan pelayaran.",
       "optionExplanations": [
-        "Opsi A (Semua yang memberi solusi efektif adalah engineer.) tidak cocok dengan pola atau syarat soal.",
-        "Opsi B (Mahesa tidak memberi solusi efektif.) tidak cocok dengan pola atau syarat soal.",
-        "Opsi C (Tidak dapat disimpulkan.) tidak cocok dengan pola atau syarat soal.",
-        "Opsi D (Sebagian engineer tidak memberi solusi efektif.) tidak cocok dengan pola atau syarat soal.",
-        "Opsi E (Mahesa memberi solusi efektif.) benar — cocok dengan hasil perhitungan/pola pada pembahasan."
+        "Opsi A (Tidak ada penjaga mercusuar yang merupakan pengawas keselamatan pelayaran.) tidak sah — tidak dapat diturunkan secara logis dari premis.",
+        "Opsi B (Sebagian penjaga mercusuar bukan pengawas keselamatan pelayaran.) tidak sah — tidak dapat diturunkan secara logis dari premis.",
+        "Opsi C (Semua pengawas keselamatan pelayaran adalah penjaga mercusuar.) tidak sah — tidak dapat diturunkan secara logis dari premis.",
+        "Opsi D (Semua penjaga mercusuar adalah pengawas keselamatan pelayaran.) benar — sesuai kaidah penalaran logis pada pembahasan.",
+        "Opsi E (Semua pengawas keselamatan pelayaran bukan petugas navigasi pesisir.) tidak sah — tidak dapat diturunkan secara logis dari premis."
       ],
-      "tip": "Terapkan kaidah modus ponens, modus tollens, dan silogisme kategoris tanpa menambah asumsi.",
-      "fastTrick": "Pola Modus Ponens (P→Q, P ⇒ Q): Premis 2 memenuhi syarat P → langsung tarik akibat Q. Jawaban cocok: E (\"Mahesa memberi solusi efektif.\").",
-      "deepExplanation": "Struktur premis:\n- P: seorang engineer memahami SOP resmi\n- Q: ia memberi solusi efektif\n- Premis 2: Mahesa adalah seorang engineer yang memahami SOP resmi\n\nKesimpulan sah (E): Mahesa memberi solusi efektif.",
-      "commonTrap": "Hati-hati sesat pikir (affirming the consequent): dari P→Q dan Q benar tidak otomatis berarti P benar; dari ¬P tidak otomatis ¬Q.",
+      "tip": "Tarik kesimpulan hanya dari premis yang tersedia; jangan menambahkan asumsi di luar soal.",
+      "fastTrick": "Pola **Barbara** (Semua A=B, Semua B=C ⇒ Semua A=C): coret penengah B. Jawaban cocok: **D** (\"Semua penjaga mercusuar adalah pengawas keselamatan pelayaran.\").",
+      "deepExplanation": "Hubungan himpunan:\n- penjaga mercusuar berada di dalam petugas navigasi pesisir\n- petugas navigasi pesisir berada di dalam pengawas keselamatan pelayaran\n\nMaka pasti **Semua penjaga mercusuar adalah pengawas keselamatan pelayaran.**",
+      "commonTrap": "Hubungan himpunan bagian tidak boleh dibalik menjadi 'Semua C adalah A'.",
       "reviewTier": "curated"
     },
     {

@@ -165,20 +165,20 @@
     },
     {
       "id": "LAT-TIU-EOHT-P02-10",
-      "answerIndex": 1,
-      "answerLetter": "B",
-      "explanation": "Bulatkan 1.295 dan 34 ke angka ramah. Hitungan eksak 1.295 ÷ 34 = 38.09. terdekat ke 38.",
+      "answerIndex": 4,
+      "answerLetter": "E",
+      "explanation": "Bulatkan 796 ≈ 800 dan 70 ≈ 70 sehingga (800 × 70) ÷ 100 = 560,0. Nilai eksak = 557,20, paling dekat ke 557.",
       "optionExplanations": [
-        "Opsi A (51) keliru — hasil ini meleset dari nilai yang tepat (38).",
-        "Opsi B (38) tepat karena sesuai perhitungan.",
-        "Opsi C (31) keliru — hasil ini meleset dari nilai yang tepat (38).",
-        "Opsi D (26) keliru — hasil ini meleset dari nilai yang tepat (38).",
-        "Opsi E (44) keliru — hasil ini meleset dari nilai yang tepat (38)."
+        "Opsi A (479) keliru — lebih jauh dari nilai eksak dibandingkan 557.",
+        "Opsi B (713) keliru — lebih jauh dari nilai eksak dibandingkan 557.",
+        "Opsi C (401) keliru — lebih jauh dari nilai eksak dibandingkan 557.",
+        "Opsi D (635) keliru — lebih jauh dari nilai eksak dibandingkan 557.",
+        "Opsi E (557) paling dekat dengan hasil perhitungan eksak."
       ],
-      "tip": "Trik estimasi cepat: jangan hitung sampai desimal terakhir jika opsi berjarak jauh. Bulatkan faktor ke puluhan/ratusan terdekat lalu cek arah pembulatan (naik/turun) untuk mengunci opsi.",
-      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Estimasi Hasil Operasi Hitung) lalu cocokkan langsung ke **B** (*38*).",
-      "deepExplanation": "Bulatkan 1.295 dan 34 ke angka ramah. Hitungan eksak 1.295 ÷ 34 = 38.09. terdekat ke 38.\n\nCatatan opsi:\n- A: Opsi A (51) keliru — hasil ini meleset dari nilai yang tepat (38).\n- B: Opsi B (38) tepat karena sesuai perhitungan.\n- C: Opsi C (31) keliru — hasil ini meleset dari nilai yang tepat (38).\n- D: Opsi D (26) keliru — hasil ini meleset dari nilai yang tepat (38).\n- E: Opsi E (44) keliru — hasil ini meleset dari nilai yang tepat (38).\n\nKunci jawaban paling tepat (B): 38",
-      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**B**: Opsi B (38) tepat karena sesuai perhitungan.).",
+      "tip": "Bulatkan faktor ke kelipatan puluhan/ratusan mudah terlebih dahulu untuk mengunci opsi tanpa menghitung penuh.",
+      "fastTrick": "Bulatkan cepat: 796≈800, 70≈70 → (800×70)÷100 ≈ 560,0 (eksak 557,20). Kunci **E** (557).",
+      "deepExplanation": "1. Bulatkan 796 → 800 dan 70 → 70.\n2. Estimasi: (800 × 70) ÷ 100 = 560,0.\n3. Cek eksak: 55.720 ÷ 100 = 557,20 → paling dekat **557**.",
+      "commonTrap": "Menghitung perkalian tiga digit secara manual penuh menghabiskan waktu; gunakan pembulatan puluhan/ratusan terlebih dahulu.",
       "reviewTier": "curated"
     }
   ]

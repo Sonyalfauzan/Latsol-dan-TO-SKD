@@ -21,20 +21,20 @@
     },
     {
       "id": "LAT-TIU-EOHT-P36-02",
-      "answerIndex": 1,
-      "answerLetter": "B",
-      "explanation": "(238×148)÷100 = 352.24 ≈ 352.",
+      "answerIndex": 4,
+      "answerLetter": "E",
+      "explanation": "Bulatkan 1.340 ≈ 1.300, sehingga (2/3) × 1.300 ≈ 867. Nilai eksak = 893,3, paling dekat ke 893.",
       "optionExplanations": [
-        "Opsi A kurang tepat dibandingkan opsi B.",
-        "Opsi B tepat: sesuai prinsip Estimasi Hasil Operasi Hitung dan penalaran soal.",
-        "Opsi C kurang tepat dibandingkan opsi B.",
-        "Opsi D kurang tepat dibandingkan opsi B.",
-        "Opsi E kurang tepat dibandingkan opsi B."
+        "Opsi A (795) keliru — lebih jauh dari nilai eksak dibandingkan 893.",
+        "Opsi B (991) keliru — lebih jauh dari nilai eksak dibandingkan 893.",
+        "Opsi C (697) keliru — lebih jauh dari nilai eksak dibandingkan 893.",
+        "Opsi D (1.089) keliru — lebih jauh dari nilai eksak dibandingkan 893.",
+        "Opsi E (893) paling dekat dengan hasil perhitungan eksak."
       ],
-      "tip": "Bulatkan faktor ke puluhan terdekat lalu koreksi arah pembulatan.",
-      "fastTrick": "Bulatkan dulu: 238≈200, 148≈150 → (200×150) ÷ 100 = 300. Pilih opsi paling dekat (nilai eksak 352,24, kunci B).",
-      "deepExplanation": "Langkah estimasi cepat:\n1. Bulatkan 238 → 200, 148 → 150.\n2. Hitung (200 × 150) ÷ 100 = 30.000 ÷ 100 = 300.\nPengecekan eksak: (238 × 148) ÷ 100 = 35.224 ÷ 100 = 352,24.",
-      "commonTrap": "Menghitung 238 × 148 = 35.224 secara manual penuh — di soal estimasi, pembulatan cepat menghemat ±30 detik.",
+      "tip": "Bulatkan faktor ke kelipatan puluhan/ratusan mudah terlebih dahulu untuk mengunci opsi tanpa menghitung penuh.",
+      "fastTrick": "Kalikan 2/3 dengan 1.300 ≈ 867 (eksak 893,3). Kunci **E** (893).",
+      "deepExplanation": "1. Dekatkan 1.340 → 1.300.\n2. (2 × 1.300) ÷ 3 ≈ 867.\n3. Eksak: (2 × 1.340) ÷ 3 = 893,3 → **893**.",
+      "commonTrap": "Tertukar antara pembilang dan penyebut saat memperkirakan hasil perkalian pecahan.",
       "reviewTier": "curated"
     },
     {

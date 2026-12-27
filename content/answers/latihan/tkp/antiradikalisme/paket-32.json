@@ -3,17 +3,231 @@
   "answers": [
     {
       "id": "LAT-TKP-ANT-P32-01",
+      "scores": [
+        5,
+        3,
+        4,
+        1,
+        2
+      ],
       "bestIndex": 0,
       "bestLetter": "A",
-      "explanation": "Pada Antiradikalisme, skor 5 diberikan pada respons proaktif, solutif, taat aturan, dan berdampak positif bagi layanan/instansi tanpa memicu konflik.",
+      "explanation": "Bias halus dalam bahan pelatihan diam-diam membentuk prasangka petugas saat turun ke loket nyata. Jawaban bernilai tertinggi (5) adalah A.",
       "optionExplanations": [
-        "Opsi A berbobot 5: paling optimal dan selaras nilai ASN.",
-        "Opsi B berbobot 1: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi C berbobot 4: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi D berbobot 2: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi E berbobot 3: kurang optimal dibanding pilihan berbobot 5."
+        "Skor 5/5 — paling solutif, tuntas, dan selaras dengan etika ASN.",
+        "Skor 3/5 — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.",
+        "Skor 4/5 — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.",
+        "Skor 1/5 — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+        "Skor 2/5 — kurang kooperatif atau berpotensi menimbulkan kendala baru."
       ],
-      "tip": "Trik TKP (Antiradikalisme): pilih opsi paling aktif + kooperatif + sesuai aturan. Hindari opsi pasif menunggu atau menyalahkan pihak lain.",
+      "tip": "Pada TKP Antiradikalisme, utamakan tindakan paling proaktif, adil, taat prosedur, dan tuntas bagi kepentingan publik.",
+      "fastTrick": "Indikator **Antiradikalisme**: cari opsi paling tuntas & sesuai prosedur → **A** (bobot 5).",
+      "deepExplanation": "Aspek **Antiradikalisme** — Bias halus dalam bahan pelatihan diam-diam membentuk prasangka petugas saat turun ke loket nyata.\n- **A (5):** Menyusun contoh kasus netral beragam peran secara proporsional tanpa mengaitkan perilaku negatif dengan identitas suku, agama, maupun daerah tertentu. — paling solutif, tuntas, dan selaras dengan etika ASN.\n- **C (4):** Mengganti nama dan ciri tokoh kasus menjadi netral umum agar fokus pada penyelesaian layanan. — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.\n- **B (3):** Membiarkan contoh kasus itu dipakai bertahun-tahun karena dianggap hanya cerita fiksi. — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.\n- **E (2):** Menambah ciri stereotip lain agar cerita kasus terdengar lebih hidup dan menghibur. — kurang kooperatif atau berpotensi menimbulkan kendala baru.\n- **D (1):** Menggunakan kasus nyata warga tertentu lengkap dengan nama aslinya sebagai bahan kelas. — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+      "commonTrap": "Memakai nama asli warga nyata (1) melanggar privasi dan mempermalukan penerima layanan.",
+      "reviewTier": "curated"
+    },
+    {
+      "id": "LAT-TKP-ANT-P32-02",
+      "scores": [
+        5,
+        3,
+        2,
+        1,
+        4
+      ],
+      "bestIndex": 0,
+      "bestLetter": "A",
+      "explanation": "Sportivitas sehat menolak narasi menjadi korban yang sering dipakai memecah persatuan tim kerja. Jawaban bernilai tertinggi (5) adalah A.",
+      "optionExplanations": [
+        "Skor 5/5 — paling solutif, tuntas, dan selaras dengan etika ASN.",
+        "Skor 3/5 — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.",
+        "Skor 2/5 — kurang kooperatif atau berpotensi menimbulkan kendala baru.",
+        "Skor 1/5 — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+        "Skor 4/5 — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan."
+      ],
+      "tip": "Pada TKP Antiradikalisme, utamakan tindakan paling proaktif, adil, taat prosedur, dan tuntas bagi kepentingan publik.",
+      "fastTrick": "Indikator **Antiradikalisme**: cari opsi paling tuntas & sesuai prosedur → **A** (bobot 5).",
+      "deepExplanation": "Aspek **Antiradikalisme** — Sportivitas sehat menolak narasi menjadi korban yang sering dipakai memecah persatuan tim kerja.\n- **A (5):** Menolak tuduhan tanpa bukti, mengajak meninjau catatan umpan balik juri secara lapang dada, serta memperbaiki kekurangan bersama agar tampil lebih unggul tahun depan. — paling solutif, tuntas, dan selaras dengan etika ASN.\n- **E (4):** Mengajak tim menerima hasil lomba sportif dan fokus meningkatkan kerapian kerja sehari-hari. — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.\n- **B (3):** Ikut menyebar rumor bahwa panitia lomba pasti tidak menyukai anggota ruangan Anda. — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.\n- **C (2):** Mengajak seluruh anggota ruangan memboikot seluruh acara kebersamaan kantor setahun penuh. — kurang kooperatif atau berpotensi menimbulkan kendala baru.\n- **D (1):** Merusak piala pemenang secara diam-diam sebagai bentuk pelampiasan kekecewaan. — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+      "commonTrap": "Merusak piala pemenang (1) adalah perusakan aset dan pelanggaran disiplin berat.",
+      "reviewTier": "curated"
+    },
+    {
+      "id": "LAT-TKP-ANT-P32-03",
+      "scores": [
+        5,
+        1,
+        3,
+        2,
+        4
+      ],
+      "bestIndex": 0,
+      "bestLetter": "A",
+      "explanation": "Penanganan bukti yang disiplin menjaga keabsahan hukum pemeriksaan serta menghormati asas praduga tak bersalah. Jawaban bernilai tertinggi (5) adalah A.",
+      "optionExplanations": [
+        "Skor 5/5 — paling solutif, tuntas, dan selaras dengan etika ASN.",
+        "Skor 1/5 — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+        "Skor 3/5 — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.",
+        "Skor 2/5 — kurang kooperatif atau berpotensi menimbulkan kendala baru.",
+        "Skor 4/5 — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan."
+      ],
+      "tip": "Pada TKP Antiradikalisme, utamakan tindakan paling proaktif, adil, taat prosedur, dan tuntas bagi kepentingan publik.",
+      "fastTrick": "Indikator **Antiradikalisme**: cari opsi paling tuntas & sesuai prosedur → **A** (bobot 5).",
+      "deepExplanation": "Aspek **Antiradikalisme** — Penanganan bukti yang disiplin menjaga keabsahan hukum pemeriksaan serta menghormati asas praduga tak bersalah.\n- **A (5):** Mengumpulkan bukti akurat bertanggal asli secara rahasia terbatas, menyerahkan langsung hanya kepada pejabat berwenang, dan tidak menyebarkan maupun menghakimi sebelum putusan. — paling solutif, tuntas, dan selaras dengan etika ASN.\n- **E (4):** Menyimpan salinan bukti sesuai permintaan resmi tanpa membagikannya kepada rekan lain. — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.\n- **C (3):** Membagikan tangkapan layar pemeriksaan itu ke grup obrolan agar pelaku langsung malu. — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.\n- **D (2):** Mengubah sebagian kalimat tangkapan layar agar pelanggaran terlihat jauh lebih berat. — kurang kooperatif atau berpotensi menimbulkan kendala baru.\n- **B (1):** Membocorkan proses penyelidikan kepada terlapor lebih dulu agar bukti dapat dihapus. — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+      "commonTrap": "Mengubah isi bukti (1) atau membocorkan agar dihapus (1) merupakan kejahatan hukum serius.",
+      "reviewTier": "curated"
+    },
+    {
+      "id": "LAT-TKP-ANT-P32-04",
+      "scores": [
+        2,
+        4,
+        3,
+        5,
+        1
+      ],
+      "bestIndex": 3,
+      "bestLetter": "D",
+      "explanation": "Solidaritas kemanusiaan di tengah tugas berat menyatukan beragam perbedaan jauh melampaui kata-kata. Jawaban bernilai tertinggi (5) adalah D.",
+      "optionExplanations": [
+        "Skor 2/5 — kurang kooperatif atau berpotensi menimbulkan kendala baru.",
+        "Skor 4/5 — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.",
+        "Skor 3/5 — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.",
+        "Skor 5/5 — paling solutif, tuntas, dan selaras dengan etika ASN.",
+        "Skor 1/5 — bertentangan dengan prinsip dasar pelayanan dan integritas ASN."
+      ],
+      "tip": "Pada TKP Antiradikalisme, utamakan tindakan paling proaktif, adil, taat prosedur, dan tuntas bagi kepentingan publik.",
+      "fastTrick": "Indikator **Antiradikalisme**: cari opsi paling tuntas & sesuai prosedur → **D** (bobot 5).",
+      "deepExplanation": "Aspek **Antiradikalisme** — Solidaritas kemanusiaan di tengah tugas berat menyatukan beragam perbedaan jauh melampaui kata-kata.\n- **D (5):** Menawarkan berbagi waktu istirahat bergantian secara tulus, memastikan keselamatan serta konsumsi hangat bersama, dan membangun suasana aman saling percaya tanpa sekat. — paling solutif, tuntas, dan selaras dengan etika ASN.\n- **B (4):** Menggantikan jaga sebentar agar rekan dapat beristirahat dan memulihkan tenaga. — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.\n- **C (3):** Membiarkannya kelelahan sendiri karena sudah sesuai jadwal tertulis awal. — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.\n- **A (2):** Meninggalkan posko tidur bersamaan sehingga tidak ada petugas siaga malam itu. — kurang kooperatif atau berpotensi menimbulkan kendala baru.\n- **E (1):** Mengeluhkan kelemahan rekan di laporan harian tanpa menawarkan bantuan di lapangan. — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+      "commonTrap": "Tidur bersamaan tanpa penjaga (2) membahayakan keselamatan warga di posko bencana.",
+      "reviewTier": "curated"
+    },
+    {
+      "id": "LAT-TKP-ANT-P32-05",
+      "scores": [
+        4,
+        1,
+        5,
+        3,
+        2
+      ],
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Dukungan setara bagi pelaku usaha kecil menumbuhkan kemandirian ekonomi merata dan kepercayaan pada negara. Jawaban bernilai tertinggi (5) adalah C.",
+      "optionExplanations": [
+        "Skor 4/5 — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.",
+        "Skor 1/5 — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+        "Skor 5/5 — paling solutif, tuntas, dan selaras dengan etika ASN.",
+        "Skor 3/5 — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.",
+        "Skor 2/5 — kurang kooperatif atau berpotensi menimbulkan kendala baru."
+      ],
+      "tip": "Pada TKP Antiradikalisme, utamakan tindakan paling proaktif, adil, taat prosedur, dan tuntas bagi kepentingan publik.",
+      "fastTrick": "Indikator **Antiradikalisme**: cari opsi paling tuntas & sesuai prosedur → **C** (bobot 5).",
+      "deepExplanation": "Aspek **Antiradikalisme** — Dukungan setara bagi pelaku usaha kecil menumbuhkan kemandirian ekonomi merata dan kepercayaan pada negara.\n- **C (5):** Menyambut hangat antusias, mengapresiasi keberanian berwirausaha legal, membimbing pengisian formulir langkah demi langkah ramah, serta mendoakan usahanya berkembang. — paling solutif, tuntas, dan selaras dengan etika ASN.\n- **A (4):** Membantu menjelaskan tahapan izin usaha mikro dengan sabar dan bahasa sederhana. — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.\n- **D (3):** Menyarankannya membuka usaha gelap saja tanpa perlu repot mengurus izin resmi. — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.\n- **E (2):** Membiarkannya menunggu lama karena dianggap tidak memberi kontribusi retribusi besar. — kurang kooperatif atau berpotensi menimbulkan kendala baru.\n- **B (1):** Ikut tertawa bersama rekan mendengar skala modal awal usahanya. — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+      "commonTrap": "Menyarankan usaha tanpa izin (2) mendorong ketidakpatuhan hukum dari meja layanan sendiri.",
+      "reviewTier": "curated"
+    },
+    {
+      "id": "LAT-TKP-ANT-P32-06",
+      "scores": [
+        4,
+        2,
+        3,
+        1,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Keberhasilan anti-radikalisme diukur dari kualitas keadilan dan keamanan psikologis nyata, bukan sekadar slogan. Jawaban bernilai tertinggi (5) adalah E.",
+      "optionExplanations": [
+        "Skor 4/5 — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.",
+        "Skor 2/5 — kurang kooperatif atau berpotensi menimbulkan kendala baru.",
+        "Skor 3/5 — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.",
+        "Skor 1/5 — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+        "Skor 5/5 — paling solutif, tuntas, dan selaras dengan etika ASN."
+      ],
+      "tip": "Pada TKP Antiradikalisme, utamakan tindakan paling proaktif, adil, taat prosedur, dan tuntas bagi kepentingan publik.",
+      "fastTrick": "Indikator **Antiradikalisme**: cari opsi paling tuntas & sesuai prosedur → **E** (bobot 5).",
+      "deepExplanation": "Aspek **Antiradikalisme** — Keberhasilan anti-radikalisme diukur dari kualitas keadilan dan keamanan psikologis nyata, bukan sekadar slogan.\n- **E (5):** Pelayanan masyarakat terbukti adil tanpa keluhan diskriminasi, suasana kerja inklusif saling menghargai, disiplin verifikasi anti-hoaks terjaga, serta kanal etika aman dipercaya. — paling solutif, tuntas, dan selaras dengan etika ASN.\n- **A (4):** Menurunnya gesekan internal dan meningkatnya rasa saling percaya antarpegawai lintas latar belakang. — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.\n- **C (3):** Banyaknya foto spanduk slogan kebangsaan meski keluhan pilih kasih masih terus masuk. — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.\n- **B (2):** Tidak adanya laporan pelanggaran karena seluruh pegawai takut berbicara secara jujur. — kurang kooperatif atau berpotensi menimbulkan kendala baru.\n- **D (1):** Seluruh pegawai berasal dari satu latar belakang seragam agar tidak pernah muncul perbedaan. — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+      "commonTrap": "Tidak ada laporan karena takut bicara (2) menyembunyikan ancaman laten di balik ketenangan semu.",
+      "reviewTier": "curated"
+    },
+    {
+      "id": "LAT-TKP-ANT-P32-07",
+      "scores": [
+        4,
+        3,
+        1,
+        2,
+        5
+      ],
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Simbol negara di ruang resmi tidak boleh dikompromikan oleh permintaan pihak mana pun. Jawaban bernilai tertinggi (5) adalah E.",
+      "optionExplanations": [
+        "Skor 4/5 — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.",
+        "Skor 3/5 — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.",
+        "Skor 1/5 — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+        "Skor 2/5 — kurang kooperatif atau berpotensi menimbulkan kendala baru.",
+        "Skor 5/5 — paling solutif, tuntas, dan selaras dengan etika ASN."
+      ],
+      "tip": "Pada TKP Antiradikalisme, utamakan tindakan paling proaktif, adil, taat prosedur, dan tuntas bagi kepentingan publik.",
+      "fastTrick": "Indikator **Antiradikalisme**: cari opsi paling tuntas & sesuai prosedur → **E** (bobot 5).",
+      "deepExplanation": "Aspek **Antiradikalisme** — Simbol negara di ruang resmi tidak boleh dikompromikan oleh permintaan pihak mana pun.\n- **E (5):** Menolak santun namun tegas dengan menjelaskan bahwa bendera adalah simbol resmi kedaulatan negara di gedung pemerintah serta tetap menjaga suasana diskusi profesional. — paling solutif, tuntas, dan selaras dengan etika ASN.\n- **A (4):** Menyampaikan sopan bahwa tata ruang resmi gedung mewajibkan keberadaan bendera nasional. — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.\n- **B (3):** Memindahkan bendera sebentar ke belakang lemari agar tamu cepat merasa nyaman dan mulai rapat. — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.\n- **D (2):** Menutupi bendera dengan kain taplak meja selama rapat proyek berlangsung. — kurang kooperatif atau berpotensi menimbulkan kendala baru.\n- **C (1):** Mengusir tamu tersebut dengan teriakan kasar tanpa memberi penjelasan sopan sebelumnya. — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+      "commonTrap": "Memindahkan atau menutupi bendera (3/2) melemahkan penghormatan kedaulatan negara.",
+      "reviewTier": "curated"
+    },
+    {
+      "id": "LAT-TKP-ANT-P32-08",
+      "scores": [
+        1,
+        4,
+        5,
+        3,
+        2
+      ],
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Kekecewaan administratif tidak boleh diubah menjadi pembenaran penolakan terhadap legitimasi negara. Jawaban bernilai tertinggi (5) adalah C.",
+      "optionExplanations": [
+        "Skor 1/5 — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+        "Skor 4/5 — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.",
+        "Skor 5/5 — paling solutif, tuntas, dan selaras dengan etika ASN.",
+        "Skor 3/5 — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.",
+        "Skor 2/5 — kurang kooperatif atau berpotensi menimbulkan kendala baru."
+      ],
+      "tip": "Pada TKP Antiradikalisme, utamakan tindakan paling proaktif, adil, taat prosedur, dan tuntas bagi kepentingan publik.",
+      "fastTrick": "Indikator **Antiradikalisme**: cari opsi paling tuntas & sesuai prosedur → **C** (bobot 5).",
+      "deepExplanation": "Aspek **Antiradikalisme** — Kekecewaan administratif tidak boleh diubah menjadi pembenaran penolakan terhadap legitimasi negara.\n- **C (5):** Menyampaikan tegas bahwa narasi pembangkangan bertentangan sumpah ASN, tidak membagikan ulang, serta melaporkan indikasi penyebaran paham terlarang melalui saluran resmi. — paling solutif, tuntas, dan selaras dengan etika ASN.\n- **B (4):** Menolak mendengarkan ajakan pembangkangan tersebut dan mengingatkan rekan menjaga etika ASN. — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.\n- **D (3):** Tetap meneruskan tautan ke rekan lain sekadar karena penasaran tanggapan mereka. — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.\n- **E (2):** Menyetujui sebagian pendapat pembicara karena pernah merasa kecewa terhadap prosedur kantor. — kurang kooperatif atau berpotensi menimbulkan kendala baru.\n- **A (1):** Memutar siniar tersebut saat istirahat bersama pegawai magang agar semua ikut mendengar. — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+      "commonTrap": "Meneruskan demi rasa penasaran tanggapan (3) memperluas jangkauan propaganda pembangkangan.",
+      "reviewTier": "curated"
+    },
+    {
+      "id": "LAT-TKP-ANT-P32-09",
+      "scores": [
+        5,
+        3,
+        2,
+        1,
+        4
+      ],
+      "bestIndex": 0,
+      "bestLetter": "A",
+      "explanation": "Pendampingan keluarga dan koneksi ke jalur pencegahan dini menyelamatkan generasi muda dari isolasi ekstremis. Jawaban bernilai tertinggi (5) adalah A.",
+      "optionExplanations": [
+        "Skor 5/5 — paling solutif, tuntas, dan selaras dengan etika ASN.",
+        "Skor 3/5 — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.",
+        "Skor 2/5 — kurang kooperatif atau berpotensi menimbulkan kendala baru.",
+        "Skor 1/5 — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+        "Skor 4/5 — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan."
+      ],
+      "tip": "Pada TKP Antiradikalisme, utamakan tindakan paling proaktif, adil, taat prosedur, dan tuntas bagi kepentingan publik.",
+      "fastTrick": "Indikator **Antiradikalisme**: cari opsi paling tuntas & sesuai prosedur → **A** (bobot 5).",
+      "deepExplanation": "Aspek **Antiradikalisme** — Pendampingan keluarga dan koneksi ke jalur pencegahan dini menyelamatkan generasi muda dari isolasi ekstremis.\n- **A (5):** Mendengarkan penuh empati, mengedukasi tanda bahaya perekrutan ekstremis, dan menghubungkan keluarga tersebut dengan konselor resmi atau aparat pencegahan dini setempat. — paling solutif, tuntas, dan selaras dengan etika ASN.\n- **E (4):** Menyarankan keluarga segera berkonsultasi dengan pihak desa dan aparat berwenang untuk klarifikasi. — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.\n- **B (3):** Meminta ibu itu membiarkan saja anaknya karena sudah dewasa menentukan pilihan sendiri. — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.\n- **C (2):** Menyuruh warga langsung menghadapi kelompok itu sendirian malam hari tanpa pendampingan. — kurang kooperatif atau berpotensi menimbulkan kendala baru.\n- **D (1):** Menceritakan masalah keluarga itu sebagai gosip menarik di ruang pelayanan publik. — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+      "commonTrap": "Menyuruh menghadapi sendirian (2) berisiko membahayakan keselamatan keluarga warga tersebut.",
+      "reviewTier": "curated"
+    },
+    {
+      "id": "LAT-TKP-ANT-P32-10",
       "scores": [
         5,
         1,
@@ -21,234 +235,20 @@
         2,
         3
       ],
-      "fastTrick": "Indikator **Antiradikalisme — Situasional**: pilih tindakan paling tuntas & sesuai prosedur → **A (5)** (*Mengingatkan secara tenang agar mematuhi etika ASN, memverifikasi fak…*), kalahkan **C (4)**.",
-      "deepExplanation": "Situasi inti (Antiradikalisme — Situasional): Sari di Kantor Kecamatan Kota I sedang mendapati konten intoleran beredar di grup komunikasi kerja.\n- **A (5):** Mengingatkan secara tenang agar mematuhi etika ASN, memverifikasi fakta, dan melaporkan ke saluran resmi bila melanggar aturan\n- **C (4):** Menjalankan prosedur standar terkait mendapati konten intoleran beredar di grup komunikasi kerja sambil berkonsultasi dengan rekan satu tim — sudah baik, namun belum setuntas **A**.\n- **E (3):** Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan — cukup aman tetapi kurang proaktif.\n- **D (2):** Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait — kurang tepat/terlalu pasif.\n- **B (1):** Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi — paling bertentangan dengan nilai **Antiradikalisme — Situasional**.",
-      "commonTrap": "Runner-up **C (4)** (*Menjalankan prosedur standar terkait mendapati konten intoleran…*) sering mengecoh karena terdengar baik, padahal **A (5)** lebih tuntas. Hindari **B (1)** (*Mengabaikan situasi tersebut karena dianggap di luar r…*).",
-      "reviewTier": "curated"
-    },
-    {
-      "id": "LAT-TKP-ANT-P32-02",
-      "bestIndex": 3,
-      "bestLetter": "D",
-      "explanation": "Pada Antiradikalisme, skor 5 diberikan pada respons proaktif, solutif, taat aturan, dan berdampak positif bagi layanan/instansi tanpa memicu konflik.",
-      "optionExplanations": [
-        "Opsi A berbobot 1: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi B berbobot 4: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi C berbobot 3: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi D berbobot 5: paling optimal dan selaras nilai ASN.",
-        "Opsi E berbobot 2: kurang optimal dibanding pilihan berbobot 5."
-      ],
-      "tip": "Trik TKP (Antiradikalisme): pilih opsi paling aktif + kooperatif + sesuai aturan. Hindari opsi pasif menunggu atau menyalahkan pihak lain.",
-      "scores": [
-        1,
-        4,
-        3,
-        5,
-        2
-      ],
-      "fastTrick": "Indikator **Antiradikalisme — Situasional**: pilih tindakan paling tuntas & sesuai prosedur → **D (5)** (*Mengingatkan secara tenang agar mematuhi etika ASN, memverifikasi fak…*), kalahkan **B (4)**.",
-      "deepExplanation": "Situasi inti (Antiradikalisme — Situasional): Fajar di Kantor Kecamatan Kota I sedang mendapati konten intoleran beredar di grup komunikasi kerja.\n- **D (5):** Mengingatkan secara tenang agar mematuhi etika ASN, memverifikasi fakta, dan melaporkan ke saluran resmi bila melanggar aturan\n- **B (4):** Menjalankan prosedur standar terkait mendapati konten intoleran beredar di grup komunikasi kerja sambil berkonsultasi dengan rekan satu tim — sudah baik, namun belum setuntas **D**.\n- **C (3):** Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan — cukup aman tetapi kurang proaktif.\n- **E (2):** Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait — kurang tepat/terlalu pasif.\n- **A (1):** Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi — paling bertentangan dengan nilai **Antiradikalisme — Situasional**.",
-      "commonTrap": "Runner-up **B (4)** (*Menjalankan prosedur standar terkait mendapati konten intoleran…*) sering mengecoh karena terdengar baik, padahal **D (5)** lebih tuntas. Hindari **A (1)** (*Mengabaikan situasi tersebut karena dianggap di luar r…*).",
-      "reviewTier": "curated"
-    },
-    {
-      "id": "LAT-TKP-ANT-P32-03",
       "bestIndex": 0,
       "bestLetter": "A",
-      "explanation": "Pada Antiradikalisme, skor 5 diberikan pada respons proaktif, solutif, taat aturan, dan berdampak positif bagi layanan/instansi tanpa memicu konflik.",
+      "explanation": "Pemerataan beban kerja tanpa bias identitas menjaga rasa keadilan dan kerukunan jangka panjang tim. Jawaban bernilai tertinggi (5) adalah A.",
       "optionExplanations": [
-        "Opsi A berbobot 5: paling optimal dan selaras nilai ASN.",
-        "Opsi B berbobot 2: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi C berbobot 4: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi D berbobot 3: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi E berbobot 1: kurang optimal dibanding pilihan berbobot 5."
+        "Skor 5/5 — paling solutif, tuntas, dan selaras dengan etika ASN.",
+        "Skor 1/5 — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+        "Skor 4/5 — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.",
+        "Skor 2/5 — kurang kooperatif atau berpotensi menimbulkan kendala baru.",
+        "Skor 3/5 — cenderung pasif atau baru menyelesaikan sebagian kecil masalah."
       ],
-      "tip": "Trik TKP (Antiradikalisme): pilih opsi paling aktif + kooperatif + sesuai aturan. Hindari opsi pasif menunggu atau menyalahkan pihak lain.",
-      "scores": [
-        5,
-        2,
-        4,
-        3,
-        1
-      ],
-      "fastTrick": "Indikator **Antiradikalisme — Situasional**: pilih tindakan paling tuntas & sesuai prosedur → **A (5)** (*Mengingatkan secara tenang agar mematuhi etika ASN, memverifikasi fak…*), kalahkan **C (4)**.",
-      "deepExplanation": "Situasi inti (Antiradikalisme — Situasional): Nadia di Unit Arsip Digital Kabupaten J sedang mendapati konten intoleran beredar di grup komunikasi kerja.\n- **A (5):** Mengingatkan secara tenang agar mematuhi etika ASN, memverifikasi fakta, dan melaporkan ke saluran resmi bila melanggar aturan\n- **C (4):** Menjalankan prosedur standar terkait mendapati konten intoleran beredar di grup komunikasi kerja sambil berkonsultasi dengan rekan satu tim — sudah baik, namun belum setuntas **A**.\n- **D (3):** Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan — cukup aman tetapi kurang proaktif.\n- **B (2):** Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait — kurang tepat/terlalu pasif.\n- **E (1):** Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi — paling bertentangan dengan nilai **Antiradikalisme — Situasional**.",
-      "commonTrap": "Runner-up **C (4)** (*Menjalankan prosedur standar terkait mendapati konten intoleran…*) sering mengecoh karena terdengar baik, padahal **A (5)** lebih tuntas. Hindari **E (1)** (*Mengabaikan situasi tersebut karena dianggap di luar r…*).",
-      "reviewTier": "curated"
-    },
-    {
-      "id": "LAT-TKP-ANT-P32-04",
-      "bestIndex": 4,
-      "bestLetter": "E",
-      "explanation": "Pada Antiradikalisme, skor 5 diberikan pada respons proaktif, solutif, taat aturan, dan berdampak positif bagi layanan/instansi tanpa memicu konflik.",
-      "optionExplanations": [
-        "Opsi A berbobot 1: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi B berbobot 2: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi C berbobot 3: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi D berbobot 4: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi E berbobot 5: paling optimal dan selaras nilai ASN."
-      ],
-      "tip": "Trik TKP (Antiradikalisme): pilih opsi paling aktif + kooperatif + sesuai aturan. Hindari opsi pasif menunggu atau menyalahkan pihak lain.",
-      "scores": [
-        1,
-        2,
-        3,
-        4,
-        5
-      ],
-      "fastTrick": "Indikator **Antiradikalisme — Situasional**: pilih tindakan paling tuntas & sesuai prosedur → **E (5)** (*Mengingatkan secara tenang agar mematuhi etika ASN, memverifikasi fak…*), kalahkan **D (4)**.",
-      "deepExplanation": "Situasi inti (Antiradikalisme — Situasional): Tegar di Unit Arsip Digital Kabupaten J sedang mendapati konten intoleran beredar di grup komunikasi kerja.\n- **E (5):** Mengingatkan secara tenang agar mematuhi etika ASN, memverifikasi fakta, dan melaporkan ke saluran resmi bila melanggar aturan\n- **D (4):** Menjalankan prosedur standar terkait mendapati konten intoleran beredar di grup komunikasi kerja sambil berkonsultasi dengan rekan satu tim — sudah baik, namun belum setuntas **E**.\n- **C (3):** Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan — cukup aman tetapi kurang proaktif.\n- **B (2):** Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait — kurang tepat/terlalu pasif.\n- **A (1):** Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi — paling bertentangan dengan nilai **Antiradikalisme — Situasional**.",
-      "commonTrap": "Runner-up **D (4)** (*Menjalankan prosedur standar terkait mendapati konten intoleran…*) sering mengecoh karena terdengar baik, padahal **E (5)** lebih tuntas. Hindari **A (1)** (*Mengabaikan situasi tersebut karena dianggap di luar r…*).",
-      "reviewTier": "curated"
-    },
-    {
-      "id": "LAT-TKP-ANT-P32-05",
-      "bestIndex": 4,
-      "bestLetter": "E",
-      "explanation": "Pada Antiradikalisme, skor 5 diberikan pada respons proaktif, solutif, taat aturan, dan berdampak positif bagi layanan/instansi tanpa memicu konflik.",
-      "optionExplanations": [
-        "Opsi A berbobot 3: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi B berbobot 4: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi C berbobot 2: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi D berbobot 1: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi E berbobot 5: paling optimal dan selaras nilai ASN."
-      ],
-      "tip": "Trik TKP (Antiradikalisme): pilih opsi paling aktif + kooperatif + sesuai aturan. Hindari opsi pasif menunggu atau menyalahkan pihak lain.",
-      "scores": [
-        3,
-        4,
-        2,
-        1,
-        5
-      ],
-      "fastTrick": "Indikator **Antiradikalisme — Situasional**: pilih tindakan paling tuntas & sesuai prosedur → **E (5)** (*Mengingatkan secara tenang agar mematuhi etika ASN, memverifikasi fak…*), kalahkan **B (4)**.",
-      "deepExplanation": "Situasi inti (Antiradikalisme — Situasional): Wulan di Balai Kesehatan Kabupaten J sedang mendapati konten intoleran beredar di grup komunikasi kerja.\n- **E (5):** Mengingatkan secara tenang agar mematuhi etika ASN, memverifikasi fakta, dan melaporkan ke saluran resmi bila melanggar aturan\n- **B (4):** Menjalankan prosedur standar terkait mendapati konten intoleran beredar di grup komunikasi kerja sambil berkonsultasi dengan rekan satu tim — sudah baik, namun belum setuntas **E**.\n- **A (3):** Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan — cukup aman tetapi kurang proaktif.\n- **C (2):** Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait — kurang tepat/terlalu pasif.\n- **D (1):** Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi — paling bertentangan dengan nilai **Antiradikalisme — Situasional**.",
-      "commonTrap": "Runner-up **B (4)** (*Menjalankan prosedur standar terkait mendapati konten intoleran…*) sering mengecoh karena terdengar baik, padahal **E (5)** lebih tuntas. Hindari **D (1)** (*Mengabaikan situasi tersebut karena dianggap di luar r…*).",
-      "reviewTier": "curated"
-    },
-    {
-      "id": "LAT-TKP-ANT-P32-06",
-      "bestIndex": 4,
-      "bestLetter": "E",
-      "explanation": "Pada Antiradikalisme, skor 5 diberikan pada respons proaktif, solutif, taat aturan, dan berdampak positif bagi layanan/instansi tanpa memicu konflik.",
-      "optionExplanations": [
-        "Opsi A berbobot 2: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi B berbobot 1: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi C berbobot 3: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi D berbobot 4: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi E berbobot 5: paling optimal dan selaras nilai ASN."
-      ],
-      "tip": "Trik TKP (Antiradikalisme): pilih opsi paling aktif + kooperatif + sesuai aturan. Hindari opsi pasif menunggu atau menyalahkan pihak lain.",
-      "scores": [
-        2,
-        1,
-        3,
-        4,
-        5
-      ],
-      "fastTrick": "Indikator **Antiradikalisme — Situasional**: pilih tindakan paling tuntas & sesuai prosedur → **E (5)** (*Mengingatkan secara tenang agar mematuhi etika ASN, memverifikasi fak…*), kalahkan **D (4)**.",
-      "deepExplanation": "Situasi inti (Antiradikalisme — Situasional): Arif di Balai Kesehatan Kabupaten J sedang mendapati konten intoleran beredar di grup komunikasi kerja.\n- **E (5):** Mengingatkan secara tenang agar mematuhi etika ASN, memverifikasi fakta, dan melaporkan ke saluran resmi bila melanggar aturan\n- **D (4):** Menjalankan prosedur standar terkait mendapati konten intoleran beredar di grup komunikasi kerja sambil berkonsultasi dengan rekan satu tim — sudah baik, namun belum setuntas **E**.\n- **C (3):** Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan — cukup aman tetapi kurang proaktif.\n- **A (2):** Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait — kurang tepat/terlalu pasif.\n- **B (1):** Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi — paling bertentangan dengan nilai **Antiradikalisme — Situasional**.",
-      "commonTrap": "Runner-up **D (4)** (*Menjalankan prosedur standar terkait mendapati konten intoleran…*) sering mengecoh karena terdengar baik, padahal **E (5)** lebih tuntas. Hindari **B (1)** (*Mengabaikan situasi tersebut karena dianggap di luar r…*).",
-      "reviewTier": "curated"
-    },
-    {
-      "id": "LAT-TKP-ANT-P32-07",
-      "bestIndex": 3,
-      "bestLetter": "D",
-      "explanation": "Pada Antiradikalisme, skor 5 diberikan pada respons proaktif, solutif, taat aturan, dan berdampak positif bagi layanan/instansi tanpa memicu konflik.",
-      "optionExplanations": [
-        "Opsi A berbobot 2: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi B berbobot 3: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi C berbobot 1: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi D berbobot 5: paling optimal dan selaras nilai ASN.",
-        "Opsi E berbobot 4: kurang optimal dibanding pilihan berbobot 5."
-      ],
-      "tip": "Trik TKP (Antiradikalisme): pilih opsi paling aktif + kooperatif + sesuai aturan. Hindari opsi pasif menunggu atau menyalahkan pihak lain.",
-      "scores": [
-        2,
-        3,
-        1,
-        5,
-        4
-      ],
-      "fastTrick": "Indikator **Antiradikalisme — Situasional**: pilih tindakan paling tuntas & sesuai prosedur → **D (5)** (*Mengingatkan secara tenang agar mematuhi etika ASN, memverifikasi fak…*), kalahkan **E (4)**.",
-      "deepExplanation": "Situasi inti (Antiradikalisme — Situasional): Lestari di Subbagian Keuangan Kota A sedang mendapati konten intoleran beredar di grup komunikasi kerja.\n- **D (5):** Mengingatkan secara tenang agar mematuhi etika ASN, memverifikasi fakta, dan melaporkan ke saluran resmi bila melanggar aturan\n- **E (4):** Menjalankan prosedur standar terkait mendapati konten intoleran beredar di grup komunikasi kerja sambil berkonsultasi dengan rekan satu tim — sudah baik, namun belum setuntas **D**.\n- **B (3):** Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan — cukup aman tetapi kurang proaktif.\n- **A (2):** Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait — kurang tepat/terlalu pasif.\n- **C (1):** Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi — paling bertentangan dengan nilai **Antiradikalisme — Situasional**.",
-      "commonTrap": "Runner-up **E (4)** (*Menjalankan prosedur standar terkait mendapati konten intoleran…*) sering mengecoh karena terdengar baik, padahal **D (5)** lebih tuntas. Hindari **C (1)** (*Mengabaikan situasi tersebut karena dianggap di luar r…*).",
-      "reviewTier": "curated"
-    },
-    {
-      "id": "LAT-TKP-ANT-P32-08",
-      "bestIndex": 3,
-      "bestLetter": "D",
-      "explanation": "Pada Antiradikalisme, skor 5 diberikan pada respons proaktif, solutif, taat aturan, dan berdampak positif bagi layanan/instansi tanpa memicu konflik.",
-      "optionExplanations": [
-        "Opsi A berbobot 1: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi B berbobot 3: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi C berbobot 4: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi D berbobot 5: paling optimal dan selaras nilai ASN.",
-        "Opsi E berbobot 2: kurang optimal dibanding pilihan berbobot 5."
-      ],
-      "tip": "Trik TKP (Antiradikalisme): pilih opsi paling aktif + kooperatif + sesuai aturan. Hindari opsi pasif menunggu atau menyalahkan pihak lain.",
-      "scores": [
-        1,
-        3,
-        4,
-        5,
-        2
-      ],
-      "fastTrick": "Indikator **Antiradikalisme — Situasional**: pilih tindakan paling tuntas & sesuai prosedur → **D (5)** (*Mengingatkan secara tenang agar mematuhi etika ASN, memverifikasi fak…*), kalahkan **C (4)**.",
-      "deepExplanation": "Situasi inti (Antiradikalisme — Situasional): Hendra di Subbagian Keuangan Kota A sedang mendapati konten intoleran beredar di grup komunikasi kerja.\n- **D (5):** Mengingatkan secara tenang agar mematuhi etika ASN, memverifikasi fakta, dan melaporkan ke saluran resmi bila melanggar aturan\n- **C (4):** Menjalankan prosedur standar terkait mendapati konten intoleran beredar di grup komunikasi kerja sambil berkonsultasi dengan rekan satu tim — sudah baik, namun belum setuntas **D**.\n- **B (3):** Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan — cukup aman tetapi kurang proaktif.\n- **E (2):** Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait — kurang tepat/terlalu pasif.\n- **A (1):** Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi — paling bertentangan dengan nilai **Antiradikalisme — Situasional**.",
-      "commonTrap": "Runner-up **C (4)** (*Menjalankan prosedur standar terkait mendapati konten intoleran…*) sering mengecoh karena terdengar baik, padahal **D (5)** lebih tuntas. Hindari **A (1)** (*Mengabaikan situasi tersebut karena dianggap di luar r…*).",
-      "reviewTier": "curated"
-    },
-    {
-      "id": "LAT-TKP-ANT-P32-09",
-      "bestIndex": 0,
-      "bestLetter": "A",
-      "explanation": "Pada Antiradikalisme, skor 5 diberikan pada respons proaktif, solutif, taat aturan, dan berdampak positif bagi layanan/instansi tanpa memicu konflik.",
-      "optionExplanations": [
-        "Opsi A berbobot 5: paling optimal dan selaras nilai ASN.",
-        "Opsi B berbobot 3: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi C berbobot 1: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi D berbobot 4: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi E berbobot 2: kurang optimal dibanding pilihan berbobot 5."
-      ],
-      "tip": "Trik TKP (Antiradikalisme): pilih opsi paling aktif + kooperatif + sesuai aturan. Hindari opsi pasif menunggu atau menyalahkan pihak lain.",
-      "scores": [
-        5,
-        3,
-        1,
-        4,
-        2
-      ],
-      "fastTrick": "Indikator **Antiradikalisme — Situasional**: pilih tindakan paling tuntas & sesuai prosedur → **A (5)** (*Mengingatkan secara tenang agar mematuhi etika ASN, memverifikasi fak…*), kalahkan **D (4)**.",
-      "deepExplanation": "Situasi inti (Antiradikalisme — Situasional): Maya di Dinas Perhubungan Kota A sedang mendapati konten intoleran beredar di grup komunikasi kerja.\n- **A (5):** Mengingatkan secara tenang agar mematuhi etika ASN, memverifikasi fakta, dan melaporkan ke saluran resmi bila melanggar aturan\n- **D (4):** Menjalankan prosedur standar terkait mendapati konten intoleran beredar di grup komunikasi kerja sambil berkonsultasi dengan rekan satu tim — sudah baik, namun belum setuntas **A**.\n- **B (3):** Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan — cukup aman tetapi kurang proaktif.\n- **E (2):** Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait — kurang tepat/terlalu pasif.\n- **C (1):** Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi — paling bertentangan dengan nilai **Antiradikalisme — Situasional**.",
-      "commonTrap": "Runner-up **D (4)** (*Menjalankan prosedur standar terkait mendapati konten intoleran…*) sering mengecoh karena terdengar baik, padahal **A (5)** lebih tuntas. Hindari **C (1)** (*Mengabaikan situasi tersebut karena dianggap di luar r…*).",
-      "reviewTier": "curated"
-    },
-    {
-      "id": "LAT-TKP-ANT-P32-10",
-      "bestIndex": 1,
-      "bestLetter": "B",
-      "explanation": "Pada Antiradikalisme, skor 5 diberikan pada respons proaktif, solutif, taat aturan, dan berdampak positif bagi layanan/instansi tanpa memicu konflik.",
-      "optionExplanations": [
-        "Opsi A berbobot 3: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi B berbobot 5: paling optimal dan selaras nilai ASN.",
-        "Opsi C berbobot 2: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi D berbobot 1: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi E berbobot 4: kurang optimal dibanding pilihan berbobot 5."
-      ],
-      "tip": "Trik TKP (Antiradikalisme): pilih opsi paling aktif + kooperatif + sesuai aturan. Hindari opsi pasif menunggu atau menyalahkan pihak lain.",
-      "scores": [
-        3,
-        5,
-        2,
-        1,
-        4
-      ],
-      "fastTrick": "Indikator **Antiradikalisme — Situasional**: pilih tindakan paling tuntas & sesuai prosedur → **B (5)** (*Mengingatkan secara tenang agar mematuhi etika ASN, memverifikasi fak…*), kalahkan **E (4)**.",
-      "deepExplanation": "Situasi inti (Antiradikalisme — Situasional): Gilang di Dinas Perhubungan Kota A sedang mendapati konten intoleran beredar di grup komunikasi kerja.\n- **B (5):** Mengingatkan secara tenang agar mematuhi etika ASN, memverifikasi fakta, dan melaporkan ke saluran resmi bila melanggar aturan\n- **E (4):** Menjalankan prosedur standar terkait mendapati konten intoleran beredar di grup komunikasi kerja sambil berkonsultasi dengan rekan satu tim — sudah baik, namun belum setuntas **B**.\n- **A (3):** Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan — cukup aman tetapi kurang proaktif.\n- **C (2):** Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait — kurang tepat/terlalu pasif.\n- **D (1):** Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi — paling bertentangan dengan nilai **Antiradikalisme — Situasional**.",
-      "commonTrap": "Runner-up **E (4)** (*Menjalankan prosedur standar terkait mendapati konten intoleran…*) sering mengecoh karena terdengar baik, padahal **B (5)** lebih tuntas. Hindari **D (1)** (*Mengabaikan situasi tersebut karena dianggap di luar r…*).",
+      "tip": "Pada TKP Antiradikalisme, utamakan tindakan paling proaktif, adil, taat prosedur, dan tuntas bagi kepentingan publik.",
+      "fastTrick": "Indikator **Antiradikalisme**: cari opsi paling tuntas & sesuai prosedur → **A** (bobot 5).",
+      "deepExplanation": "Aspek **Antiradikalisme** — Pemerataan beban kerja tanpa bias identitas menjaga rasa keadilan dan kerukunan jangka panjang tim.\n- **A (5):** Menyusun jadwal rotasi adil transparan berdasarkan prinsip pemerataan beban kerja sekaligus memberi ruang tukar shift sukarela saat perayaan hari besar masing-masing. — paling solutif, tuntas, dan selaras dengan etika ASN.\n- **C (4):** Membagi giliran piket merata kepada seluruh petugas sesuai kalender kerja resmi unit. — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.\n- **E (3):** Menyetujui usulan itu agar kelompok mayoritas lebih nyaman merayakan akhir pekan bersama. — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.\n- **D (2):** Membebaskan pegawai senior tertentu dari piket dan menumpuk sisanya pada minoritas. — kurang kooperatif atau berpotensi menimbulkan kendala baru.\n- **B (1):** Menghapus jadwal tertulis sehingga pembagian piket ditentukan berdasarkan tekanan suara keras. — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+      "commonTrap": "Menyetujui demi kenyamanan mayoritas (3) adalah diskriminasi struktural di lingkungan kerja.",
       "reviewTier": "curated"
     }
   ]

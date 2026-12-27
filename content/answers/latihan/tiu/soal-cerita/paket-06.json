@@ -111,20 +111,20 @@
     },
     {
       "id": "LAT-TIU-SCER-P06-07",
-      "answerIndex": 4,
-      "answerLetter": "E",
-      "explanation": "Perbandingan berbalik nilai: (15×18) ÷ 9 = 30 hari. Cek ulang pada opsi E (30 hari) — seluruh opsi pengecoh meleset dari hasil akhir.",
+      "answerIndex": 3,
+      "answerLetter": "D",
+      "explanation": "Jarak = kecepatan × waktu = 73 × 4 = 292 km.",
       "optionExplanations": [
-        "Opsi A (40 hari) meleset +10 dari hasil yang tepat (30 hari).",
-        "Opsi B (24 hari) meleset -6 dari hasil yang tepat (30 hari).",
-        "Opsi C (34 hari) meleset +4 dari hasil yang tepat (30 hari).",
-        "Opsi D (36 hari) meleset +6 dari hasil yang tepat (30 hari).",
-        "Opsi E (30 hari) benar — cocok dengan hasil perhitungan/pola pada pembahasan."
+        "Opsi A (244 km) keliru — meleset dari hasil yang tepat (292 km).",
+        "Opsi B (340 km) keliru — meleset dari hasil yang tepat (292 km).",
+        "Opsi C (268 km) keliru — meleset dari hasil yang tepat (292 km).",
+        "Opsi D (292 km) tepat karena sesuai perhitungan atau deduksi.",
+        "Opsi E (316 km) keliru — meleset dari hasil yang tepat (292 km)."
       ],
-      "tip": "Trik cepat soal cerita: ubah kalimat langsung menjadi persamaan ringkas dan periksa kecocokan satuan (menit/jam, %/rupiah).",
-      "fastTrick": "Berbalik nilai (makin sedikit orang, makin lama): total kerja = 15×18 = 270 orang-hari → bagi 9 = 30 hari (kunci E).",
-      "deepExplanation": "Total beban kerja konstan = 15 orang × 18 hari = 270 orang-hari.\nJika dikerjakan 9 orang → waktu = 270 ÷ 9 = 30 hari.",
-      "commonTrap": "Memakai perbandingan senilai (×9/15), padahal jumlah pekerja dan hari kerja berbanding terbalik.",
+      "tip": "Ubah cerita menjadi persamaan ringkas lebih dulu, lalu cek apakah hubungan termasuk senilai atau berbalik nilai.",
+      "fastTrick": "S = v × t = 73 × 4 = **292 km**. (kunci **D**).",
+      "deepExplanation": "Rumus jarak tempuh: S = v × t.\nS = 73 km/jam × 4 jam = **292 km**.",
+      "commonTrap": "Jangan membagi kecepatan dengan waktu; jarak adalah hasil perkalian keduanya.",
       "reviewTier": "curated"
     },
     {

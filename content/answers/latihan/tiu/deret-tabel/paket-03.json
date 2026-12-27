@@ -39,20 +39,20 @@
     },
     {
       "id": "LAT-TIU-DTBL-P03-03",
-      "answerIndex": 0,
-      "answerLetter": "A",
-      "explanation": "Pola tiap baris: kolom 3 = (kolom 1 + kolom 2) × 4. Maka baris 3: (8 + 10) × 4 = 72.",
+      "answerIndex": 3,
+      "answerLetter": "D",
+      "explanation": "Pola tiap baris: kolom 3 = (kolom 1 + kolom 2) × 4. Cek baris 1: 44; baris 2: 68. Maka baris 3: 92.",
       "optionExplanations": [
-        "Opsi A (72) tepat karena sesuai perhitungan.",
-        "Opsi B (77) keliru — hasil ini meleset dari nilai yang tepat (72).",
-        "Opsi C (74) keliru — hasil ini meleset dari nilai yang tepat (72).",
-        "Opsi D (69) keliru — hasil ini meleset dari nilai yang tepat (72).",
-        "Opsi E (66) keliru — hasil ini meleset dari nilai yang tepat (72)."
+        "Opsi A (104) keliru — meleset dari hasil pola baris (92).",
+        "Opsi B (74) keliru — meleset dari hasil pola baris (92).",
+        "Opsi C (116) keliru — meleset dari hasil pola baris (92).",
+        "Opsi D (92) tepat karena cocok dengan pola baris.",
+        "Opsi E (98) keliru — meleset dari hasil pola baris (92)."
       ],
-      "tip": "Trik deret tabel: bandingkan dulu arah baris (kiri→kanan) dan kolom (atas→bawah). Uji operasi sederhana (tambah, kali, kuadrat) pada baris 1 dan langsung verifikasi di baris 2.",
-      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Deret Tabel) lalu cocokkan langsung ke **A** (*72*).",
-      "deepExplanation": "Pola tiap baris: kolom 3 = (kolom 1 + kolom 2) × 4. Maka baris 3: (8 + 10) × 4 = 72.\n\nCatatan opsi:\n- A: Opsi A (72) tepat karena sesuai perhitungan.\n- B: Opsi B (77) keliru — hasil ini meleset dari nilai yang tepat (72).\n- C: Opsi C (74) keliru — hasil ini meleset dari nilai yang tepat (72).\n- D: Opsi D (69) keliru — hasil ini meleset dari nilai yang tepat (72).\n- E: Opsi E (66) keliru — hasil ini meleset dari nilai yang tepat (72).\n\nKunci jawaban paling tepat (A): 72",
-      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**A**: Opsi A (72) tepat karena sesuai perhitungan.).",
+      "tip": "Uji hubungan kolom 1 dan kolom 2 terhadap kolom 3 pada dua baris awal untuk memastikan satu aturan konsisten.",
+      "fastTrick": "Uji pola baris: kolom 3 = **(kolom 1 + kolom 2) × 4** → baris 3 = **92** (kunci D).",
+      "deepExplanation": "Verifikasi baris demi baris dengan aturan (kolom 1 + kolom 2) × 4:\n- Baris 1 (5, 6) → 44\n- Baris 2 (9, 8) → 68\n- Baris 3 (14, 9) → **92**",
+      "commonTrap": "Pastikan pola yang ditemukan berlaku konsisten pada Baris 1 sekaligus Baris 2 sebelum menerapkannya ke Baris 3.",
       "reviewTier": "curated"
     },
     {

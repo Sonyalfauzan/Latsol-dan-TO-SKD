@@ -3,20 +3,20 @@
   "answers": [
     {
       "id": "LAT-TIU-EOHT-P32-01",
-      "answerIndex": 1,
-      "answerLetter": "B",
-      "explanation": "(598×68)÷100 = 406.64 ≈ 407.",
+      "answerIndex": 2,
+      "answerLetter": "C",
+      "explanation": "Bulatkan 14% ≈ 15% dan 1.990 ≈ 2.000, sehingga estimasinya sekitar 300. Nilai eksak = 278,6, paling dekat ke 279.",
       "optionExplanations": [
-        "Opsi A kurang tepat dibandingkan opsi B.",
-        "Opsi B tepat: sesuai prinsip Estimasi Hasil Operasi Hitung dan penalaran soal.",
-        "Opsi C kurang tepat dibandingkan opsi B.",
-        "Opsi D kurang tepat dibandingkan opsi B.",
-        "Opsi E kurang tepat dibandingkan opsi B."
+        "Opsi A (345) keliru — lebih jauh dari nilai eksak dibandingkan 279.",
+        "Opsi B (213) keliru — lebih jauh dari nilai eksak dibandingkan 279.",
+        "Opsi C (279) paling dekat dengan hasil perhitungan eksak.",
+        "Opsi D (312) keliru — lebih jauh dari nilai eksak dibandingkan 279.",
+        "Opsi E (246) keliru — lebih jauh dari nilai eksak dibandingkan 279."
       ],
-      "tip": "Bulatkan faktor ke puluhan terdekat lalu koreksi arah pembulatan.",
-      "fastTrick": "Bulatkan dulu: 598≈600, 68≈70 → (600×70) ÷ 100 = 420. Pilih opsi paling dekat (nilai eksak 406,64, kunci B).",
-      "deepExplanation": "Langkah estimasi cepat:\n1. Bulatkan 598 → 600, 68 → 70.\n2. Hitung (600 × 70) ÷ 100 = 42.000 ÷ 100 = 420.\nPengecekan eksak: (598 × 68) ÷ 100 = 40.664 ÷ 100 = 406,64.",
-      "commonTrap": "Menghitung 598 × 68 = 40.664 secara manual penuh — di soal estimasi, pembulatan cepat menghemat ±30 detik.",
+      "tip": "Bulatkan faktor ke kelipatan puluhan/ratusan mudah terlebih dahulu untuk mengunci opsi tanpa menghitung penuh.",
+      "fastTrick": "Bulatkan: 14%≈15%, 1.990≈2.000 → ≈ 300 (eksak 278,6). Kunci **C** (279).",
+      "deepExplanation": "1. Pendekatan persen mudah: 14% → 15%, 1.990 → 2.000.\n2. Estimasi: 15% × 2.000 = 300.\n3. Eksak: 14/100 × 1.990 = 278,6 → **279**.",
+      "commonTrap": "Salah menempatkan koma desimal saat mengubah persen ke pecahan per seratus.",
       "reviewTier": "curated"
     },
     {

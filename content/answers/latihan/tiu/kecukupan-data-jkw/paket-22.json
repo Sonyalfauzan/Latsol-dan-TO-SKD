@@ -77,18 +77,18 @@
       "id": "LAT-TIU-KDJK-P22-05",
       "answerIndex": 1,
       "answerLetter": "B",
-      "explanation": "Sesuai rumus s = v × t, opsi tepat adalah E.",
+      "explanation": "(1) bersifat kualitatif tanpa angka. (2) langsung menghasilkan jarak tunggal = 57 × 8 = 456 km.",
       "optionExplanations": [
-        "Opsi A kurang tepat dibandingkan opsi B.",
-        "Opsi B tepat: sesuai prinsip Kecukupan Data — Jarak, Kecepatan, dan Waktu dan penalaran soal.",
-        "Opsi C kurang tepat dibandingkan opsi B.",
-        "Opsi D kurang tepat dibandingkan opsi B.",
-        "Opsi E kurang tepat dibandingkan opsi B."
+        "Opsi A keliru — tidak sesuai status kecukupan masing-masing pernyataan.",
+        "Opsi B benar — sesuai analisis kecukupan pernyataan (1) dan (2).",
+        "Opsi C keliru — tidak sesuai status kecukupan masing-masing pernyataan.",
+        "Opsi D keliru — tidak sesuai status kecukupan masing-masing pernyataan.",
+        "Opsi E keliru — tidak sesuai status kecukupan masing-masing pernyataan."
       ],
-      "tip": "Pastikan dua dari tiga variabel (s, v, t) diketahui pasti.",
-      "fastTrick": "Uji terpisah: (1) \"Selisih kecepatan 10 km/jam.\" vs (2) \"Jalur tol yang sama.\". Hasil kecukupan: (2) saja cukup, (1) saja tidak cukup (kunci B).",
-      "deepExplanation": "Sesuai rumus s = v × t, opsi tepat adalah E.\n\nRingkasan pernyataan:\n- (1) Selisih kecepatan 10 km/jam.\n- (2) Jalur tol yang sama.\n\nKesimpulan (B): Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
-      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "tip": "Gunakan rumus S = v × t; kedua variabel harus bernilai pasti (atau S diketahui langsung) agar cukup.",
+      "fastTrick": "(1) tanpa angka; (2) lengkap v & t → **456 km**. Kunci **B**.",
+      "deepExplanation": "- Cek (1): tidak memuat besaran numerik (TIDAK cukup).\n- Cek (2): S = 57 × 8 = **456 km** (CUKUP).",
+      "commonTrap": "Selalu cek pernyataan (2) secara mandiri agar tidak terjebak memilih E.",
       "reviewTier": "curated"
     },
     {
@@ -165,20 +165,20 @@
     },
     {
       "id": "LAT-TIU-KDJK-P22-10",
-      "answerIndex": 3,
-      "answerLetter": "D",
-      "explanation": "Sesuai rumus s = v × t, opsi tepat adalah E.",
+      "answerIndex": 2,
+      "answerLetter": "C",
+      "explanation": "(1) saja hanya memberi kecepatan, (2) saja hanya memberi waktu. Gabungan keduanya menghasilkan jarak = 62 × 8 = 496 km.",
       "optionExplanations": [
-        "Opsi A kurang tepat dibandingkan opsi D.",
-        "Opsi B kurang tepat dibandingkan opsi D.",
-        "Opsi C kurang tepat dibandingkan opsi D.",
-        "Opsi D tepat: sesuai prinsip Kecukupan Data — Jarak, Kecepatan, dan Waktu dan penalaran soal.",
-        "Opsi E kurang tepat dibandingkan opsi D."
+        "Opsi A keliru — tidak sesuai status kecukupan masing-masing pernyataan.",
+        "Opsi B keliru — tidak sesuai status kecukupan masing-masing pernyataan.",
+        "Opsi C benar — sesuai analisis kecukupan pernyataan (1) dan (2).",
+        "Opsi D keliru — tidak sesuai status kecukupan masing-masing pernyataan.",
+        "Opsi E keliru — tidak sesuai status kecukupan masing-masing pernyataan."
       ],
-      "tip": "Pastikan dua dari tiga variabel (s, v, t) diketahui pasti.",
-      "fastTrick": "Uji terpisah: (1) \"Selisih kecepatan 10 km/jam.\" vs (2) \"Jalur tol yang sama.\". Hasil kecukupan: masing-masing (1) atau (2) cukup sendiri (kunci D).",
-      "deepExplanation": "Sesuai rumus s = v × t, opsi tepat adalah E.\n\nRingkasan pernyataan:\n- (1) Selisih kecepatan 10 km/jam.\n- (2) Jalur tol yang sama.\n\nKesimpulan (D): Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
-      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "tip": "Gunakan rumus S = v × t; kedua variabel harus bernilai pasti (atau S diketahui langsung) agar cukup.",
+      "fastTrick": "(1) hanya v, (2) hanya t → gabungkan: **496 km**. Kunci **C**.",
+      "deepExplanation": "- (1) saja: kurang waktu.\n- (2) saja: kurang kecepatan.\n- (1)+(2): S = 62 × 8 = **496 km** (CUKUP bersama).",
+      "commonTrap": "Kedua informasi harus lengkap untuk membentuk rumus S = v × t.",
       "reviewTier": "curated"
     }
   ]

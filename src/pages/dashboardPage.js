@@ -35,13 +35,13 @@ export function renderDashboardPage(container, { index, activeExam, history, onN
       ['Rata-rata Tryout', k.avgTryout, '📊', ''],
       ['Tryout Tertinggi', k.bestTryout, '🏆', ''],
       ['Tryout Terakhir', k.latestTryout, '🎯', ''],
-      ['Cakupan 21 Materi', `${k.completionPct}%`, '🗂️', '', `${k.coveredCount}/${k.totalMaterialsCount} materi`]
+      [`Cakupan ${k.totalMaterialsCount} Materi`, `${k.completionPct}%`, '🗂️', '', `${k.coveredCount}/${k.totalMaterialsCount} materi`]
     ];
 
     container.innerHTML = `
       <section class="hero hero-edutech">
         <div class="hero-copy">
-          <span class="pill pill-blue">${escapeHtml(REGULATION.title)} · v3.2</span>
+          <span class="pill pill-blue">${escapeHtml(REGULATION.title)} · v8.0</span>
           <h1>Dashboard Performa SKD CPNS 2026</h1>
           <p>Seluruh angka, grafik, streak, badge, heatmap, dan rekomendasi dihitung langsung dari data pengerjaan aktual Anda (${totals.grandTotalQuestions.toLocaleString('id-ID')} soal tersedia: ${totals.tryoutPackets} tryout &amp; ${totals.latihanPackets} paket latihan).</p>
           <div class="hero-actions">
@@ -132,7 +132,7 @@ export function renderDashboardPage(container, { index, activeExam, history, onN
       </section>
 
       <section class="info-card">
-        <h3>Peta Kekuatan &amp; Kelemahan (21 Materi)</h3>
+        <h3>Peta Kekuatan &amp; Kelemahan (${k.totalMaterialsCount} Materi)</h3>
         <p class="muted-note">Kategorisasi: Sangat Baik (≥85%), Baik (70–84%), Cukup (55–69%), Perlu Ditingkatkan (40–54%), Lemah (&lt;40%), minimal 10 soal untuk tingkat kepercayaan data memadai.</p>
         ${renderMasteryHeatmap(metrics.allMastery)}
         <div class="sw-grid" style="margin-top:14px">

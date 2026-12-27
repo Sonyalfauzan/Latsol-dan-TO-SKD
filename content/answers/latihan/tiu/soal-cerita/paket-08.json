@@ -75,20 +75,20 @@
     },
     {
       "id": "LAT-TIU-SCER-P08-05",
-      "answerIndex": 3,
-      "answerLetter": "D",
-      "explanation": "Perbandingan berbalik nilai: (6×10) ÷ 10 = 6 hari. Cek ulang pada opsi D (6 hari) — seluruh opsi pengecoh meleset dari hasil akhir.",
+      "answerIndex": 2,
+      "answerLetter": "C",
+      "explanation": "Perbandingan berbalik nilai: total beban = 23 × 8 = 184 orang-hari. Maka 184 ÷ 8 = 23 hari.",
       "optionExplanations": [
-        "Opsi A (12 hari) meleset +6 dari hasil yang tepat (6 hari).",
-        "Opsi B (0 hari) meleset -6 dari hasil yang tepat (6 hari).",
-        "Opsi C (14 hari) meleset +8 dari hasil yang tepat (6 hari).",
-        "Opsi D (6 hari) benar — cocok dengan hasil perhitungan/pola pada pembahasan.",
-        "Opsi E (10 hari) meleset +4 dari hasil yang tepat (6 hari)."
+        "Opsi A (13 hari) keliru — meleset dari hasil yang tepat (23 hari).",
+        "Opsi B (28 hari) keliru — meleset dari hasil yang tepat (23 hari).",
+        "Opsi C (23 hari) tepat karena sesuai perhitungan atau deduksi.",
+        "Opsi D (33 hari) keliru — meleset dari hasil yang tepat (23 hari).",
+        "Opsi E (18 hari) keliru — meleset dari hasil yang tepat (23 hari)."
       ],
-      "tip": "Trik cepat soal cerita: ubah kalimat langsung menjadi persamaan ringkas dan periksa kecocokan satuan (menit/jam, %/rupiah).",
-      "fastTrick": "Berbalik nilai (makin sedikit orang, makin lama): total kerja = 6×10 = 60 orang-hari → bagi 10 = 6 hari (kunci D).",
-      "deepExplanation": "Total beban kerja konstan = 6 orang × 10 hari = 60 orang-hari.\nJika dikerjakan 10 orang → waktu = 60 ÷ 10 = 6 hari.",
-      "commonTrap": "Memakai perbandingan senilai (×10/6), padahal jumlah pekerja dan hari kerja berbanding terbalik.",
+      "tip": "Ubah cerita menjadi persamaan ringkas lebih dulu, lalu cek apakah hubungan termasuk senilai atau berbalik nilai.",
+      "fastTrick": "Berbalik nilai: (23 × 8) ÷ 8 = **23 hari**. (kunci **C**).",
+      "deepExplanation": "Beban kerja konstan = 23 × 8 = 184 orang-hari.\nWaktu untuk 8 pekerja = 184 ÷ 8 = **23 hari**.",
+      "commonTrap": "Hati-hati memakai perbandingan senilai—semakin banyak pekerja justru semakin sedikit hari.",
       "reviewTier": "curated"
     },
     {

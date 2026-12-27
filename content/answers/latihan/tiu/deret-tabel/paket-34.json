@@ -39,20 +39,20 @@
     },
     {
       "id": "LAT-TIU-DTBL-P34-03",
-      "answerIndex": 0,
-      "answerLetter": "A",
-      "explanation": "Pola baris: kolom3 = kolom1×kolom2 + 10. Maka (18×20)+10 = 370.",
+      "answerIndex": 4,
+      "answerLetter": "E",
+      "explanation": "Pola tiap baris: kolom 3 = (kolom 1)² + kolom 2. Cek baris 1: 125; baris 2: 233. Maka baris 3: 371.",
       "optionExplanations": [
-        "Opsi A tepat: sesuai prinsip Deret Tabel dan penalaran soal.",
-        "Opsi B kurang tepat dibandingkan opsi A.",
-        "Opsi C kurang tepat dibandingkan opsi A.",
-        "Opsi D kurang tepat dibandingkan opsi A.",
-        "Opsi E kurang tepat dibandingkan opsi A."
+        "Opsi A (399) keliru — meleset dari hasil pola baris (371).",
+        "Opsi B (357) keliru — meleset dari hasil pola baris (371).",
+        "Opsi C (364) keliru — meleset dari hasil pola baris (371).",
+        "Opsi D (392) keliru — meleset dari hasil pola baris (371).",
+        "Opsi E (371) tepat karena cocok dengan pola baris."
       ],
-      "tip": "Uji pola pada baris 1 dan verifikasi di baris 2.",
-      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Deret Tabel) lalu cocokkan langsung ke **A** (*370*).",
-      "deepExplanation": "Pola baris: kolom3 = kolom1×kolom2 + 10. Maka (18×20)+10 = 370.\n\nCatatan opsi:\n- A: Opsi A tepat: sesuai prinsip Deret Tabel dan penalaran soal.\n- B: Opsi B kurang tepat dibandingkan opsi A.\n- C: Opsi C kurang tepat dibandingkan opsi A.\n- D: Opsi D kurang tepat dibandingkan opsi A.\n- E: Opsi E kurang tepat dibandingkan opsi A.\n\nKunci jawaban paling tepat (A): 370",
-      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**A**: Opsi A tepat: sesuai prinsip Deret Tabel dan penalaran soal.).",
+      "tip": "Uji hubungan kolom 1 dan kolom 2 terhadap kolom 3 pada dua baris awal untuk memastikan satu aturan konsisten.",
+      "fastTrick": "Uji pola baris: kolom 3 = **(kolom 1)² + kolom 2** → baris 3 = **371** (kunci E).",
+      "deepExplanation": "Verifikasi baris demi baris dengan aturan (kolom 1)² + kolom 2:\n- Baris 1 (11, 4) → 125\n- Baris 2 (15, 8) → 233\n- Baris 3 (19, 10) → **371**",
+      "commonTrap": "Pastikan pola yang ditemukan berlaku konsisten pada Baris 1 sekaligus Baris 2 sebelum menerapkannya ke Baris 3.",
       "reviewTier": "curated"
     },
     {

@@ -3,17 +3,117 @@
   "answers": [
     {
       "id": "LAT-TKP-SOS-P37-01",
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Partisipasi langsung dalam gotong royong memperkuat kepercayaan sosial antara ASN dan lingkungan tempat tinggalnya. Jawaban bernilai tertinggi (5) adalah E.",
+      "optionExplanations": [
+        "Skor 1/5 — bertentangan dengan nilai toleransi, kesetaraan, dan persatuan dalam keberagaman.",
+        "Skor 4/5 — sudah baik dan santun, namun belum sepenuhnya tuntas membangun harmoni bersama.",
+        "Skor 2/5 — kurang peka budaya atau berpotensi memicu kesalahpahaman maupun ketidaknyamanan sosial.",
+        "Skor 3/5 — cenderung pasif atau belum menyentuh penyelesaian akar masalah secara inklusif.",
+        "Skor 5/5 — paling solutif, inklusif, santun, dan memperkuat persatuan sesuai etika ASN."
+      ],
+      "tip": "Pada TKP Sosial Budaya, utamakan tindakan paling inklusif, santun, peka keragaman, dan memperkuat persatuan.",
+      "scores": [
+        1,
+        4,
+        2,
+        3,
+        5
+      ],
+      "fastTrick": "Indikator **Sosial Budaya**: pilih opsi paling inklusif & merawat persatuan → **E** (bobot 5).",
+      "deepExplanation": "Aspek **Sosial Budaya** — Partisipasi langsung dalam gotong royong memperkuat kepercayaan sosial antara ASN dan lingkungan tempat tinggalnya.\n- **E (5):** Turut hadir tepat waktu, menyapa tetangga dengan hangat, dan membantu sesuai tenaga agar terjalin hubungan sosial yang harmonis. — paling solutif, inklusif, santun, dan memperkuat persatuan sesuai etika ASN.\n- **B (4):** Datang terlambat di akhir kegiatan hanya untuk mengambil dokumentasi. — sudah baik dan santun, namun belum sepenuhnya tuntas membangun harmoni bersama.\n- **D (3):** Membayar orang lain lalu menganggap tidak perlu menyapa warga. — cenderung pasif atau belum menyentuh penyelesaian akar masalah secara inklusif.\n- **C (2):** Mengatakan sibuk padahal sedang bersantai di rumah. — kurang peka budaya atau berpotensi memicu kesalahpahaman maupun ketidaknyamanan sosial.\n- **A (1):** Memilih tidur di rumah dan menutup tirai agar tidak terlihat tetangga. — bertentangan dengan nilai toleransi, kesetaraan, dan persatuan dalam keberagaman.",
+      "commonTrap": "Sekadar hadir untuk dokumentasi justru menimbulkan kesan tidak tulus di mata warga.",
+      "reviewTier": "curated"
+    },
+    {
+      "id": "LAT-TKP-SOS-P37-02",
+      "bestIndex": 0,
+      "bestLetter": "A",
+      "explanation": "Kesepakatan jam bersama menghormati kedua hak: pelestarian seni lokal dan ketenangan istirahat masyarakat. Jawaban bernilai tertinggi (5) adalah A.",
+      "optionExplanations": [
+        "Skor 5/5 — paling solutif, inklusif, santun, dan memperkuat persatuan sesuai etika ASN.",
+        "Skor 2/5 — kurang peka budaya atau berpotensi memicu kesalahpahaman maupun ketidaknyamanan sosial.",
+        "Skor 3/5 — cenderung pasif atau belum menyentuh penyelesaian akar masalah secara inklusif.",
+        "Skor 1/5 — bertentangan dengan nilai toleransi, kesetaraan, dan persatuan dalam keberagaman.",
+        "Skor 4/5 — sudah baik dan santun, namun belum sepenuhnya tuntas membangun harmoni bersama."
+      ],
+      "tip": "Pada TKP Sosial Budaya, utamakan tindakan paling inklusif, santun, peka keragaman, dan memperkuat persatuan.",
+      "scores": [
+        5,
+        2,
+        3,
+        1,
+        4
+      ],
+      "fastTrick": "Indikator **Sosial Budaya**: pilih opsi paling inklusif & merawat persatuan → **A** (bobot 5).",
+      "deepExplanation": "Aspek **Sosial Budaya** — Kesepakatan jam bersama menghormati kedua hak: pelestarian seni lokal dan ketenangan istirahat masyarakat.\n- **A (5):** Mempertemukan kedua pihak secara kekeluargaan untuk menyepakati batas jam latihan yang wajar sehingga budaya tetap lestari dan waktu istirahat warga terjaga. — paling solutif, inklusif, santun, dan memperkuat persatuan sesuai etika ASN.\n- **E (4):** Meneruskan keluhan ke grup warga secara mentah sehingga memicu saling serang. — sudah baik dan santun, namun belum sepenuhnya tuntas membangun harmoni bersama.\n- **C (3):** Mengabaikan keluhan agar tidak perlu berurusan dengan banyak pihak. — cenderung pasif atau belum menyentuh penyelesaian akar masalah secara inklusif.\n- **B (2):** Meminta keluarga pendatang pindah rumah jika tidak suka budaya lokal. — kurang peka budaya atau berpotensi memicu kesalahpahaman maupun ketidaknyamanan sosial.\n- **D (1):** Langsung melarang kegiatan latihan musik tradisional selamanya. — bertentangan dengan nilai toleransi, kesetaraan, dan persatuan dalam keberagaman.",
+      "commonTrap": "Meneruskan keluhan mentah ke grup besar hanya memperpanas suasana tanpa mencari jalan tengah.",
+      "reviewTier": "curated"
+    },
+    {
+      "id": "LAT-TKP-SOS-P37-03",
       "bestIndex": 1,
       "bestLetter": "B",
-      "explanation": "Pada Sosial Budaya, skor 5 diberikan pada respons proaktif, solutif, taat aturan, dan berdampak positif bagi layanan/instansi tanpa memicu konflik.",
+      "explanation": "Sikap ingin tahu yang penuh hormat memperkaya wawasan kebinekaan dan mempererat persahabatan lintas daerah. Jawaban bernilai tertinggi (5) adalah B.",
       "optionExplanations": [
-        "Opsi A berbobot 2: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi B berbobot 5: paling optimal dan selaras nilai ASN.",
-        "Opsi C berbobot 3: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi D berbobot 4: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi E berbobot 1: kurang optimal dibanding pilihan berbobot 5."
+        "Skor 2/5 — kurang peka budaya atau berpotensi memicu kesalahpahaman maupun ketidaknyamanan sosial.",
+        "Skor 5/5 — paling solutif, inklusif, santun, dan memperkuat persatuan sesuai etika ASN.",
+        "Skor 4/5 — sudah baik dan santun, namun belum sepenuhnya tuntas membangun harmoni bersama.",
+        "Skor 1/5 — bertentangan dengan nilai toleransi, kesetaraan, dan persatuan dalam keberagaman.",
+        "Skor 3/5 — cenderung pasif atau belum menyentuh penyelesaian akar masalah secara inklusif."
       ],
-      "tip": "Trik TKP (Sosial Budaya): pilih opsi paling aktif + kooperatif + sesuai aturan. Hindari opsi pasif menunggu atau menyalahkan pihak lain.",
+      "tip": "Pada TKP Sosial Budaya, utamakan tindakan paling inklusif, santun, peka keragaman, dan memperkuat persatuan.",
+      "scores": [
+        2,
+        5,
+        4,
+        1,
+        3
+      ],
+      "fastTrick": "Indikator **Sosial Budaya**: pilih opsi paling inklusif & merawat persatuan → **B** (bobot 5).",
+      "deepExplanation": "Aspek **Sosial Budaya** — Sikap ingin tahu yang penuh hormat memperkaya wawasan kebinekaan dan mempererat persahabatan lintas daerah.\n- **B (5):** Berpartisipasi aktif memperkenalkan kekhasan daerah sendiri serta antusias mengenal dan mengapresiasi budaya dari daerah rekan lainnya. — paling solutif, inklusif, santun, dan memperkuat persatuan sesuai etika ASN.\n- **C (4):** Menonton dari kejauhan tanpa ikut berinteraksi dengan peserta. — sudah baik dan santun, namun belum sepenuhnya tuntas membangun harmoni bersama.\n- **E (3):** Memberikan kritik pedas terhadap penampilan seni daerah rekan lain. — cenderung pasif atau belum menyentuh penyelesaian akar masalah secara inklusif.\n- **A (2):** Hanya mencicipi hidangan dari daerah sendiri dan mengabaikan meja lain. — kurang peka budaya atau berpotensi memicu kesalahpahaman maupun ketidaknyamanan sosial.\n- **D (1):** Absen karena menganggap acara budaya hanya membuang waktu. — bertentangan dengan nilai toleransi, kesetaraan, dan persatuan dalam keberagaman.",
+      "commonTrap": "Hanya mengunjungi stan daerah sendiri kehilangan kesempatan membangun jejaring lintas budaya.",
+      "reviewTier": "curated"
+    },
+    {
+      "id": "LAT-TKP-SOS-P37-04",
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Pemilihan diksi yang inklusif dalam dokumen resmi menjaga martabat semua kelompok masyarakat. Jawaban bernilai tertinggi (5) adalah C.",
+      "optionExplanations": [
+        "Skor 1/5 — bertentangan dengan nilai toleransi, kesetaraan, dan persatuan dalam keberagaman.",
+        "Skor 2/5 — kurang peka budaya atau berpotensi memicu kesalahpahaman maupun ketidaknyamanan sosial.",
+        "Skor 5/5 — paling solutif, inklusif, santun, dan memperkuat persatuan sesuai etika ASN.",
+        "Skor 4/5 — sudah baik dan santun, namun belum sepenuhnya tuntas membangun harmoni bersama.",
+        "Skor 3/5 — cenderung pasif atau belum menyentuh penyelesaian akar masalah secara inklusif."
+      ],
+      "tip": "Pada TKP Sosial Budaya, utamakan tindakan paling inklusif, santun, peka keragaman, dan memperkuat persatuan.",
+      "scores": [
+        1,
+        2,
+        5,
+        4,
+        3
+      ],
+      "fastTrick": "Indikator **Sosial Budaya**: pilih opsi paling inklusif & merawat persatuan → **C** (bobot 5).",
+      "deepExplanation": "Aspek **Sosial Budaya** — Pemilihan diksi yang inklusif dalam dokumen resmi menjaga martabat semua kelompok masyarakat.\n- **C (5):** Menyarankan revisi pilihan kata yang lebih santun, netral, dan menghargai setiap profesi kepada penyusun draf sebelum surat diedarkan. — paling solutif, inklusif, santun, dan memperkuat persatuan sesuai etika ASN.\n- **D (4):** Mengatakan tidak masalah karena orang zaman dulu biasa menyebut seperti itu. — sudah baik dan santun, namun belum sepenuhnya tuntas membangun harmoni bersama.\n- **E (3):** Menghapus seluruh paragraf tanpa memberi tahu penyusunnya. — cenderung pasif atau belum menyentuh penyelesaian akar masalah secara inklusif.\n- **B (2):** Menyebarkan draf ke rekan lain sambil menertawakan bahasanya. — kurang peka budaya atau berpotensi memicu kesalahpahaman maupun ketidaknyamanan sosial.\n- **A (1):** Meloloskan draf karena sudah ditandatangani secara informal. — bertentangan dengan nilai toleransi, kesetaraan, dan persatuan dalam keberagaman.",
+      "commonTrap": "Menghapus tanpa berdiskusi berisiko mengurangi kejelasan substansi dan kurang membangun kesadaran tim.",
+      "reviewTier": "curated"
+    },
+    {
+      "id": "LAT-TKP-SOS-P37-05",
+      "bestIndex": 1,
+      "bestLetter": "B",
+      "explanation": "Langkah proaktif membangun kompetensi inklusi membuat instansi siap melayani seluruh warga negara secara bermartabat. Jawaban bernilai tertinggi (5) adalah B.",
+      "optionExplanations": [
+        "Skor 2/5 — kurang peka budaya atau berpotensi memicu kesalahpahaman maupun ketidaknyamanan sosial.",
+        "Skor 5/5 — paling solutif, inklusif, santun, dan memperkuat persatuan sesuai etika ASN.",
+        "Skor 3/5 — cenderung pasif atau belum menyentuh penyelesaian akar masalah secara inklusif.",
+        "Skor 4/5 — sudah baik dan santun, namun belum sepenuhnya tuntas membangun harmoni bersama.",
+        "Skor 1/5 — bertentangan dengan nilai toleransi, kesetaraan, dan persatuan dalam keberagaman."
+      ],
+      "tip": "Pada TKP Sosial Budaya, utamakan tindakan paling inklusif, santun, peka keragaman, dan memperkuat persatuan.",
       "scores": [
         2,
         5,
@@ -21,234 +121,134 @@
         4,
         1
       ],
-      "fastTrick": "Indikator **Sosial Budaya — Situasional**: pilih tindakan paling tuntas & sesuai prosedur → **B (5)** (*Menghargai kebiasaan setempat, memakai komunikasi yang santun, dan me…*), kalahkan **D (4)**.",
-      "deepExplanation": "Situasi inti (Sosial Budaya — Situasional): Nadia di Unit Arsip Digital Kabupaten B sedang bekerja bersama rekan dari latar belakang budaya dan bahasa berbeda.\n- **B (5):** Menghargai kebiasaan setempat, memakai komunikasi yang santun, dan memfokuskan kolaborasi pada target layanan\n- **D (4):** Menjalankan prosedur standar terkait bekerja bersama rekan dari latar belakang budaya dan bahasa berbeda sambil berkonsultasi dengan rekan satu tim — sudah baik, namun belum setuntas **B**.\n- **C (3):** Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan — cukup aman tetapi kurang proaktif.\n- **A (2):** Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait — kurang tepat/terlalu pasif.\n- **E (1):** Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi — paling bertentangan dengan nilai **Sosial Budaya — Situasional**.",
-      "commonTrap": "Runner-up **D (4)** (*Menjalankan prosedur standar terkait bekerja bersama rekan dari…*) sering mengecoh karena terdengar baik, padahal **B (5)** lebih tuntas. Hindari **E (1)** (*Mengabaikan situasi tersebut karena dianggap di luar r…*).",
-      "reviewTier": "curated"
-    },
-    {
-      "id": "LAT-TKP-SOS-P37-02",
-      "bestIndex": 1,
-      "bestLetter": "B",
-      "explanation": "Pada Sosial Budaya, skor 5 diberikan pada respons proaktif, solutif, taat aturan, dan berdampak positif bagi layanan/instansi tanpa memicu konflik.",
-      "optionExplanations": [
-        "Opsi A berbobot 1: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi B berbobot 5: paling optimal dan selaras nilai ASN.",
-        "Opsi C berbobot 3: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi D berbobot 2: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi E berbobot 4: kurang optimal dibanding pilihan berbobot 5."
-      ],
-      "tip": "Trik TKP (Sosial Budaya): pilih opsi paling aktif + kooperatif + sesuai aturan. Hindari opsi pasif menunggu atau menyalahkan pihak lain.",
-      "scores": [
-        1,
-        5,
-        3,
-        2,
-        4
-      ],
-      "fastTrick": "Indikator **Sosial Budaya — Situasional**: pilih tindakan paling tuntas & sesuai prosedur → **B (5)** (*Menghargai kebiasaan setempat, memakai komunikasi yang santun, dan me…*), kalahkan **E (4)**.",
-      "deepExplanation": "Situasi inti (Sosial Budaya — Situasional): Tegar di Unit Arsip Digital Kabupaten B sedang bekerja bersama rekan dari latar belakang budaya dan bahasa berbeda.\n- **B (5):** Menghargai kebiasaan setempat, memakai komunikasi yang santun, dan memfokuskan kolaborasi pada target layanan\n- **E (4):** Menjalankan prosedur standar terkait bekerja bersama rekan dari latar belakang budaya dan bahasa berbeda sambil berkonsultasi dengan rekan satu tim — sudah baik, namun belum setuntas **B**.\n- **C (3):** Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan — cukup aman tetapi kurang proaktif.\n- **D (2):** Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait — kurang tepat/terlalu pasif.\n- **A (1):** Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi — paling bertentangan dengan nilai **Sosial Budaya — Situasional**.",
-      "commonTrap": "Runner-up **E (4)** (*Menjalankan prosedur standar terkait bekerja bersama rekan dari…*) sering mengecoh karena terdengar baik, padahal **B (5)** lebih tuntas. Hindari **A (1)** (*Mengabaikan situasi tersebut karena dianggap di luar r…*).",
-      "reviewTier": "curated"
-    },
-    {
-      "id": "LAT-TKP-SOS-P37-03",
-      "bestIndex": 4,
-      "bestLetter": "E",
-      "explanation": "Pada Sosial Budaya, skor 5 diberikan pada respons proaktif, solutif, taat aturan, dan berdampak positif bagi layanan/instansi tanpa memicu konflik.",
-      "optionExplanations": [
-        "Opsi A berbobot 4: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi B berbobot 2: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi C berbobot 1: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi D berbobot 3: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi E berbobot 5: paling optimal dan selaras nilai ASN."
-      ],
-      "tip": "Trik TKP (Sosial Budaya): pilih opsi paling aktif + kooperatif + sesuai aturan. Hindari opsi pasif menunggu atau menyalahkan pihak lain.",
-      "scores": [
-        4,
-        2,
-        1,
-        3,
-        5
-      ],
-      "fastTrick": "Indikator **Sosial Budaya — Situasional**: pilih tindakan paling tuntas & sesuai prosedur → **E (5)** (*Menghargai kebiasaan setempat, memakai komunikasi yang santun, dan me…*), kalahkan **A (4)**.",
-      "deepExplanation": "Situasi inti (Sosial Budaya — Situasional): Wulan di Balai Kesehatan Kabupaten B sedang bekerja bersama rekan dari latar belakang budaya dan bahasa berbeda.\n- **E (5):** Menghargai kebiasaan setempat, memakai komunikasi yang santun, dan memfokuskan kolaborasi pada target layanan\n- **A (4):** Menjalankan prosedur standar terkait bekerja bersama rekan dari latar belakang budaya dan bahasa berbeda sambil berkonsultasi dengan rekan satu tim — sudah baik, namun belum setuntas **E**.\n- **D (3):** Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan — cukup aman tetapi kurang proaktif.\n- **B (2):** Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait — kurang tepat/terlalu pasif.\n- **C (1):** Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi — paling bertentangan dengan nilai **Sosial Budaya — Situasional**.",
-      "commonTrap": "Runner-up **A (4)** (*Menjalankan prosedur standar terkait bekerja bersama rekan dari…*) sering mengecoh karena terdengar baik, padahal **E (5)** lebih tuntas. Hindari **C (1)** (*Mengabaikan situasi tersebut karena dianggap di luar r…*).",
-      "reviewTier": "curated"
-    },
-    {
-      "id": "LAT-TKP-SOS-P37-04",
-      "bestIndex": 1,
-      "bestLetter": "B",
-      "explanation": "Pada Sosial Budaya, skor 5 diberikan pada respons proaktif, solutif, taat aturan, dan berdampak positif bagi layanan/instansi tanpa memicu konflik.",
-      "optionExplanations": [
-        "Opsi A berbobot 4: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi B berbobot 5: paling optimal dan selaras nilai ASN.",
-        "Opsi C berbobot 3: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi D berbobot 1: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi E berbobot 2: kurang optimal dibanding pilihan berbobot 5."
-      ],
-      "tip": "Trik TKP (Sosial Budaya): pilih opsi paling aktif + kooperatif + sesuai aturan. Hindari opsi pasif menunggu atau menyalahkan pihak lain.",
-      "scores": [
-        4,
-        5,
-        3,
-        1,
-        2
-      ],
-      "fastTrick": "Indikator **Sosial Budaya — Situasional**: pilih tindakan paling tuntas & sesuai prosedur → **B (5)** (*Menghargai kebiasaan setempat, memakai komunikasi yang santun, dan me…*), kalahkan **A (4)**.",
-      "deepExplanation": "Situasi inti (Sosial Budaya — Situasional): Arif di Balai Kesehatan Kabupaten B sedang bekerja bersama rekan dari latar belakang budaya dan bahasa berbeda.\n- **B (5):** Menghargai kebiasaan setempat, memakai komunikasi yang santun, dan memfokuskan kolaborasi pada target layanan\n- **A (4):** Menjalankan prosedur standar terkait bekerja bersama rekan dari latar belakang budaya dan bahasa berbeda sambil berkonsultasi dengan rekan satu tim — sudah baik, namun belum setuntas **B**.\n- **C (3):** Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan — cukup aman tetapi kurang proaktif.\n- **E (2):** Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait — kurang tepat/terlalu pasif.\n- **D (1):** Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi — paling bertentangan dengan nilai **Sosial Budaya — Situasional**.",
-      "commonTrap": "Runner-up **A (4)** (*Menjalankan prosedur standar terkait bekerja bersama rekan dari…*) sering mengecoh karena terdengar baik, padahal **B (5)** lebih tuntas. Hindari **D (1)** (*Mengabaikan situasi tersebut karena dianggap di luar r…*).",
-      "reviewTier": "curated"
-    },
-    {
-      "id": "LAT-TKP-SOS-P37-05",
-      "bestIndex": 4,
-      "bestLetter": "E",
-      "explanation": "Pada Sosial Budaya, skor 5 diberikan pada respons proaktif, solutif, taat aturan, dan berdampak positif bagi layanan/instansi tanpa memicu konflik.",
-      "optionExplanations": [
-        "Opsi A berbobot 2: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi B berbobot 1: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi C berbobot 3: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi D berbobot 4: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi E berbobot 5: paling optimal dan selaras nilai ASN."
-      ],
-      "tip": "Trik TKP (Sosial Budaya): pilih opsi paling aktif + kooperatif + sesuai aturan. Hindari opsi pasif menunggu atau menyalahkan pihak lain.",
-      "scores": [
-        2,
-        1,
-        3,
-        4,
-        5
-      ],
-      "fastTrick": "Indikator **Sosial Budaya — Situasional**: pilih tindakan paling tuntas & sesuai prosedur → **E (5)** (*Menghargai kebiasaan setempat, memakai komunikasi yang santun, dan me…*), kalahkan **D (4)**.",
-      "deepExplanation": "Situasi inti (Sosial Budaya — Situasional): Lestari di Subbagian Keuangan Kota C sedang bekerja bersama rekan dari latar belakang budaya dan bahasa berbeda.\n- **E (5):** Menghargai kebiasaan setempat, memakai komunikasi yang santun, dan memfokuskan kolaborasi pada target layanan\n- **D (4):** Menjalankan prosedur standar terkait bekerja bersama rekan dari latar belakang budaya dan bahasa berbeda sambil berkonsultasi dengan rekan satu tim — sudah baik, namun belum setuntas **E**.\n- **C (3):** Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan — cukup aman tetapi kurang proaktif.\n- **A (2):** Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait — kurang tepat/terlalu pasif.\n- **B (1):** Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi — paling bertentangan dengan nilai **Sosial Budaya — Situasional**.",
-      "commonTrap": "Runner-up **D (4)** (*Menjalankan prosedur standar terkait bekerja bersama rekan dari…*) sering mengecoh karena terdengar baik, padahal **E (5)** lebih tuntas. Hindari **B (1)** (*Mengabaikan situasi tersebut karena dianggap di luar r…*).",
+      "fastTrick": "Indikator **Sosial Budaya**: pilih opsi paling inklusif & merawat persatuan → **B** (bobot 5).",
+      "deepExplanation": "Aspek **Sosial Budaya** — Langkah proaktif membangun kompetensi inklusi membuat instansi siap melayani seluruh warga negara secara bermartabat.\n- **B (5):** Mengusulkan pelatihan dasar bahasa isyarat bagi petugas garda depan serta menyediakan panduan visual dan layanan teks yang mudah diakses. — paling solutif, inklusif, santun, dan memperkuat persatuan sesuai etika ASN.\n- **D (4):** Menyediakan papan tulis kecil yang diletakkan di sudut gudang. — sudah baik dan santun, namun belum sepenuhnya tuntas membangun harmoni bersama.\n- **C (3):** Mengandalkan tamu lain di ruang tunggu untuk menjadi penerjemah. — cenderung pasif atau belum menyentuh penyelesaian akar masalah secara inklusif.\n- **A (2):** Membiarkan masalah ini karena jumlah pengunjung tuli dianggap sedikit. — kurang peka budaya atau berpotensi memicu kesalahpahaman maupun ketidaknyamanan sosial.\n- **E (1):** Menolak memberikan layanan kepada tamu tuli hingga ada petugas khusus. — bertentangan dengan nilai toleransi, kesetaraan, dan persatuan dalam keberagaman.",
+      "commonTrap": "Meminta tamu lain menerjemahkan berisiko melanggar privasi urusan administrasi warga.",
       "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-SOS-P37-06",
-      "bestIndex": 4,
-      "bestLetter": "E",
-      "explanation": "Pada Sosial Budaya, skor 5 diberikan pada respons proaktif, solutif, taat aturan, dan berdampak positif bagi layanan/instansi tanpa memicu konflik.",
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Netralitas dan profesionalisme ASN menjaga persatuan bangsa tetap utuh di tengah dinamika demokrasi. Jawaban bernilai tertinggi (5) adalah C.",
       "optionExplanations": [
-        "Opsi A berbobot 3: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi B berbobot 4: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi C berbobot 1: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi D berbobot 2: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi E berbobot 5: paling optimal dan selaras nilai ASN."
+        "Skor 3/5 — cenderung pasif atau belum menyentuh penyelesaian akar masalah secara inklusif.",
+        "Skor 1/5 — bertentangan dengan nilai toleransi, kesetaraan, dan persatuan dalam keberagaman.",
+        "Skor 5/5 — paling solutif, inklusif, santun, dan memperkuat persatuan sesuai etika ASN.",
+        "Skor 2/5 — kurang peka budaya atau berpotensi memicu kesalahpahaman maupun ketidaknyamanan sosial.",
+        "Skor 4/5 — sudah baik dan santun, namun belum sepenuhnya tuntas membangun harmoni bersama."
       ],
-      "tip": "Trik TKP (Sosial Budaya): pilih opsi paling aktif + kooperatif + sesuai aturan. Hindari opsi pasif menunggu atau menyalahkan pihak lain.",
+      "tip": "Pada TKP Sosial Budaya, utamakan tindakan paling inklusif, santun, peka keragaman, dan memperkuat persatuan.",
       "scores": [
         3,
-        4,
         1,
+        5,
         2,
-        5
+        4
       ],
-      "fastTrick": "Indikator **Sosial Budaya — Situasional**: pilih tindakan paling tuntas & sesuai prosedur → **E (5)** (*Menghargai kebiasaan setempat, memakai komunikasi yang santun, dan me…*), kalahkan **B (4)**.",
-      "deepExplanation": "Situasi inti (Sosial Budaya — Situasional): Hendra di Subbagian Keuangan Kota C sedang bekerja bersama rekan dari latar belakang budaya dan bahasa berbeda.\n- **E (5):** Menghargai kebiasaan setempat, memakai komunikasi yang santun, dan memfokuskan kolaborasi pada target layanan\n- **B (4):** Menjalankan prosedur standar terkait bekerja bersama rekan dari latar belakang budaya dan bahasa berbeda sambil berkonsultasi dengan rekan satu tim — sudah baik, namun belum setuntas **E**.\n- **A (3):** Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan — cukup aman tetapi kurang proaktif.\n- **D (2):** Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait — kurang tepat/terlalu pasif.\n- **C (1):** Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi — paling bertentangan dengan nilai **Sosial Budaya — Situasional**.",
-      "commonTrap": "Runner-up **B (4)** (*Menjalankan prosedur standar terkait bekerja bersama rekan dari…*) sering mengecoh karena terdengar baik, padahal **E (5)** lebih tuntas. Hindari **C (1)** (*Mengabaikan situasi tersebut karena dianggap di luar r…*).",
+      "fastTrick": "Indikator **Sosial Budaya**: pilih opsi paling inklusif & merawat persatuan → **C** (bobot 5).",
+      "deepExplanation": "Aspek **Sosial Budaya** — Netralitas dan profesionalisme ASN menjaga persatuan bangsa tetap utuh di tengah dinamika demokrasi.\n- **C (5):** Mengajak rekan menjaga netralitas ASN, menghormati perbedaan pilihan di ruang pribadi, dan memusatkan obrolan kantor pada kinerja pelayanan publik. — paling solutif, inklusif, santun, dan memperkuat persatuan sesuai etika ASN.\n- **E (4):** Pindah meja kerja ke sudut paling jauh untuk menghindari siapa pun. — sudah baik dan santun, namun belum sepenuhnya tuntas membangun harmoni bersama.\n- **A (3):** Mendiamkan rekan yang berbeda pilihan selama masa kampanye. — cenderung pasif atau belum menyentuh penyelesaian akar masalah secara inklusif.\n- **D (2):** Membagikan tautan berita yang menyudutkan salah satu pasangan calon. — kurang peka budaya atau berpotensi memicu kesalahpahaman maupun ketidaknyamanan sosial.\n- **B (1):** Ikut melempar sindiran untuk membuktikan pilihan Anda paling tepat. — bertentangan dengan nilai toleransi, kesetaraan, dan persatuan dalam keberagaman.",
+      "commonTrap": "Mendiamkan rekan kerja hanya membawa ketegangan politik ke dalam alur kolaborasi instansi.",
       "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-SOS-P37-07",
-      "bestIndex": 4,
-      "bestLetter": "E",
-      "explanation": "Pada Sosial Budaya, skor 5 diberikan pada respons proaktif, solutif, taat aturan, dan berdampak positif bagi layanan/instansi tanpa memicu konflik.",
+      "bestIndex": 3,
+      "bestLetter": "D",
+      "explanation": "Toleransi sejati berjalan seimbang: menghormati yang beribadah tanpa perlu menyulitkan diri secara berlebihan. Jawaban bernilai tertinggi (5) adalah D.",
       "optionExplanations": [
-        "Opsi A berbobot 1: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi B berbobot 4: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi C berbobot 3: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi D berbobot 2: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi E berbobot 5: paling optimal dan selaras nilai ASN."
+        "Skor 1/5 — bertentangan dengan nilai toleransi, kesetaraan, dan persatuan dalam keberagaman.",
+        "Skor 3/5 — cenderung pasif atau belum menyentuh penyelesaian akar masalah secara inklusif.",
+        "Skor 2/5 — kurang peka budaya atau berpotensi memicu kesalahpahaman maupun ketidaknyamanan sosial.",
+        "Skor 5/5 — paling solutif, inklusif, santun, dan memperkuat persatuan sesuai etika ASN.",
+        "Skor 4/5 — sudah baik dan santun, namun belum sepenuhnya tuntas membangun harmoni bersama."
       ],
-      "tip": "Trik TKP (Sosial Budaya): pilih opsi paling aktif + kooperatif + sesuai aturan. Hindari opsi pasif menunggu atau menyalahkan pihak lain.",
+      "tip": "Pada TKP Sosial Budaya, utamakan tindakan paling inklusif, santun, peka keragaman, dan memperkuat persatuan.",
       "scores": [
         1,
-        4,
         3,
         2,
-        5
+        5,
+        4
       ],
-      "fastTrick": "Indikator **Sosial Budaya — Situasional**: pilih tindakan paling tuntas & sesuai prosedur → **E (5)** (*Menghargai kebiasaan setempat, memakai komunikasi yang santun, dan me…*), kalahkan **B (4)**.",
-      "deepExplanation": "Situasi inti (Sosial Budaya — Situasional): Maya di Dinas Perhubungan Kota C sedang bekerja bersama rekan dari latar belakang budaya dan bahasa berbeda.\n- **E (5):** Menghargai kebiasaan setempat, memakai komunikasi yang santun, dan memfokuskan kolaborasi pada target layanan\n- **B (4):** Menjalankan prosedur standar terkait bekerja bersama rekan dari latar belakang budaya dan bahasa berbeda sambil berkonsultasi dengan rekan satu tim — sudah baik, namun belum setuntas **E**.\n- **C (3):** Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan — cukup aman tetapi kurang proaktif.\n- **D (2):** Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait — kurang tepat/terlalu pasif.\n- **A (1):** Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi — paling bertentangan dengan nilai **Sosial Budaya — Situasional**.",
-      "commonTrap": "Runner-up **B (4)** (*Menjalankan prosedur standar terkait bekerja bersama rekan dari…*) sering mengecoh karena terdengar baik, padahal **E (5)** lebih tuntas. Hindari **A (1)** (*Mengabaikan situasi tersebut karena dianggap di luar r…*).",
+      "fastTrick": "Indikator **Sosial Budaya**: pilih opsi paling inklusif & merawat persatuan → **D** (bobot 5).",
+      "deepExplanation": "Aspek **Sosial Budaya** — Toleransi sejati berjalan seimbang: menghormati yang beribadah tanpa perlu menyulitkan diri secara berlebihan.\n- **D (5):** Menikmati makan siang dengan wajar di ruang makan atau area yang pantas sembari tetap menghormati rekan yang berpuasa dengan penuh keramahan. — paling solutif, inklusif, santun, dan memperkuat persatuan sesuai etika ASN.\n- **E (4):** Tetap makan di meja kerja yang tertutup buku dengan terburu-buru. — sudah baik dan santun, namun belum sepenuhnya tuntas membangun harmoni bersama.\n- **B (3):** Makan sendirian di ruang parkir yang panas agar tidak terlihat siapa pun. — cenderung pasif atau belum menyentuh penyelesaian akar masalah secara inklusif.\n- **C (2):** Meminta semua kegiatan rapat dihentikan selama sebulan penuh. — kurang peka budaya atau berpotensi memicu kesalahpahaman maupun ketidaknyamanan sosial.\n- **A (1):** Makan sambil sengaja mengejek rekan yang sedang menahan lapar. — bertentangan dengan nilai toleransi, kesetaraan, dan persatuan dalam keberagaman.",
+      "commonTrap": "Mengejek tentu tidak pantas, sedangkan makan di tempat tidak layak juga bukan bentuk solusi yang sehat.",
       "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-SOS-P37-08",
-      "bestIndex": 1,
-      "bestLetter": "B",
-      "explanation": "Pada Sosial Budaya, skor 5 diberikan pada respons proaktif, solutif, taat aturan, dan berdampak positif bagi layanan/instansi tanpa memicu konflik.",
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Empati sejati mengutamakan kenyamanan dan kesembuhan rekan, bukan sekadar memenuhi formalitas menjenguk. Jawaban bernilai tertinggi (5) adalah E.",
       "optionExplanations": [
-        "Opsi A berbobot 4: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi B berbobot 5: paling optimal dan selaras nilai ASN.",
-        "Opsi C berbobot 1: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi D berbobot 3: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi E berbobot 2: kurang optimal dibanding pilihan berbobot 5."
+        "Skor 2/5 — kurang peka budaya atau berpotensi memicu kesalahpahaman maupun ketidaknyamanan sosial.",
+        "Skor 1/5 — bertentangan dengan nilai toleransi, kesetaraan, dan persatuan dalam keberagaman.",
+        "Skor 3/5 — cenderung pasif atau belum menyentuh penyelesaian akar masalah secara inklusif.",
+        "Skor 4/5 — sudah baik dan santun, namun belum sepenuhnya tuntas membangun harmoni bersama.",
+        "Skor 5/5 — paling solutif, inklusif, santun, dan memperkuat persatuan sesuai etika ASN."
       ],
-      "tip": "Trik TKP (Sosial Budaya): pilih opsi paling aktif + kooperatif + sesuai aturan. Hindari opsi pasif menunggu atau menyalahkan pihak lain.",
+      "tip": "Pada TKP Sosial Budaya, utamakan tindakan paling inklusif, santun, peka keragaman, dan memperkuat persatuan.",
       "scores": [
-        4,
-        5,
+        2,
         1,
         3,
-        2
+        4,
+        5
       ],
-      "fastTrick": "Indikator **Sosial Budaya — Situasional**: pilih tindakan paling tuntas & sesuai prosedur → **B (5)** (*Menghargai kebiasaan setempat, memakai komunikasi yang santun, dan me…*), kalahkan **A (4)**.",
-      "deepExplanation": "Situasi inti (Sosial Budaya — Situasional): Gilang di Dinas Perhubungan Kota C sedang bekerja bersama rekan dari latar belakang budaya dan bahasa berbeda.\n- **B (5):** Menghargai kebiasaan setempat, memakai komunikasi yang santun, dan memfokuskan kolaborasi pada target layanan\n- **A (4):** Menjalankan prosedur standar terkait bekerja bersama rekan dari latar belakang budaya dan bahasa berbeda sambil berkonsultasi dengan rekan satu tim — sudah baik, namun belum setuntas **B**.\n- **D (3):** Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan — cukup aman tetapi kurang proaktif.\n- **E (2):** Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait — kurang tepat/terlalu pasif.\n- **C (1):** Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi — paling bertentangan dengan nilai **Sosial Budaya — Situasional**.",
-      "commonTrap": "Runner-up **A (4)** (*Menjalankan prosedur standar terkait bekerja bersama rekan dari…*) sering mengecoh karena terdengar baik, padahal **B (5)** lebih tuntas. Hindari **C (1)** (*Mengabaikan situasi tersebut karena dianggap di luar r…*).",
+      "fastTrick": "Indikator **Sosial Budaya**: pilih opsi paling inklusif & merawat persatuan → **E** (bobot 5).",
+      "deepExplanation": "Aspek **Sosial Budaya** — Empati sejati mengutamakan kenyamanan dan kesembuhan rekan, bukan sekadar memenuhi formalitas menjenguk.\n- **E (5):** Menghormati batasan keluarga dengan mengirimkan doa, pesan hangat singkat, serta mengatur kunjungan sesuai waktu yang diizinkan pihak keluarga. — paling solutif, inklusif, santun, dan memperkuat persatuan sesuai etika ASN.\n- **D (4):** Menelepon rekan yang sedang sakit berulang kali untuk menanyakan tugas. — sudah baik dan santun, namun belum sepenuhnya tuntas membangun harmoni bersama.\n- **C (3):** Melupakan kondisi rekan tersebut karena sulit dijenguk. — cenderung pasif atau belum menyentuh penyelesaian akar masalah secara inklusif.\n- **A (2):** Membawa rombongan besar agar terlihat sangat peduli. — kurang peka budaya atau berpotensi memicu kesalahpahaman maupun ketidaknyamanan sosial.\n- **B (1):** Tetap memaksa masuk kamar perawatan dengan alasan satu kantor. — bertentangan dengan nilai toleransi, kesetaraan, dan persatuan dalam keberagaman.",
+      "commonTrap": "Menghubungi pasien untuk urusan pekerjaan hanya memperlambat proses pemulihannya.",
       "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-SOS-P37-09",
       "bestIndex": 4,
       "bestLetter": "E",
-      "explanation": "Pada Sosial Budaya, skor 5 diberikan pada respons proaktif, solutif, taat aturan, dan berdampak positif bagi layanan/instansi tanpa memicu konflik.",
+      "explanation": "Menggabungkan kompetensi muda dan dukungan senior menghilangkan stereotip usia sekaligus memperkuat hasil kerja tim. Jawaban bernilai tertinggi (5) adalah E.",
       "optionExplanations": [
-        "Opsi A berbobot 1: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi B berbobot 4: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi C berbobot 2: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi D berbobot 3: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi E berbobot 5: paling optimal dan selaras nilai ASN."
+        "Skor 2/5 — kurang peka budaya atau berpotensi memicu kesalahpahaman maupun ketidaknyamanan sosial.",
+        "Skor 4/5 — sudah baik dan santun, namun belum sepenuhnya tuntas membangun harmoni bersama.",
+        "Skor 3/5 — cenderung pasif atau belum menyentuh penyelesaian akar masalah secara inklusif.",
+        "Skor 1/5 — bertentangan dengan nilai toleransi, kesetaraan, dan persatuan dalam keberagaman.",
+        "Skor 5/5 — paling solutif, inklusif, santun, dan memperkuat persatuan sesuai etika ASN."
       ],
-      "tip": "Trik TKP (Sosial Budaya): pilih opsi paling aktif + kooperatif + sesuai aturan. Hindari opsi pasif menunggu atau menyalahkan pihak lain.",
+      "tip": "Pada TKP Sosial Budaya, utamakan tindakan paling inklusif, santun, peka keragaman, dan memperkuat persatuan.",
       "scores": [
-        1,
-        4,
         2,
+        4,
         3,
+        1,
         5
       ],
-      "fastTrick": "Indikator **Sosial Budaya — Situasional**: pilih tindakan paling tuntas & sesuai prosedur → **E (5)** (*Menghargai kebiasaan setempat, memakai komunikasi yang santun, dan me…*), kalahkan **B (4)**.",
-      "deepExplanation": "Situasi inti (Sosial Budaya — Situasional): Putri di Pusat Data Daerah Kabupaten D sedang bekerja bersama rekan dari latar belakang budaya dan bahasa berbeda.\n- **E (5):** Menghargai kebiasaan setempat, memakai komunikasi yang santun, dan memfokuskan kolaborasi pada target layanan\n- **B (4):** Menjalankan prosedur standar terkait bekerja bersama rekan dari latar belakang budaya dan bahasa berbeda sambil berkonsultasi dengan rekan satu tim — sudah baik, namun belum setuntas **E**.\n- **D (3):** Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan — cukup aman tetapi kurang proaktif.\n- **C (2):** Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait — kurang tepat/terlalu pasif.\n- **A (1):** Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi — paling bertentangan dengan nilai **Sosial Budaya — Situasional**.",
-      "commonTrap": "Runner-up **B (4)** (*Menjalankan prosedur standar terkait bekerja bersama rekan dari…*) sering mengecoh karena terdengar baik, padahal **E (5)** lebih tuntas. Hindari **A (1)** (*Mengabaikan situasi tersebut karena dianggap di luar r…*).",
+      "fastTrick": "Indikator **Sosial Budaya**: pilih opsi paling inklusif & merawat persatuan → **E** (bobot 5).",
+      "deepExplanation": "Aspek **Sosial Budaya** — Menggabungkan kompetensi muda dan dukungan senior menghilangkan stereotip usia sekaligus memperkuat hasil kerja tim.\n- **E (5):** Mengevaluasi setiap kandidat berdasarkan kapasitas kepemimpinan, kesiapan berkolaborasi, dan gagasan nyata, sembari membuka ruang pendampingan dari senior. — paling solutif, inklusif, santun, dan memperkuat persatuan sesuai etika ASN.\n- **B (4):** Menunjuk dua orang dari latar usia sama agar seragam. — sudah baik dan santun, namun belum sepenuhnya tuntas membangun harmoni bersama.\n- **C (3):** Membiarkan panitia tanpa koordinator jelas. — cenderung pasif atau belum menyentuh penyelesaian akar masalah secara inklusif.\n- **A (2):** Memilih kandidat paling tua semata-mata agar semua tidak protes. — kurang peka budaya atau berpotensi memicu kesalahpahaman maupun ketidaknyamanan sosial.\n- **D (1):** Langsung mencoret kandidat termuda tanpa melihat hasil kerjanya. — bertentangan dengan nilai toleransi, kesetaraan, dan persatuan dalam keberagaman.",
+      "commonTrap": "Memilih berdasarkan usia semata mengabaikan asas meritokrasi dalam organisasi.",
       "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-SOS-P37-10",
-      "bestIndex": 2,
-      "bestLetter": "C",
-      "explanation": "Pada Sosial Budaya, skor 5 diberikan pada respons proaktif, solutif, taat aturan, dan berdampak positif bagi layanan/instansi tanpa memicu konflik.",
+      "bestIndex": 3,
+      "bestLetter": "D",
+      "explanation": "Pelayanan yang merangkul warga tanpa memandang latar pendidikan memperkuat kepercayaan masyarakat terhadap negara. Jawaban bernilai tertinggi (5) adalah D.",
       "optionExplanations": [
-        "Opsi A berbobot 3: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi B berbobot 1: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi C berbobot 5: paling optimal dan selaras nilai ASN.",
-        "Opsi D berbobot 2: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi E berbobot 4: kurang optimal dibanding pilihan berbobot 5."
+        "Skor 3/5 — cenderung pasif atau belum menyentuh penyelesaian akar masalah secara inklusif.",
+        "Skor 4/5 — sudah baik dan santun, namun belum sepenuhnya tuntas membangun harmoni bersama.",
+        "Skor 1/5 — bertentangan dengan nilai toleransi, kesetaraan, dan persatuan dalam keberagaman.",
+        "Skor 5/5 — paling solutif, inklusif, santun, dan memperkuat persatuan sesuai etika ASN.",
+        "Skor 2/5 — kurang peka budaya atau berpotensi memicu kesalahpahaman maupun ketidaknyamanan sosial."
       ],
-      "tip": "Trik TKP (Sosial Budaya): pilih opsi paling aktif + kooperatif + sesuai aturan. Hindari opsi pasif menunggu atau menyalahkan pihak lain.",
+      "tip": "Pada TKP Sosial Budaya, utamakan tindakan paling inklusif, santun, peka keragaman, dan memperkuat persatuan.",
       "scores": [
         3,
+        4,
         1,
         5,
-        2,
-        4
+        2
       ],
-      "fastTrick": "Indikator **Sosial Budaya — Situasional**: pilih tindakan paling tuntas & sesuai prosedur → **C (5)** (*Menghargai kebiasaan setempat, memakai komunikasi yang santun, dan me…*), kalahkan **E (4)**.",
-      "deepExplanation": "Situasi inti (Sosial Budaya — Situasional): Yoga di Pusat Data Daerah Kabupaten D sedang bekerja bersama rekan dari latar belakang budaya dan bahasa berbeda.\n- **C (5):** Menghargai kebiasaan setempat, memakai komunikasi yang santun, dan memfokuskan kolaborasi pada target layanan\n- **E (4):** Menjalankan prosedur standar terkait bekerja bersama rekan dari latar belakang budaya dan bahasa berbeda sambil berkonsultasi dengan rekan satu tim — sudah baik, namun belum setuntas **C**.\n- **A (3):** Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan — cukup aman tetapi kurang proaktif.\n- **D (2):** Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait — kurang tepat/terlalu pasif.\n- **B (1):** Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi — paling bertentangan dengan nilai **Sosial Budaya — Situasional**.",
-      "commonTrap": "Runner-up **E (4)** (*Menjalankan prosedur standar terkait bekerja bersama rekan dari…*) sering mengecoh karena terdengar baik, padahal **C (5)** lebih tuntas. Hindari **B (1)** (*Mengabaikan situasi tersebut karena dianggap di luar r…*).",
+      "fastTrick": "Indikator **Sosial Budaya**: pilih opsi paling inklusif & merawat persatuan → **D** (bobot 5).",
+      "deepExplanation": "Aspek **Sosial Budaya** — Pelayanan yang merangkul warga tanpa memandang latar pendidikan memperkuat kepercayaan masyarakat terhadap negara.\n- **D (5):** Menerima aduan dengan hangat, membantu merapikan poin keluhan ke dalam format resmi bersama warga, dan memberikan tanda terima proses yang jelas. — paling solutif, inklusif, santun, dan memperkuat persatuan sesuai etika ASN.\n- **B (4):** Menyuruhnya mengisi formulir kosong tanpa memberi contoh pengisian. — sudah baik dan santun, namun belum sepenuhnya tuntas membangun harmoni bersama.\n- **A (3):** Menyimpan suratnya di tumpukan bawah tanpa tindak lanjut. — cenderung pasif atau belum menyentuh penyelesaian akar masalah secara inklusif.\n- **E (2):** Menertawakan kerapian tulisannya di depan petugas lain. — kurang peka budaya atau berpotensi memicu kesalahpahaman maupun ketidaknyamanan sosial.\n- **C (1):** Menolak pengaduan hingga ia menyewa jasa pengetikan surat di luar. — bertentangan dengan nilai toleransi, kesetaraan, dan persatuan dalam keberagaman.",
+      "commonTrap": "Menolak aduan karena kendala format menghambat akses keadilan bagi warga daerah terpencil.",
       "reviewTier": "curated"
     }
   ]

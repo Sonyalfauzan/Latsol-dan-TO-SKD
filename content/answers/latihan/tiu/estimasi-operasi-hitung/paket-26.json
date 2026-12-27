@@ -21,20 +21,20 @@
     },
     {
       "id": "LAT-TIU-EOHT-P26-02",
-      "answerIndex": 3,
-      "answerLetter": "D",
-      "explanation": "(238×138)÷100 = 328.44 ≈ 328.",
+      "answerIndex": 0,
+      "answerLetter": "A",
+      "explanation": "Bulatkan 4.580 ≈ 4.600, sehingga (5/6) × 4.600 ≈ 3.833. Nilai eksak = 3.816,7, paling dekat ke 3.817.",
       "optionExplanations": [
-        "Opsi A kurang tepat dibandingkan opsi D.",
-        "Opsi B kurang tepat dibandingkan opsi D.",
-        "Opsi C kurang tepat dibandingkan opsi D.",
-        "Opsi D tepat: sesuai prinsip Estimasi Hasil Operasi Hitung dan penalaran soal.",
-        "Opsi E kurang tepat dibandingkan opsi D."
+        "Opsi A (3.817) paling dekat dengan hasil perhitungan eksak.",
+        "Opsi B (4.237) keliru — lebih jauh dari nilai eksak dibandingkan 3.817.",
+        "Opsi C (2.977) keliru — lebih jauh dari nilai eksak dibandingkan 3.817.",
+        "Opsi D (4.657) keliru — lebih jauh dari nilai eksak dibandingkan 3.817.",
+        "Opsi E (3.397) keliru — lebih jauh dari nilai eksak dibandingkan 3.817."
       ],
-      "tip": "Bulatkan faktor ke puluhan terdekat lalu koreksi arah pembulatan.",
-      "fastTrick": "Bulatkan dulu: 238≈200, 138≈140 → (200×140) ÷ 100 = 280. Pilih opsi paling dekat (nilai eksak 328,44, kunci D).",
-      "deepExplanation": "Langkah estimasi cepat:\n1. Bulatkan 238 → 200, 138 → 140.\n2. Hitung (200 × 140) ÷ 100 = 28.000 ÷ 100 = 280.\nPengecekan eksak: (238 × 138) ÷ 100 = 32.844 ÷ 100 = 328,44.",
-      "commonTrap": "Menghitung 238 × 138 = 32.844 secara manual penuh — di soal estimasi, pembulatan cepat menghemat ±30 detik.",
+      "tip": "Bulatkan faktor ke kelipatan puluhan/ratusan mudah terlebih dahulu untuk mengunci opsi tanpa menghitung penuh.",
+      "fastTrick": "Kalikan 5/6 dengan 4.600 ≈ 3.833 (eksak 3.816,7). Kunci **A** (3.817).",
+      "deepExplanation": "1. Dekatkan 4.580 → 4.600.\n2. (5 × 4.600) ÷ 6 ≈ 3.833.\n3. Eksak: (5 × 4.580) ÷ 6 = 3.816,7 → **3.817**.",
+      "commonTrap": "Tertukar antara pembilang dan penyebut saat memperkirakan hasil perkalian pecahan.",
       "reviewTier": "curated"
     },
     {
@@ -129,20 +129,20 @@
     },
     {
       "id": "LAT-TIU-EOHT-P26-08",
-      "answerIndex": 3,
-      "answerLetter": "D",
-      "explanation": "(478×88)÷100 = 420.64 ≈ 421.",
+      "answerIndex": 2,
+      "answerLetter": "C",
+      "explanation": "Bulatkan 503 ≈ 500 dan 85 ≈ 85 sehingga (500 × 85) ÷ 100 = 425,0. Nilai eksak = 427,55, paling dekat ke 428.",
       "optionExplanations": [
-        "Opsi A kurang tepat dibandingkan opsi D.",
-        "Opsi B kurang tepat dibandingkan opsi D.",
-        "Opsi C kurang tepat dibandingkan opsi D.",
-        "Opsi D tepat: sesuai prinsip Estimasi Hasil Operasi Hitung dan penalaran soal.",
-        "Opsi E kurang tepat dibandingkan opsi D."
+        "Opsi A (368) keliru — lebih jauh dari nilai eksak dibandingkan 428.",
+        "Opsi B (488) keliru — lebih jauh dari nilai eksak dibandingkan 428.",
+        "Opsi C (428) paling dekat dengan hasil perhitungan eksak.",
+        "Opsi D (308) keliru — lebih jauh dari nilai eksak dibandingkan 428.",
+        "Opsi E (548) keliru — lebih jauh dari nilai eksak dibandingkan 428."
       ],
-      "tip": "Bulatkan faktor ke puluhan terdekat lalu koreksi arah pembulatan.",
-      "fastTrick": "Bulatkan dulu: 478≈500, 88≈90 → (500×90) ÷ 100 = 450. Pilih opsi paling dekat (nilai eksak 420,64, kunci D).",
-      "deepExplanation": "Langkah estimasi cepat:\n1. Bulatkan 478 → 500, 88 → 90.\n2. Hitung (500 × 90) ÷ 100 = 45.000 ÷ 100 = 450.\nPengecekan eksak: (478 × 88) ÷ 100 = 42.064 ÷ 100 = 420,64.",
-      "commonTrap": "Menghitung 478 × 88 = 42.064 secara manual penuh — di soal estimasi, pembulatan cepat menghemat ±30 detik.",
+      "tip": "Bulatkan faktor ke kelipatan puluhan/ratusan mudah terlebih dahulu untuk mengunci opsi tanpa menghitung penuh.",
+      "fastTrick": "Bulatkan cepat: 503≈500, 85≈85 → (500×85)÷100 ≈ 425,0 (eksak 427,55). Kunci **C** (428).",
+      "deepExplanation": "1. Bulatkan 503 → 500 dan 85 → 85.\n2. Estimasi: (500 × 85) ÷ 100 = 425,0.\n3. Cek eksak: 42.755 ÷ 100 = 427,55 → paling dekat **428**.",
+      "commonTrap": "Menghitung perkalian tiga digit secara manual penuh menghabiskan waktu; gunakan pembulatan puluhan/ratusan terlebih dahulu.",
       "reviewTier": "curated"
     },
     {

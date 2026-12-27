@@ -39,20 +39,20 @@
     },
     {
       "id": "LAT-TIU-SILO-P19-03",
-      "answerIndex": 2,
-      "answerLetter": "C",
-      "explanation": "Modus ponens (P→Q, P ⟹ Q): karena Zahra memenuhi menjaga keamanan dokumen, maka Zahra pasti memenuhi standar kinerja.",
+      "answerIndex": 4,
+      "answerLetter": "E",
+      "explanation": "Modus Ponens (P → Q, P ⊢ Q): karena syarat (menuntaskan diklat pelayanan prima) terpenuhi pada Andika, maka akibat (mendapat sertifikat kompetensi) pasti terjadi.",
       "optionExplanations": [
-        "Opsi A (Zahra tidak memenuhi standar kinerja.) tidak cocok dengan pola atau syarat soal.",
-        "Opsi B (Tidak dapat disimpulkan.) tidak cocok dengan pola atau syarat soal.",
-        "Opsi C (Zahra memenuhi standar kinerja.) benar — cocok dengan hasil perhitungan/pola pada pembahasan.",
-        "Opsi D (Sebagian analis tidak memenuhi standar kinerja.) tidak cocok dengan pola atau syarat soal.",
-        "Opsi E (Semua yang memenuhi standar kinerja adalah analis.) tidak cocok dengan pola atau syarat soal."
+        "Opsi A (Semua pegawai pasti mendapat sertifikat kompetensi.) tidak sah — tidak dapat diturunkan secara logis dari premis.",
+        "Opsi B (Tidak dapat ditarik simpulan yang sah.) tidak sah — tidak dapat diturunkan secara logis dari premis.",
+        "Opsi C (Andika tidak menuntaskan diklat pelayanan prima.) tidak sah — tidak dapat diturunkan secara logis dari premis.",
+        "Opsi D (Andika tidak mendapat sertifikat kompetensi.) tidak sah — tidak dapat diturunkan secara logis dari premis.",
+        "Opsi E (Andika mendapat sertifikat kompetensi.) benar — sesuai kaidah penalaran logis pada pembahasan."
       ],
-      "tip": "Terapkan kaidah modus ponens, modus tollens, dan silogisme kategoris tanpa menambah asumsi.",
-      "fastTrick": "Pola Modus Ponens (P→Q, P ⇒ Q): Premis 2 memenuhi syarat P → langsung tarik akibat Q. Jawaban cocok: C (\"Zahra memenuhi standar kinerja.\").",
-      "deepExplanation": "Struktur premis:\n- P: seorang analis menjaga keamanan dokumen\n- Q: ia memenuhi standar kinerja\n- Premis 2: Zahra adalah seorang analis yang menjaga keamanan dokumen\n\nKesimpulan sah (C): Zahra memenuhi standar kinerja.",
-      "commonTrap": "Hati-hati sesat pikir (affirming the consequent): dari P→Q dan Q benar tidak otomatis berarti P benar; dari ¬P tidak otomatis ¬Q.",
+      "tip": "Tarik kesimpulan hanya dari premis yang tersedia; jangan menambahkan asumsi di luar soal.",
+      "fastTrick": "Pola **Modus Ponens** (P→Q, P ⇒ Q): syarat terpenuhi → tarik langsung akibatnya. Jawaban cocok: **E** (\"Andika mendapat sertifikat kompetensi.\").",
+      "deepExplanation": "Struktur premis:\n- P: pegawai menuntaskan diklat pelayanan prima\n- Q: ia mendapat sertifikat kompetensi\n- Premis 2: Andika memenuhi P\n\nKarena P bernilai benar, maka Q pasti benar: **Andika mendapat sertifikat kompetensi.**",
+      "commonTrap": "Hati-hati memilih 'semua' (generalisasi berlebih) atau menganggap tidak dapat disimpulkan padahal premisnya lengkap.",
       "reviewTier": "curated"
     },
     {
@@ -93,20 +93,20 @@
     },
     {
       "id": "LAT-TIU-SILO-P19-06",
-      "answerIndex": 3,
-      "answerLetter": "D",
-      "explanation": "Modus ponens (P→Q, P ⟹ Q): karena Oki memenuhi menyusun laporan tepat waktu, maka Oki pasti memberi solusi efektif.",
+      "answerIndex": 4,
+      "answerLetter": "E",
+      "explanation": "Modus Tollens (P → Q, ¬Q ⊢ ¬P): akibat (memahami jalur penyelamatan darurat) tidak terjadi pada Baskara, sehingga syarat (mengikuti simulasi evakuasi) juga tidak terpenuhi.",
       "optionExplanations": [
-        "Opsi A (Semua yang memberi solusi efektif adalah arsitek.) tidak cocok dengan pola atau syarat soal.",
-        "Opsi B (Tidak dapat disimpulkan.) tidak cocok dengan pola atau syarat soal.",
-        "Opsi C (Oki tidak memberi solusi efektif.) tidak cocok dengan pola atau syarat soal.",
-        "Opsi D (Oki memberi solusi efektif.) benar — cocok dengan hasil perhitungan/pola pada pembahasan.",
-        "Opsi E (Sebagian arsitek tidak memberi solusi efektif.) tidak cocok dengan pola atau syarat soal."
+        "Opsi A (Semua relawan tidak mengikuti simulasi evakuasi.) tidak sah — tidak dapat diturunkan secara logis dari premis.",
+        "Opsi B (Baskara akan segera memahami jalur penyelamatan darurat.) tidak sah — tidak dapat diturunkan secara logis dari premis.",
+        "Opsi C (Tidak ada simpulan yang berlaku.) tidak sah — tidak dapat diturunkan secara logis dari premis.",
+        "Opsi D (Baskara tetap mengikuti simulasi evakuasi.) tidak sah — tidak dapat diturunkan secara logis dari premis.",
+        "Opsi E (Baskara tidak mengikuti simulasi evakuasi.) benar — sesuai kaidah penalaran logis pada pembahasan."
       ],
-      "tip": "Terapkan kaidah modus ponens, modus tollens, dan silogisme kategoris tanpa menambah asumsi.",
-      "fastTrick": "Pola Modus Ponens (P→Q, P ⇒ Q): Premis 2 memenuhi syarat P → langsung tarik akibat Q. Jawaban cocok: D (\"Oki memberi solusi efektif.\").",
-      "deepExplanation": "Struktur premis:\n- P: seorang arsitek menyusun laporan tepat waktu\n- Q: ia memberi solusi efektif\n- Premis 2: Oki adalah seorang arsitek yang menyusun laporan tepat waktu\n\nKesimpulan sah (D): Oki memberi solusi efektif.",
-      "commonTrap": "Hati-hati sesat pikir (affirming the consequent): dari P→Q dan Q benar tidak otomatis berarti P benar; dari ¬P tidak otomatis ¬Q.",
+      "tip": "Tarik kesimpulan hanya dari premis yang tersedia; jangan menambahkan asumsi di luar soal.",
+      "fastTrick": "Pola **Modus Tollens** (P→Q, ¬Q ⇒ ¬P): akibat dinegasi → negasikan syaratnya. Jawaban cocok: **E** (\"Baskara tidak mengikuti simulasi evakuasi.\").",
+      "deepExplanation": "Struktur premis:\n- P: relawan mengikuti simulasi evakuasi\n- Q: ia memahami jalur penyelamatan darurat\n- Premis 2: Baskara memenuhi ¬Q (tidak memahami jalur penyelamatan darurat)\n\nKontraposisi (¬Q → ¬P) memastikan kesimpulan sah: **Baskara tidak mengikuti simulasi evakuasi.**",
+      "commonTrap": "Jangan tertukar dengan sesat pikir mengingkari sebab (¬P ⇏ ¬Q); Modus Tollens selalu dimulai dari ¬Q.",
       "reviewTier": "curated"
     },
     {
@@ -147,20 +147,20 @@
     },
     {
       "id": "LAT-TIU-SILO-P19-09",
-      "answerIndex": 3,
-      "answerLetter": "D",
-      "explanation": "Modus ponens (P→Q, P ⟹ Q): karena Gita memenuhi menjunjung etika profesi, maka Gita pasti menjaga kepercayaan publik.",
+      "answerIndex": 2,
+      "answerLetter": "C",
+      "explanation": "Silogisme Hipotetis (P → Q, Q → R ⊢ P → R): rantai sebab-akibat dapat langsung dihubungkan dari awal (P) ke akhir (R).",
       "optionExplanations": [
-        "Opsi A (Semua yang menjaga kepercayaan publik adalah pranata komputer.) tidak cocok dengan pola atau syarat soal.",
-        "Opsi B (Sebagian pranata komputer tidak menjaga kepercayaan publik.) tidak cocok dengan pola atau syarat soal.",
-        "Opsi C (Tidak dapat disimpulkan.) tidak cocok dengan pola atau syarat soal.",
-        "Opsi D (Gita menjaga kepercayaan publik.) benar — cocok dengan hasil perhitungan/pola pada pembahasan.",
-        "Opsi E (Gita tidak menjaga kepercayaan publik.) tidak cocok dengan pola atau syarat soal."
+        "Opsi A (Seorang pustakawan memindai kode buku secara tertib belum tentu memudahkan pencarian koleksi bagi warga.) tidak sah — tidak dapat diturunkan secara logis dari premis.",
+        "Opsi B (Jika seorang pustakawan memudahkan pencarian koleksi bagi warga, maka ia memindai kode buku secara tertib.) tidak sah — tidak dapat diturunkan secara logis dari premis.",
+        "Opsi C (Jika seorang pustakawan memindai kode buku secara tertib, maka ia memudahkan pencarian koleksi bagi warga.) benar — sesuai kaidah penalaran logis pada pembahasan.",
+        "Opsi D (Jika seorang pustakawan tidak memindai kode buku secara tertib, maka ia tidak memudahkan pencarian koleksi bagi warga.) tidak sah — tidak dapat diturunkan secara logis dari premis.",
+        "Opsi E (Semua pustakawan pasti memudahkan pencarian koleksi bagi warga.) tidak sah — tidak dapat diturunkan secara logis dari premis."
       ],
-      "tip": "Terapkan kaidah modus ponens, modus tollens, dan silogisme kategoris tanpa menambah asumsi.",
-      "fastTrick": "Pola Modus Ponens (P→Q, P ⇒ Q): Premis 2 memenuhi syarat P → langsung tarik akibat Q. Jawaban cocok: D (\"Gita menjaga kepercayaan publik.\").",
-      "deepExplanation": "Struktur premis:\n- P: seorang pranata komputer menjunjung etika profesi\n- Q: ia menjaga kepercayaan publik\n- Premis 2: Gita adalah seorang pranata komputer yang menjunjung etika profesi\n\nKesimpulan sah (D): Gita menjaga kepercayaan publik.",
-      "commonTrap": "Hati-hati sesat pikir (affirming the consequent): dari P→Q dan Q benar tidak otomatis berarti P benar; dari ¬P tidak otomatis ¬Q.",
+      "tip": "Tarik kesimpulan hanya dari premis yang tersedia; jangan menambahkan asumsi di luar soal.",
+      "fastTrick": "Pola **Hipotetis** (P→Q, Q→R ⇒ P→R): coret penghubung Q di tengah. Jawaban cocok: **C** (\"Jika seorang pustakawan memindai kode buku secara tertib, maka ia memudahkan pencarian koleksi bagi warga.\").",
+      "deepExplanation": "Rantai logika:\n- P: memindai kode buku secara tertib\n- Q (penghubung): memperbarui data sirkulasi katalog\n- R: memudahkan pencarian koleksi bagi warga\n\nKesimpulan berantai yang sah: **Jika seorang pustakawan memindai kode buku secara tertib, maka ia memudahkan pencarian koleksi bagi warga.**",
+      "commonTrap": "Arah implikasi tidak boleh dibalik menjadi R → P atau langsung dijadikan ¬P → ¬R.",
       "reviewTier": "curated"
     },
     {

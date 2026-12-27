@@ -41,18 +41,18 @@
       "id": "LAT-TIU-EOHT-P35-03",
       "answerIndex": 3,
       "answerLetter": "D",
-      "explanation": "(878×58)÷100 = 509.24 ≈ 509.",
+      "explanation": "Bulatkan 5.373 ≈ 5.400 dan 47 ≈ 50 sehingga 5.400 ÷ 50 ≈ 108,0. Nilai eksak = 114,32, paling dekat ke 114.",
       "optionExplanations": [
-        "Opsi A kurang tepat dibandingkan opsi D.",
-        "Opsi B kurang tepat dibandingkan opsi D.",
-        "Opsi C kurang tepat dibandingkan opsi D.",
-        "Opsi D tepat: sesuai prinsip Estimasi Hasil Operasi Hitung dan penalaran soal.",
-        "Opsi E kurang tepat dibandingkan opsi D."
+        "Opsi A (99) keliru — lebih jauh dari nilai eksak dibandingkan 114.",
+        "Opsi B (84) keliru — lebih jauh dari nilai eksak dibandingkan 114.",
+        "Opsi C (144) keliru — lebih jauh dari nilai eksak dibandingkan 114.",
+        "Opsi D (114) paling dekat dengan hasil perhitungan eksak.",
+        "Opsi E (129) keliru — lebih jauh dari nilai eksak dibandingkan 114."
       ],
-      "tip": "Bulatkan faktor ke puluhan terdekat lalu koreksi arah pembulatan.",
-      "fastTrick": "Bulatkan dulu: 878≈900, 58≈60 → (900×60) ÷ 100 = 540. Pilih opsi paling dekat (nilai eksak 509,24, kunci D).",
-      "deepExplanation": "Langkah estimasi cepat:\n1. Bulatkan 878 → 900, 58 → 60.\n2. Hitung (900 × 60) ÷ 100 = 54.000 ÷ 100 = 540.\nPengecekan eksak: (878 × 58) ÷ 100 = 50.924 ÷ 100 = 509,24.",
-      "commonTrap": "Menghitung 878 × 58 = 50.924 secara manual penuh — di soal estimasi, pembulatan cepat menghemat ±30 detik.",
+      "tip": "Bulatkan faktor ke kelipatan puluhan/ratusan mudah terlebih dahulu untuk mengunci opsi tanpa menghitung penuh.",
+      "fastTrick": "Bulatkan pembilang & penyebut: 5.400 ÷ 50 ≈ 108,0 (eksak 114,32). Kunci **D** (114).",
+      "deepExplanation": "1. 5.373 ≈ 5.400, 47 ≈ 50.\n2. Estimasi: 5.400 ÷ 50 ≈ 108,0.\n3. Eksak: 5.373 ÷ 47 = 114,32 → **114**.",
+      "commonTrap": "Membulatkan pembilang ke atas dan penyebut ke bawah terlalu ekstrem tanpa mengecek arah galat.",
       "reviewTier": "curated"
     },
     {

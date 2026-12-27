@@ -1,8 +1,8 @@
 {
-  "packageId": "LAT-TWK-bela-negara-P01",
+  "packageId": "LAT-TWK-BEL-P01",
   "subtest": "TWK",
   "materi": "Bela Negara",
-  "difficulty": "Mudah",
+  "difficulty": "Campuran",
   "questions": [
     {
       "id": "LAT-TWK-BEL-P01-01",
@@ -10,148 +10,148 @@
       "materi": "Bela Negara",
       "topic": "keamanan siber aparatur",
       "difficulty": "Mudah",
-      "question": "Dalam sebuah penugasan di lembaga riset pemerintah (401), Sinta mendapati kondisi ketika masuk email mencurigakan yang meminta kata sandi akun dinas secara mendesak. Tindakan yang paling selaras dengan nilai Bela Negara adalah …",
+      "question": "Saat memeriksa kotak masuk akun dinas, seorang analis menerima pesan mendesak yang mengatasnamakan pejabat pusat dan meminta kode OTP masuk ke portal kepegawaian. Langkah paling mencerminkan kewaspadaan bela negara di ruang siber adalah …",
       "options": [
-        "Membuka tautan untuk melihat isinya.",
-        "Tidak mengeklik tautan, memverifikasi ke unit ti resmi, dan melaporkan upaya phishing tersebut.",
-        "Menghapus pesan tanpa peringatan ke tim.",
-        "Meneruskan tautan ke grup pegawai.",
-        "Memasukkan sandi lama untuk menguji."
+        "Menghubungi pejabat tersebut melalui jalur resmi untuk konfirmasi dan melaporkan pesan ke tim keamanan TI.",
+        "Memberikan kode OTP setelah pengirim menyebutkan nama instansi dengan benar.",
+        "Mengabaikan pesan lalu menutup laptop tanpa memberi tahu rekan satu tim.",
+        "Mengunggah tangkapan layar pesan tersebut ke media sosial pribadi untuk meminta pendapat warganet.",
+        "Membalas pesan dengan menanyakan alasan permintaan kode OTP."
       ]
     },
     {
       "id": "LAT-TWK-BEL-P01-02",
       "subtest": "TWK",
       "materi": "Bela Negara",
-      "topic": "perlindungan data pribadi",
+      "topic": "cinta produk dalam negeri",
       "difficulty": "Mudah",
-      "question": "Dalam sebuah penugasan di badan layanan umum daerah (402), Dewi mendapati kondisi ketika pihak eksternal tak berwenang meminta salinan data kependudukan untuk promosi. Tindakan yang paling selaras dengan nilai Bela Negara adalah …",
+      "question": "Panitia pengadaan seragam kerja kantor daerah menemukan dua penawaran setara mutu: kain tenun dari perajin lokal seharga sedikit lebih tinggi dalam pagu anggaran, dan kain impor lebih murah. Sikap paling selaras dengan bela negara adalah …",
       "options": [
-        "Mengunggah daftar data ke tautan publik.",
-        "Mengirim sebagian data tanpa izin resmi.",
-        "Menyerahkan data dengan syarat imbalan.",
-        "Meminta rekan lain yang mengirimkannya.",
-        "Menolak tegas permintaan demi melindungi hak privasi warga dan kedaulatan informasi negara."
+        "Memilih kain impor sepenuhnya agar sisa anggaran tahunan lebih besar.",
+        "Memilih kain tenun perajin lokal selama memenuhi spesifikasi teknis dan batas pagu anggaran.",
+        "Membagi pengadaan dengan menaikkan harga satuan di luar dokumen penawaran.",
+        "Menunda pengadaan sampai perajin lokal menurunkan harga jauh di bawah biaya produksi.",
+        "Memilih penyedia impor lalu menyematkan label produk daerah."
       ]
     },
     {
       "id": "LAT-TWK-BEL-P01-03",
       "subtest": "TWK",
       "materi": "Bela Negara",
-      "topic": "kesiapsiagaan bencana",
+      "topic": "mitigasi bencana",
       "difficulty": "Mudah",
-      "question": "Dalam sebuah penugasan di dinas pemberdayaan masyarakat (403), Bima mendapati kondisi ketika prakiraan cuaca menunjukkan potensi banjir yang dapat mengganggu ruang arsip layanan. Tindakan yang paling selaras dengan nilai Bela Negara adalah …",
+      "question": "Warga di sekitar kantor kecamatan melaporkan retakan baru pada talud sungai saat hujan deras berlangsung. Sebagai petugas layanan yang sedang piket, tindakan paling mencerminkan kesiapsiagaan bela negara adalah …",
       "options": [
-        "Segera melakukan mitigasi dini, mengamankan dokumen penting, dan menyiapkan skema darurat.",
-        "Menunggu air masuk baru bertindak.",
-        "Mengabaikan peringatan dini resmi.",
-        "Meliburkan seluruh layanan tanpa rencana cadangan.",
-        "Menunda pemeriksaan saluran air."
+        "Menunggu hujan reda sepenuhnya keesokan hari baru memeriksa laporan tersebut.",
+        "Menyuruh warga memperbaiki talud sendiri dengan karung pasir tanpa koordinasi.",
+        "Segera berkoordinasi dengan BPBD, memasang peringatan sementara, dan membantu mengimbau warga sekitar menjauh dari bibir sungai.",
+        "Menutup kantor kecamatan lebih awal dan langsung pulang agar tidak terkena banjir.",
+        "Merekam retakan tersebut untuk dijadikan konten pribadi tanpa melapor."
       ]
     },
     {
       "id": "LAT-TWK-BEL-P01-04",
       "subtest": "TWK",
       "materi": "Bela Negara",
-      "topic": "pengabdian sesuai profesi",
-      "difficulty": "Mudah",
-      "question": "Dalam sebuah penugasan di pusat data daerah (404), Intan mendapati kondisi ketika keterbatasan jaringan sempat menghambat pelayanan warga di wilayah tugas terpencil. Tindakan yang paling selaras dengan nilai Bela Negara adalah …",
+      "topic": "kedaulatan perbatasan",
+      "difficulty": "Sedang",
+      "question": "Sebuah unit kesehatan di pulau terluar kekurangan stok obat dasar karena cuaca buruk menunda kapal logistik. Salah satu petugas mengusulkan memakai obat sumbangan tanpa izin edar resmi. Sikap paling tepat sesuai nilai bela negara adalah …",
       "options": [
-        "Mengabaikan keluhan warga.",
-        "Meminta pindah sebelum tugas selesai.",
-        "Menunggu fasilitas lengkap baru bekerja maksimal.",
-        "Tetap menjalankan layanan secara kreatif dan sigap dengan alternatif prosedur resmi.",
-        "Mengurangi jam operasional sepihak."
+        "Menerima semua obat tanpa izin edar selama kemasannya masih utuh.",
+        "Menutup layanan kesehatan sepenuhnya hingga kapal logistik tiba dua minggu lagi.",
+        "Menggunakan obat tersebut secara diam-diam khusus untuk pasien yang bersedia.",
+        "Melapor ke dinas kesehatan untuk aktivasi pengiriman darurat serta tetap memprioritaskan stok obat resmi yang tersisa bagi kasus gawat.",
+        "Meminta pasien membeli obat sendiri ke negara tetangga tanpa rujukan."
       ]
     },
     {
       "id": "LAT-TWK-BEL-P01-05",
       "subtest": "TWK",
       "materi": "Bela Negara",
-      "topic": "menangkal disinformasi digital",
+      "topic": "literasi digital & anti-hoaks",
       "difficulty": "Mudah",
-      "question": "Dalam sebuah penugasan di otoritas pelabuhan (405), Putri mendapati kondisi ketika beredar kabar bohong yang memicu keresahan terkait kebijakan layanan di wilayah kerja Anda. Tindakan yang paling selaras dengan nilai Bela Negara adalah …",
+      "question": "Menjelang penyaluran bantuan pangan daerah, beredar pesan berantai palsu di grup warga yang menyebut pembagian dibatalkan sehingga memicu keributan di halaman kelurahan. Tindakan bela negara paling efektif yang dilakukan pegawai kelurahan adalah …",
       "options": [
-        "Menghapus komentar warga tanpa penjelasan.",
-        "Memverifikasi fakta resmi dan segera merilis klarifikasi yang akurat serta menenangkan.",
-        "Membiarkan isu berkembang tanpa respons.",
-        "Membalas secara emosional.",
-        "Ikut meneruskan pesan untuk menanyakan kebenaran."
+        "Menghapus grup percakapan warga agar pesan palsu tidak dibahas lagi.",
+        "Membiarkan warga datang lalu meminta mereka pulang jika jadwal belum pasti.",
+        "Ikut meneruskan pesan tersebut ke grup instansi lain sambil memberi tanda tanya.",
+        "Menyalahkan warga yang mudah percaya tanpa memberi informasi jadwal resmi.",
+        "Merilis klarifikasi singkat berisi jadwal dan syarat resmi melalui kanal kelurahan, papan pengumuman, dan ketua RT."
       ]
     },
     {
       "id": "LAT-TWK-BEL-P01-06",
       "subtest": "TWK",
       "materi": "Bela Negara",
-      "topic": "keamanan siber aparatur",
-      "difficulty": "Mudah",
-      "question": "Dalam sebuah penugasan di pusat informasi publik (406), Zahra mendapati kondisi ketika masuk email mencurigakan yang meminta kata sandi akun dinas secara mendesak. Tindakan yang paling selaras dengan nilai Bela Negara adalah …",
+      "topic": "ketahanan pangan lokal",
+      "difficulty": "Sedang",
+      "question": "Harga beras melonjak di musim kemarau panjang. Seorang penyuluh pertanian di kabupaten diminta mendampingi kelompok tani yang terbiasa hanya menanam satu komoditas. Bentuk kontribusi bela negara paling berkelanjutan adalah …",
       "options": [
-        "Membuka tautan untuk melihat isinya.",
-        "Menghapus pesan tanpa peringatan ke tim.",
-        "Meneruskan tautan ke grup pegawai.",
-        "Tidak mengeklik tautan, memverifikasi ke unit ti resmi, dan melaporkan upaya phishing tersebut.",
-        "Memasukkan sandi lama untuk menguji."
+        "Mendorong diversifikasi pangan lokal tahan kering seperti sorgum dan ubi beserta pendampingan pemasaran.",
+        "Menyarankan petani menjual lahannya dan beralih mencari kerja ke kota besar.",
+        "Menunggu bantuan beras impor dari pemerintah pusat tanpa program pendampingan.",
+        "Melarang warga mengonsumsi beras secara mendadak melalui surat imbauan kecamatan.",
+        "Membagikan benih seragam tanpa memeriksa kecocokan kondisi tanah setempat."
       ]
     },
     {
       "id": "LAT-TWK-BEL-P01-07",
       "subtest": "TWK",
       "materi": "Bela Negara",
-      "topic": "perlindungan data pribadi",
+      "topic": "pelestarian lingkungan",
       "difficulty": "Mudah",
-      "question": "Dalam sebuah penugasan di kementerian teknis (407), Dimas mendapati kondisi ketika pihak eksternal tak berwenang meminta salinan data kependudukan untuk promosi. Tindakan yang paling selaras dengan nilai Bela Negara adalah …",
+      "question": "Saat kerja bakti membersihkan drainase kota, ditemukan limbah oli bekas dari bengkel sekitar yang dibuang langsung ke saluran air. Tindakan paling mencerminkan bela negara dan cinta tanah air adalah …",
       "options": [
-        "Menolak tegas permintaan demi melindungi hak privasi warga dan kedaulatan informasi negara.",
-        "Mengunggah daftar data ke tautan publik.",
-        "Meminta rekan lain yang mengirimkannya.",
-        "Menyerahkan data dengan syarat imbalan.",
-        "Mengirim sebagian data tanpa izin resmi."
+        "Menutup saluran air tersebut dengan semen agar bau oli tidak tercium.",
+        "Mendokumentasikan temuan, melaporkan ke dinas lingkungan hidup, dan mengedukasi pemilik bengkel tentang pengelolaan limbah B3.",
+        "Membiarkannya karena bukan tugas pokok saat kegiatan kerja bakti.",
+        "Menyebarkan identitas pemilik bengkel untuk memicu boikot di dunia maya.",
+        "Mengalihkan aliran saluran limbah ke kebun warga di hilir."
       ]
     },
     {
       "id": "LAT-TWK-BEL-P01-08",
       "subtest": "TWK",
       "materi": "Bela Negara",
-      "topic": "kesiapsiagaan bencana",
+      "topic": "disiplin hukum & lantas",
       "difficulty": "Mudah",
-      "question": "Dalam sebuah penugasan di dinas kesehatan (408), Gita mendapati kondisi ketika prakiraan cuaca menunjukkan potensi banjir yang dapat mengganggu ruang arsip layanan. Tindakan yang paling selaras dengan nilai Bela Negara adalah …",
+      "question": "Sebuah mobil dinas mengantar dokumen penting menuju kantor provinsi dan sopir berinisiatif menerobos lampu merah karena jalanan tampak lengang. Sikap penumpang ASN yang sesuai kesadaran berbangsa dan bernegara adalah …",
       "options": [
-        "Menunggu air masuk baru bertindak.",
-        "Menunda pemeriksaan saluran air.",
-        "Meliburkan seluruh layanan tanpa rencana cadangan.",
-        "Segera melakukan mitigasi dini, mengamankan dokumen penting, dan menyiapkan skema darurat.",
-        "Mengabaikan peringatan dini resmi."
+        "Membiarkan saja selama tidak ada petugas kepolisian di persimpangan.",
+        "Mendukung sopir agar dokumen tiba lebih cepat dari jadwal rapat.",
+        "Mengingatkan sopir untuk tetap mematuhi rambu lalu lintas karena keselamatan publik dan keteladanan aparatur jauh lebih utama.",
+        "Meminta sopir menyalakan sirene darurat buatan sendiri di luar kewenangan.",
+        "Turun di persimpangan dan melaporkan sopir ke media massa."
       ]
     },
     {
       "id": "LAT-TWK-BEL-P01-09",
       "subtest": "TWK",
       "materi": "Bela Negara",
-      "topic": "pengabdian sesuai profesi",
-      "difficulty": "Mudah",
-      "question": "Dalam sebuah penugasan di dinas kependudukan dan pencatatan sipil (409), Nadia mendapati kondisi ketika keterbatasan jaringan sempat menghambat pelayanan warga di wilayah tugas terpencil. Tindakan yang paling selaras dengan nilai Bela Negara adalah …",
+      "topic": "perlindungan data pribadi",
+      "difficulty": "Sedang",
+      "question": "Seorang mahasiswa meminta daftar lengkap nama, NIK, dan alamat penerima beasiswa daerah untuk bahan tugas akhir tanpa surat izin resmi. Sikap pegawai dinas pendidikan yang tepat sesuai bela negara adalah …",
       "options": [
-        "Mengurangi jam operasional sepihak.",
-        "Tetap menjalankan layanan secara kreatif dan sigap dengan alternatif prosedur resmi.",
-        "Meminta pindah sebelum tugas selesai.",
-        "Mengabaikan keluhan warga.",
-        "Menunggu fasilitas lengkap baru bekerja maksimal."
+        "Memberikan seluruh file Excel dengan syarat mahasiswa tidak menyebarkannya.",
+        "Mengirimkan hanya nama dan nomor telepon tanpa persetujuan pemilik data.",
+        "Menolak dengan kasar dan memutus komunikasi dengan pihak kampus.",
+        "Menolak pemberian data pribadi secara sopan dan mengarahkan mahasiswa memakai data agregat tanpa identitas melalui prosedur resmi.",
+        "Menyuruh mahasiswa memotret layar komputer daftar penerima secara diam-diam."
       ]
     },
     {
       "id": "LAT-TWK-BEL-P01-10",
       "subtest": "TWK",
       "materi": "Bela Negara",
-      "topic": "menangkal disinformasi digital",
+      "topic": "kebersamaan & kerukunan",
       "difficulty": "Mudah",
-      "question": "Dalam sebuah penugasan di dinas perhubungan (410), Wulan mendapati kondisi ketika beredar kabar bohong yang memicu keresahan terkait kebijakan layanan di wilayah kerja Anda. Tindakan yang paling selaras dengan nilai Bela Negara adalah …",
+      "question": "Pembangunan jalan setapak di desa terhambat akibat kesalahpahaman dua kelompok warga mengenai batas tanah wakaf. Sebagai pendamping desa, sikap bela negara paling konstruktif adalah …",
       "options": [
-        "Menghapus komentar warga tanpa penjelasan.",
-        "Ikut meneruskan pesan untuk menanyakan kebenaran.",
-        "Membalas secara emosional.",
-        "Membiarkan isu berkembang tanpa respons.",
-        "Memverifikasi fakta resmi dan segera merilis klarifikasi yang akurat serta menenangkan."
+        "Memilih sisi kelompok yang jumlah warganya lebih banyak agar cepat selesai.",
+        "Menghapus program jalan setapak dari daftar anggaran desa tahun depan.",
+        "Mengajukan laporan ke kepolisian tanpa upaya dialog terlebih dahulu.",
+        "Menyerahkan keputusan batas tanah sepenuhnya kepada pihak yang paling vokal.",
+        "Memfasilitasi musyawarah terbuka bersama tokoh masyarakat dan pencocokan dokumen batas tanah resmi."
       ]
     }
   ]

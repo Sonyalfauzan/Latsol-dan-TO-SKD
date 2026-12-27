@@ -23,15 +23,15 @@
       "id": "LAT-TIU-SILO-P20-02",
       "subtest": "TIU",
       "materi": "Silogisme",
-      "topic": "Kemampuan Verbal — Silogisme",
+      "topic": "Silogisme — Kontraposisi",
       "difficulty": "HOTS",
-      "question": "Premis 1: Jika seorang akuntan bekerja akuntabel, maka ia mendapat apresiasi pimpinan. Premis 2: Sari adalah seorang akuntan yang bekerja akuntabel. Simpulan yang sah adalah …",
+      "question": "Pernyataan: Jika seorang penyuluh memakai bahasa daerah yang santun, maka ia membangun kedekatan dengan tokoh warga. Pernyataan lain yang ekuivalen (setara logika) dengannya adalah …",
       "options": [
-        "Sebagian akuntan tidak mendapat apresiasi pimpinan.",
-        "Semua yang mendapat apresiasi pimpinan adalah akuntan.",
-        "Sari tidak mendapat apresiasi pimpinan.",
-        "Tidak dapat disimpulkan.",
-        "Sari mendapat apresiasi pimpinan."
+        "Seorang penyuluh memakai bahasa daerah yang santun dan tidak membangun kedekatan dengan tokoh warga.",
+        "Jika seorang penyuluh membangun kedekatan dengan tokoh warga, maka ia memakai bahasa daerah yang santun.",
+        "Jika seorang penyuluh tidak membangun kedekatan dengan tokoh warga, maka ia tidak memakai bahasa daerah yang santun.",
+        "Jika seorang penyuluh tidak memakai bahasa daerah yang santun, maka ia tidak membangun kedekatan dengan tokoh warga.",
+        "Seorang penyuluh tidak mungkin membangun kedekatan dengan tokoh warga."
       ]
     },
     {
@@ -68,15 +68,15 @@
       "id": "LAT-TIU-SILO-P20-05",
       "subtest": "TIU",
       "materi": "Silogisme",
-      "topic": "Kemampuan Verbal — Silogisme",
+      "topic": "Silogisme — Negasi Implikasi",
       "difficulty": "HOTS",
-      "question": "Premis 1: Jika seorang kurator menguasai literasi data, maka ia memenuhi standar kinerja. Premis 2: Wulan adalah seorang kurator yang menguasai literasi data. Simpulan yang sah adalah …",
+      "question": "Tentukan ingkaran (negasi) yang sah dari pernyataan: \"Jika seorang humas merilis klarifikasi resmi segera, maka ia meredam kabar simpang siur.\"",
       "options": [
-        "Wulan tidak memenuhi standar kinerja.",
-        "Semua yang memenuhi standar kinerja adalah kurator.",
-        "Wulan memenuhi standar kinerja.",
-        "Sebagian kurator tidak memenuhi standar kinerja.",
-        "Tidak dapat disimpulkan."
+        "Jika seorang humas merilis klarifikasi resmi segera, maka ia tidak meredam kabar simpang siur.",
+        "Seorang humas tidak merilis klarifikasi resmi segera dan ia meredam kabar simpang siur.",
+        "Seorang humas tidak merilis klarifikasi resmi segera, tetapi ia tidak meredam kabar simpang siur.",
+        "Seorang humas merilis klarifikasi resmi segera, tetapi ia tidak meredam kabar simpang siur.",
+        "Jika seorang humas tidak merilis klarifikasi resmi segera, maka ia tidak meredam kabar simpang siur."
       ]
     },
     {
@@ -113,15 +113,15 @@
       "id": "LAT-TIU-SILO-P20-08",
       "subtest": "TIU",
       "materi": "Silogisme",
-      "topic": "Kemampuan Verbal — Silogisme",
+      "topic": "Silogisme — Kategorik Barbara",
       "difficulty": "HOTS",
-      "question": "Premis 1: Jika seorang engineer memahami SOP resmi, maka ia memberi solusi efektif. Premis 2: Mahesa adalah seorang engineer yang memahami SOP resmi. Simpulan yang sah adalah …",
+      "question": "Premis 1: Semua penjaga mercusuar adalah petugas navigasi pesisir. Premis 2: Semua petugas navigasi pesisir adalah pengawas keselamatan pelayaran. Simpulan yang sah adalah …",
       "options": [
-        "Semua yang memberi solusi efektif adalah engineer.",
-        "Mahesa tidak memberi solusi efektif.",
-        "Tidak dapat disimpulkan.",
-        "Sebagian engineer tidak memberi solusi efektif.",
-        "Mahesa memberi solusi efektif."
+        "Tidak ada penjaga mercusuar yang merupakan pengawas keselamatan pelayaran.",
+        "Sebagian penjaga mercusuar bukan pengawas keselamatan pelayaran.",
+        "Semua pengawas keselamatan pelayaran adalah penjaga mercusuar.",
+        "Semua penjaga mercusuar adalah pengawas keselamatan pelayaran.",
+        "Semua pengawas keselamatan pelayaran bukan petugas navigasi pesisir."
       ]
     },
     {

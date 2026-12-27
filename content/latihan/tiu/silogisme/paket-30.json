@@ -9,150 +9,150 @@
       "id": "LAT-TIU-SILO-P30-01",
       "subtest": "TIU",
       "materi": "Silogisme",
-      "topic": "Kemampuan Verbal — Silogisme",
+      "topic": "Silogisme — Hipotetis",
       "difficulty": "Menengah",
-      "question": "[LAT-TIU-SILO-P30-01] Premis 1: Semua anggota Kantor Kecamatan wajib menyusun laporan bulanan. Premis 2: Bima adalah anggota Kantor Kecamatan. Simpulan yang sah adalah …",
+      "question": "Premis 1: Jika seorang petani menerapkan pola tanam bergilir, maka ia menjaga kesuburan tanah sawah. Premis 2: Jika ia menjaga kesuburan tanah sawah, maka ia mempertahankan mutu hasil panen. Simpulan yang sah adalah …",
       "options": [
-        "Bima wajib menyusun laporan bulanan",
-        "Tidak dapat disimpulkan",
-        "Bima tidak perlu membuat laporan jika sibuk",
-        "Semua penyusun laporan pasti bernama Bima",
-        "Sebagian anggota Kantor Kecamatan tidak wajib melapor"
+        "Seorang petani menerapkan pola tanam bergilir belum tentu mempertahankan mutu hasil panen.",
+        "Semua petani pasti mempertahankan mutu hasil panen.",
+        "Jika seorang petani menerapkan pola tanam bergilir, maka ia mempertahankan mutu hasil panen.",
+        "Jika seorang petani tidak menerapkan pola tanam bergilir, maka ia tidak mempertahankan mutu hasil panen.",
+        "Jika seorang petani mempertahankan mutu hasil panen, maka ia menerapkan pola tanam bergilir."
       ]
     },
     {
       "id": "LAT-TIU-SILO-P30-02",
       "subtest": "TIU",
       "materi": "Silogisme",
-      "topic": "Kemampuan Verbal — Silogisme",
+      "topic": "Silogisme — Kontraposisi",
       "difficulty": "Menengah",
-      "question": "[LAT-TIU-SILO-P30-02] Premis 1: Semua anggota Unit Arsip Digital wajib menyusun laporan bulanan. Premis 2: Sari adalah anggota Unit Arsip Digital. Simpulan yang sah adalah …",
+      "question": "Pernyataan: Jika seorang operator mengaktifkan autentikasi ganda, maka ia memperkuat keamanan akun kerja. Pernyataan lain yang ekuivalen (setara logika) dengannya adalah …",
       "options": [
-        "Tidak dapat disimpulkan",
-        "Sari wajib menyusun laporan bulanan",
-        "Sebagian anggota Unit Arsip Digital tidak wajib melapor",
-        "Sari tidak perlu membuat laporan jika sibuk",
-        "Semua penyusun laporan pasti bernama Sari"
+        "Jika seorang operator memperkuat keamanan akun kerja, maka ia mengaktifkan autentikasi ganda.",
+        "Jika seorang operator tidak mengaktifkan autentikasi ganda, maka ia tidak memperkuat keamanan akun kerja.",
+        "Seorang operator mengaktifkan autentikasi ganda dan tidak memperkuat keamanan akun kerja.",
+        "Seorang operator tidak mungkin memperkuat keamanan akun kerja.",
+        "Jika seorang operator tidak memperkuat keamanan akun kerja, maka ia tidak mengaktifkan autentikasi ganda."
       ]
     },
     {
       "id": "LAT-TIU-SILO-P30-03",
       "subtest": "TIU",
       "materi": "Silogisme",
-      "topic": "Kemampuan Verbal — Silogisme",
+      "topic": "Silogisme — Negasi Implikasi",
       "difficulty": "Menengah",
-      "question": "[LAT-TIU-SILO-P30-03] Premis 1: Semua anggota Balai Kesehatan wajib menyusun laporan bulanan. Premis 2: Fajar adalah anggota Balai Kesehatan. Simpulan yang sah adalah …",
+      "question": "Tentukan ingkaran (negasi) yang sah dari pernyataan: \"Jika seorang perancang kota menyediakan jalur hijau memadai, maka ia menyerap limpasan air hujan.\"",
       "options": [
-        "Sebagian anggota Balai Kesehatan tidak wajib melapor",
-        "Semua penyusun laporan pasti bernama Fajar",
-        "Tidak dapat disimpulkan",
-        "Fajar wajib menyusun laporan bulanan",
-        "Fajar tidak perlu membuat laporan jika sibuk"
+        "Jika seorang perancang kota menyediakan jalur hijau memadai, maka ia tidak menyerap limpasan air hujan.",
+        "Seorang perancang kota tidak menyediakan jalur hijau memadai, tetapi ia tidak menyerap limpasan air hujan.",
+        "Seorang perancang kota menyediakan jalur hijau memadai, tetapi ia tidak menyerap limpasan air hujan.",
+        "Jika seorang perancang kota tidak menyediakan jalur hijau memadai, maka ia tidak menyerap limpasan air hujan.",
+        "Seorang perancang kota tidak menyediakan jalur hijau memadai dan ia menyerap limpasan air hujan."
       ]
     },
     {
       "id": "LAT-TIU-SILO-P30-04",
       "subtest": "TIU",
       "materi": "Silogisme",
-      "topic": "Kemampuan Verbal — Silogisme",
+      "topic": "Silogisme — Kategorik Barbara",
       "difficulty": "Menengah",
-      "question": "[LAT-TIU-SILO-P30-04] Premis 1: Semua anggota Subbagian Keuangan wajib menyusun laporan bulanan. Premis 2: Nadia adalah anggota Subbagian Keuangan. Simpulan yang sah adalah …",
+      "question": "Premis 1: Semua operator alat berat adalah pemegang izin operasi resmi. Premis 2: Semua pemegang izin operasi resmi adalah pekerja konstruksi tersertifikasi. Simpulan yang sah adalah …",
       "options": [
-        "Tidak dapat disimpulkan",
-        "Semua penyusun laporan pasti bernama Nadia",
-        "Nadia wajib menyusun laporan bulanan",
-        "Sebagian anggota Subbagian Keuangan tidak wajib melapor",
-        "Nadia tidak perlu membuat laporan jika sibuk"
+        "Semua operator alat berat adalah pekerja konstruksi tersertifikasi.",
+        "Semua pekerja konstruksi tersertifikasi adalah operator alat berat.",
+        "Sebagian operator alat berat bukan pekerja konstruksi tersertifikasi.",
+        "Tidak ada operator alat berat yang merupakan pekerja konstruksi tersertifikasi.",
+        "Semua pekerja konstruksi tersertifikasi bukan pemegang izin operasi resmi."
       ]
     },
     {
       "id": "LAT-TIU-SILO-P30-05",
       "subtest": "TIU",
       "materi": "Silogisme",
-      "topic": "Kemampuan Verbal — Silogisme",
+      "topic": "Silogisme — Kategorik Celarent",
       "difficulty": "Menengah",
-      "question": "[LAT-TIU-SILO-P30-05] Premis 1: Semua anggota Dinas Perhubungan wajib menyusun laporan bulanan. Premis 2: Tegar adalah anggota Dinas Perhubungan. Simpulan yang sah adalah …",
+      "question": "Premis 1: Semua penguji kendaraan adalah pemeriksa kelayakan jalan. Premis 2: Tidak ada pemeriksa kelayakan jalan yang merupakan penjaga keselamatan angkutan umum. Simpulan yang sah adalah …",
       "options": [
-        "Tegar wajib menyusun laporan bulanan",
-        "Sebagian anggota Dinas Perhubungan tidak wajib melapor",
-        "Tidak dapat disimpulkan",
-        "Semua penyusun laporan pasti bernama Tegar",
-        "Tegar tidak perlu membuat laporan jika sibuk"
+        "Semua penjaga keselamatan angkutan umum adalah penguji kendaraan.",
+        "Sebagian pemeriksa kelayakan jalan adalah penjaga keselamatan angkutan umum.",
+        "Tidak ada penguji kendaraan yang merupakan penjaga keselamatan angkutan umum.",
+        "Sebagian penguji kendaraan adalah penjaga keselamatan angkutan umum.",
+        "Semua penguji kendaraan adalah penjaga keselamatan angkutan umum."
       ]
     },
     {
       "id": "LAT-TIU-SILO-P30-06",
       "subtest": "TIU",
       "materi": "Silogisme",
-      "topic": "Kemampuan Verbal — Silogisme",
+      "topic": "Silogisme — Kategorik Darii",
       "difficulty": "Menengah",
-      "question": "[LAT-TIU-SILO-P30-06] Premis 1: Semua anggota Pusat Data Daerah wajib menyusun laporan bulanan. Premis 2: Wulan adalah anggota Pusat Data Daerah. Simpulan yang sah adalah …",
+      "question": "Premis 1: Semua ahli tata air adalah perancang saluran drainase. Premis 2: Sebagian warga yang hadir adalah ahli tata air. Simpulan yang sah adalah …",
       "options": [
-        "Tidak dapat disimpulkan",
-        "Semua penyusun laporan pasti bernama Wulan",
-        "Wulan tidak perlu membuat laporan jika sibuk",
-        "Wulan wajib menyusun laporan bulanan",
-        "Sebagian anggota Pusat Data Daerah tidak wajib melapor"
+        "Tidak ada warga yang hadir yang merupakan perancang saluran drainase.",
+        "Semua perancang saluran drainase adalah warga yang hadir.",
+        "Sebagian warga yang hadir pasti bukan perancang saluran drainase.",
+        "Sebagian warga yang hadir adalah perancang saluran drainase.",
+        "Semua warga yang hadir adalah perancang saluran drainase."
       ]
     },
     {
       "id": "LAT-TIU-SILO-P30-07",
       "subtest": "TIU",
       "materi": "Silogisme",
-      "topic": "Kemampuan Verbal — Silogisme",
+      "topic": "Silogisme — Disjungtif",
       "difficulty": "Menengah",
-      "question": "[LAT-TIU-SILO-P30-07] Premis 1: Semua anggota Kantor Pertanahan wajib menyusun laporan bulanan. Premis 2: Arif adalah anggota Kantor Pertanahan. Simpulan yang sah adalah …",
+      "question": "Premis 1: Setiap pekan, warga Fitri harus ikut kerja bakti pagi atau membantu penanaman pohon sore. Premis 2: Pekan ini Fitri tidak ikut kerja bakti pagi. Simpulan yang sah adalah …",
       "options": [
-        "Sebagian anggota Kantor Pertanahan tidak wajib melapor",
-        "Arif wajib menyusun laporan bulanan",
-        "Arif tidak perlu membuat laporan jika sibuk",
-        "Semua penyusun laporan pasti bernama Arif",
-        "Tidak dapat disimpulkan"
+        "Pekan ini Fitri ikut kerja bakti pagi sekaligus membantu penanaman pohon sore.",
+        "Tidak ada tugas yang harus dikerjakan Fitri.",
+        "Pekan ini Fitri membantu penanaman pohon sore.",
+        "Pekan ini Fitri tidak membantu penanaman pohon sore.",
+        "Tidak dapat disimpulkan."
       ]
     },
     {
       "id": "LAT-TIU-SILO-P30-08",
       "subtest": "TIU",
       "materi": "Silogisme",
-      "topic": "Kemampuan Verbal — Silogisme",
+      "topic": "Silogisme — Hukum De Morgan",
       "difficulty": "Menengah",
-      "question": "[LAT-TIU-SILO-P30-08] Premis 1: Semua anggota Unit Pengadaan wajib menyusun laporan bulanan. Premis 2: Lestari adalah anggota Unit Pengadaan. Simpulan yang sah adalah …",
+      "question": "Tentukan pernyataan yang ekuivalen dengan negasi berikut: \"Tidak benar bahwa bendahara Gunawan merekap kuitansi perjalanan atau mencocokkan mutasi rekening bulanan.\"",
       "options": [
-        "Tidak dapat disimpulkan",
-        "Sebagian anggota Unit Pengadaan tidak wajib melapor",
-        "Lestari tidak perlu membuat laporan jika sibuk",
-        "Lestari wajib menyusun laporan bulanan",
-        "Semua penyusun laporan pasti bernama Lestari"
+        "Gunawan merekap kuitansi perjalanan dan tidak mencocokkan mutasi rekening bulanan.",
+        "Gunawan tidak merekap kuitansi perjalanan tetapi mencocokkan mutasi rekening bulanan.",
+        "Gunawan tidak merekap kuitansi perjalanan dan tidak mencocokkan mutasi rekening bulanan.",
+        "Jika Gunawan merekap kuitansi perjalanan, maka ia mencocokkan mutasi rekening bulanan.",
+        "Gunawan tidak merekap kuitansi perjalanan atau tidak mencocokkan mutasi rekening bulanan."
       ]
     },
     {
       "id": "LAT-TIU-SILO-P30-09",
       "subtest": "TIU",
       "materi": "Silogisme",
-      "topic": "Kemampuan Verbal — Silogisme",
+      "topic": "Silogisme — Modus Ponens",
       "difficulty": "Menengah",
-      "question": "[LAT-TIU-SILO-P30-09] Premis 1: Semua anggota Balai Latihan Kerja wajib menyusun laporan bulanan. Premis 2: Hendra adalah anggota Balai Latihan Kerja. Simpulan yang sah adalah …",
+      "question": "Premis 1: Jika seorang pengemudi dinas memeriksa rem sebelum berangkat, maka ia menekan risiko kecelakaan jalan. Premis 2: Andika adalah seorang pengemudi dinas yang memeriksa rem sebelum berangkat. Simpulan yang sah adalah …",
       "options": [
-        "Semua penyusun laporan pasti bernama Hendra",
-        "Sebagian anggota Balai Latihan Kerja tidak wajib melapor",
-        "Hendra tidak perlu membuat laporan jika sibuk",
-        "Hendra wajib menyusun laporan bulanan",
-        "Tidak dapat disimpulkan"
+        "Semua pengemudi dinas pasti menekan risiko kecelakaan jalan.",
+        "Andika tidak menekan risiko kecelakaan jalan.",
+        "Andika tidak memeriksa rem sebelum berangkat.",
+        "Tidak dapat ditarik simpulan yang sah.",
+        "Andika menekan risiko kecelakaan jalan."
       ]
     },
     {
       "id": "LAT-TIU-SILO-P30-10",
       "subtest": "TIU",
       "materi": "Silogisme",
-      "topic": "Kemampuan Verbal — Silogisme",
+      "topic": "Silogisme — Modus Tollens",
       "difficulty": "Menengah",
-      "question": "[LAT-TIU-SILO-P30-10] Premis 1: Semua anggota Dinas Lingkungan wajib menyusun laporan bulanan. Premis 2: Maya adalah anggota Dinas Lingkungan. Simpulan yang sah adalah …",
+      "question": "Premis 1: Jika seorang kurator mencatat asal-usul benda sejarah, maka ia menjaga keaslian informasi koleksi. Premis 2: Baskara (seorang kurator) tidak menjaga keaslian informasi koleksi. Simpulan yang sah adalah …",
       "options": [
-        "Maya wajib menyusun laporan bulanan",
-        "Semua penyusun laporan pasti bernama Maya",
-        "Maya tidak perlu membuat laporan jika sibuk",
-        "Tidak dapat disimpulkan",
-        "Sebagian anggota Dinas Lingkungan tidak wajib melapor"
+        "Baskara tetap mencatat asal-usul benda sejarah.",
+        "Tidak ada simpulan yang berlaku.",
+        "Baskara akan segera menjaga keaslian informasi koleksi.",
+        "Semua kurator tidak mencatat asal-usul benda sejarah.",
+        "Baskara tidak mencatat asal-usul benda sejarah."
       ]
     }
   ]

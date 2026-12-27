@@ -3,20 +3,20 @@
   "answers": [
     {
       "id": "LAT-TIU-BERH-P50-01",
-      "answerIndex": 1,
-      "answerLetter": "B",
-      "explanation": "Hitung perkalian terlebih dahulu: 176 + 42 + 9 = 227.",
+      "answerIndex": 0,
+      "answerLetter": "A",
+      "explanation": "168 ÷ 8 = 21, lalu 21 + 67 = 88.",
       "optionExplanations": [
-        "Opsi A kurang tepat dibandingkan opsi B.",
-        "Opsi B tepat: sesuai prinsip Berhitung dan penalaran soal.",
-        "Opsi C kurang tepat dibandingkan opsi B.",
-        "Opsi D kurang tepat dibandingkan opsi B.",
-        "Opsi E kurang tepat dibandingkan opsi B."
+        "Opsi A (88) tepat karena sesuai perhitungan atau deduksi.",
+        "Opsi B (82) keliru — meleset dari hasil yang tepat (88).",
+        "Opsi C (100) keliru — meleset dari hasil yang tepat (88).",
+        "Opsi D (76) keliru — meleset dari hasil yang tepat (88).",
+        "Opsi E (94) keliru — meleset dari hasil yang tepat (88)."
       ],
-      "tip": "Dahulukan kali/bagi sebelum tambah/kurang.",
-      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Berhitung) lalu cocokkan langsung ke **B** (*227*).",
-      "deepExplanation": "Hitung perkalian terlebih dahulu: 176 + 42 + 9 = 227.\n\nCatatan opsi:\n- A: Opsi A kurang tepat dibandingkan opsi B.\n- B: Opsi B tepat: sesuai prinsip Berhitung dan penalaran soal.\n- C: Opsi C kurang tepat dibandingkan opsi B.\n- D: Opsi D kurang tepat dibandingkan opsi B.\n- E: Opsi E kurang tepat dibandingkan opsi B.\n\nKunci jawaban paling tepat (B): 227",
-      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**B**: Opsi B tepat: sesuai prinsip Berhitung dan penalaran soal.).",
+      "tip": "Kerjakan operasi dalam kurung, pangkat, serta kali/bagi lebih dulu sebelum tambah/kurang.",
+      "fastTrick": "Bagi dulu: 21 + 67 = **88**. (kunci **A**).",
+      "deepExplanation": "Prioritas tanda kurung:\n1. 168 ÷ 8 = 21\n2. 21 + 67 = **88**.",
+      "commonTrap": "Menjumlahkan pembagi dengan konstanta sebelum melakukan pembagian.",
       "reviewTier": "curated"
     },
     {
@@ -39,20 +39,20 @@
     },
     {
       "id": "LAT-TIU-BERH-P50-03",
-      "answerIndex": 3,
-      "answerLetter": "D",
-      "explanation": "Hitung perkalian terlebih dahulu: 208 + 56 + 11 = 275.",
+      "answerIndex": 4,
+      "answerLetter": "E",
+      "explanation": "Gunakan identitas a² − b² = (a + b)(a − b) = (59+45)(59−45) = 104 × 14 = 1.456.",
       "optionExplanations": [
-        "Opsi A kurang tepat dibandingkan opsi D.",
-        "Opsi B kurang tepat dibandingkan opsi D.",
-        "Opsi C kurang tepat dibandingkan opsi D.",
-        "Opsi D tepat: sesuai prinsip Berhitung dan penalaran soal.",
-        "Opsi E kurang tepat dibandingkan opsi D."
+        "Opsi A (1.432) keliru — meleset dari hasil yang tepat (1.456).",
+        "Opsi B (1.504) keliru — meleset dari hasil yang tepat (1.456).",
+        "Opsi C (1.408) keliru — meleset dari hasil yang tepat (1.456).",
+        "Opsi D (1.480) keliru — meleset dari hasil yang tepat (1.456).",
+        "Opsi E (1.456) tepat karena sesuai perhitungan atau deduksi."
       ],
-      "tip": "Dahulukan kali/bagi sebelum tambah/kurang.",
-      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Berhitung) lalu cocokkan langsung ke **D** (*275*).",
-      "deepExplanation": "Hitung perkalian terlebih dahulu: 208 + 56 + 11 = 275.\n\nCatatan opsi:\n- A: Opsi A kurang tepat dibandingkan opsi D.\n- B: Opsi B kurang tepat dibandingkan opsi D.\n- C: Opsi C kurang tepat dibandingkan opsi D.\n- D: Opsi D tepat: sesuai prinsip Berhitung dan penalaran soal.\n- E: Opsi E kurang tepat dibandingkan opsi D.\n\nKunci jawaban paling tepat (D): 275",
-      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**D**: Opsi D tepat: sesuai prinsip Berhitung dan penalaran soal.).",
+      "tip": "Kerjakan operasi dalam kurung, pangkat, serta kali/bagi lebih dulu sebelum tambah/kurang.",
+      "fastTrick": "(59+45)(59−45) = 104 × 14 = **1.456**. (kunci **E**).",
+      "deepExplanation": "Identitas selisih kuadrat menghemat waktu:\n59² − 45² = (104) × (14) = **1.456**.",
+      "commonTrap": "Keliru menghitung (59 − 45)² alih-alih selisih dua kuadrat.",
       "reviewTier": "curated"
     },
     {
@@ -111,38 +111,38 @@
     },
     {
       "id": "LAT-TIU-BERH-P50-07",
-      "answerIndex": 0,
-      "answerLetter": "A",
-      "explanation": "Hitung perkalian terlebih dahulu: 289 + 21 + 2 = 312.",
+      "answerIndex": 2,
+      "answerLetter": "C",
+      "explanation": "29 × 22 = 638, lalu 638 − 209 = 429.",
       "optionExplanations": [
-        "Opsi A tepat: sesuai prinsip Berhitung dan penalaran soal.",
-        "Opsi B kurang tepat dibandingkan opsi A.",
-        "Opsi C kurang tepat dibandingkan opsi A.",
-        "Opsi D kurang tepat dibandingkan opsi A.",
-        "Opsi E kurang tepat dibandingkan opsi A."
+        "Opsi A (393) keliru — meleset dari hasil yang tepat (429).",
+        "Opsi B (447) keliru — meleset dari hasil yang tepat (429).",
+        "Opsi C (429) tepat karena sesuai perhitungan atau deduksi.",
+        "Opsi D (411) keliru — meleset dari hasil yang tepat (429).",
+        "Opsi E (465) keliru — meleset dari hasil yang tepat (429)."
       ],
-      "tip": "Dahulukan kali/bagi sebelum tambah/kurang.",
-      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Berhitung) lalu cocokkan langsung ke **A** (*312*).",
-      "deepExplanation": "Hitung perkalian terlebih dahulu: 289 + 21 + 2 = 312.\n\nCatatan opsi:\n- A: Opsi A tepat: sesuai prinsip Berhitung dan penalaran soal.\n- B: Opsi B kurang tepat dibandingkan opsi A.\n- C: Opsi C kurang tepat dibandingkan opsi A.\n- D: Opsi D kurang tepat dibandingkan opsi A.\n- E: Opsi E kurang tepat dibandingkan opsi A.\n\nKunci jawaban paling tepat (A): 312",
-      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**A**: Opsi A tepat: sesuai prinsip Berhitung dan penalaran soal.).",
+      "tip": "Kerjakan operasi dalam kurung, pangkat, serta kali/bagi lebih dulu sebelum tambah/kurang.",
+      "fastTrick": "Kali dulu: 638 − 209 = **429**. (kunci **C**).",
+      "deepExplanation": "1. 29 × 22 = 638.\n2. 638 − 209 = **429**.",
+      "commonTrap": "Mengurangi sebelum mengalikan menghasilkan jawaban jauh berbeda.",
       "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-BERH-P50-08",
       "answerIndex": 1,
       "answerLetter": "B",
-      "explanation": "Hitung perkalian terlebih dahulu: 306 + 28 + 3 = 337.",
+      "explanation": "24% × 875 = (24 × 875) ÷ 100 = 210.",
       "optionExplanations": [
-        "Opsi A kurang tepat dibandingkan opsi B.",
-        "Opsi B tepat: sesuai prinsip Berhitung dan penalaran soal.",
-        "Opsi C kurang tepat dibandingkan opsi B.",
-        "Opsi D kurang tepat dibandingkan opsi B.",
-        "Opsi E kurang tepat dibandingkan opsi B."
+        "Opsi A (228) keliru — meleset dari hasil yang tepat (210).",
+        "Opsi B (210) tepat karena sesuai perhitungan atau deduksi.",
+        "Opsi C (174) keliru — meleset dari hasil yang tepat (210).",
+        "Opsi D (192) keliru — meleset dari hasil yang tepat (210).",
+        "Opsi E (246) keliru — meleset dari hasil yang tepat (210)."
       ],
-      "tip": "Dahulukan kali/bagi sebelum tambah/kurang.",
-      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Berhitung) lalu cocokkan langsung ke **B** (*337*).",
-      "deepExplanation": "Hitung perkalian terlebih dahulu: 306 + 28 + 3 = 337.\n\nCatatan opsi:\n- A: Opsi A kurang tepat dibandingkan opsi B.\n- B: Opsi B tepat: sesuai prinsip Berhitung dan penalaran soal.\n- C: Opsi C kurang tepat dibandingkan opsi B.\n- D: Opsi D kurang tepat dibandingkan opsi B.\n- E: Opsi E kurang tepat dibandingkan opsi B.\n\nKunci jawaban paling tepat (B): 337",
-      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**B**: Opsi B tepat: sesuai prinsip Berhitung dan penalaran soal.).",
+      "tip": "Kerjakan operasi dalam kurung, pangkat, serta kali/bagi lebih dulu sebelum tambah/kurang.",
+      "fastTrick": "(24 × 875) ÷ 100 = **210**. (kunci **B**).",
+      "deepExplanation": "Ubah 24% = 24/100.\nHitung (24 × 875) ÷ 100 = **210**.",
+      "commonTrap": "Salah menggeser dua angka nol saat membagi dengan 100.",
       "reviewTier": "curated"
     },
     {

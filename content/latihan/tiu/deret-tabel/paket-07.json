@@ -11,7 +11,7 @@
       "materi": "Deret Tabel",
       "topic": "Kemampuan Numerik — Deret Tabel",
       "difficulty": "Mudah",
-      "question": "Perhatikan tabel pola berikut (#61): Baris 1: [9 | 8 | 75]; Baris 2: [11 | 9 | 102]; Baris 3: [13 | 10 | ?]. Nilai pengganti (?) adalah …",
+      "question": "Perhatikan tabel pola berikut: Baris 1: [9 | 8 | 75]; Baris 2: [11 | 9 | 102]; Baris 3: [13 | 10 |?]. Nilai pengganti (?) adalah …",
       "options": [
         "133",
         "127",
@@ -26,7 +26,7 @@
       "materi": "Deret Tabel",
       "topic": "Kemampuan Numerik — Deret Tabel",
       "difficulty": "Mudah",
-      "question": "Perhatikan tabel 3×3 berikut (#62): Baris 1: [10 | 11 | 12]; Baris 2: [8 | 11 | 13]; Baris 3: [108 | 132 | ?]. Nilai (?) adalah …",
+      "question": "Perhatikan tabel 3×3 berikut: Baris 1: [10 | 11 | 12]; Baris 2: [8 | 11 | 13]; Baris 3: [108 | 132 |?]. Nilai (?) adalah …",
       "options": [
         "154",
         "159",
@@ -41,7 +41,7 @@
       "materi": "Deret Tabel",
       "topic": "Kemampuan Numerik — Deret Tabel",
       "difficulty": "Mudah",
-      "question": "Perhatikan deret tabel berikut (#63): Baris 1: [11 | 11 | 88]; Baris 2: [15 | 9 | 96]; Baris 3: [12 | 14 | ?]. Nilai (?) adalah …",
+      "question": "Perhatikan deret tabel berikut: Baris 1: [11 | 11 | 88]; Baris 2: [15 | 9 | 96]; Baris 3: [12 | 14 |?]. Nilai (?) adalah …",
       "options": [
         "98",
         "109",
@@ -54,15 +54,15 @@
       "id": "LAT-TIU-DTBL-P07-04",
       "subtest": "TIU",
       "materi": "Deret Tabel",
-      "topic": "Kemampuan Numerik — Deret Tabel",
+      "topic": "Deret Tabel — Kombinasi Linear",
       "difficulty": "Mudah",
-      "question": "Perhatikan deret tabel berikut (#64): Baris 1: [3 | 9 | 15]; Baris 2: [7 | 13 | 19]; Baris 3: [11 | 17 | ?]. Nilai (?) adalah …",
+      "question": "Perhatikan tabel pola berikut: Baris 1: [2 | 2 | 14]; Baris 2: [3 | 3 | 21]; Baris 3: [4 | 4 | ?]. Nilai pengganti (?) adalah …",
       "options": [
-        "25",
-        "28",
-        "23",
-        "17",
-        "20"
+        "20",
+        "44",
+        "40",
+        "16",
+        "28"
       ]
     },
     {
@@ -71,7 +71,7 @@
       "materi": "Deret Tabel",
       "topic": "Kemampuan Numerik — Deret Tabel",
       "difficulty": "Mudah",
-      "question": "Perhatikan tabel pola berikut (#65): Baris 1: [4 | 2 | 11]; Baris 2: [6 | 3 | 21]; Baris 3: [8 | 4 | ?]. Nilai pengganti (?) adalah …",
+      "question": "Perhatikan tabel pola berikut: Baris 1: [4 | 2 | 11]; Baris 2: [6 | 3 | 21]; Baris 3: [8 | 4 |?]. Nilai pengganti (?) adalah …",
       "options": [
         "32",
         "37",
@@ -84,15 +84,15 @@
       "id": "LAT-TIU-DTBL-P07-06",
       "subtest": "TIU",
       "materi": "Deret Tabel",
-      "topic": "Kemampuan Numerik — Deret Tabel",
+      "topic": "Deret Tabel — Jumlah & Kali",
       "difficulty": "Mudah",
-      "question": "Perhatikan tabel 3×3 berikut (#66): Baris 1: [5 | 6 | 7]; Baris 2: [2 | 5 | 7]; Baris 3: [27 | 41 | ?]. Nilai (?) adalah …",
+      "question": "Perhatikan tabel pola berikut: Baris 1: [7 | 2 | 54]; Baris 2: [8 | 4 | 72]; Baris 3: [9 | 5 | ?]. Nilai pengganti (?) adalah …",
       "options": [
-        "53",
-        "58",
-        "50",
-        "61",
-        "56"
+        "86",
+        "84",
+        "92",
+        "88",
+        "78"
       ]
     },
     {
@@ -101,7 +101,7 @@
       "materi": "Deret Tabel",
       "topic": "Kemampuan Numerik — Deret Tabel",
       "difficulty": "Mudah",
-      "question": "Perhatikan deret tabel berikut (#67): Baris 1: [6 | 5 | 44]; Baris 2: [10 | 3 | 52]; Baris 3: [7 | 8 | ?]. Nilai (?) adalah …",
+      "question": "Perhatikan deret tabel berikut: Baris 1: [6 | 5 | 44]; Baris 2: [10 | 3 | 52]; Baris 3: [7 | 8 |?]. Nilai (?) adalah …",
       "options": [
         "57",
         "62",
@@ -114,30 +114,30 @@
       "id": "LAT-TIU-DTBL-P07-08",
       "subtest": "TIU",
       "materi": "Deret Tabel",
-      "topic": "Kemampuan Numerik — Deret Tabel",
+      "topic": "Deret Tabel — Perkalian & Tambah",
       "difficulty": "Mudah",
-      "question": "Perhatikan deret tabel berikut (#68): Baris 1: [7 | 12 | 17]; Baris 2: [12 | 17 | 22]; Baris 3: [17 | 22 | ?]. Nilai (?) adalah …",
+      "question": "Perhatikan tabel pola berikut: Baris 1: [4 | 10 | 43]; Baris 2: [9 | 14 | 129]; Baris 3: [14 | 16 | ?]. Nilai pengganti (?) adalah …",
       "options": [
-        "24",
-        "27",
-        "32",
-        "21",
-        "29"
+        "215",
+        "233",
+        "239",
+        "221",
+        "227"
       ]
     },
     {
       "id": "LAT-TIU-DTBL-P07-09",
       "subtest": "TIU",
       "materi": "Deret Tabel",
-      "topic": "Kemampuan Numerik — Deret Tabel",
+      "topic": "Deret Tabel — Perkalian & Kurang",
       "difficulty": "Mudah",
-      "question": "Perhatikan tabel pola berikut (#69): Baris 1: [8 | 2 | 19]; Baris 2: [10 | 3 | 33]; Baris 3: [12 | 4 | ?]. Nilai pengganti (?) adalah …",
+      "question": "Perhatikan tabel pola berikut: Baris 1: [2 | 7 | 3]; Baris 2: [6 | 10 | 49]; Baris 3: [11 | 11 | ?]. Nilai pengganti (?) adalah …",
       "options": [
-        "48",
-        "53",
-        "45",
-        "56",
-        "51"
+        "110",
+        "98",
+        "128",
+        "92",
+        "134"
       ]
     },
     {
@@ -146,7 +146,7 @@
       "materi": "Deret Tabel",
       "topic": "Kemampuan Numerik — Deret Tabel",
       "difficulty": "Mudah",
-      "question": "Perhatikan tabel 3×3 berikut (#70): Baris 1: [9 | 10 | 11]; Baris 2: [2 | 5 | 7]; Baris 3: [83 | 105 | ?]. Nilai (?) adalah …",
+      "question": "Perhatikan tabel 3×3 berikut: Baris 1: [9 | 10 | 11]; Baris 2: [2 | 5 | 7]; Baris 3: [83 | 105 |?]. Nilai (?) adalah …",
       "options": [
         "122",
         "125",

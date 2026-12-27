@@ -28,227 +28,227 @@
     },
     {
       "id": "LAT-TKP-PEL-P28-02",
-      "bestIndex": 4,
-      "bestLetter": "E",
-      "explanation": "Pada Pelayanan Publik, skor 5 diberikan pada respons proaktif, solutif, taat aturan, dan berdampak positif bagi layanan/instansi tanpa memicu konflik.",
-      "optionExplanations": [
-        "Opsi A berbobot 2: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi B berbobot 3: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi C berbobot 1: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi D berbobot 4: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi E berbobot 5: paling optimal dan selaras nilai ASN."
-      ],
-      "tip": "Trik TKP (Pelayanan Publik): pilih opsi paling aktif + kooperatif + sesuai aturan. Hindari opsi pasif menunggu atau menyalahkan pihak lain.",
       "scores": [
-        2,
         3,
-        1,
+        2,
+        5,
         4,
-        5
+        1
       ],
-      "fastTrick": "Indikator **Pelayanan Publik — Situasional**: pilih tindakan paling tuntas & sesuai prosedur → **E (5)** (*Mengatur prioritas layanan secara adil, menjelaskan alur dengan ramah…*), kalahkan **D (4)**.",
-      "deepExplanation": "Situasi inti (Pelayanan Publik — Situasional): Gilang di Dinas Perhubungan Kota I sedang menangani antrean layanan warga yang membeludak.\n- **E (5):** Mengatur prioritas layanan secara adil, menjelaskan alur dengan ramah, dan menyiapkan bantuan bagi kelompok rentan\n- **D (4):** Menjalankan prosedur standar terkait menangani antrean layanan warga yang membeludak sambil berkonsultasi dengan rekan satu tim — sudah baik, namun belum setuntas **E**.\n- **B (3):** Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan — cukup aman tetapi kurang proaktif.\n- **A (2):** Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait — kurang tepat/terlalu pasif.\n- **C (1):** Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi — paling bertentangan dengan nilai **Pelayanan Publik — Situasional**.",
-      "commonTrap": "Runner-up **D (4)** (*Menjalankan prosedur standar terkait menangani antrean layanan w…*) sering mengecoh karena terdengar baik, padahal **E (5)** lebih tuntas. Hindari **C (1)** (*Mengabaikan situasi tersebut karena dianggap di luar r…*).",
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Memulihkan fungsi dokumen warga secara cepat sesuai prosedur memastikan hak akses layanan tidak terputus. Jawaban bernilai tertinggi (5) adalah C.",
+      "optionExplanations": [
+        "Skor 3/5 — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.",
+        "Skor 2/5 — kurang kooperatif atau berpotensi menimbulkan kendala baru.",
+        "Skor 5/5 — paling solutif, tuntas, dan selaras dengan etika ASN.",
+        "Skor 4/5 — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.",
+        "Skor 1/5 — bertentangan dengan prinsip dasar pelayanan dan integritas ASN."
+      ],
+      "tip": "Pada TKP Pelayanan Publik, utamakan tindakan paling proaktif, adil, ramah, taat prosedur, dan tuntas bagi warga.",
+      "fastTrick": "Indikator **Pelayanan Publik**: cari opsi paling tuntas & ramah warga → **C** (bobot 5).",
+      "deepExplanation": "Aspek **Pelayanan Publik** — Memulihkan fungsi dokumen warga secara cepat sesuai prosedur memastikan hak akses layanan tidak terputus.\n- **C (5):** Mengecek data di sistem, segera memproses pencetakan kartu pengganti sesuai prosedur, dan menjelaskan cara merawatnya. — paling solutif, tuntas, dan selaras dengan etika ASN.\n- **D (4):** Menerima berkas dan menjanjikan kartu baru selesai sesuai jadwal standar tanpa memperjelas alur. — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.\n- **A (3):** Meminta warga menempelkan selotip sendiri dulu tanpa menawarkan cetak ulang. — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.\n- **B (2):** Menolak membantu karena kerusakan dianggap murni kesalahan pemilik kartu. — kurang kooperatif atau berpotensi menimbulkan kendala baru.\n- **E (1):** Menyarankan warga memakai kartu milik anggota keluarga lain. — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+      "commonTrap": "Menyuruh warga meminjam kartu keluarga lain melanggar ketentuan identitas.",
       "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-PEL-P28-03",
-      "bestIndex": 2,
-      "bestLetter": "C",
-      "explanation": "Pada Pelayanan Publik, skor 5 diberikan pada respons proaktif, solutif, taat aturan, dan berdampak positif bagi layanan/instansi tanpa memicu konflik.",
-      "optionExplanations": [
-        "Opsi A berbobot 1: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi B berbobot 3: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi C berbobot 5: paling optimal dan selaras nilai ASN.",
-        "Opsi D berbobot 4: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi E berbobot 2: kurang optimal dibanding pilihan berbobot 5."
-      ],
-      "tip": "Trik TKP (Pelayanan Publik): pilih opsi paling aktif + kooperatif + sesuai aturan. Hindari opsi pasif menunggu atau menyalahkan pihak lain.",
       "scores": [
         1,
-        3,
         5,
-        4,
-        2
+        3,
+        2,
+        4
       ],
-      "fastTrick": "Indikator **Pelayanan Publik — Situasional**: pilih tindakan paling tuntas & sesuai prosedur → **C (5)** (*Mengatur prioritas layanan secara adil, menjelaskan alur dengan ramah…*), kalahkan **D (4)**.",
-      "deepExplanation": "Situasi inti (Pelayanan Publik — Situasional): Putri di Pusat Data Daerah Kabupaten J sedang menangani antrean layanan warga yang membeludak.\n- **C (5):** Mengatur prioritas layanan secara adil, menjelaskan alur dengan ramah, dan menyiapkan bantuan bagi kelompok rentan\n- **D (4):** Menjalankan prosedur standar terkait menangani antrean layanan warga yang membeludak sambil berkonsultasi dengan rekan satu tim — sudah baik, namun belum setuntas **C**.\n- **B (3):** Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan — cukup aman tetapi kurang proaktif.\n- **E (2):** Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait — kurang tepat/terlalu pasif.\n- **A (1):** Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi — paling bertentangan dengan nilai **Pelayanan Publik — Situasional**.",
-      "commonTrap": "Runner-up **D (4)** (*Menjalankan prosedur standar terkait menangani antrean layanan w…*) sering mengecoh karena terdengar baik, padahal **C (5)** lebih tuntas. Hindari **A (1)** (*Mengabaikan situasi tersebut karena dianggap di luar r…*).",
+      "bestIndex": 1,
+      "bestLetter": "B",
+      "explanation": "Respons cepat melindungi kenyamanan dan keselamatan pengunjung saat cuaca ekstrem. Jawaban bernilai tertinggi (5) adalah B.",
+      "optionExplanations": [
+        "Skor 1/5 — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+        "Skor 5/5 — paling solutif, tuntas, dan selaras dengan etika ASN.",
+        "Skor 3/5 — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.",
+        "Skor 2/5 — kurang kooperatif atau berpotensi menimbulkan kendala baru.",
+        "Skor 4/5 — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan."
+      ],
+      "tip": "Pada TKP Pelayanan Publik, utamakan tindakan paling proaktif, adil, ramah, taat prosedur, dan tuntas bagi warga.",
+      "fastTrick": "Indikator **Pelayanan Publik**: cari opsi paling tuntas & ramah warga → **B** (bobot 5).",
+      "deepExplanation": "Aspek **Pelayanan Publik** — Respons cepat melindungi kenyamanan dan keselamatan pengunjung saat cuaca ekstrem.\n- **B (5):** Mempersilakan pemohon segera pindah ke area dalam yang kering, menata kursi sementara, dan menjaga urutan antrean tetap tertib. — paling solutif, tuntas, dan selaras dengan etika ASN.\n- **E (4):** Mengimbau pemohon merapat ke bagian tenda yang masih agak kering. — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.\n- **C (3):** Tetap bekerja di dalam ruangan tanpa peduli kondisi pemohon di luar. — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.\n- **D (2):** Meminta pemohon pulang dulu meski sudah lama menunggu di tengah hujan. — kurang kooperatif atau berpotensi menimbulkan kendala baru.\n- **A (1):** Mematikan pengeras suara antrean supaya suara hujan tidak terdengar. — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+      "commonTrap": "Membiarkan warga kehujanan di halaman merusak kepercayaan terhadap kualitas pelayanan.",
       "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-PEL-P28-04",
-      "bestIndex": 0,
-      "bestLetter": "A",
-      "explanation": "Pada Pelayanan Publik, skor 5 diberikan pada respons proaktif, solutif, taat aturan, dan berdampak positif bagi layanan/instansi tanpa memicu konflik.",
-      "optionExplanations": [
-        "Opsi A berbobot 5: paling optimal dan selaras nilai ASN.",
-        "Opsi B berbobot 2: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi C berbobot 1: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi D berbobot 4: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi E berbobot 3: kurang optimal dibanding pilihan berbobot 5."
-      ],
-      "tip": "Trik TKP (Pelayanan Publik): pilih opsi paling aktif + kooperatif + sesuai aturan. Hindari opsi pasif menunggu atau menyalahkan pihak lain.",
       "scores": [
-        5,
-        2,
-        1,
         4,
-        3
+        2,
+        5,
+        3,
+        1
       ],
-      "fastTrick": "Indikator **Pelayanan Publik — Situasional**: pilih tindakan paling tuntas & sesuai prosedur → **A (5)** (*Mengatur prioritas layanan secara adil, menjelaskan alur dengan ramah…*), kalahkan **D (4)**.",
-      "deepExplanation": "Situasi inti (Pelayanan Publik — Situasional): Yoga di Pusat Data Daerah Kabupaten J sedang menangani antrean layanan warga yang membeludak.\n- **A (5):** Mengatur prioritas layanan secara adil, menjelaskan alur dengan ramah, dan menyiapkan bantuan bagi kelompok rentan\n- **D (4):** Menjalankan prosedur standar terkait menangani antrean layanan warga yang membeludak sambil berkonsultasi dengan rekan satu tim — sudah baik, namun belum setuntas **A**.\n- **E (3):** Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan — cukup aman tetapi kurang proaktif.\n- **B (2):** Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait — kurang tepat/terlalu pasif.\n- **C (1):** Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi — paling bertentangan dengan nilai **Pelayanan Publik — Situasional**.",
-      "commonTrap": "Runner-up **D (4)** (*Menjalankan prosedur standar terkait menangani antrean layanan w…*) sering mengecoh karena terdengar baik, padahal **A (5)** lebih tuntas. Hindari **C (1)** (*Mengabaikan situasi tersebut karena dianggap di luar r…*).",
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Ketelitian memeriksa dan mengonfirmasi data kontak mencegah keterlambatan pemberitahuan kepada warga. Jawaban bernilai tertinggi (5) adalah C.",
+      "optionExplanations": [
+        "Skor 4/5 — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.",
+        "Skor 2/5 — kurang kooperatif atau berpotensi menimbulkan kendala baru.",
+        "Skor 5/5 — paling solutif, tuntas, dan selaras dengan etika ASN.",
+        "Skor 3/5 — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.",
+        "Skor 1/5 — bertentangan dengan prinsip dasar pelayanan dan integritas ASN."
+      ],
+      "tip": "Pada TKP Pelayanan Publik, utamakan tindakan paling proaktif, adil, ramah, taat prosedur, dan tuntas bagi warga.",
+      "fastTrick": "Indikator **Pelayanan Publik**: cari opsi paling tuntas & ramah warga → **C** (bobot 5).",
+      "deepExplanation": "Aspek **Pelayanan Publik** — Ketelitian memeriksa dan mengonfirmasi data kontak mencegah keterlambatan pemberitahuan kepada warga.\n- **C (5):** Mengecek kesesuaian melalui email atau kontak cadangan pada berkas untuk mengonfirmasi nomor yang benar agar layanan tetap berjalan lancar. — paling solutif, tuntas, dan selaras dengan etika ASN.\n- **A (4):** Mengirim pesan lewat email bahwa nomor telepon tampak kurang satu angka. — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.\n- **D (3):** Membiarkan data salah tersebut masuk sistem tanpa pemberitahuan. — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.\n- **B (2):** Langsung membatalkan permohonan karena dianggap lalai mengisi formulir. — kurang kooperatif atau berpotensi menimbulkan kendala baru.\n- **E (1):** Mengubah angka terakhir secara acak berdasarkan perkiraan. — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+      "commonTrap": "Menebak angka telepon yang hilang berisiko mengirim data pribadi ke orang lain.",
       "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-PEL-P28-05",
-      "bestIndex": 4,
-      "bestLetter": "E",
-      "explanation": "Pada Pelayanan Publik, skor 5 diberikan pada respons proaktif, solutif, taat aturan, dan berdampak positif bagi layanan/instansi tanpa memicu konflik.",
-      "optionExplanations": [
-        "Opsi A berbobot 2: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi B berbobot 1: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi C berbobot 4: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi D berbobot 3: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi E berbobot 5: paling optimal dan selaras nilai ASN."
-      ],
-      "tip": "Trik TKP (Pelayanan Publik): pilih opsi paling aktif + kooperatif + sesuai aturan. Hindari opsi pasif menunggu atau menyalahkan pihak lain.",
       "scores": [
-        2,
-        1,
         4,
-        3,
-        5
+        1,
+        5,
+        2,
+        3
       ],
-      "fastTrick": "Indikator **Pelayanan Publik — Situasional**: pilih tindakan paling tuntas & sesuai prosedur → **E (5)** (*Mengatur prioritas layanan secara adil, menjelaskan alur dengan ramah…*), kalahkan **C (4)**.",
-      "deepExplanation": "Situasi inti (Pelayanan Publik — Situasional): Citra di Kantor Pertanahan Kabupaten J sedang menangani antrean layanan warga yang membeludak.\n- **E (5):** Mengatur prioritas layanan secara adil, menjelaskan alur dengan ramah, dan menyiapkan bantuan bagi kelompok rentan\n- **C (4):** Menjalankan prosedur standar terkait menangani antrean layanan warga yang membeludak sambil berkonsultasi dengan rekan satu tim — sudah baik, namun belum setuntas **E**.\n- **D (3):** Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan — cukup aman tetapi kurang proaktif.\n- **A (2):** Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait — kurang tepat/terlalu pasif.\n- **B (1):** Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi — paling bertentangan dengan nilai **Pelayanan Publik — Situasional**.",
-      "commonTrap": "Runner-up **C (4)** (*Menjalankan prosedur standar terkait menangani antrean layanan w…*) sering mengecoh karena terdengar baik, padahal **E (5)** lebih tuntas. Hindari **B (1)** (*Mengabaikan situasi tersebut karena dianggap di luar r…*).",
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Layanan ramah lansia menggabungkan bantuan langsung dengan verifikasi teliti bersama pemilik data. Jawaban bernilai tertinggi (5) adalah C.",
+      "optionExplanations": [
+        "Skor 4/5 — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.",
+        "Skor 1/5 — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+        "Skor 5/5 — paling solutif, tuntas, dan selaras dengan etika ASN.",
+        "Skor 2/5 — kurang kooperatif atau berpotensi menimbulkan kendala baru.",
+        "Skor 3/5 — cenderung pasif atau baru menyelesaikan sebagian kecil masalah."
+      ],
+      "tip": "Pada TKP Pelayanan Publik, utamakan tindakan paling proaktif, adil, ramah, taat prosedur, dan tuntas bagi warga.",
+      "fastTrick": "Indikator **Pelayanan Publik**: cari opsi paling tuntas & ramah warga → **C** (bobot 5).",
+      "deepExplanation": "Aspek **Pelayanan Publik** — Layanan ramah lansia menggabungkan bantuan langsung dengan verifikasi teliti bersama pemilik data.\n- **C (5):** Membantu mengetikkan data sesuai pengakuan lisan dan KTP aslinya dengan sabar, lalu membacakan ulang untuk memastikan ketepatan. — paling solutif, tuntas, dan selaras dengan etika ASN.\n- **A (4):** Menunjukkan tombol huruf kapital pada layar dan menunggunya mencoba pelan. — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.\n- **E (3):** Menyuruhnya meminta bantuan cucu di rumah sebelum mendaftar lagi. — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.\n- **D (2):** Menarik biaya kecil pribadi untuk jasa bantuan pengisian. — kurang kooperatif atau berpotensi menimbulkan kendala baru.\n- **B (1):** Melewati nomor antreannya karena dianggap terlalu lama di loket. — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+      "commonTrap": "Menarik uang jasa bantuan pengisian melanggar asas layanan publik tanpa pungutan.",
       "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-PEL-P28-06",
-      "bestIndex": 0,
-      "bestLetter": "A",
-      "explanation": "Pada Pelayanan Publik, skor 5 diberikan pada respons proaktif, solutif, taat aturan, dan berdampak positif bagi layanan/instansi tanpa memicu konflik.",
-      "optionExplanations": [
-        "Opsi A berbobot 5: paling optimal dan selaras nilai ASN.",
-        "Opsi B berbobot 4: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi C berbobot 1: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi D berbobot 2: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi E berbobot 3: kurang optimal dibanding pilihan berbobot 5."
-      ],
-      "tip": "Trik TKP (Pelayanan Publik): pilih opsi paling aktif + kooperatif + sesuai aturan. Hindari opsi pasif menunggu atau menyalahkan pihak lain.",
       "scores": [
-        5,
-        4,
         1,
+        3,
+        4,
         2,
-        3
+        5
       ],
-      "fastTrick": "Indikator **Pelayanan Publik — Situasional**: pilih tindakan paling tuntas & sesuai prosedur → **A (5)** (*Mengatur prioritas layanan secara adil, menjelaskan alur dengan ramah…*), kalahkan **B (4)**.",
-      "deepExplanation": "Situasi inti (Pelayanan Publik — Situasional): Rendra di Kantor Pertanahan Kabupaten J sedang menangani antrean layanan warga yang membeludak.\n- **A (5):** Mengatur prioritas layanan secara adil, menjelaskan alur dengan ramah, dan menyiapkan bantuan bagi kelompok rentan\n- **B (4):** Menjalankan prosedur standar terkait menangani antrean layanan warga yang membeludak sambil berkonsultasi dengan rekan satu tim — sudah baik, namun belum setuntas **A**.\n- **E (3):** Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan — cukup aman tetapi kurang proaktif.\n- **D (2):** Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait — kurang tepat/terlalu pasif.\n- **C (1):** Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi — paling bertentangan dengan nilai **Pelayanan Publik — Situasional**.",
-      "commonTrap": "Runner-up **B (4)** (*Menjalankan prosedur standar terkait menangani antrean layanan w…*) sering mengecoh karena terdengar baik, padahal **A (5)** lebih tuntas. Hindari **C (1)** (*Mengabaikan situasi tersebut karena dianggap di luar r…*).",
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Sosialisasi multi-kanal memastikan tidak ada warga datang terlambat atau kecewa akibat perubahan jadwal. Jawaban bernilai tertinggi (5) adalah E.",
+      "optionExplanations": [
+        "Skor 1/5 — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+        "Skor 3/5 — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.",
+        "Skor 4/5 — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.",
+        "Skor 2/5 — kurang kooperatif atau berpotensi menimbulkan kendala baru.",
+        "Skor 5/5 — paling solutif, tuntas, dan selaras dengan etika ASN."
+      ],
+      "tip": "Pada TKP Pelayanan Publik, utamakan tindakan paling proaktif, adil, ramah, taat prosedur, dan tuntas bagi warga.",
+      "fastTrick": "Indikator **Pelayanan Publik**: cari opsi paling tuntas & ramah warga → **E** (bobot 5).",
+      "deepExplanation": "Aspek **Pelayanan Publik** — Sosialisasi multi-kanal memastikan tidak ada warga datang terlambat atau kecewa akibat perubahan jadwal.\n- **E (5):** Memasang pengumuman jelas di ruang tunggu, situs web, dan media sosial resmi serta menyampaikannya lisan kepada pengunjung yang bertanya. — paling solutif, tuntas, dan selaras dengan etika ASN.\n- **C (4):** Menempelkan kertas pengumuman jadwal baru di dekat pintu masuk kantor. — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.\n- **B (3):** Menyampaikan perubahan jadwal hanya kepada pegawai internal. — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.\n- **D (2):** Menerapkan jadwal baru mendadak tanpa pemberitahuan awal. — kurang kooperatif atau berpotensi menimbulkan kendala baru.\n- **A (1):** Menghapus papan jam layanan lama tanpa memasang penggantinya. — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+      "commonTrap": "Menginformasikan hanya ke internal kantor membuat masyarakat tidak siap.",
       "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-PEL-P28-07",
-      "bestIndex": 4,
-      "bestLetter": "E",
-      "explanation": "Pada Pelayanan Publik, skor 5 diberikan pada respons proaktif, solutif, taat aturan, dan berdampak positif bagi layanan/instansi tanpa memicu konflik.",
-      "optionExplanations": [
-        "Opsi A berbobot 3: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi B berbobot 2: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi C berbobot 4: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi D berbobot 1: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi E berbobot 5: paling optimal dan selaras nilai ASN."
-      ],
-      "tip": "Trik TKP (Pelayanan Publik): pilih opsi paling aktif + kooperatif + sesuai aturan. Hindari opsi pasif menunggu atau menyalahkan pihak lain.",
       "scores": [
-        3,
         2,
-        4,
         1,
-        5
+        4,
+        5,
+        3
       ],
-      "fastTrick": "Indikator **Pelayanan Publik — Situasional**: pilih tindakan paling tuntas & sesuai prosedur → **E (5)** (*Mengatur prioritas layanan secara adil, menjelaskan alur dengan ramah…*), kalahkan **C (4)**.",
-      "deepExplanation": "Situasi inti (Pelayanan Publik — Situasional): Ayu di Unit Pengadaan Kota A sedang menangani antrean layanan warga yang membeludak.\n- **E (5):** Mengatur prioritas layanan secara adil, menjelaskan alur dengan ramah, dan menyiapkan bantuan bagi kelompok rentan\n- **C (4):** Menjalankan prosedur standar terkait menangani antrean layanan warga yang membeludak sambil berkonsultasi dengan rekan satu tim — sudah baik, namun belum setuntas **E**.\n- **A (3):** Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan — cukup aman tetapi kurang proaktif.\n- **B (2):** Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait — kurang tepat/terlalu pasif.\n- **D (1):** Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi — paling bertentangan dengan nilai **Pelayanan Publik — Situasional**.",
-      "commonTrap": "Runner-up **C (4)** (*Menjalankan prosedur standar terkait menangani antrean layanan w…*) sering mengecoh karena terdengar baik, padahal **E (5)** lebih tuntas. Hindari **D (1)** (*Mengabaikan situasi tersebut karena dianggap di luar r…*).",
+      "bestIndex": 3,
+      "bestLetter": "D",
+      "explanation": "Keamanan dan kenyamanan visual ruang tunggu adalah bagian dari standar layanan prima. Jawaban bernilai tertinggi (5) adalah D.",
+      "optionExplanations": [
+        "Skor 2/5 — kurang kooperatif atau berpotensi menimbulkan kendala baru.",
+        "Skor 1/5 — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+        "Skor 4/5 — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.",
+        "Skor 5/5 — paling solutif, tuntas, dan selaras dengan etika ASN.",
+        "Skor 3/5 — cenderung pasif atau baru menyelesaikan sebagian kecil masalah."
+      ],
+      "tip": "Pada TKP Pelayanan Publik, utamakan tindakan paling proaktif, adil, ramah, taat prosedur, dan tuntas bagi warga.",
+      "fastTrick": "Indikator **Pelayanan Publik**: cari opsi paling tuntas & ramah warga → **D** (bobot 5).",
+      "deepExplanation": "Aspek **Pelayanan Publik** — Keamanan dan kenyamanan visual ruang tunggu adalah bagian dari standar layanan prima.\n- **D (5):** Memindahkan sementara pemohon ke area terang, segera melapor bagian sarpras untuk mengganti lampu, dan memantau hingga tuntas. — paling solutif, tuntas, dan selaras dengan etika ASN.\n- **C (4):** Mencatat keluhan lampu berkedip untuk dilaporkan pada akhir pekan. — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.\n- **E (3):** Menyarankan pengunjung membaca berkas di luar halaman gedung. — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.\n- **A (2):** Mematikan seluruh lampu ruang tunggu supaya tidak berkedip lagi. — kurang kooperatif atau berpotensi menimbulkan kendala baru.\n- **B (1):** Mengabaikan keluhan karena lampu masih menyala meski berkedip. — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+      "commonTrap": "Mematikan seluruh lampu justru membuat ruangan gelap dan berisiko tersandung.",
       "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-PEL-P28-08",
-      "bestIndex": 3,
-      "bestLetter": "D",
-      "explanation": "Pada Pelayanan Publik, skor 5 diberikan pada respons proaktif, solutif, taat aturan, dan berdampak positif bagi layanan/instansi tanpa memicu konflik.",
-      "optionExplanations": [
-        "Opsi A berbobot 4: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi B berbobot 2: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi C berbobot 1: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi D berbobot 5: paling optimal dan selaras nilai ASN.",
-        "Opsi E berbobot 3: kurang optimal dibanding pilihan berbobot 5."
-      ],
-      "tip": "Trik TKP (Pelayanan Publik): pilih opsi paling aktif + kooperatif + sesuai aturan. Hindari opsi pasif menunggu atau menyalahkan pihak lain.",
       "scores": [
-        4,
         2,
         1,
         5,
+        4,
         3
       ],
-      "fastTrick": "Indikator **Pelayanan Publik — Situasional**: pilih tindakan paling tuntas & sesuai prosedur → **D (5)** (*Mengatur prioritas layanan secara adil, menjelaskan alur dengan ramah…*), kalahkan **A (4)**.",
-      "deepExplanation": "Situasi inti (Pelayanan Publik — Situasional): Bagas di Unit Pengadaan Kota A sedang menangani antrean layanan warga yang membeludak.\n- **D (5):** Mengatur prioritas layanan secara adil, menjelaskan alur dengan ramah, dan menyiapkan bantuan bagi kelompok rentan\n- **A (4):** Menjalankan prosedur standar terkait menangani antrean layanan warga yang membeludak sambil berkonsultasi dengan rekan satu tim — sudah baik, namun belum setuntas **D**.\n- **E (3):** Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan — cukup aman tetapi kurang proaktif.\n- **B (2):** Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait — kurang tepat/terlalu pasif.\n- **C (1):** Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi — paling bertentangan dengan nilai **Pelayanan Publik — Situasional**.",
-      "commonTrap": "Runner-up **A (4)** (*Menjalankan prosedur standar terkait menangani antrean layanan w…*) sering mengecoh karena terdengar baik, padahal **D (5)** lebih tuntas. Hindari **C (1)** (*Mengabaikan situasi tersebut karena dianggap di luar r…*).",
+      "bestIndex": 2,
+      "bestLetter": "C",
+      "explanation": "Empati kepada keluarga pengguna layanan menjaga suasana ruang tunggu tetap hangat dan kondusif. Jawaban bernilai tertinggi (5) adalah C.",
+      "optionExplanations": [
+        "Skor 2/5 — kurang kooperatif atau berpotensi menimbulkan kendala baru.",
+        "Skor 1/5 — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+        "Skor 5/5 — paling solutif, tuntas, dan selaras dengan etika ASN.",
+        "Skor 4/5 — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.",
+        "Skor 3/5 — cenderung pasif atau baru menyelesaikan sebagian kecil masalah."
+      ],
+      "tip": "Pada TKP Pelayanan Publik, utamakan tindakan paling proaktif, adil, ramah, taat prosedur, dan tuntas bagi warga.",
+      "fastTrick": "Indikator **Pelayanan Publik**: cari opsi paling tuntas & ramah warga → **C** (bobot 5).",
+      "deepExplanation": "Aspek **Pelayanan Publik** — Empati kepada keluarga pengguna layanan menjaga suasana ruang tunggu tetap hangat dan kondusif.\n- **C (5):** Menyediakan sudut aman atau menawarkan air minum dan memproses berkasnya dengan cepat dan ramah tanpa memotong hak antrean lain. — paling solutif, tuntas, dan selaras dengan etika ASN.\n- **D (4):** Memberikan waktu tenang sebentar kepada ibu tersebut untuk menenangkan anaknya sebelum lanjut. — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.\n- **E (3):** Menegur ibu agar membawa anaknya keluar ruangan karena suara tangis mengganggu. — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.\n- **A (2):** Menunda berkas ibu tersebut sampai seluruh pengunjung lain selesai. — kurang kooperatif atau berpotensi menimbulkan kendala baru.\n- **B (1):** Menunjukkan wajah kesal setiap kali anak menangis di dekat loket. — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+      "commonTrap": "Menegur kasar ibu dengan balita mencerminkan rendahnya kepekaan sosial petugas.",
       "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-PEL-P28-09",
-      "bestIndex": 0,
-      "bestLetter": "A",
-      "explanation": "Pada Pelayanan Publik, skor 5 diberikan pada respons proaktif, solutif, taat aturan, dan berdampak positif bagi layanan/instansi tanpa memicu konflik.",
-      "optionExplanations": [
-        "Opsi A berbobot 5: paling optimal dan selaras nilai ASN.",
-        "Opsi B berbobot 3: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi C berbobot 2: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi D berbobot 4: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi E berbobot 1: kurang optimal dibanding pilihan berbobot 5."
-      ],
-      "tip": "Trik TKP (Pelayanan Publik): pilih opsi paling aktif + kooperatif + sesuai aturan. Hindari opsi pasif menunggu atau menyalahkan pihak lain.",
       "scores": [
-        5,
         3,
-        2,
+        1,
         4,
-        1
+        5,
+        2
       ],
-      "fastTrick": "Indikator **Pelayanan Publik — Situasional**: pilih tindakan paling tuntas & sesuai prosedur → **A (5)** (*Mengatur prioritas layanan secara adil, menjelaskan alur dengan ramah…*), kalahkan **D (4)**.",
-      "deepExplanation": "Situasi inti (Pelayanan Publik — Situasional): Intan di Balai Latihan Kerja Kota A sedang menangani antrean layanan warga yang membeludak.\n- **A (5):** Mengatur prioritas layanan secara adil, menjelaskan alur dengan ramah, dan menyiapkan bantuan bagi kelompok rentan\n- **D (4):** Menjalankan prosedur standar terkait menangani antrean layanan warga yang membeludak sambil berkonsultasi dengan rekan satu tim — sudah baik, namun belum setuntas **A**.\n- **B (3):** Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan — cukup aman tetapi kurang proaktif.\n- **C (2):** Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait — kurang tepat/terlalu pasif.\n- **E (1):** Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi — paling bertentangan dengan nilai **Pelayanan Publik — Situasional**.",
-      "commonTrap": "Runner-up **D (4)** (*Menjalankan prosedur standar terkait menangani antrean layanan w…*) sering mengecoh karena terdengar baik, padahal **A (5)** lebih tuntas. Hindari **E (1)** (*Mengabaikan situasi tersebut karena dianggap di luar r…*).",
+      "bestIndex": 3,
+      "bestLetter": "D",
+      "explanation": "Menjaga dokumen asli warga dengan pencatatan aman mencegah kerugian hukum bagi pemiliknya. Jawaban bernilai tertinggi (5) adalah D.",
+      "optionExplanations": [
+        "Skor 3/5 — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.",
+        "Skor 1/5 — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+        "Skor 4/5 — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.",
+        "Skor 5/5 — paling solutif, tuntas, dan selaras dengan etika ASN.",
+        "Skor 2/5 — kurang kooperatif atau berpotensi menimbulkan kendala baru."
+      ],
+      "tip": "Pada TKP Pelayanan Publik, utamakan tindakan paling proaktif, adil, ramah, taat prosedur, dan tuntas bagi warga.",
+      "fastTrick": "Indikator **Pelayanan Publik**: cari opsi paling tuntas & ramah warga → **D** (bobot 5).",
+      "deepExplanation": "Aspek **Pelayanan Publik** — Menjaga dokumen asli warga dengan pencatatan aman mencegah kerugian hukum bagi pemiliknya.\n- **D (5):** Mengamankan map di tempat terkunci, melacak kontak pemilik dari data kunjungan, lalu segera menghubunginya untuk serah terima resmi. — paling solutif, tuntas, dan selaras dengan etika ASN.\n- **C (4):** Menitipkan map kepada petugas keamanan dengan pesan nama pemiliknya. — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.\n- **A (3):** Menyimpan map di meja terbuka berharap pemilik datang sendiri. — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.\n- **E (2):** Membawa pulang map tersebut ke rumah pribadi tanpa mencatat di kantor. — kurang kooperatif atau berpotensi menimbulkan kendala baru.\n- **B (1):** Membuang map bersama berkas bekas karena dianggap tidak lagi diperlukan. — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+      "commonTrap": "Membawa pulang dokumen warga tanpa izin berisiko hilang atau disalahgunakan.",
       "reviewTier": "curated"
     },
     {
       "id": "LAT-TKP-PEL-P28-10",
-      "bestIndex": 2,
-      "bestLetter": "C",
-      "explanation": "Pada Pelayanan Publik, skor 5 diberikan pada respons proaktif, solutif, taat aturan, dan berdampak positif bagi layanan/instansi tanpa memicu konflik.",
-      "optionExplanations": [
-        "Opsi A berbobot 2: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi B berbobot 4: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi C berbobot 5: paling optimal dan selaras nilai ASN.",
-        "Opsi D berbobot 1: kurang optimal dibanding pilihan berbobot 5.",
-        "Opsi E berbobot 3: kurang optimal dibanding pilihan berbobot 5."
-      ],
-      "tip": "Trik TKP (Pelayanan Publik): pilih opsi paling aktif + kooperatif + sesuai aturan. Hindari opsi pasif menunggu atau menyalahkan pihak lain.",
       "scores": [
         2,
-        4,
-        5,
+        3,
         1,
-        3
+        4,
+        5
       ],
-      "fastTrick": "Indikator **Pelayanan Publik — Situasional**: pilih tindakan paling tuntas & sesuai prosedur → **C (5)** (*Mengatur prioritas layanan secara adil, menjelaskan alur dengan ramah…*), kalahkan **B (4)**.",
-      "deepExplanation": "Situasi inti (Pelayanan Publik — Situasional): Dimas di Balai Latihan Kerja Kota A sedang menangani antrean layanan warga yang membeludak.\n- **C (5):** Mengatur prioritas layanan secara adil, menjelaskan alur dengan ramah, dan menyiapkan bantuan bagi kelompok rentan\n- **B (4):** Menjalankan prosedur standar terkait menangani antrean layanan warga yang membeludak sambil berkonsultasi dengan rekan satu tim — sudah baik, namun belum setuntas **C**.\n- **E (3):** Menunggu arahan rinci pimpinan terlebih dahulu sebelum mengambil langkah lanjutan — cukup aman tetapi kurang proaktif.\n- **A (2):** Mengerjakan bagian yang paling mudah dulu dan menunda koordinasi dengan pihak terkait — kurang tepat/terlalu pasif.\n- **D (1):** Mengabaikan situasi tersebut karena dianggap di luar rutinitas harian pribadi — paling bertentangan dengan nilai **Pelayanan Publik — Situasional**.",
-      "commonTrap": "Runner-up **B (4)** (*Menjalankan prosedur standar terkait menangani antrean layanan w…*) sering mengecoh karena terdengar baik, padahal **C (5)** lebih tuntas. Hindari **D (1)** (*Mengabaikan situasi tersebut karena dianggap di luar r…*).",
+      "bestIndex": 4,
+      "bestLetter": "E",
+      "explanation": "Informasi yang mudah dibandingkan menghindarkan warga dari kesalahan pengajuan dokumen. Jawaban bernilai tertinggi (5) adalah E.",
+      "optionExplanations": [
+        "Skor 2/5 — kurang kooperatif atau berpotensi menimbulkan kendala baru.",
+        "Skor 3/5 — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.",
+        "Skor 1/5 — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+        "Skor 4/5 — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.",
+        "Skor 5/5 — paling solutif, tuntas, dan selaras dengan etika ASN."
+      ],
+      "tip": "Pada TKP Pelayanan Publik, utamakan tindakan paling proaktif, adil, ramah, taat prosedur, dan tuntas bagi warga.",
+      "fastTrick": "Indikator **Pelayanan Publik**: cari opsi paling tuntas & ramah warga → **E** (bobot 5).",
+      "deepExplanation": "Aspek **Pelayanan Publik** — Informasi yang mudah dibandingkan menghindarkan warga dari kesalahan pengajuan dokumen.\n- **E (5):** Menjelaskan perbandingan fungsi, syarat, dan masa berlaku kedua surat dengan bahasa sederhana serta membantu memastikan pilihan sesuai keperluannya. — paling solutif, tuntas, dan selaras dengan etika ASN.\n- **D (4):** Menyebutkan perbedaan singkat kedua surat lalu menyerahkan brosur. — sudah baik dan membantu, namun belum sepenuhnya menuntaskan akar persoalan.\n- **B (3):** Menyuruh pemohon memilih sendiri tanpa memberi penjelasan fungsi. — cenderung pasif atau baru menyelesaikan sebagian kecil masalah.\n- **A (2):** Memproses salah satu secara acak agar cepat selesai. — kurang kooperatif atau berpotensi menimbulkan kendala baru.\n- **C (1):** Menyalahkan pemohon karena tidak memahami istilah administrasi. — bertentangan dengan prinsip dasar pelayanan dan integritas ASN.",
+      "commonTrap": "Memproses asal dapat menyebabkan surat ditolak oleh instansi tujuan.",
       "reviewTier": "curated"
     }
   ]

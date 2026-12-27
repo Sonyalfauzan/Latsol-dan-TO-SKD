@@ -3,20 +3,20 @@
   "answers": [
     {
       "id": "LAT-TIU-DERE-P26-01",
-      "answerIndex": 0,
-      "answerLetter": "A",
-      "explanation": "Pola selang-seling +7, −2. Dari 41 − 2 = 39.",
+      "answerIndex": 2,
+      "answerLetter": "C",
+      "explanation": "Pola bergantian +19, −17. Suku berikutnya = 64 − 17 = 47.",
       "optionExplanations": [
-        "Opsi A tepat: sesuai prinsip Deret Angka dan penalaran soal.",
-        "Opsi B kurang tepat dibandingkan opsi A.",
-        "Opsi C kurang tepat dibandingkan opsi A.",
-        "Opsi D kurang tepat dibandingkan opsi A.",
-        "Opsi E kurang tepat dibandingkan opsi A."
+        "Opsi A (52) keliru — meleset dari hasil yang tepat (47).",
+        "Opsi B (37) keliru — meleset dari hasil yang tepat (47).",
+        "Opsi C (47) tepat karena sesuai perhitungan atau deduksi.",
+        "Opsi D (42) keliru — meleset dari hasil yang tepat (47).",
+        "Opsi E (57) keliru — meleset dari hasil yang tepat (47)."
       ],
-      "tip": "Pisahkan suku ganjil dan genap jika deret naik-turun.",
-      "fastTrick": "Cek selisih langsung: +7, -2, +7, -2, +7 → berulang 2 langkah (+7, -2). Suku berikutnya tinggal 41 -2 = 39 (kunci A).",
-      "deepExplanation": "Suku deret: 24, 31, 29, 36, 34, 41.\nSelisih antar suku: +7, -2, +7, -2, +7.\nTerlihat pola selang-seling dua langkah: +7 lalu -2 secara berulang.\nKarena langkah terakhir adalah +7, langkah berikutnya adalah -2 → 41 -2 = 39.",
-      "commonTrap": "Mengira deret ini acak lalu membuang waktu mencari pola pangkat, atau lupa giliran langkah (+7 vs -2).",
+      "tip": "Catat selisih antarsuku berdekatan dulu; jika tidak tetap, periksa pola loncat dua atau tingkat dua.",
+      "fastTrick": "Bergantian **+19, −17** → 64 − 17 = **47**. (kunci **C**).",
+      "deepExplanation": "Selisih: +19, −17, +19, −17, +19. Maka langkah selanjutnya −17 → **47**.",
+      "commonTrap": "Jangan mengulang penjumlahan pada langkah yang seharusnya pengurangan.",
       "reviewTier": "curated"
     },
     {
@@ -39,38 +39,38 @@
     },
     {
       "id": "LAT-TIU-DERE-P26-03",
-      "answerIndex": 2,
-      "answerLetter": "C",
-      "explanation": "Pola selang-seling +3, −1. Dari 33 − 1 = 32.",
+      "answerIndex": 0,
+      "answerLetter": "A",
+      "explanation": "Selisih bertambah +2 setiap langkah (+10, +12, +14, …). Suku berikutnya = 109 + 20 = 129.",
       "optionExplanations": [
-        "Opsi A kurang tepat dibandingkan opsi C.",
-        "Opsi B kurang tepat dibandingkan opsi C.",
-        "Opsi C tepat: sesuai prinsip Deret Angka dan penalaran soal.",
-        "Opsi D kurang tepat dibandingkan opsi C.",
-        "Opsi E kurang tepat dibandingkan opsi C."
+        "Opsi A (129) tepat karena sesuai perhitungan atau deduksi.",
+        "Opsi B (132) keliru — meleset dari hasil yang tepat (129).",
+        "Opsi C (126) keliru — meleset dari hasil yang tepat (129).",
+        "Opsi D (135) keliru — meleset dari hasil yang tepat (129).",
+        "Opsi E (123) keliru — meleset dari hasil yang tepat (129)."
       ],
-      "tip": "Pisahkan suku ganjil dan genap jika deret naik-turun.",
-      "fastTrick": "Cek selisih langsung: +3, -1, +3, -1, +3 → berulang 2 langkah (+3, -1). Suku berikutnya tinggal 33 -1 = 32 (kunci C).",
-      "deepExplanation": "Suku deret: 26, 29, 28, 31, 30, 33.\nSelisih antar suku: +3, -1, +3, -1, +3.\nTerlihat pola selang-seling dua langkah: +3 lalu -1 secara berulang.\nKarena langkah terakhir adalah +3, langkah berikutnya adalah -1 → 33 -1 = 32.",
-      "commonTrap": "Mengira deret ini acak lalu membuang waktu mencari pola pangkat, atau lupa giliran langkah (+3 vs -1).",
+      "tip": "Catat selisih antarsuku berdekatan dulu; jika tidak tetap, periksa pola loncat dua atau tingkat dua.",
+      "fastTrick": "Bertingkat (naik **+2**): tambah +20 → **129**. (kunci **A**).",
+      "deepExplanation": "Tingkat 1: [10, 12, 14, 16, 18].\nTingkat 2: +2 konstan.\nSuku ke-7 = 109 + 20 = **129**.",
+      "commonTrap": "Lupa menambahkan kenaikan selisih (+2) pada langkah terakhir.",
       "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-DERE-P26-04",
-      "answerIndex": 3,
-      "answerLetter": "D",
-      "explanation": "Pola selang-seling +4, −2. Dari 12 − 2 = 10.",
+      "answerIndex": 2,
+      "answerLetter": "C",
+      "explanation": "Deret loncat dua (indeks ganjil +7, indeks genap +10). Suku ke-7 mengikuti deret ganjil: 22 + 7 = 29.",
       "optionExplanations": [
-        "Opsi A kurang tepat dibandingkan opsi D.",
-        "Opsi B kurang tepat dibandingkan opsi D.",
-        "Opsi C kurang tepat dibandingkan opsi D.",
-        "Opsi D tepat: sesuai prinsip Deret Angka dan penalaran soal.",
-        "Opsi E kurang tepat dibandingkan opsi D."
+        "Opsi A (39) keliru — meleset dari hasil yang tepat (29).",
+        "Opsi B (19) keliru — meleset dari hasil yang tepat (29).",
+        "Opsi C (29) tepat karena sesuai perhitungan atau deduksi.",
+        "Opsi D (34) keliru — meleset dari hasil yang tepat (29).",
+        "Opsi E (24) keliru — meleset dari hasil yang tepat (29)."
       ],
-      "tip": "Pisahkan suku ganjil dan genap jika deret naik-turun.",
-      "fastTrick": "Cek selisih langsung: +4, -2, +4, -2, +4 → berulang 2 langkah (+4, -2). Suku berikutnya tinggal 12 -2 = 10 (kunci D).",
-      "deepExplanation": "Suku deret: 4, 8, 6, 10, 8, 12.\nSelisih antar suku: +4, -2, +4, -2, +4.\nTerlihat pola selang-seling dua langkah: +4 lalu -2 secara berulang.\nKarena langkah terakhir adalah +4, langkah berikutnya adalah -2 → 12 -2 = 10.",
-      "commonTrap": "Mengira deret ini acak lalu membuang waktu mencari pola pangkat, atau lupa giliran langkah (+4 vs -2).",
+      "tip": "Catat selisih antarsuku berdekatan dulu; jika tidak tetap, periksa pola loncat dua atau tingkat dua.",
+      "fastTrick": "Loncat 2: ganjil **+7**, genap **+10** → **29**. (kunci **C**).",
+      "deepExplanation": "Sub-deret ganjil: 8, 15, 22, → **29**.\nSub-deret genap: 33, 43, 53.",
+      "commonTrap": "Mencampur selisih sub-deret genap (+10) ke sub-deret ganjil (+7).",
       "reviewTier": "curated"
     },
     {
@@ -93,38 +93,38 @@
     },
     {
       "id": "LAT-TIU-DERE-P26-06",
-      "answerIndex": 4,
-      "answerLetter": "E",
-      "explanation": "Pola selang-seling +6, −1. Dari 22 − 1 = 21.",
+      "answerIndex": 2,
+      "answerLetter": "C",
+      "explanation": "Setiap suku mengikuti aturan ×2 + 7. Suku berikutnya = (313 × 2) + 7 = 633.",
       "optionExplanations": [
-        "Opsi A kurang tepat dibandingkan opsi E.",
-        "Opsi B kurang tepat dibandingkan opsi E.",
-        "Opsi C kurang tepat dibandingkan opsi E.",
-        "Opsi D kurang tepat dibandingkan opsi E.",
-        "Opsi E tepat: sesuai prinsip Deret Angka dan penalaran soal."
+        "Opsi A (645) keliru — meleset dari hasil yang tepat (633).",
+        "Opsi B (627) keliru — meleset dari hasil yang tepat (633).",
+        "Opsi C (633) tepat karena sesuai perhitungan atau deduksi.",
+        "Opsi D (639) keliru — meleset dari hasil yang tepat (633).",
+        "Opsi E (621) keliru — meleset dari hasil yang tepat (633)."
       ],
-      "tip": "Pisahkan suku ganjil dan genap jika deret naik-turun.",
-      "fastTrick": "Cek selisih langsung: +6, -1, +6, -1, +6 → berulang 2 langkah (+6, -1). Suku berikutnya tinggal 22 -1 = 21 (kunci E).",
-      "deepExplanation": "Suku deret: 6, 12, 11, 17, 16, 22.\nSelisih antar suku: +6, -1, +6, -1, +6.\nTerlihat pola selang-seling dua langkah: +6 lalu -1 secara berulang.\nKarena langkah terakhir adalah +6, langkah berikutnya adalah -1 → 22 -1 = 21.",
-      "commonTrap": "Mengira deret ini acak lalu membuang waktu mencari pola pangkat, atau lupa giliran langkah (+6 vs -1).",
+      "tip": "Catat selisih antarsuku berdekatan dulu; jika tidak tetap, periksa pola loncat dua atau tingkat dua.",
+      "fastTrick": "Aturan **×2 + 7** → 313×2 + 7 = **633**. (kunci **C**).",
+      "deepExplanation": "Cek berurutan: (13×2)+7=33, (33×2)+7=73, …, (313×2)+7=**633**.",
+      "commonTrap": "Hanya mengalikan ×2 tanpa menambahkan konstanta +7.",
       "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-DERE-P26-07",
-      "answerIndex": 4,
-      "answerLetter": "E",
-      "explanation": "Pola selang-seling +7, −2. Dari 24 − 2 = 22.",
+      "answerIndex": 3,
+      "answerLetter": "D",
+      "explanation": "Pola bergantian +8, −4. Suku berikutnya = 63 − 4 = 59.",
       "optionExplanations": [
-        "Opsi A kurang tepat dibandingkan opsi E.",
-        "Opsi B kurang tepat dibandingkan opsi E.",
-        "Opsi C kurang tepat dibandingkan opsi E.",
-        "Opsi D kurang tepat dibandingkan opsi E.",
-        "Opsi E tepat: sesuai prinsip Deret Angka dan penalaran soal."
+        "Opsi A (49) keliru — meleset dari hasil yang tepat (59).",
+        "Opsi B (54) keliru — meleset dari hasil yang tepat (59).",
+        "Opsi C (69) keliru — meleset dari hasil yang tepat (59).",
+        "Opsi D (59) tepat karena sesuai perhitungan atau deduksi.",
+        "Opsi E (64) keliru — meleset dari hasil yang tepat (59)."
       ],
-      "tip": "Pisahkan suku ganjil dan genap jika deret naik-turun.",
-      "fastTrick": "Cek selisih langsung: +7, -2, +7, -2, +7 → berulang 2 langkah (+7, -2). Suku berikutnya tinggal 24 -2 = 22 (kunci E).",
-      "deepExplanation": "Suku deret: 7, 14, 12, 19, 17, 24.\nSelisih antar suku: +7, -2, +7, -2, +7.\nTerlihat pola selang-seling dua langkah: +7 lalu -2 secara berulang.\nKarena langkah terakhir adalah +7, langkah berikutnya adalah -2 → 24 -2 = 22.",
-      "commonTrap": "Mengira deret ini acak lalu membuang waktu mencari pola pangkat, atau lupa giliran langkah (+7 vs -2).",
+      "tip": "Catat selisih antarsuku berdekatan dulu; jika tidak tetap, periksa pola loncat dua atau tingkat dua.",
+      "fastTrick": "Bergantian **+8, −4** → 63 − 4 = **59**. (kunci **D**).",
+      "deepExplanation": "Selisih: +8, −4, +8, −4, +8. Maka langkah selanjutnya −4 → **59**.",
+      "commonTrap": "Jangan mengulang penjumlahan pada langkah yang seharusnya pengurangan.",
       "reviewTier": "curated"
     },
     {
@@ -147,38 +147,38 @@
     },
     {
       "id": "LAT-TIU-DERE-P26-09",
-      "answerIndex": 2,
-      "answerLetter": "C",
-      "explanation": "Pola selang-seling +3, −1. Dari 16 − 1 = 15.",
+      "answerIndex": 3,
+      "answerLetter": "D",
+      "explanation": "Selisih bertambah +4 setiap langkah (+4, +8, +12, …). Suku berikutnya = 96 + 24 = 120.",
       "optionExplanations": [
-        "Opsi A kurang tepat dibandingkan opsi C.",
-        "Opsi B kurang tepat dibandingkan opsi C.",
-        "Opsi C tepat: sesuai prinsip Deret Angka dan penalaran soal.",
-        "Opsi D kurang tepat dibandingkan opsi C.",
-        "Opsi E kurang tepat dibandingkan opsi C."
+        "Opsi A (132) keliru — meleset dari hasil yang tepat (120).",
+        "Opsi B (108) keliru — meleset dari hasil yang tepat (120).",
+        "Opsi C (114) keliru — meleset dari hasil yang tepat (120).",
+        "Opsi D (120) tepat karena sesuai perhitungan atau deduksi.",
+        "Opsi E (126) keliru — meleset dari hasil yang tepat (120)."
       ],
-      "tip": "Pisahkan suku ganjil dan genap jika deret naik-turun.",
-      "fastTrick": "Cek selisih langsung: +3, -1, +3, -1, +3 → berulang 2 langkah (+3, -1). Suku berikutnya tinggal 16 -1 = 15 (kunci C).",
-      "deepExplanation": "Suku deret: 9, 12, 11, 14, 13, 16.\nSelisih antar suku: +3, -1, +3, -1, +3.\nTerlihat pola selang-seling dua langkah: +3 lalu -1 secara berulang.\nKarena langkah terakhir adalah +3, langkah berikutnya adalah -1 → 16 -1 = 15.",
-      "commonTrap": "Mengira deret ini acak lalu membuang waktu mencari pola pangkat, atau lupa giliran langkah (+3 vs -1).",
+      "tip": "Catat selisih antarsuku berdekatan dulu; jika tidak tetap, periksa pola loncat dua atau tingkat dua.",
+      "fastTrick": "Bertingkat (naik **+4**): tambah +24 → **120**. (kunci **D**).",
+      "deepExplanation": "Tingkat 1: [4, 8, 12, 16, 20].\nTingkat 2: +4 konstan.\nSuku ke-7 = 96 + 24 = **120**.",
+      "commonTrap": "Lupa menambahkan kenaikan selisih (+4) pada langkah terakhir.",
       "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-DERE-P26-10",
-      "answerIndex": 1,
-      "answerLetter": "B",
-      "explanation": "Pola selang-seling +4, −2. Dari 18 − 2 = 16.",
+      "answerIndex": 3,
+      "answerLetter": "D",
+      "explanation": "Deret loncat dua (indeks ganjil +10, indeks genap +11). Suku ke-7 mengikuti deret ganjil: 32 + 10 = 42.",
       "optionExplanations": [
-        "Opsi A kurang tepat dibandingkan opsi B.",
-        "Opsi B tepat: sesuai prinsip Deret Angka dan penalaran soal.",
-        "Opsi C kurang tepat dibandingkan opsi B.",
-        "Opsi D kurang tepat dibandingkan opsi B.",
-        "Opsi E kurang tepat dibandingkan opsi B."
+        "Opsi A (45) keliru — meleset dari hasil yang tepat (42).",
+        "Opsi B (48) keliru — meleset dari hasil yang tepat (42).",
+        "Opsi C (39) keliru — meleset dari hasil yang tepat (42).",
+        "Opsi D (42) tepat karena sesuai perhitungan atau deduksi.",
+        "Opsi E (36) keliru — meleset dari hasil yang tepat (42)."
       ],
-      "tip": "Pisahkan suku ganjil dan genap jika deret naik-turun.",
-      "fastTrick": "Cek selisih langsung: +4, -2, +4, -2, +4 → berulang 2 langkah (+4, -2). Suku berikutnya tinggal 18 -2 = 16 (kunci B).",
-      "deepExplanation": "Suku deret: 10, 14, 12, 16, 14, 18.\nSelisih antar suku: +4, -2, +4, -2, +4.\nTerlihat pola selang-seling dua langkah: +4 lalu -2 secara berulang.\nKarena langkah terakhir adalah +4, langkah berikutnya adalah -2 → 18 -2 = 16.",
-      "commonTrap": "Mengira deret ini acak lalu membuang waktu mencari pola pangkat, atau lupa giliran langkah (+4 vs -2).",
+      "tip": "Catat selisih antarsuku berdekatan dulu; jika tidak tetap, periksa pola loncat dua atau tingkat dua.",
+      "fastTrick": "Loncat 2: ganjil **+10**, genap **+11** → **42**. (kunci **D**).",
+      "deepExplanation": "Sub-deret ganjil: 12, 22, 32, → **42**.\nSub-deret genap: 38, 49, 60.",
+      "commonTrap": "Mencampur selisih sub-deret genap (+11) ke sub-deret ganjil (+10).",
       "reviewTier": "curated"
     }
   ]

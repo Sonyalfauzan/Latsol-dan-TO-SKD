@@ -111,20 +111,20 @@
     },
     {
       "id": "LAT-TIU-EOHT-P41-07",
-      "answerIndex": 4,
-      "answerLetter": "E",
-      "explanation": "(438×148)÷100 = 648.24 ≈ 648.",
+      "answerIndex": 0,
+      "answerLetter": "A",
+      "explanation": "Bulatkan 1.587 ≈ 1.600 dan 42 ≈ 40 sehingga 1.600 ÷ 40 ≈ 40,0. Nilai eksak = 37,79, paling dekat ke 38.",
       "optionExplanations": [
-        "Opsi A kurang tepat dibandingkan opsi E.",
-        "Opsi B kurang tepat dibandingkan opsi E.",
-        "Opsi C kurang tepat dibandingkan opsi E.",
-        "Opsi D kurang tepat dibandingkan opsi E.",
-        "Opsi E tepat: sesuai prinsip Estimasi Hasil Operasi Hitung dan penalaran soal."
+        "Opsi A (38) paling dekat dengan hasil perhitungan eksak.",
+        "Opsi B (54) keliru — lebih jauh dari nilai eksak dibandingkan 38.",
+        "Opsi C (46) keliru — lebih jauh dari nilai eksak dibandingkan 38.",
+        "Opsi D (22) keliru — lebih jauh dari nilai eksak dibandingkan 38.",
+        "Opsi E (30) keliru — lebih jauh dari nilai eksak dibandingkan 38."
       ],
-      "tip": "Bulatkan faktor ke puluhan terdekat lalu koreksi arah pembulatan.",
-      "fastTrick": "Bulatkan dulu: 438≈400, 148≈150 → (400×150) ÷ 100 = 600. Pilih opsi paling dekat (nilai eksak 648,24, kunci E).",
-      "deepExplanation": "Langkah estimasi cepat:\n1. Bulatkan 438 → 400, 148 → 150.\n2. Hitung (400 × 150) ÷ 100 = 60.000 ÷ 100 = 600.\nPengecekan eksak: (438 × 148) ÷ 100 = 64.824 ÷ 100 = 648,24.",
-      "commonTrap": "Menghitung 438 × 148 = 64.824 secara manual penuh — di soal estimasi, pembulatan cepat menghemat ±30 detik.",
+      "tip": "Bulatkan faktor ke kelipatan puluhan/ratusan mudah terlebih dahulu untuk mengunci opsi tanpa menghitung penuh.",
+      "fastTrick": "Bulatkan pembilang & penyebut: 1.600 ÷ 40 ≈ 40,0 (eksak 37,79). Kunci **A** (38).",
+      "deepExplanation": "1. 1.587 ≈ 1.600, 42 ≈ 40.\n2. Estimasi: 1.600 ÷ 40 ≈ 40,0.\n3. Eksak: 1.587 ÷ 42 = 37,79 → **38**.",
+      "commonTrap": "Membulatkan pembilang ke atas dan penyebut ke bawah terlalu ekstrem tanpa mengecek arah galat.",
       "reviewTier": "curated"
     },
     {
@@ -147,20 +147,20 @@
     },
     {
       "id": "LAT-TIU-EOHT-P41-09",
-      "answerIndex": 1,
-      "answerLetter": "B",
-      "explanation": "(518×58)÷100 = 300.44 ≈ 300.",
+      "answerIndex": 0,
+      "answerLetter": "A",
+      "explanation": "Bulatkan 2.540 ≈ 2.500, sehingga (5/8) × 2.500 ≈ 1.562. Nilai eksak = 1.587,5, paling dekat ke 1.588.",
       "optionExplanations": [
-        "Opsi A kurang tepat dibandingkan opsi B.",
-        "Opsi B tepat: sesuai prinsip Estimasi Hasil Operasi Hitung dan penalaran soal.",
-        "Opsi C kurang tepat dibandingkan opsi B.",
-        "Opsi D kurang tepat dibandingkan opsi B.",
-        "Opsi E kurang tepat dibandingkan opsi B."
+        "Opsi A (1.588) paling dekat dengan hasil perhitungan eksak.",
+        "Opsi B (1.938) keliru — lebih jauh dari nilai eksak dibandingkan 1.588.",
+        "Opsi C (1.763) keliru — lebih jauh dari nilai eksak dibandingkan 1.588.",
+        "Opsi D (1.238) keliru — lebih jauh dari nilai eksak dibandingkan 1.588.",
+        "Opsi E (1.413) keliru — lebih jauh dari nilai eksak dibandingkan 1.588."
       ],
-      "tip": "Bulatkan faktor ke puluhan terdekat lalu koreksi arah pembulatan.",
-      "fastTrick": "Bulatkan dulu: 518≈500, 58≈60 → (500×60) ÷ 100 = 300. Pilih opsi paling dekat (nilai eksak 300,44, kunci B).",
-      "deepExplanation": "Langkah estimasi cepat:\n1. Bulatkan 518 → 500, 58 → 60.\n2. Hitung (500 × 60) ÷ 100 = 30.000 ÷ 100 = 300.\nPengecekan eksak: (518 × 58) ÷ 100 = 30.044 ÷ 100 = 300,44.",
-      "commonTrap": "Menghitung 518 × 58 = 30.044 secara manual penuh — di soal estimasi, pembulatan cepat menghemat ±30 detik.",
+      "tip": "Bulatkan faktor ke kelipatan puluhan/ratusan mudah terlebih dahulu untuk mengunci opsi tanpa menghitung penuh.",
+      "fastTrick": "Kalikan 5/8 dengan 2.500 ≈ 1.562 (eksak 1.587,5). Kunci **A** (1.588).",
+      "deepExplanation": "1. Dekatkan 2.540 → 2.500.\n2. (5 × 2.500) ÷ 8 ≈ 1.562.\n3. Eksak: (5 × 2.540) ÷ 8 = 1.587,5 → **1.588**.",
+      "commonTrap": "Tertukar antara pembilang dan penyebut saat memperkirakan hasil perkalian pecahan.",
       "reviewTier": "curated"
     },
     {

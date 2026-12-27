@@ -39,20 +39,20 @@
     },
     {
       "id": "LAT-TIU-EOHT-P47-03",
-      "answerIndex": 4,
-      "answerLetter": "E",
-      "explanation": "(678×48)÷100 = 325.44 ≈ 325.",
+      "answerIndex": 3,
+      "answerLetter": "D",
+      "explanation": "Bulatkan 196 ≈ 200 dan 46 ≈ 50 sehingga (200 × 50) ÷ 100 = 100,0. Nilai eksak = 90,16, paling dekat ke 90.",
       "optionExplanations": [
-        "Opsi A kurang tepat dibandingkan opsi E.",
-        "Opsi B kurang tepat dibandingkan opsi E.",
-        "Opsi C kurang tepat dibandingkan opsi E.",
-        "Opsi D kurang tepat dibandingkan opsi E.",
-        "Opsi E tepat: sesuai prinsip Estimasi Hasil Operasi Hitung dan penalaran soal."
+        "Opsi A (103) keliru — lebih jauh dari nilai eksak dibandingkan 90.",
+        "Opsi B (64) keliru — lebih jauh dari nilai eksak dibandingkan 90.",
+        "Opsi C (116) keliru — lebih jauh dari nilai eksak dibandingkan 90.",
+        "Opsi D (90) paling dekat dengan hasil perhitungan eksak.",
+        "Opsi E (77) keliru — lebih jauh dari nilai eksak dibandingkan 90."
       ],
-      "tip": "Bulatkan faktor ke puluhan terdekat lalu koreksi arah pembulatan.",
-      "fastTrick": "Bulatkan dulu: 678≈700, 48≈50 → (700×50) ÷ 100 = 350. Pilih opsi paling dekat (nilai eksak 325,44, kunci E).",
-      "deepExplanation": "Langkah estimasi cepat:\n1. Bulatkan 678 → 700, 48 → 50.\n2. Hitung (700 × 50) ÷ 100 = 35.000 ÷ 100 = 350.\nPengecekan eksak: (678 × 48) ÷ 100 = 32.544 ÷ 100 = 325,44.",
-      "commonTrap": "Menghitung 678 × 48 = 32.544 secara manual penuh — di soal estimasi, pembulatan cepat menghemat ±30 detik.",
+      "tip": "Bulatkan faktor ke kelipatan puluhan/ratusan mudah terlebih dahulu untuk mengunci opsi tanpa menghitung penuh.",
+      "fastTrick": "Bulatkan cepat: 196≈200, 46≈50 → (200×50)÷100 ≈ 100,0 (eksak 90,16). Kunci **D** (90).",
+      "deepExplanation": "1. Bulatkan 196 → 200 dan 46 → 50.\n2. Estimasi: (200 × 50) ÷ 100 = 100,0.\n3. Cek eksak: 9.016 ÷ 100 = 90,16 → paling dekat **90**.",
+      "commonTrap": "Menghitung perkalian tiga digit secara manual penuh menghabiskan waktu; gunakan pembulatan puluhan/ratusan terlebih dahulu.",
       "reviewTier": "curated"
     },
     {
@@ -147,20 +147,20 @@
     },
     {
       "id": "LAT-TIU-EOHT-P47-09",
-      "answerIndex": 3,
-      "answerLetter": "D",
-      "explanation": "(918×108)÷100 = 991.44 ≈ 991.",
+      "answerIndex": 1,
+      "answerLetter": "B",
+      "explanation": "Bulatkan 18% ≈ 20% dan 2.090 ≈ 2.100, sehingga estimasinya sekitar 420. Nilai eksak = 376,2, paling dekat ke 376.",
       "optionExplanations": [
-        "Opsi A kurang tepat dibandingkan opsi D.",
-        "Opsi B kurang tepat dibandingkan opsi D.",
-        "Opsi C kurang tepat dibandingkan opsi D.",
-        "Opsi D tepat: sesuai prinsip Estimasi Hasil Operasi Hitung dan penalaran soal.",
-        "Opsi E kurang tepat dibandingkan opsi D."
+        "Opsi A (331) keliru — lebih jauh dari nilai eksak dibandingkan 376.",
+        "Opsi B (376) paling dekat dengan hasil perhitungan eksak.",
+        "Opsi C (286) keliru — lebih jauh dari nilai eksak dibandingkan 376.",
+        "Opsi D (421) keliru — lebih jauh dari nilai eksak dibandingkan 376.",
+        "Opsi E (466) keliru — lebih jauh dari nilai eksak dibandingkan 376."
       ],
-      "tip": "Bulatkan faktor ke puluhan terdekat lalu koreksi arah pembulatan.",
-      "fastTrick": "Bulatkan dulu: 918≈900, 108≈110 → (900×110) ÷ 100 = 990. Pilih opsi paling dekat (nilai eksak 991,44, kunci D).",
-      "deepExplanation": "Langkah estimasi cepat:\n1. Bulatkan 918 → 900, 108 → 110.\n2. Hitung (900 × 110) ÷ 100 = 99.000 ÷ 100 = 990.\nPengecekan eksak: (918 × 108) ÷ 100 = 99.144 ÷ 100 = 991,44.",
-      "commonTrap": "Menghitung 918 × 108 = 99.144 secara manual penuh — di soal estimasi, pembulatan cepat menghemat ±30 detik.",
+      "tip": "Bulatkan faktor ke kelipatan puluhan/ratusan mudah terlebih dahulu untuk mengunci opsi tanpa menghitung penuh.",
+      "fastTrick": "Bulatkan: 18%≈20%, 2.090≈2.100 → ≈ 420 (eksak 376,2). Kunci **B** (376).",
+      "deepExplanation": "1. Pendekatan persen mudah: 18% → 20%, 2.090 → 2.100.\n2. Estimasi: 20% × 2.100 = 420.\n3. Eksak: 18/100 × 2.090 = 376,2 → **376**.",
+      "commonTrap": "Salah menempatkan koma desimal saat mengubah persen ke pecahan per seratus.",
       "reviewTier": "curated"
     },
     {

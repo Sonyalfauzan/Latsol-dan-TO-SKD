@@ -39,20 +39,20 @@
     },
     {
       "id": "LAT-TIU-EOHT-P45-03",
-      "answerIndex": 3,
-      "answerLetter": "D",
-      "explanation": "(878×68)÷100 = 597.04 ≈ 597.",
+      "answerIndex": 1,
+      "answerLetter": "B",
+      "explanation": "Bulatkan ke ratusan terdekat: 3.800 + 1.600 − 1.000 = 4.400. Nilai eksak = 4.428.",
       "optionExplanations": [
-        "Opsi A kurang tepat dibandingkan opsi D.",
-        "Opsi B kurang tepat dibandingkan opsi D.",
-        "Opsi C kurang tepat dibandingkan opsi D.",
-        "Opsi D tepat: sesuai prinsip Estimasi Hasil Operasi Hitung dan penalaran soal.",
-        "Opsi E kurang tepat dibandingkan opsi D."
+        "Opsi A (4.074) keliru — lebih jauh dari nilai eksak dibandingkan 4.428.",
+        "Opsi B (4.428) paling dekat dengan hasil perhitungan eksak.",
+        "Opsi C (3.720) keliru — lebih jauh dari nilai eksak dibandingkan 4.428.",
+        "Opsi D (5.136) keliru — lebih jauh dari nilai eksak dibandingkan 4.428.",
+        "Opsi E (4.782) keliru — lebih jauh dari nilai eksak dibandingkan 4.428."
       ],
-      "tip": "Bulatkan faktor ke puluhan terdekat lalu koreksi arah pembulatan.",
-      "fastTrick": "Bulatkan dulu: 878≈900, 68≈70 → (900×70) ÷ 100 = 630. Pilih opsi paling dekat (nilai eksak 597,04, kunci D).",
-      "deepExplanation": "Langkah estimasi cepat:\n1. Bulatkan 878 → 900, 68 → 70.\n2. Hitung (900 × 70) ÷ 100 = 63.000 ÷ 100 = 630.\nPengecekan eksak: (878 × 68) ÷ 100 = 59.704 ÷ 100 = 597,04.",
-      "commonTrap": "Menghitung 878 × 68 = 59.704 secara manual penuh — di soal estimasi, pembulatan cepat menghemat ±30 detik.",
+      "tip": "Bulatkan faktor ke kelipatan puluhan/ratusan mudah terlebih dahulu untuk mengunci opsi tanpa menghitung penuh.",
+      "fastTrick": "Ratusan terdekat: 3.800 + 1.600 − 1.000 = 4.400 (eksak **4.428**). Kunci **B** (4.428).",
+      "deepExplanation": "1. 3.820 ≈ 3.800, 1.619 ≈ 1.600, 1.011 ≈ 1.000.\n2. Estimasi = 4.400.\n3. Eksak = 5.439 − 1.011 = **4.428**.",
+      "commonTrap": "Keliru menjumlahkan suku pengurang alih-alih menguranginya.",
       "reviewTier": "curated"
     },
     {

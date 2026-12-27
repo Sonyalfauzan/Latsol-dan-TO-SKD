@@ -75,20 +75,20 @@
     },
     {
       "id": "LAT-TIU-DTBL-P38-05",
-      "answerIndex": 1,
-      "answerLetter": "B",
-      "explanation": "Pola baris: kolom3 = kolom1×kolom2 + 7. Maka (14×11)+7 = 161.",
+      "answerIndex": 2,
+      "answerLetter": "C",
+      "explanation": "Pola tiap baris: kolom 3 = (kolom 1 + kolom 2) × 3. Cek baris 1: 27; baris 2: 39. Maka baris 3: 57.",
       "optionExplanations": [
-        "Opsi A kurang tepat dibandingkan opsi B.",
-        "Opsi B tepat: sesuai prinsip Deret Tabel dan penalaran soal.",
-        "Opsi C kurang tepat dibandingkan opsi B.",
-        "Opsi D kurang tepat dibandingkan opsi B.",
-        "Opsi E kurang tepat dibandingkan opsi B."
+        "Opsi A (69) keliru — meleset dari hasil pola baris (57).",
+        "Opsi B (63) keliru — meleset dari hasil pola baris (57).",
+        "Opsi C (57) tepat karena cocok dengan pola baris.",
+        "Opsi D (51) keliru — meleset dari hasil pola baris (57).",
+        "Opsi E (45) keliru — meleset dari hasil pola baris (57)."
       ],
-      "tip": "Uji pola pada baris 1 dan verifikasi di baris 2.",
-      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Deret Tabel) lalu cocokkan langsung ke **B** (*161*).",
-      "deepExplanation": "Pola baris: kolom3 = kolom1×kolom2 + 7. Maka (14×11)+7 = 161.\n\nCatatan opsi:\n- A: Opsi A kurang tepat dibandingkan opsi B.\n- B: Opsi B tepat: sesuai prinsip Deret Tabel dan penalaran soal.\n- C: Opsi C kurang tepat dibandingkan opsi B.\n- D: Opsi D kurang tepat dibandingkan opsi B.\n- E: Opsi E kurang tepat dibandingkan opsi B.\n\nKunci jawaban paling tepat (B): 161",
-      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**B**: Opsi B tepat: sesuai prinsip Deret Tabel dan penalaran soal.).",
+      "tip": "Uji hubungan kolom 1 dan kolom 2 terhadap kolom 3 pada dua baris awal untuk memastikan satu aturan konsisten.",
+      "fastTrick": "Uji pola baris: kolom 3 = **(kolom 1 + kolom 2) × 3** → baris 3 = **57** (kunci C).",
+      "deepExplanation": "Verifikasi baris demi baris dengan aturan (kolom 1 + kolom 2) × 3:\n- Baris 1 (7, 2) → 27\n- Baris 2 (8, 5) → 39\n- Baris 3 (11, 8) → **57**",
+      "commonTrap": "Pastikan pola yang ditemukan berlaku konsisten pada Baris 1 sekaligus Baris 2 sebelum menerapkannya ke Baris 3.",
       "reviewTier": "curated"
     },
     {

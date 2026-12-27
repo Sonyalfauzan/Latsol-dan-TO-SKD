@@ -21,20 +21,20 @@
     },
     {
       "id": "LAT-TIU-EOHT-P39-02",
-      "answerIndex": 0,
-      "answerLetter": "A",
-      "explanation": "(438×118)÷100 = 516.84 ≈ 517.",
+      "answerIndex": 3,
+      "answerLetter": "D",
+      "explanation": "Bulatkan 248 ≈ 250 dan 81 ≈ 80 sehingga (250 × 80) ÷ 100 = 200,0. Nilai eksak = 200,88, paling dekat ke 201.",
       "optionExplanations": [
-        "Opsi A tepat: sesuai prinsip Estimasi Hasil Operasi Hitung dan penalaran soal.",
-        "Opsi B kurang tepat dibandingkan opsi A.",
-        "Opsi C kurang tepat dibandingkan opsi A.",
-        "Opsi D kurang tepat dibandingkan opsi A.",
-        "Opsi E kurang tepat dibandingkan opsi A."
+        "Opsi A (257) keliru — lebih jauh dari nilai eksak dibandingkan 201.",
+        "Opsi B (145) keliru — lebih jauh dari nilai eksak dibandingkan 201.",
+        "Opsi C (229) keliru — lebih jauh dari nilai eksak dibandingkan 201.",
+        "Opsi D (201) paling dekat dengan hasil perhitungan eksak.",
+        "Opsi E (173) keliru — lebih jauh dari nilai eksak dibandingkan 201."
       ],
-      "tip": "Bulatkan faktor ke puluhan terdekat lalu koreksi arah pembulatan.",
-      "fastTrick": "Bulatkan dulu: 438≈400, 118≈120 → (400×120) ÷ 100 = 480. Pilih opsi paling dekat (nilai eksak 516,84, kunci A).",
-      "deepExplanation": "Langkah estimasi cepat:\n1. Bulatkan 438 → 400, 118 → 120.\n2. Hitung (400 × 120) ÷ 100 = 48.000 ÷ 100 = 480.\nPengecekan eksak: (438 × 118) ÷ 100 = 51.684 ÷ 100 = 516,84.",
-      "commonTrap": "Menghitung 438 × 118 = 51.684 secara manual penuh — di soal estimasi, pembulatan cepat menghemat ±30 detik.",
+      "tip": "Bulatkan faktor ke kelipatan puluhan/ratusan mudah terlebih dahulu untuk mengunci opsi tanpa menghitung penuh.",
+      "fastTrick": "Bulatkan cepat: 248≈250, 81≈80 → (250×80)÷100 ≈ 200,0 (eksak 200,88). Kunci **D** (201).",
+      "deepExplanation": "1. Bulatkan 248 → 250 dan 81 → 80.\n2. Estimasi: (250 × 80) ÷ 100 = 200,0.\n3. Cek eksak: 20.088 ÷ 100 = 200,88 → paling dekat **201**.",
+      "commonTrap": "Menghitung perkalian tiga digit secara manual penuh menghabiskan waktu; gunakan pembulatan puluhan/ratusan terlebih dahulu.",
       "reviewTier": "curated"
     },
     {

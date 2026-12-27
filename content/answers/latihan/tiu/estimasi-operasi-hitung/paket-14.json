@@ -3,38 +3,38 @@
   "answers": [
     {
       "id": "LAT-TIU-EOHT-P14-01",
-      "answerIndex": 1,
-      "answerLetter": "B",
-      "explanation": "Cari kuadrat sempurna terdekat: 130² = 16.900. Jadi √16.825 ≈ 129.7 (terdekat: 130).",
+      "answerIndex": 4,
+      "answerLetter": "E",
+      "explanation": "Bulatkan ke ratusan terdekat: 4.100 + 2.600 − 1.100 = 5.600. Nilai eksak = 5.646.",
       "optionExplanations": [
-        "Opsi A (127) keliru — hasil ini meleset dari nilai yang tepat (130).",
-        "Opsi B (130) tepat karena sesuai perhitungan.",
-        "Opsi C (125) keliru — hasil ini meleset dari nilai yang tepat (130).",
-        "Opsi D (135) keliru — hasil ini meleset dari nilai yang tepat (130).",
-        "Opsi E (132) keliru — hasil ini meleset dari nilai yang tepat (130)."
+        "Opsi A (4.742) keliru — lebih jauh dari nilai eksak dibandingkan 5.646.",
+        "Opsi B (6.550) keliru — lebih jauh dari nilai eksak dibandingkan 5.646.",
+        "Opsi C (5.194) keliru — lebih jauh dari nilai eksak dibandingkan 5.646.",
+        "Opsi D (6.098) keliru — lebih jauh dari nilai eksak dibandingkan 5.646.",
+        "Opsi E (5.646) paling dekat dengan hasil perhitungan eksak."
       ],
-      "tip": "Trik estimasi cepat: jangan hitung sampai desimal terakhir jika opsi berjarak jauh. Bulatkan faktor ke puluhan/ratusan terdekat lalu cek arah pembulatan (naik/turun) untuk mengunci opsi.",
-      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Estimasi Hasil Operasi Hitung) lalu cocokkan langsung ke **B** (*130*).",
-      "deepExplanation": "Cari kuadrat sempurna terdekat: 130² = 16.900. Jadi √16.825 ≈ 129.7 (terdekat: 130).\n\nCatatan opsi:\n- A: Opsi A (127) keliru — hasil ini meleset dari nilai yang tepat (130).\n- B: Opsi B (130) tepat karena sesuai perhitungan.\n- C: Opsi C (125) keliru — hasil ini meleset dari nilai yang tepat (130).\n- D: Opsi D (135) keliru — hasil ini meleset dari nilai yang tepat (130).\n- E: Opsi E (132) keliru — hasil ini meleset dari nilai yang tepat (130).\n\nKunci jawaban paling tepat (B): 130",
-      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**B**: Opsi B (130) tepat karena sesuai perhitungan.).",
+      "tip": "Bulatkan faktor ke kelipatan puluhan/ratusan mudah terlebih dahulu untuk mengunci opsi tanpa menghitung penuh.",
+      "fastTrick": "Ratusan terdekat: 4.100 + 2.600 − 1.100 = 5.600 (eksak **5.646**). Kunci **E** (5.646).",
+      "deepExplanation": "1. 4.084 ≈ 4.100, 2.633 ≈ 2.600, 1.071 ≈ 1.100.\n2. Estimasi = 5.600.\n3. Eksak = 6.717 − 1.071 = **5.646**.",
+      "commonTrap": "Keliru menjumlahkan suku pengurang alih-alih menguranginya.",
       "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-EOHT-P14-02",
-      "answerIndex": 1,
-      "answerLetter": "B",
-      "explanation": "Bulatkan 1.295 dan 34 ke angka ramah. Hitungan eksak 1.295 ÷ 34 = 38.09. terdekat ke 38.",
+      "answerIndex": 4,
+      "answerLetter": "E",
+      "explanation": "Bulatkan 6.804 ≈ 6.800 dan 88 ≈ 90 sehingga 6.800 ÷ 90 ≈ 75,6. Nilai eksak = 77,32, paling dekat ke 77.",
       "optionExplanations": [
-        "Opsi A (44) keliru — hasil ini meleset dari nilai yang tepat (38).",
-        "Opsi B (38) tepat karena sesuai perhitungan.",
-        "Opsi C (51) keliru — hasil ini meleset dari nilai yang tepat (38).",
-        "Opsi D (26) keliru — hasil ini meleset dari nilai yang tepat (38).",
-        "Opsi E (31) keliru — hasil ini meleset dari nilai yang tepat (38)."
+        "Opsi A (97) keliru — lebih jauh dari nilai eksak dibandingkan 77.",
+        "Opsi B (57) keliru — lebih jauh dari nilai eksak dibandingkan 77.",
+        "Opsi C (67) keliru — lebih jauh dari nilai eksak dibandingkan 77.",
+        "Opsi D (87) keliru — lebih jauh dari nilai eksak dibandingkan 77.",
+        "Opsi E (77) paling dekat dengan hasil perhitungan eksak."
       ],
-      "tip": "Trik estimasi cepat: jangan hitung sampai desimal terakhir jika opsi berjarak jauh. Bulatkan faktor ke puluhan/ratusan terdekat lalu cek arah pembulatan (naik/turun) untuk mengunci opsi.",
-      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Estimasi Hasil Operasi Hitung) lalu cocokkan langsung ke **B** (*38*).",
-      "deepExplanation": "Bulatkan 1.295 dan 34 ke angka ramah. Hitungan eksak 1.295 ÷ 34 = 38.09. terdekat ke 38.\n\nCatatan opsi:\n- A: Opsi A (44) keliru — hasil ini meleset dari nilai yang tepat (38).\n- B: Opsi B (38) tepat karena sesuai perhitungan.\n- C: Opsi C (51) keliru — hasil ini meleset dari nilai yang tepat (38).\n- D: Opsi D (26) keliru — hasil ini meleset dari nilai yang tepat (38).\n- E: Opsi E (31) keliru — hasil ini meleset dari nilai yang tepat (38).\n\nKunci jawaban paling tepat (B): 38",
-      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**B**: Opsi B (38) tepat karena sesuai perhitungan.).",
+      "tip": "Bulatkan faktor ke kelipatan puluhan/ratusan mudah terlebih dahulu untuk mengunci opsi tanpa menghitung penuh.",
+      "fastTrick": "Bulatkan pembilang & penyebut: 6.800 ÷ 90 ≈ 75,6 (eksak 77,32). Kunci **E** (77).",
+      "deepExplanation": "1. 6.804 ≈ 6.800, 88 ≈ 90.\n2. Estimasi: 6.800 ÷ 90 ≈ 75,6.\n3. Eksak: 6.804 ÷ 88 = 77,32 → **77**.",
+      "commonTrap": "Membulatkan pembilang ke atas dan penyebut ke bawah terlalu ekstrem tanpa mengecek arah galat.",
       "reviewTier": "curated"
     },
     {
@@ -75,38 +75,38 @@
     },
     {
       "id": "LAT-TIU-EOHT-P14-05",
-      "answerIndex": 2,
-      "answerLetter": "C",
-      "explanation": "Cari kuadrat sempurna terdekat: 147² = 21.609. Jadi √21.625 ≈ 147.1 (terdekat: 147).",
+      "answerIndex": 4,
+      "answerLetter": "E",
+      "explanation": "Bulatkan 3.460 ≈ 3.500, sehingga (5/8) × 3.500 ≈ 2.188. Nilai eksak = 2.162,5, paling dekat ke 2.162.",
       "optionExplanations": [
-        "Opsi A (149) keliru — hasil ini meleset dari nilai yang tepat (147).",
-        "Opsi B (152) keliru — hasil ini meleset dari nilai yang tepat (147).",
-        "Opsi C (147) tepat karena sesuai perhitungan.",
-        "Opsi D (144) keliru — hasil ini meleset dari nilai yang tepat (147).",
-        "Opsi E (142) keliru — hasil ini meleset dari nilai yang tepat (147)."
+        "Opsi A (2.638) keliru — lebih jauh dari nilai eksak dibandingkan 2.162.",
+        "Opsi B (1.686) keliru — lebih jauh dari nilai eksak dibandingkan 2.162.",
+        "Opsi C (1.924) keliru — lebih jauh dari nilai eksak dibandingkan 2.162.",
+        "Opsi D (2.400) keliru — lebih jauh dari nilai eksak dibandingkan 2.162.",
+        "Opsi E (2.162) paling dekat dengan hasil perhitungan eksak."
       ],
-      "tip": "Trik estimasi cepat: jangan hitung sampai desimal terakhir jika opsi berjarak jauh. Bulatkan faktor ke puluhan/ratusan terdekat lalu cek arah pembulatan (naik/turun) untuk mengunci opsi.",
-      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Estimasi Hasil Operasi Hitung) lalu cocokkan langsung ke **C** (*147*).",
-      "deepExplanation": "Cari kuadrat sempurna terdekat: 147² = 21.609. Jadi √21.625 ≈ 147.1 (terdekat: 147).\n\nCatatan opsi:\n- A: Opsi A (149) keliru — hasil ini meleset dari nilai yang tepat (147).\n- B: Opsi B (152) keliru — hasil ini meleset dari nilai yang tepat (147).\n- C: Opsi C (147) tepat karena sesuai perhitungan.\n- D: Opsi D (144) keliru — hasil ini meleset dari nilai yang tepat (147).\n- E: Opsi E (142) keliru — hasil ini meleset dari nilai yang tepat (147).\n\nKunci jawaban paling tepat (C): 147",
-      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**C**: Opsi C (147) tepat karena sesuai perhitungan.).",
+      "tip": "Bulatkan faktor ke kelipatan puluhan/ratusan mudah terlebih dahulu untuk mengunci opsi tanpa menghitung penuh.",
+      "fastTrick": "Kalikan 5/8 dengan 3.500 ≈ 2.188 (eksak 2.162,5). Kunci **E** (2.162).",
+      "deepExplanation": "1. Dekatkan 3.460 → 3.500.\n2. (5 × 3.500) ÷ 8 ≈ 2.188.\n3. Eksak: (5 × 3.460) ÷ 8 = 2.162,5 → **2.162**.",
+      "commonTrap": "Tertukar antara pembilang dan penyebut saat memperkirakan hasil perkalian pecahan.",
       "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-EOHT-P14-06",
-      "answerIndex": 1,
-      "answerLetter": "B",
-      "explanation": "Bulatkan 1.695 dan 54 ke angka ramah. Hitungan eksak 1.695 ÷ 54 = 31.39. terdekat ke 31.",
+      "answerIndex": 3,
+      "answerLetter": "D",
+      "explanation": "Bulatkan 349 ≈ 350 dan 49 ≈ 50 sehingga (350 × 50) ÷ 100 = 175,0. Nilai eksak = 171,01, paling dekat ke 171.",
       "optionExplanations": [
-        "Opsi A (24) keliru — hasil ini meleset dari nilai yang tepat (31).",
-        "Opsi B (31) tepat karena sesuai perhitungan.",
-        "Opsi C (19) keliru — hasil ini meleset dari nilai yang tepat (31).",
-        "Opsi D (37) keliru — hasil ini meleset dari nilai yang tepat (31).",
-        "Opsi E (44) keliru — hasil ini meleset dari nilai yang tepat (31)."
+        "Opsi A (123) keliru — lebih jauh dari nilai eksak dibandingkan 171.",
+        "Opsi B (195) keliru — lebih jauh dari nilai eksak dibandingkan 171.",
+        "Opsi C (147) keliru — lebih jauh dari nilai eksak dibandingkan 171.",
+        "Opsi D (171) paling dekat dengan hasil perhitungan eksak.",
+        "Opsi E (219) keliru — lebih jauh dari nilai eksak dibandingkan 171."
       ],
-      "tip": "Trik estimasi cepat: jangan hitung sampai desimal terakhir jika opsi berjarak jauh. Bulatkan faktor ke puluhan/ratusan terdekat lalu cek arah pembulatan (naik/turun) untuk mengunci opsi.",
-      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Estimasi Hasil Operasi Hitung) lalu cocokkan langsung ke **B** (*31*).",
-      "deepExplanation": "Bulatkan 1.695 dan 54 ke angka ramah. Hitungan eksak 1.695 ÷ 54 = 31.39. terdekat ke 31.\n\nCatatan opsi:\n- A: Opsi A (24) keliru — hasil ini meleset dari nilai yang tepat (31).\n- B: Opsi B (31) tepat karena sesuai perhitungan.\n- C: Opsi C (19) keliru — hasil ini meleset dari nilai yang tepat (31).\n- D: Opsi D (37) keliru — hasil ini meleset dari nilai yang tepat (31).\n- E: Opsi E (44) keliru — hasil ini meleset dari nilai yang tepat (31).\n\nKunci jawaban paling tepat (B): 31",
-      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**B**: Opsi B (31) tepat karena sesuai perhitungan.).",
+      "tip": "Bulatkan faktor ke kelipatan puluhan/ratusan mudah terlebih dahulu untuk mengunci opsi tanpa menghitung penuh.",
+      "fastTrick": "Bulatkan cepat: 349≈350, 49≈50 → (350×50)÷100 ≈ 175,0 (eksak 171,01). Kunci **D** (171).",
+      "deepExplanation": "1. Bulatkan 349 → 350 dan 49 → 50.\n2. Estimasi: (350 × 50) ÷ 100 = 175,0.\n3. Cek eksak: 17.101 ÷ 100 = 171,01 → paling dekat **171**.",
+      "commonTrap": "Menghitung perkalian tiga digit secara manual penuh menghabiskan waktu; gunakan pembulatan puluhan/ratusan terlebih dahulu.",
       "reviewTier": "curated"
     },
     {
@@ -147,38 +147,38 @@
     },
     {
       "id": "LAT-TIU-EOHT-P14-09",
-      "answerIndex": 1,
-      "answerLetter": "B",
-      "explanation": "Cari kuadrat sempurna terdekat: 92² = 8.464. Jadi √8.425 ≈ 91.8 (terdekat: 92).",
+      "answerIndex": 3,
+      "answerLetter": "D",
+      "explanation": "Bulatkan 23% ≈ 25% dan 1.720 ≈ 1.700, sehingga estimasinya sekitar 425. Nilai eksak = 395,6, paling dekat ke 396.",
       "optionExplanations": [
-        "Opsi A (94) keliru — hasil ini meleset dari nilai yang tepat (92).",
-        "Opsi B (92) tepat karena sesuai perhitungan.",
-        "Opsi C (87) keliru — hasil ini meleset dari nilai yang tepat (92).",
-        "Opsi D (97) keliru — hasil ini meleset dari nilai yang tepat (92).",
-        "Opsi E (89) keliru — hasil ini meleset dari nilai yang tepat (92)."
+        "Opsi A (348) keliru — lebih jauh dari nilai eksak dibandingkan 396.",
+        "Opsi B (300) keliru — lebih jauh dari nilai eksak dibandingkan 396.",
+        "Opsi C (444) keliru — lebih jauh dari nilai eksak dibandingkan 396.",
+        "Opsi D (396) paling dekat dengan hasil perhitungan eksak.",
+        "Opsi E (492) keliru — lebih jauh dari nilai eksak dibandingkan 396."
       ],
-      "tip": "Trik estimasi cepat: jangan hitung sampai desimal terakhir jika opsi berjarak jauh. Bulatkan faktor ke puluhan/ratusan terdekat lalu cek arah pembulatan (naik/turun) untuk mengunci opsi.",
-      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Estimasi Hasil Operasi Hitung) lalu cocokkan langsung ke **B** (*92*).",
-      "deepExplanation": "Cari kuadrat sempurna terdekat: 92² = 8.464. Jadi √8.425 ≈ 91.8 (terdekat: 92).\n\nCatatan opsi:\n- A: Opsi A (94) keliru — hasil ini meleset dari nilai yang tepat (92).\n- B: Opsi B (92) tepat karena sesuai perhitungan.\n- C: Opsi C (87) keliru — hasil ini meleset dari nilai yang tepat (92).\n- D: Opsi D (97) keliru — hasil ini meleset dari nilai yang tepat (92).\n- E: Opsi E (89) keliru — hasil ini meleset dari nilai yang tepat (92).\n\nKunci jawaban paling tepat (B): 92",
-      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**B**: Opsi B (92) tepat karena sesuai perhitungan.).",
+      "tip": "Bulatkan faktor ke kelipatan puluhan/ratusan mudah terlebih dahulu untuk mengunci opsi tanpa menghitung penuh.",
+      "fastTrick": "Bulatkan: 23%≈25%, 1.720≈1.700 → ≈ 425 (eksak 395,6). Kunci **D** (396).",
+      "deepExplanation": "1. Pendekatan persen mudah: 23% → 25%, 1.720 → 1.700.\n2. Estimasi: 25% × 1.700 = 425.\n3. Eksak: 23/100 × 1.720 = 395,6 → **396**.",
+      "commonTrap": "Salah menempatkan koma desimal saat mengubah persen ke pecahan per seratus.",
       "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-EOHT-P14-10",
-      "answerIndex": 3,
-      "answerLetter": "D",
-      "explanation": "Bulatkan 2.095 dan 34 ke angka ramah. Hitungan eksak 2.095 ÷ 34 = 61.62. terdekat ke 62.",
+      "answerIndex": 1,
+      "answerLetter": "B",
+      "explanation": "Bulatkan ke ratusan terdekat: 4.100 + 2.100 − 1.400 = 4.800. Nilai eksak = 4.727.",
       "optionExplanations": [
-        "Opsi A (50) keliru — hasil ini meleset dari nilai yang tepat (62).",
-        "Opsi B (55) keliru — hasil ini meleset dari nilai yang tepat (62).",
-        "Opsi C (75) keliru — hasil ini meleset dari nilai yang tepat (62).",
-        "Opsi D (62) tepat karena sesuai perhitungan.",
-        "Opsi E (68) keliru — hasil ini meleset dari nilai yang tepat (62)."
+        "Opsi A (3.971) keliru — lebih jauh dari nilai eksak dibandingkan 4.727.",
+        "Opsi B (4.727) paling dekat dengan hasil perhitungan eksak.",
+        "Opsi C (5.105) keliru — lebih jauh dari nilai eksak dibandingkan 4.727.",
+        "Opsi D (4.349) keliru — lebih jauh dari nilai eksak dibandingkan 4.727.",
+        "Opsi E (5.483) keliru — lebih jauh dari nilai eksak dibandingkan 4.727."
       ],
-      "tip": "Trik estimasi cepat: jangan hitung sampai desimal terakhir jika opsi berjarak jauh. Bulatkan faktor ke puluhan/ratusan terdekat lalu cek arah pembulatan (naik/turun) untuk mengunci opsi.",
-      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Estimasi Hasil Operasi Hitung) lalu cocokkan langsung ke **D** (*62*).",
-      "deepExplanation": "Bulatkan 2.095 dan 34 ke angka ramah. Hitungan eksak 2.095 ÷ 34 = 61.62. terdekat ke 62.\n\nCatatan opsi:\n- A: Opsi A (50) keliru — hasil ini meleset dari nilai yang tepat (62).\n- B: Opsi B (55) keliru — hasil ini meleset dari nilai yang tepat (62).\n- C: Opsi C (75) keliru — hasil ini meleset dari nilai yang tepat (62).\n- D: Opsi D (62) tepat karena sesuai perhitungan.\n- E: Opsi E (68) keliru — hasil ini meleset dari nilai yang tepat (62).\n\nKunci jawaban paling tepat (D): 62",
-      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**D**: Opsi D (62) tepat karena sesuai perhitungan.).",
+      "tip": "Bulatkan faktor ke kelipatan puluhan/ratusan mudah terlebih dahulu untuk mengunci opsi tanpa menghitung penuh.",
+      "fastTrick": "Ratusan terdekat: 4.100 + 2.100 − 1.400 = 4.800 (eksak **4.727**). Kunci **B** (4.727).",
+      "deepExplanation": "1. 4.099 ≈ 4.100, 2.061 ≈ 2.100, 1.433 ≈ 1.400.\n2. Estimasi = 4.800.\n3. Eksak = 6.160 − 1.433 = **4.727**.",
+      "commonTrap": "Keliru menjumlahkan suku pengurang alih-alih menguranginya.",
       "reviewTier": "curated"
     }
   ]

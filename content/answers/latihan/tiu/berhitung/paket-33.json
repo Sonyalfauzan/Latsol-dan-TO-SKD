@@ -93,20 +93,20 @@
     },
     {
       "id": "LAT-TIU-BERH-P33-06",
-      "answerIndex": 3,
-      "answerLetter": "D",
-      "explanation": "Hitung perkalian terlebih dahulu: 119 + 21 + 0 = 140.",
+      "answerIndex": 2,
+      "answerLetter": "C",
+      "explanation": "48% × 1.575 = (48 × 1.575) ÷ 100 = 756.",
       "optionExplanations": [
-        "Opsi A kurang tepat dibandingkan opsi D.",
-        "Opsi B kurang tepat dibandingkan opsi D.",
-        "Opsi C kurang tepat dibandingkan opsi D.",
-        "Opsi D tepat: sesuai prinsip Berhitung dan penalaran soal.",
-        "Opsi E kurang tepat dibandingkan opsi D."
+        "Opsi A (804) keliru — meleset dari hasil yang tepat (756).",
+        "Opsi B (732) keliru — meleset dari hasil yang tepat (756).",
+        "Opsi C (756) tepat karena sesuai perhitungan atau deduksi.",
+        "Opsi D (708) keliru — meleset dari hasil yang tepat (756).",
+        "Opsi E (780) keliru — meleset dari hasil yang tepat (756)."
       ],
-      "tip": "Dahulukan kali/bagi sebelum tambah/kurang.",
-      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Berhitung) lalu cocokkan langsung ke **D** (*140*).",
-      "deepExplanation": "Hitung perkalian terlebih dahulu: 119 + 21 + 0 = 140.\n\nCatatan opsi:\n- A: Opsi A kurang tepat dibandingkan opsi D.\n- B: Opsi B kurang tepat dibandingkan opsi D.\n- C: Opsi C kurang tepat dibandingkan opsi D.\n- D: Opsi D tepat: sesuai prinsip Berhitung dan penalaran soal.\n- E: Opsi E kurang tepat dibandingkan opsi D.\n\nKunci jawaban paling tepat (D): 140",
-      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**D**: Opsi D tepat: sesuai prinsip Berhitung dan penalaran soal.).",
+      "tip": "Kerjakan operasi dalam kurung, pangkat, serta kali/bagi lebih dulu sebelum tambah/kurang.",
+      "fastTrick": "(48 × 1.575) ÷ 100 = **756**. (kunci **C**).",
+      "deepExplanation": "Ubah 48% = 48/100.\nHitung (48 × 1.575) ÷ 100 = **756**.",
+      "commonTrap": "Salah menggeser dua angka nol saat membagi dengan 100.",
       "reviewTier": "curated"
     },
     {
@@ -129,20 +129,20 @@
     },
     {
       "id": "LAT-TIU-BERH-P33-08",
-      "answerIndex": 3,
-      "answerLetter": "D",
-      "explanation": "Hitung perkalian terlebih dahulu: 153 + 35 + 2 = 190.",
+      "answerIndex": 1,
+      "answerLetter": "B",
+      "explanation": "559 ÷ 13 = 43, lalu 43 + 34 = 77.",
       "optionExplanations": [
-        "Opsi A kurang tepat dibandingkan opsi D.",
-        "Opsi B kurang tepat dibandingkan opsi D.",
-        "Opsi C kurang tepat dibandingkan opsi D.",
-        "Opsi D tepat: sesuai prinsip Berhitung dan penalaran soal.",
-        "Opsi E kurang tepat dibandingkan opsi D."
+        "Opsi A (73) keliru — meleset dari hasil yang tepat (77).",
+        "Opsi B (77) tepat karena sesuai perhitungan atau deduksi.",
+        "Opsi C (81) keliru — meleset dari hasil yang tepat (77).",
+        "Opsi D (75) keliru — meleset dari hasil yang tepat (77).",
+        "Opsi E (79) keliru — meleset dari hasil yang tepat (77)."
       ],
-      "tip": "Dahulukan kali/bagi sebelum tambah/kurang.",
-      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Berhitung) lalu cocokkan langsung ke **D** (*190*).",
-      "deepExplanation": "Hitung perkalian terlebih dahulu: 153 + 35 + 2 = 190.\n\nCatatan opsi:\n- A: Opsi A kurang tepat dibandingkan opsi D.\n- B: Opsi B kurang tepat dibandingkan opsi D.\n- C: Opsi C kurang tepat dibandingkan opsi D.\n- D: Opsi D tepat: sesuai prinsip Berhitung dan penalaran soal.\n- E: Opsi E kurang tepat dibandingkan opsi D.\n\nKunci jawaban paling tepat (D): 190",
-      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**D**: Opsi D tepat: sesuai prinsip Berhitung dan penalaran soal.).",
+      "tip": "Kerjakan operasi dalam kurung, pangkat, serta kali/bagi lebih dulu sebelum tambah/kurang.",
+      "fastTrick": "Bagi dulu: 43 + 34 = **77**. (kunci **B**).",
+      "deepExplanation": "Prioritas tanda kurung:\n1. 559 ÷ 13 = 43\n2. 43 + 34 = **77**.",
+      "commonTrap": "Menjumlahkan pembagi dengan konstanta sebelum melakukan pembagian.",
       "reviewTier": "curated"
     },
     {

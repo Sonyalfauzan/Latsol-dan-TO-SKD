@@ -57,38 +57,38 @@
     },
     {
       "id": "LAT-TIU-SCER-P21-04",
-      "answerIndex": 1,
-      "answerLetter": "B",
-      "explanation": "Diskon = 25% × 160.000 = 40.000. Bayar = Rp120.000.",
+      "answerIndex": 4,
+      "answerLetter": "E",
+      "explanation": "Potongan harga = 20% × Rp650.000 = Rp130.000. Harga akhir = Rp650.000 − Rp130.000 = Rp520.000.",
       "optionExplanations": [
-        "Opsi A kurang tepat dibandingkan opsi B.",
-        "Opsi B tepat: sesuai prinsip Soal Cerita dan penalaran soal.",
-        "Opsi C kurang tepat dibandingkan opsi B.",
-        "Opsi D kurang tepat dibandingkan opsi B.",
-        "Opsi E kurang tepat dibandingkan opsi B."
+        "Opsi A (Rp500.000) keliru — meleset dari hasil yang tepat (Rp520.000).",
+        "Opsi B (Rp540.000) keliru — meleset dari hasil yang tepat (Rp520.000).",
+        "Opsi C (Rp480.000) keliru — meleset dari hasil yang tepat (Rp520.000).",
+        "Opsi D (Rp560.000) keliru — meleset dari hasil yang tepat (Rp520.000).",
+        "Opsi E (Rp520.000) tepat karena sesuai perhitungan atau deduksi."
       ],
-      "tip": "Langsung kalikan harga awal dengan 75%.",
-      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Soal Cerita) lalu cocokkan langsung ke **B** (*Rp120.000*).",
-      "deepExplanation": "Diskon = 25% × 160.000 = 40.000. Bayar = Rp120.000.\n\nCatatan opsi:\n- A: Opsi A kurang tepat dibandingkan opsi B.\n- B: Opsi B tepat: sesuai prinsip Soal Cerita dan penalaran soal.\n- C: Opsi C kurang tepat dibandingkan opsi B.\n- D: Opsi D kurang tepat dibandingkan opsi B.\n- E: Opsi E kurang tepat dibandingkan opsi B.\n\nKunci jawaban paling tepat (B): Rp120.000",
-      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**B**: Opsi B tepat: sesuai prinsip Soal Cerita dan penalaran soal.).",
+      "tip": "Ubah cerita menjadi persamaan ringkas lebih dulu, lalu cek apakah hubungan termasuk senilai atau berbalik nilai.",
+      "fastTrick": "Bayar (80%) × Rp650.000 = **Rp520.000**. (kunci **E**).",
+      "deepExplanation": "1. Besar diskon = 20% × Rp650.000 = Rp130.000.\n2. Harga akhir = Rp650.000 − Rp130.000 = **Rp520.000**.",
+      "commonTrap": "Jangan menjawab besar potongannya saja (diskon) ketika soal menanyakan harga bayar akhir.",
       "reviewTier": "curated"
     },
     {
       "id": "LAT-TIU-SCER-P21-05",
-      "answerIndex": 3,
-      "answerLetter": "D",
-      "explanation": "Diskon = 30% × 170.000 = 51.000. Bayar = Rp119.000.",
+      "answerIndex": 0,
+      "answerLetter": "A",
+      "explanation": "Jarak = kecepatan × waktu = 52 × 5 = 260 km.",
       "optionExplanations": [
-        "Opsi A kurang tepat dibandingkan opsi D.",
-        "Opsi B kurang tepat dibandingkan opsi D.",
-        "Opsi C kurang tepat dibandingkan opsi D.",
-        "Opsi D tepat: sesuai prinsip Soal Cerita dan penalaran soal.",
-        "Opsi E kurang tepat dibandingkan opsi D."
+        "Opsi A (260 km) tepat karena sesuai perhitungan atau deduksi.",
+        "Opsi B (240 km) keliru — meleset dari hasil yang tepat (260 km).",
+        "Opsi C (300 km) keliru — meleset dari hasil yang tepat (260 km).",
+        "Opsi D (220 km) keliru — meleset dari hasil yang tepat (260 km).",
+        "Opsi E (280 km) keliru — meleset dari hasil yang tepat (260 km)."
       ],
-      "tip": "Langsung kalikan harga awal dengan 70%.",
-      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Soal Cerita) lalu cocokkan langsung ke **D** (*Rp119.000*).",
-      "deepExplanation": "Diskon = 30% × 170.000 = 51.000. Bayar = Rp119.000.\n\nCatatan opsi:\n- A: Opsi A kurang tepat dibandingkan opsi D.\n- B: Opsi B kurang tepat dibandingkan opsi D.\n- C: Opsi C kurang tepat dibandingkan opsi D.\n- D: Opsi D tepat: sesuai prinsip Soal Cerita dan penalaran soal.\n- E: Opsi E kurang tepat dibandingkan opsi D.\n\nKunci jawaban paling tepat (D): Rp119.000",
-      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**D**: Opsi D tepat: sesuai prinsip Soal Cerita dan penalaran soal.).",
+      "tip": "Ubah cerita menjadi persamaan ringkas lebih dulu, lalu cek apakah hubungan termasuk senilai atau berbalik nilai.",
+      "fastTrick": "S = v × t = 52 × 5 = **260 km**. (kunci **A**).",
+      "deepExplanation": "Rumus jarak tempuh: S = v × t.\nS = 52 km/jam × 5 jam = **260 km**.",
+      "commonTrap": "Jangan membagi kecepatan dengan waktu; jarak adalah hasil perkalian keduanya.",
       "reviewTier": "curated"
     },
     {

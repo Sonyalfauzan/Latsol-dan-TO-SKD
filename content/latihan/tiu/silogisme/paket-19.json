@@ -38,15 +38,15 @@
       "id": "LAT-TIU-SILO-P19-03",
       "subtest": "TIU",
       "materi": "Silogisme",
-      "topic": "Kemampuan Verbal — Silogisme",
+      "topic": "Silogisme — Modus Ponens",
       "difficulty": "HOTS",
-      "question": "Premis 1: Jika seorang analis menjaga keamanan dokumen, maka ia memenuhi standar kinerja. Premis 2: Zahra adalah seorang analis yang menjaga keamanan dokumen. Simpulan yang sah adalah …",
+      "question": "Premis 1: Jika seorang pegawai menuntaskan diklat pelayanan prima, maka ia mendapat sertifikat kompetensi. Premis 2: Andika adalah seorang pegawai yang menuntaskan diklat pelayanan prima. Simpulan yang sah adalah …",
       "options": [
-        "Zahra tidak memenuhi standar kinerja.",
-        "Tidak dapat disimpulkan.",
-        "Zahra memenuhi standar kinerja.",
-        "Sebagian analis tidak memenuhi standar kinerja.",
-        "Semua yang memenuhi standar kinerja adalah analis."
+        "Semua pegawai pasti mendapat sertifikat kompetensi.",
+        "Tidak dapat ditarik simpulan yang sah.",
+        "Andika tidak menuntaskan diklat pelayanan prima.",
+        "Andika tidak mendapat sertifikat kompetensi.",
+        "Andika mendapat sertifikat kompetensi."
       ]
     },
     {
@@ -83,15 +83,15 @@
       "id": "LAT-TIU-SILO-P19-06",
       "subtest": "TIU",
       "materi": "Silogisme",
-      "topic": "Kemampuan Verbal — Silogisme",
+      "topic": "Silogisme — Modus Tollens",
       "difficulty": "HOTS",
-      "question": "Premis 1: Jika seorang arsitek menyusun laporan tepat waktu, maka ia memberi solusi efektif. Premis 2: Oki adalah seorang arsitek yang menyusun laporan tepat waktu. Simpulan yang sah adalah …",
+      "question": "Premis 1: Jika seorang relawan mengikuti simulasi evakuasi, maka ia memahami jalur penyelamatan darurat. Premis 2: Baskara (seorang relawan) tidak memahami jalur penyelamatan darurat. Simpulan yang sah adalah …",
       "options": [
-        "Semua yang memberi solusi efektif adalah arsitek.",
-        "Tidak dapat disimpulkan.",
-        "Oki tidak memberi solusi efektif.",
-        "Oki memberi solusi efektif.",
-        "Sebagian arsitek tidak memberi solusi efektif."
+        "Semua relawan tidak mengikuti simulasi evakuasi.",
+        "Baskara akan segera memahami jalur penyelamatan darurat.",
+        "Tidak ada simpulan yang berlaku.",
+        "Baskara tetap mengikuti simulasi evakuasi.",
+        "Baskara tidak mengikuti simulasi evakuasi."
       ]
     },
     {
@@ -128,15 +128,15 @@
       "id": "LAT-TIU-SILO-P19-09",
       "subtest": "TIU",
       "materi": "Silogisme",
-      "topic": "Kemampuan Verbal — Silogisme",
+      "topic": "Silogisme — Hipotetis",
       "difficulty": "HOTS",
-      "question": "Premis 1: Jika seorang pranata komputer menjunjung etika profesi, maka ia menjaga kepercayaan publik. Premis 2: Gita adalah seorang pranata komputer yang menjunjung etika profesi. Simpulan yang sah adalah …",
+      "question": "Premis 1: Jika seorang pustakawan memindai kode buku secara tertib, maka ia memperbarui data sirkulasi katalog. Premis 2: Jika ia memperbarui data sirkulasi katalog, maka ia memudahkan pencarian koleksi bagi warga. Simpulan yang sah adalah …",
       "options": [
-        "Semua yang menjaga kepercayaan publik adalah pranata komputer.",
-        "Sebagian pranata komputer tidak menjaga kepercayaan publik.",
-        "Tidak dapat disimpulkan.",
-        "Gita menjaga kepercayaan publik.",
-        "Gita tidak menjaga kepercayaan publik."
+        "Seorang pustakawan memindai kode buku secara tertib belum tentu memudahkan pencarian koleksi bagi warga.",
+        "Jika seorang pustakawan memudahkan pencarian koleksi bagi warga, maka ia memindai kode buku secara tertib.",
+        "Jika seorang pustakawan memindai kode buku secara tertib, maka ia memudahkan pencarian koleksi bagi warga.",
+        "Jika seorang pustakawan tidak memindai kode buku secara tertib, maka ia tidak memudahkan pencarian koleksi bagi warga.",
+        "Semua pustakawan pasti memudahkan pencarian koleksi bagi warga."
       ]
     },
     {

@@ -167,18 +167,18 @@
       "id": "LAT-TIU-KDAS-P21-10",
       "answerIndex": 0,
       "answerLetter": "A",
-      "explanation": "Uji kecukupan (1) dan (2) menghasilkan opsi E.",
+      "explanation": "(1) langsung menentukan harga akhir tunggal Rp374.000. (2) hanya memberi batas atas sehingga tidak cukup.",
       "optionExplanations": [
-        "Opsi A tepat: sesuai prinsip Kecukupan Data — Aritmatika Sosial dan penalaran soal.",
-        "Opsi B kurang tepat dibandingkan opsi A.",
-        "Opsi C kurang tepat dibandingkan opsi A.",
-        "Opsi D kurang tepat dibandingkan opsi A.",
-        "Opsi E kurang tepat dibandingkan opsi A."
+        "Opsi A benar — sesuai analisis kecukupan pernyataan (1) dan (2).",
+        "Opsi B keliru — tidak sesuai status kecukupan masing-masing pernyataan.",
+        "Opsi C keliru — tidak sesuai status kecukupan masing-masing pernyataan.",
+        "Opsi D keliru — tidak sesuai status kecukupan masing-masing pernyataan.",
+        "Opsi E keliru — tidak sesuai status kecukupan masing-masing pernyataan."
       ],
-      "tip": "Jangan hitung sampai akhir; cukup cek apakah nilai unik bisa ditentukan.",
-      "fastTrick": "Uji terpisah: (1) \"Untung 30% dari modal.\" vs (2) \"Terjual 2 unit sekaligus.\". Hasil kecukupan: (1) saja cukup, (2) saja tidak cukup (kunci A).",
-      "deepExplanation": "Uji kecukupan (1) dan (2) menghasilkan opsi E.\n\nRingkasan pernyataan:\n- (1) Untung 30% dari modal.\n- (2) Terjual 2 unit sekaligus.\n\nKesimpulan (A): Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
-      "commonTrap": "Langsung menggabungkan (1) dan (2) tanpa memeriksa apakah salah satu pernyataan sudah cukup secara mandiri (atau tertukar antara C dan D).",
+      "tip": "Uji kecukupan pernyataan (1) secara terpisah, lalu (2) secara terpisah, baru gabungkan jika keduanya belum cukup.",
+      "fastTrick": "(1) beri harga & diskon lengkap → Rp374.000; (2) cuma batas atas. Kunci **A**.",
+      "deepExplanation": "- Cek (1): Rp425.000 − 12%×Rp425.000 = **Rp374.000** (CUKUP).\n- Cek (2): hanya pertidaksamaan < Rp71.000 (TIDAK cukup).",
+      "commonTrap": "Jangan mengira informasi batas atas sudah cukup menghasilkan satu nilai harga pasti.",
       "reviewTier": "curated"
     }
   ]

@@ -149,18 +149,18 @@
       "id": "LAT-TIU-DTBL-P28-09",
       "answerIndex": 2,
       "answerLetter": "C",
-      "explanation": "Pola baris: kolom3 = kolom1×kolom2 + 10. Maka (10×9)+10 = 100.",
+      "explanation": "Pola tiap baris: kolom 3 = (kolom 1 × kolom 2) + 8. Cek baris 1: 58; baris 2: 107. Maka baris 3: 190.",
       "optionExplanations": [
-        "Opsi A kurang tepat dibandingkan opsi C.",
-        "Opsi B kurang tepat dibandingkan opsi C.",
-        "Opsi C tepat: sesuai prinsip Deret Tabel dan penalaran soal.",
-        "Opsi D kurang tepat dibandingkan opsi C.",
-        "Opsi E kurang tepat dibandingkan opsi C."
+        "Opsi A (176) keliru — meleset dari hasil pola baris (190).",
+        "Opsi B (204) keliru — meleset dari hasil pola baris (190).",
+        "Opsi C (190) tepat karena cocok dengan pola baris.",
+        "Opsi D (197) keliru — meleset dari hasil pola baris (190).",
+        "Opsi E (169) keliru — meleset dari hasil pola baris (190)."
       ],
-      "tip": "Uji pola pada baris 1 dan verifikasi di baris 2.",
-      "fastTrick": "Pegang inti logika (Kemampuan Numerik — Deret Tabel) lalu cocokkan langsung ke **C** (*100*).",
-      "deepExplanation": "Pola baris: kolom3 = kolom1×kolom2 + 10. Maka (10×9)+10 = 100.\n\nCatatan opsi:\n- A: Opsi A kurang tepat dibandingkan opsi C.\n- B: Opsi B kurang tepat dibandingkan opsi C.\n- C: Opsi C tepat: sesuai prinsip Deret Tabel dan penalaran soal.\n- D: Opsi D kurang tepat dibandingkan opsi C.\n- E: Opsi E kurang tepat dibandingkan opsi C.\n\nKunci jawaban paling tepat (C): 100",
-      "commonTrap": "Terkecoh opsi terkait topik yang meleset dari syarat pertanyaan (**C**: Opsi C tepat: sesuai prinsip Deret Tabel dan penalaran soal.).",
+      "tip": "Uji hubungan kolom 1 dan kolom 2 terhadap kolom 3 pada dua baris awal untuk memastikan satu aturan konsisten.",
+      "fastTrick": "Uji pola baris: kolom 3 = **(kolom 1 × kolom 2) + 8** → baris 3 = **190** (kunci C).",
+      "deepExplanation": "Verifikasi baris demi baris dengan aturan (kolom 1 × kolom 2) + 8:\n- Baris 1 (5, 10) → 58\n- Baris 2 (9, 11) → 107\n- Baris 3 (13, 14) → **190**",
+      "commonTrap": "Pastikan pola yang ditemukan berlaku konsisten pada Baris 1 sekaligus Baris 2 sebelum menerapkannya ke Baris 3.",
       "reviewTier": "curated"
     },
     {
