@@ -58,7 +58,7 @@ export function renderLatihanPage(
 
     container.innerHTML = `
       <section class="section-header">
-        <h1>Latihan per Materi (1.400 Paket / 14.000 Soal)</h1>
+        <h1>Latihan per Materi (1.575 Paket / 15.750 Soal)</h1>
         <p>Durasi 10 menit per paket. Setiap paket dapat dikerjakan ulang kapan saja tanpa batas dan seluruh riwayat percobaan serta pembahasannya tetap tersimpan.</p>
       </section>
 

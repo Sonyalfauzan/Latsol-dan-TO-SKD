@@ -7,7 +7,7 @@ const __dirname = path.dirname(__filename);
 const ROOT = path.resolve(__dirname, '..');
 const CONTENT_DIR = path.join(ROOT, 'content');
 
-const EXPECTED_TRYOUT_PACKETS = 50;
+const EXPECTED_TRYOUT_PACKETS = 51;
 const EXPECTED_TRYOUT_SIZE = 110;
 const EXPECTED_LATIHAN_PER_MATERI = 50;
 const EXPECTED_LATIHAN_SIZE = 10;
@@ -150,8 +150,8 @@ function main() {
     errors.push(`Jumlah materi latihan ${byMateri.size}, seharusnya 28`);
   }
   for (const [materiKey, count] of byMateri.entries()) {
-    if (count !== EXPECTED_LATIHAN_PER_MATERI) {
-      errors.push(`Materi ${materiKey} memiliki ${count} paket, seharusnya ${EXPECTED_LATIHAN_PER_MATERI}`);
+    if (count < EXPECTED_LATIHAN_PER_MATERI) {
+      errors.push(`Materi ${materiKey} memiliki ${count} paket, minimal ${EXPECTED_LATIHAN_PER_MATERI}`);
     }
   }
 

@@ -1,0 +1,168 @@
+{
+  "packageId": "LAT-TIU-silogisme-P61",
+  "subtest": "TIU",
+  "materi": "Silogisme",
+  "difficulty": "HOTS",
+  "questions": [
+    {
+      "id": "LM-silogisme-61-01",
+      "number": 1,
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "TIU 2026 — Silogisme",
+      "difficulty": "HOTS",
+      "question": "Lutfi adalah penerjemah atau bagian dari peserta diklat. Jika Lutfi bagian dari peserta diklat, maka ia komunikatif. Jika Lutfi komunikatif, maka ia sigap. Ternyata Lutfi tidak sigap. Kesimpulan yang pasti benar …",
+      "options": [
+        "Lutfi bukan penerjemah.",
+        "Lutfi komunikatif tetapi bukan penerjemah.",
+        "Lutfi komunikatif.",
+        "Lutfi bagian dari peserta diklat.",
+        "Lutfi adalah penerjemah."
+      ]
+    },
+    {
+      "id": "LM-silogisme-61-02",
+      "number": 2,
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "TIU 2026 — Silogisme",
+      "difficulty": "HOTS",
+      "question": "Fajar adalah surveyor atau bagian dari panitia seleksi. Jika Fajar bagian dari panitia seleksi, maka ia komunikatif. Jika Fajar komunikatif, maka ia disiplin. Ternyata Fajar tidak disiplin. Kesimpulan yang pasti benar …",
+      "options": [
+        "Fajar adalah surveyor.",
+        "Fajar bagian dari panitia seleksi.",
+        "Fajar komunikatif tetapi bukan surveyor.",
+        "Fajar komunikatif.",
+        "Fajar bukan surveyor."
+      ]
+    },
+    {
+      "id": "LM-silogisme-61-03",
+      "number": 3,
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "TIU 2026 — Silogisme",
+      "difficulty": "HOTS",
+      "question": "Maya adalah penerjemah atau bagian dari panitia seleksi. Jika Maya bagian dari panitia seleksi, maka ia sigap. Jika Maya sigap, maka ia terlatih. Ternyata Maya tidak terlatih. Kesimpulan yang pasti benar …",
+      "options": [
+        "Maya sigap tetapi bukan penerjemah.",
+        "Maya adalah penerjemah.",
+        "Maya bagian dari panitia seleksi.",
+        "Maya sigap.",
+        "Maya bukan penerjemah."
+      ]
+    },
+    {
+      "id": "LM-silogisme-61-04",
+      "number": 4,
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "TIU 2026 — Silogisme",
+      "difficulty": "HOTS",
+      "question": "Kirana adalah penerjemah atau bagian dari relawan. Jika Kirana bagian dari relawan, maka ia kreatif. Jika Kirana kreatif, maka ia bersertifikat. Ternyata Kirana tidak bersertifikat. Kesimpulan yang pasti benar …",
+      "options": [
+        "Kirana kreatif tetapi bukan penerjemah.",
+        "Kirana bagian dari relawan.",
+        "Kirana bukan penerjemah.",
+        "Kirana kreatif.",
+        "Kirana adalah penerjemah."
+      ]
+    },
+    {
+      "id": "LM-silogisme-61-05",
+      "number": 5,
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "TIU 2026 — Silogisme",
+      "difficulty": "HOTS",
+      "question": "Ani adalah penerjemah atau bagian dari peserta diklat. Jika Ani bagian dari peserta diklat, maka ia bersertifikat. Jika Ani bersertifikat, maka ia terlatih. Ternyata Ani tidak terlatih. Kesimpulan yang pasti benar …",
+      "options": [
+        "Ani adalah penerjemah.",
+        "Ani bagian dari peserta diklat.",
+        "Ani bersertifikat tetapi bukan penerjemah.",
+        "Ani bukan penerjemah.",
+        "Ani bersertifikat."
+      ]
+    },
+    {
+      "id": "LM-silogisme-61-06",
+      "number": 6,
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "TIU 2026 — Silogisme",
+      "difficulty": "HOTS",
+      "question": "Eka adalah penyuluh atau bagian dari anggota koperasi. Jika Eka bagian dari anggota koperasi, maka ia terlatih. Jika Eka terlatih, maka ia disiplin. Ternyata Eka tidak disiplin. Kesimpulan yang pasti benar …",
+      "options": [
+        "Eka bukan penyuluh.",
+        "Eka terlatih.",
+        "Eka adalah penyuluh.",
+        "Eka bagian dari anggota koperasi.",
+        "Eka terlatih tetapi bukan penyuluh."
+      ]
+    },
+    {
+      "id": "LM-silogisme-61-07",
+      "number": 7,
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "TIU 2026 — Silogisme",
+      "difficulty": "HOTS",
+      "question": "Citra adalah bidan atau bagian dari mentor. Jika Citra bagian dari mentor, maka ia bersertifikat. Jika Citra bersertifikat, maka ia komunikatif. Ternyata Citra tidak komunikatif. Kesimpulan yang pasti benar …",
+      "options": [
+        "Citra bagian dari mentor.",
+        "Citra adalah bidan.",
+        "Citra bukan bidan.",
+        "Citra bersertifikat.",
+        "Citra bersertifikat tetapi bukan bidan."
+      ]
+    },
+    {
+      "id": "LM-silogisme-61-08",
+      "number": 8,
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "TIU 2026 — Silogisme",
+      "difficulty": "HOTS",
+      "question": "Citra adalah apoteker atau bagian dari relawan. Jika Citra bagian dari relawan, maka ia disiplin. Jika Citra disiplin, maka ia komunikatif. Ternyata Citra tidak komunikatif. Kesimpulan yang pasti benar …",
+      "options": [
+        "Citra bukan apoteker.",
+        "Citra bagian dari relawan.",
+        "Citra disiplin tetapi bukan apoteker.",
+        "Citra disiplin.",
+        "Citra adalah apoteker."
+      ]
+    },
+    {
+      "id": "LM-silogisme-61-09",
+      "number": 9,
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "TIU 2026 — Silogisme",
+      "difficulty": "HOTS",
+      "question": "Eka adalah peneliti atau bagian dari peserta diklat. Jika Eka bagian dari peserta diklat, maka ia komunikatif. Jika Eka komunikatif, maka ia jujur. Ternyata Eka tidak jujur. Kesimpulan yang pasti benar …",
+      "options": [
+        "Eka komunikatif tetapi bukan peneliti.",
+        "Eka komunikatif.",
+        "Eka bagian dari peserta diklat.",
+        "Eka bukan peneliti.",
+        "Eka adalah peneliti."
+      ]
+    },
+    {
+      "id": "LM-silogisme-61-10",
+      "number": 10,
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "TIU 2026 — Silogisme",
+      "difficulty": "HOTS",
+      "question": "Intan adalah peneliti atau bagian dari peserta diklat. Jika Intan bagian dari peserta diklat, maka ia sigap. Jika Intan sigap, maka ia teliti. Ternyata Intan tidak teliti. Kesimpulan yang pasti benar …",
+      "options": [
+        "Intan bagian dari peserta diklat.",
+        "Intan sigap tetapi bukan peneliti.",
+        "Intan adalah peneliti.",
+        "Intan bukan peneliti.",
+        "Intan sigap."
+      ]
+    }
+  ]
+}

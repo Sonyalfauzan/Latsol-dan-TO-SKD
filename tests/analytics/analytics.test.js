@@ -27,8 +27,8 @@ test('computeDashboardMetrics menghasilkan nol/empty state ketika belum ada sesi
   assert.equal(m.kpis.tryoutSessions, 0);
   assert.equal(m.kpis.totalQuestions, 0);
   assert.equal(m.kpis.completionPct, 0);
-  assert.equal(m.allMastery.length, 21);
-  assert.equal(m.heatmap.untouched.length, 21);
+  assert.equal(m.allMastery.length, 28);
+  assert.equal(m.heatmap.untouched.length, 28);
 });
 
 test('computeTryoutTrend memfilter 7 sesi terakhir dan mengurutkan kronologis', () => {

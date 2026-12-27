@@ -2,22 +2,19 @@
   "packageId": "LAT-TIU-PIND-P42",
   "answers": [
     {
-      "id": "LAT-TIU-PIND-P42-01",
-      "answerIndex": 4,
-      "answerLetter": "E",
-      "explanation": "Hubungan pada GURU : RPP adalah profesi dan dokumen perencanaannya. Pasangan dengan jenis hubungan yang sama persis adalah Arsitek : Blueprint.",
+      "id": "LAT-TIU-PIND-P42-01-R",
+      "answerIndex": 1,
+      "answerLetter": "B",
+      "explanation": "Proporsi sampel 32/40 diterapkan ke 1520: 1216.",
       "optionExplanations": [
-        "Opsi A (Penghapus : Menghapus) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi B (Sel : Jaringan) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi C (Penggaris : Panjang) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi D (Kuas : Pelukis) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi E (Arsitek : Blueprint) benar — cocok dengan pola induktif pada pembahasan."
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Benar. Proporsi sampel 32/40 diterapkan ke 1520: 1216.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal."
       ],
-      "tip": "Rumuskan pola hubungan dari seluruh contoh pengamatan sebelum memilih jawaban.",
-      "fastTrick": "Relasi: **profesi dan dokumen perencanaannya** → paling tepat **Arsitek : Blueprint**. (kunci E).",
-      "deepExplanation": "Langkah induksi analogi:\n1. Tentukan jenis hubungan GURU : RPP: profesi dan dokumen perencanaannya.\n2. Uji opsi → hanya **Arsitek : Blueprint** yang mempertahankan pola hubungan dan urutan yang sejajar.",
-      "commonTrap": "Hati-hati pada pasangan yang sama-sama berkaitan bidangnya tetapi berbeda jenis atau arah hubungannya.",
-      "reviewTier": "curated"
+      "tip": "Generalisasi proporsi sampel ke populasi.",
+      "fastTrick": "Generalisasi proporsi sampel ke populasi."
     },
     {
       "id": "LAT-TIU-PIND-P42-02",
@@ -92,22 +89,19 @@
       "reviewTier": "curated"
     },
     {
-      "id": "LAT-TIU-PIND-P42-06",
-      "answerIndex": 4,
-      "answerLetter": "E",
-      "explanation": "Hubungan pada DAUN : Klorofil adalah bagian biologis dan pigmen utamanya. Pasangan dengan jenis hubungan yang sama persis adalah Darah : Hemoglobin.",
+      "id": "LAT-TIU-PIND-P42-06-R",
+      "answerIndex": 3,
+      "answerLetter": "D",
+      "explanation": "Kenaikan rata-rata sekitar 27 per bulan, sehingga perkiraannya 326 + 27 = 353.",
       "optionExplanations": [
-        "Opsi A (Bata : Dinding) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi B (Sel : Jaringan) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi C (Konduktor : Orkestra) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi D (Gurun : Bukit Pasir) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi E (Darah : Hemoglobin) benar — cocok dengan pola induktif pada pembahasan."
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Benar. Kenaikan rata-rata sekitar 27 per bulan, sehingga perkiraannya 326 + 27 = 353.",
+        "Tidak sesuai dengan data atau syarat soal."
       ],
-      "tip": "Rumuskan pola hubungan dari seluruh contoh pengamatan sebelum memilih jawaban.",
-      "fastTrick": "Relasi: **bagian biologis dan pigmen utamanya** → paling tepat **Darah : Hemoglobin**. (kunci E).",
-      "deepExplanation": "Langkah induksi analogi:\n1. Tentukan jenis hubungan DAUN : Klorofil: bagian biologis dan pigmen utamanya.\n2. Uji opsi → hanya **Darah : Hemoglobin** yang mempertahankan pola hubungan dan urutan yang sejajar.",
-      "commonTrap": "Hati-hati pada pasangan yang sama-sama berkaitan bidangnya tetapi berbeda jenis atau arah hubungannya.",
-      "reviewTier": "curated"
+      "tip": "Cari selisih rata-rata; abaikan fluktuasi kecil.",
+      "fastTrick": "Cari selisih rata-rata; abaikan fluktuasi kecil."
     },
     {
       "id": "LAT-TIU-PIND-P42-07",

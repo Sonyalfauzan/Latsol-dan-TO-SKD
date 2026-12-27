@@ -6,15 +6,13 @@ Platform latihan dan simulasi Seleksi Kompetensi Dasar (SKD) CPNS 2026 yang modu
 
 ## Cakupan Bank Soal
 
-| Mode | Cakupan | Jumlah Paket | Soal per Paket | Total Soal |
-| --- | --- | ---: | ---: | ---: |
-| Tryout SKD (CAT) | TWK 30 + TIU 35 + TKP 45 | 30 | 110 | 3.300 |
-| Latihan TWK | 5 materi × 20 paket | 100 | 10 | 1.000 |
-| Latihan TIU | 10 materi × 20 paket | 200 | 10 | 2.000 |
-| Latihan TKP | 6 materi × 20 paket | 120 | 10 | 1.200 |
-| **Total** | **21 materi + 30 simulasi** | **450** | — | **7.500** |
+| Mode | Cakupan | Total Soal |
+| --- | --- | ---: |
+| Tryout SKD (CAT) | 51 paket × 110 soal | 5.610 |
+| Latihan materi | 28 materi, 1.575 paket × 10 soal | 15.750 |
+| **Total** | **1.626 paket** | **21.360** |
 
-Seluruh **600 soal figural** (200 Figural Serial, 200 Figural Analogi, dan 200 Penalaran Matriks) dilengkapi aset visual SVG terpisah di `content/assets/figural/`.
+Terdapat 1.800 aset SVG figural di `content/assets/figural/`.
 
 ## Fitur Utama
 
@@ -27,8 +25,8 @@ Seluruh **600 soal figural** (200 Figural Serial, 200 Figural Analogi, dan 200 P
    - Dukungan pemilihan kategori formasi (Umum, Cum Laude/Diaspora, Disabilitas/Putra-Putri Papua).
 
 2. **Mode Latihan per Materi (Tanpa Batas Waktu)**
-   - 21 materi sesuai pembagian TWK, TIU, dan TKP.
-   - 20 paket progresif untuk setiap materi (Mudah → Menengah → Sulit → HOTS).
+   - 28 materi sesuai pembagian TWK, TIU, dan TKP.
+   - Minimal 50 paket untuk setiap materi (Mudah → Menengah → Sulit → HOTS).
    - Dua mekanisme: **Mode Belajar** (pembahasan muncul seketika setelah memilih jawaban) dan **Mode Evaluasi** (skor dan pembahasan muncul setelah seluruh soal selesai).
 
 3. **Pemisahan Soal dan Pembahasan**
@@ -92,7 +90,7 @@ SKD-CPNS-2026/
 │   ├── index.json
 │   ├── assets/figural/          # 600 aset SVG figural
 │   ├── tryout/                  # tryout-01.json .. tryout-30.json
-│   ├── latihan/                 # 21 materi × 20 paket (420 file)
+│   ├── latihan/                 # 28 materi (1.575 paket)
 │   └── answers/                 # Kunci & pembahasan terpisah (450 file)
 ├── src/
 │   ├── config/
@@ -126,3 +124,5 @@ SKD-CPNS-2026/
 - [Spesifikasi SKD CPNS 2026](./docs/spesifikasi-skd-2026.md)
 - [Metodologi Penilaian](./docs/metodologi-penilaian.md)
 - [Sumber Regulasi dan Referensi](./docs/sumber-regulasi.md)
+
+Tryout #51 memakai 29 soal TIU baru (`scripts/generate-tiu-2026.py`, kisi-kisi KepmenPANRB 674/2026); TWK, TKP, dan 6 soal figuralnya disalin dari Tryout #01–#03.

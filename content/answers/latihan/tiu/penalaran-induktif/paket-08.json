@@ -2,22 +2,19 @@
   "packageId": "LAT-TIU-penalaran-induktif-P08",
   "answers": [
     {
-      "id": "LAT-TIU-PIND-P08-01",
-      "answerIndex": 0,
-      "answerLetter": "A",
-      "explanation": "Hubungan pada PENULIS : NOVEL adalah kreator dan karya yang dihasilkan. Pasangan dengan jenis hubungan yang sama persis adalah Komposer : Simfoni.",
+      "id": "LAT-TIU-PIND-P08-01-R",
+      "answerIndex": 4,
+      "answerLetter": "E",
+      "explanation": "Kenaikan rata-rata sekitar 39 per bulan, sehingga perkiraannya 352 + 39 = 391.",
       "optionExplanations": [
-        "Opsi A (Komposer : Simfoni) benar — cocok dengan pola induktif pada pembahasan.",
-        "Opsi B (Saklar : Listrik) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi C (Terowongan : Gunung) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi D (Angin : Kincir) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi E (Musyawarah : Mufakat) tidak cocok dengan pola atau bukti pengamatan soal."
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Benar. Kenaikan rata-rata sekitar 39 per bulan, sehingga perkiraannya 352 + 39 = 391."
       ],
-      "tip": "Rumuskan pola hubungan dari seluruh contoh pengamatan sebelum memilih jawaban.",
-      "fastTrick": "Relasi: **kreator dan karya yang dihasilkan** → paling tepat **Komposer : Simfoni**. (kunci A).",
-      "deepExplanation": "Langkah induksi analogi:\n1. Tentukan jenis hubungan PENULIS : NOVEL: kreator dan karya yang dihasilkan.\n2. Uji opsi → hanya **Komposer : Simfoni** yang mempertahankan pola hubungan dan urutan yang sejajar.",
-      "commonTrap": "Hati-hati pada pasangan yang sama-sama berkaitan bidangnya tetapi berbeda jenis atau arah hubungannya.",
-      "reviewTier": "curated"
+      "tip": "Cari selisih rata-rata; abaikan fluktuasi kecil.",
+      "fastTrick": "Cari selisih rata-rata; abaikan fluktuasi kecil."
     },
     {
       "id": "LAT-TIU-PIND-P08-02",
@@ -128,22 +125,19 @@
       "reviewTier": "curated"
     },
     {
-      "id": "LAT-TIU-PIND-P08-08",
-      "answerIndex": 1,
-      "answerLetter": "B",
-      "explanation": "Hubungan pada KERING : HUJAN adalah keadaan dan hal yang mengatasinya. Pasangan dengan jenis hubungan yang sama persis adalah Gelap : Lampu.",
+      "id": "LAT-TIU-PIND-P08-08-R",
+      "answerIndex": 4,
+      "answerLetter": "E",
+      "explanation": "Proporsi sampel 14/20 diterapkan ke 740: 518.",
       "optionExplanations": [
-        "Opsi A (Pedal Gas : Melaju) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi B (Gelap : Lampu) benar — cocok dengan pola induktif pada pembahasan.",
-        "Opsi C (Gula : Manis) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi D (Nada : Melodi) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi E (Musyawarah : Mufakat) tidak cocok dengan pola atau bukti pengamatan soal."
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Benar. Proporsi sampel 14/20 diterapkan ke 740: 518."
       ],
-      "tip": "Rumuskan pola hubungan dari seluruh contoh pengamatan sebelum memilih jawaban.",
-      "fastTrick": "Relasi: **keadaan dan hal yang mengatasinya** → paling tepat **Gelap : Lampu**. (kunci B).",
-      "deepExplanation": "Langkah induksi analogi:\n1. Tentukan jenis hubungan KERING : HUJAN: keadaan dan hal yang mengatasinya.\n2. Uji opsi → hanya **Gelap : Lampu** yang mempertahankan pola hubungan dan urutan yang sejajar.",
-      "commonTrap": "Hati-hati pada pasangan yang sama-sama berkaitan bidangnya tetapi berbeda jenis atau arah hubungannya.",
-      "reviewTier": "curated"
+      "tip": "Generalisasi proporsi sampel ke populasi.",
+      "fastTrick": "Generalisasi proporsi sampel ke populasi."
     },
     {
       "id": "LAT-TIU-PIND-P08-09",

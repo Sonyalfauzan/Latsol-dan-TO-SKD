@@ -1,19 +1,19 @@
 {
   "regulasi": "KepmenPANRB Nomor 674 Tahun 2026 (20 November 2026)",
-  "generatedAt": "2026-12-22T12:39:47.252Z",
+  "generatedAt": "2026-12-27T11:04:12.062Z",
   "totals": {
-    "tryoutPackets": 50,
-    "tryoutQuestions": 5500,
+    "tryoutPackets": 51,
+    "tryoutQuestions": 5610,
     "latihanMaterials": 28,
-    "latihanPackets": 1400,
-    "latihanQuestions": 14000,
-    "grandTotalQuestions": 19500,
+    "latihanPackets": 1575,
+    "latihanQuestions": 15750,
+    "grandTotalQuestions": 21360,
     "figuralSvgAssets": 1800
   },
   "tryout": {
-    "packets": 50,
+    "packets": 51,
     "questionsPerPacket": 110,
-    "totalQuestions": 5500,
+    "totalQuestions": 5610,
     "items": [
       {
         "packageId": "TRYOUT-01",
@@ -664,14 +664,27 @@
           "TIU": 35,
           "TKP": 45
         }
+      },
+      {
+        "packageId": "TRYOUT-51",
+        "title": "Tryout SKD CPNS 2026 #51 (TIU kisi-kisi baru)",
+        "file": "content/tryout/tryout-51.json",
+        "answerFile": "content/answers/tryout/tryout-51.json",
+        "durationMinutes": 100,
+        "totalQuestions": 110,
+        "composition": {
+          "TWK": 30,
+          "TIU": 35,
+          "TKP": 45
+        }
       }
     ]
   },
   "latihan": {
     "materials": 28,
-    "packetsPerMaterial": 50,
-    "totalPackets": 1400,
-    "totalQuestions": 14000,
+    "packetsPerMaterial": 56.25,
+    "totalPackets": 1575,
+    "totalQuestions": 15750,
     "breakdown": {
       "TWK": {
         "bahasa-indonesia": {
@@ -1037,169 +1050,169 @@
           "questions": 500,
           "items": [
             {
-              "packageId": "LAT-TWK-bela-negara-P01",
-              "difficulty": "Mudah",
+              "packageId": "LAT-TWK-BEL-P01",
+              "difficulty": "Campuran",
               "file": "content/latihan/twk/bela-negara/paket-01.json",
               "answerFile": "content/answers/latihan/twk/bela-negara/paket-01.json",
               "questionCount": 10
             },
             {
-              "packageId": "LAT-TWK-bela-negara-P02",
-              "difficulty": "Mudah",
+              "packageId": "LAT-TWK-BEL-P02",
+              "difficulty": "Campuran",
               "file": "content/latihan/twk/bela-negara/paket-02.json",
               "answerFile": "content/answers/latihan/twk/bela-negara/paket-02.json",
               "questionCount": 10
             },
             {
-              "packageId": "LAT-TWK-bela-negara-P03",
-              "difficulty": "Mudah",
+              "packageId": "LAT-TWK-BEL-P03",
+              "difficulty": "Campuran",
               "file": "content/latihan/twk/bela-negara/paket-03.json",
               "answerFile": "content/answers/latihan/twk/bela-negara/paket-03.json",
               "questionCount": 10
             },
             {
-              "packageId": "LAT-TWK-bela-negara-P04",
-              "difficulty": "Mudah",
+              "packageId": "LAT-TWK-BEL-P04",
+              "difficulty": "Campuran",
               "file": "content/latihan/twk/bela-negara/paket-04.json",
               "answerFile": "content/answers/latihan/twk/bela-negara/paket-04.json",
               "questionCount": 10
             },
             {
-              "packageId": "LAT-TWK-bela-negara-P05",
-              "difficulty": "Menengah",
+              "packageId": "LAT-TWK-BEL-P05",
+              "difficulty": "Campuran",
               "file": "content/latihan/twk/bela-negara/paket-05.json",
               "answerFile": "content/answers/latihan/twk/bela-negara/paket-05.json",
               "questionCount": 10
             },
             {
-              "packageId": "LAT-TWK-bela-negara-P06",
-              "difficulty": "Menengah",
+              "packageId": "LAT-TWK-BEL-P06",
+              "difficulty": "Campuran",
               "file": "content/latihan/twk/bela-negara/paket-06.json",
               "answerFile": "content/answers/latihan/twk/bela-negara/paket-06.json",
               "questionCount": 10
             },
             {
-              "packageId": "LAT-TWK-bela-negara-P07",
-              "difficulty": "Menengah",
+              "packageId": "LAT-TWK-BEL-P07",
+              "difficulty": "Campuran",
               "file": "content/latihan/twk/bela-negara/paket-07.json",
               "answerFile": "content/answers/latihan/twk/bela-negara/paket-07.json",
               "questionCount": 10
             },
             {
-              "packageId": "LAT-TWK-bela-negara-P08",
-              "difficulty": "Menengah",
+              "packageId": "LAT-TWK-BEL-P08",
+              "difficulty": "Campuran",
               "file": "content/latihan/twk/bela-negara/paket-08.json",
               "answerFile": "content/answers/latihan/twk/bela-negara/paket-08.json",
               "questionCount": 10
             },
             {
-              "packageId": "LAT-TWK-bela-negara-P09",
-              "difficulty": "Menengah",
+              "packageId": "LAT-TWK-BEL-P09",
+              "difficulty": "Campuran",
               "file": "content/latihan/twk/bela-negara/paket-09.json",
               "answerFile": "content/answers/latihan/twk/bela-negara/paket-09.json",
               "questionCount": 10
             },
             {
-              "packageId": "LAT-TWK-bela-negara-P10",
-              "difficulty": "Menengah",
+              "packageId": "LAT-TWK-BEL-P10",
+              "difficulty": "Campuran",
               "file": "content/latihan/twk/bela-negara/paket-10.json",
               "answerFile": "content/answers/latihan/twk/bela-negara/paket-10.json",
               "questionCount": 10
             },
             {
-              "packageId": "LAT-TWK-bela-negara-P11",
-              "difficulty": "Sulit",
+              "packageId": "LAT-TWK-BEL-P11",
+              "difficulty": "Campuran",
               "file": "content/latihan/twk/bela-negara/paket-11.json",
               "answerFile": "content/answers/latihan/twk/bela-negara/paket-11.json",
               "questionCount": 10
             },
             {
-              "packageId": "LAT-TWK-bela-negara-P12",
-              "difficulty": "Sulit",
+              "packageId": "LAT-TWK-BEL-P12",
+              "difficulty": "Campuran",
               "file": "content/latihan/twk/bela-negara/paket-12.json",
               "answerFile": "content/answers/latihan/twk/bela-negara/paket-12.json",
               "questionCount": 10
             },
             {
-              "packageId": "LAT-TWK-bela-negara-P13",
-              "difficulty": "Sulit",
+              "packageId": "LAT-TWK-BEL-P13",
+              "difficulty": "Campuran",
               "file": "content/latihan/twk/bela-negara/paket-13.json",
               "answerFile": "content/answers/latihan/twk/bela-negara/paket-13.json",
               "questionCount": 10
             },
             {
-              "packageId": "LAT-TWK-bela-negara-P14",
-              "difficulty": "Sulit",
+              "packageId": "LAT-TWK-BEL-P14",
+              "difficulty": "Campuran",
               "file": "content/latihan/twk/bela-negara/paket-14.json",
               "answerFile": "content/answers/latihan/twk/bela-negara/paket-14.json",
               "questionCount": 10
             },
             {
-              "packageId": "LAT-TWK-bela-negara-P15",
-              "difficulty": "Sulit",
+              "packageId": "LAT-TWK-BEL-P15",
+              "difficulty": "Campuran",
               "file": "content/latihan/twk/bela-negara/paket-15.json",
               "answerFile": "content/answers/latihan/twk/bela-negara/paket-15.json",
               "questionCount": 10
             },
             {
-              "packageId": "LAT-TWK-bela-negara-P16",
-              "difficulty": "HOTS",
+              "packageId": "LAT-TWK-BEL-P16",
+              "difficulty": "Campuran",
               "file": "content/latihan/twk/bela-negara/paket-16.json",
               "answerFile": "content/answers/latihan/twk/bela-negara/paket-16.json",
               "questionCount": 10
             },
             {
-              "packageId": "LAT-TWK-bela-negara-P17",
-              "difficulty": "HOTS",
+              "packageId": "LAT-TWK-BEL-P17",
+              "difficulty": "Campuran",
               "file": "content/latihan/twk/bela-negara/paket-17.json",
               "answerFile": "content/answers/latihan/twk/bela-negara/paket-17.json",
               "questionCount": 10
             },
             {
-              "packageId": "LAT-TWK-bela-negara-P18",
-              "difficulty": "HOTS",
+              "packageId": "LAT-TWK-BEL-P18",
+              "difficulty": "Campuran",
               "file": "content/latihan/twk/bela-negara/paket-18.json",
               "answerFile": "content/answers/latihan/twk/bela-negara/paket-18.json",
               "questionCount": 10
             },
             {
-              "packageId": "LAT-TWK-bela-negara-P19",
-              "difficulty": "HOTS",
+              "packageId": "LAT-TWK-BEL-P19",
+              "difficulty": "Campuran",
               "file": "content/latihan/twk/bela-negara/paket-19.json",
               "answerFile": "content/answers/latihan/twk/bela-negara/paket-19.json",
               "questionCount": 10
             },
             {
-              "packageId": "LAT-TWK-bela-negara-P20",
-              "difficulty": "HOTS",
+              "packageId": "LAT-TWK-BEL-P20",
+              "difficulty": "Campuran",
               "file": "content/latihan/twk/bela-negara/paket-20.json",
               "answerFile": "content/answers/latihan/twk/bela-negara/paket-20.json",
               "questionCount": 10
             },
             {
               "packageId": "LAT-TWK-BEL-P21",
-              "difficulty": "Mudah",
+              "difficulty": "Campuran",
               "file": "content/latihan/twk/bela-negara/paket-21.json",
               "answerFile": "content/answers/latihan/twk/bela-negara/paket-21.json",
               "questionCount": 10
             },
             {
               "packageId": "LAT-TWK-BEL-P22",
-              "difficulty": "Mudah",
+              "difficulty": "Campuran",
               "file": "content/latihan/twk/bela-negara/paket-22.json",
               "answerFile": "content/answers/latihan/twk/bela-negara/paket-22.json",
               "questionCount": 10
             },
             {
               "packageId": "LAT-TWK-BEL-P23",
-              "difficulty": "Mudah",
+              "difficulty": "Campuran",
               "file": "content/latihan/twk/bela-negara/paket-23.json",
               "answerFile": "content/answers/latihan/twk/bela-negara/paket-23.json",
               "questionCount": 10
             },
             {
               "packageId": "LAT-TWK-BEL-P24",
-              "difficulty": "Mudah",
+              "difficulty": "Campuran",
               "file": "content/latihan/twk/bela-negara/paket-24.json",
               "answerFile": "content/answers/latihan/twk/bela-negara/paket-24.json",
               "questionCount": 10
@@ -2820,8 +2833,8 @@
         },
         "berhitung": {
           "name": "Berhitung",
-          "packets": 50,
-          "questions": 500,
+          "packets": 70,
+          "questions": 700,
           "items": [
             {
               "packageId": "LAT-TIU-berhitung-P01",
@@ -3172,13 +3185,153 @@
               "file": "content/latihan/tiu/berhitung/paket-50.json",
               "answerFile": "content/answers/latihan/tiu/berhitung/paket-50.json",
               "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-berhitung-P51",
+              "difficulty": "Mudah",
+              "file": "content/latihan/tiu/berhitung/paket-51.json",
+              "answerFile": "content/answers/latihan/tiu/berhitung/paket-51.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-berhitung-P52",
+              "difficulty": "Mudah",
+              "file": "content/latihan/tiu/berhitung/paket-52.json",
+              "answerFile": "content/answers/latihan/tiu/berhitung/paket-52.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-berhitung-P53",
+              "difficulty": "Mudah",
+              "file": "content/latihan/tiu/berhitung/paket-53.json",
+              "answerFile": "content/answers/latihan/tiu/berhitung/paket-53.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-berhitung-P54",
+              "difficulty": "Mudah",
+              "file": "content/latihan/tiu/berhitung/paket-54.json",
+              "answerFile": "content/answers/latihan/tiu/berhitung/paket-54.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-berhitung-P55",
+              "difficulty": "Mudah",
+              "file": "content/latihan/tiu/berhitung/paket-55.json",
+              "answerFile": "content/answers/latihan/tiu/berhitung/paket-55.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-berhitung-P56",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/berhitung/paket-56.json",
+              "answerFile": "content/answers/latihan/tiu/berhitung/paket-56.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-berhitung-P57",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/berhitung/paket-57.json",
+              "answerFile": "content/answers/latihan/tiu/berhitung/paket-57.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-berhitung-P58",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/berhitung/paket-58.json",
+              "answerFile": "content/answers/latihan/tiu/berhitung/paket-58.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-berhitung-P59",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/berhitung/paket-59.json",
+              "answerFile": "content/answers/latihan/tiu/berhitung/paket-59.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-berhitung-P60",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/berhitung/paket-60.json",
+              "answerFile": "content/answers/latihan/tiu/berhitung/paket-60.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-berhitung-P61",
+              "difficulty": "Sulit",
+              "file": "content/latihan/tiu/berhitung/paket-61.json",
+              "answerFile": "content/answers/latihan/tiu/berhitung/paket-61.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-berhitung-P62",
+              "difficulty": "Sulit",
+              "file": "content/latihan/tiu/berhitung/paket-62.json",
+              "answerFile": "content/answers/latihan/tiu/berhitung/paket-62.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-berhitung-P63",
+              "difficulty": "Sulit",
+              "file": "content/latihan/tiu/berhitung/paket-63.json",
+              "answerFile": "content/answers/latihan/tiu/berhitung/paket-63.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-berhitung-P64",
+              "difficulty": "Sulit",
+              "file": "content/latihan/tiu/berhitung/paket-64.json",
+              "answerFile": "content/answers/latihan/tiu/berhitung/paket-64.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-berhitung-P65",
+              "difficulty": "Sulit",
+              "file": "content/latihan/tiu/berhitung/paket-65.json",
+              "answerFile": "content/answers/latihan/tiu/berhitung/paket-65.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-berhitung-P66",
+              "difficulty": "HOTS",
+              "file": "content/latihan/tiu/berhitung/paket-66.json",
+              "answerFile": "content/answers/latihan/tiu/berhitung/paket-66.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-berhitung-P67",
+              "difficulty": "HOTS",
+              "file": "content/latihan/tiu/berhitung/paket-67.json",
+              "answerFile": "content/answers/latihan/tiu/berhitung/paket-67.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-berhitung-P68",
+              "difficulty": "HOTS",
+              "file": "content/latihan/tiu/berhitung/paket-68.json",
+              "answerFile": "content/answers/latihan/tiu/berhitung/paket-68.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-berhitung-P69",
+              "difficulty": "HOTS",
+              "file": "content/latihan/tiu/berhitung/paket-69.json",
+              "answerFile": "content/answers/latihan/tiu/berhitung/paket-69.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-berhitung-P70",
+              "difficulty": "HOTS",
+              "file": "content/latihan/tiu/berhitung/paket-70.json",
+              "answerFile": "content/answers/latihan/tiu/berhitung/paket-70.json",
+              "questionCount": 10
             }
           ]
         },
         "deret-angka": {
           "name": "Deret Angka",
-          "packets": 50,
-          "questions": 500,
+          "packets": 70,
+          "questions": 700,
           "items": [
             {
               "packageId": "LAT-TIU-deret-angka-P01",
@@ -3529,13 +3682,153 @@
               "file": "content/latihan/tiu/deret-angka/paket-50.json",
               "answerFile": "content/answers/latihan/tiu/deret-angka/paket-50.json",
               "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-deret-angka-P51",
+              "difficulty": "Mudah",
+              "file": "content/latihan/tiu/deret-angka/paket-51.json",
+              "answerFile": "content/answers/latihan/tiu/deret-angka/paket-51.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-deret-angka-P52",
+              "difficulty": "Mudah",
+              "file": "content/latihan/tiu/deret-angka/paket-52.json",
+              "answerFile": "content/answers/latihan/tiu/deret-angka/paket-52.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-deret-angka-P53",
+              "difficulty": "Mudah",
+              "file": "content/latihan/tiu/deret-angka/paket-53.json",
+              "answerFile": "content/answers/latihan/tiu/deret-angka/paket-53.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-deret-angka-P54",
+              "difficulty": "Mudah",
+              "file": "content/latihan/tiu/deret-angka/paket-54.json",
+              "answerFile": "content/answers/latihan/tiu/deret-angka/paket-54.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-deret-angka-P55",
+              "difficulty": "Mudah",
+              "file": "content/latihan/tiu/deret-angka/paket-55.json",
+              "answerFile": "content/answers/latihan/tiu/deret-angka/paket-55.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-deret-angka-P56",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/deret-angka/paket-56.json",
+              "answerFile": "content/answers/latihan/tiu/deret-angka/paket-56.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-deret-angka-P57",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/deret-angka/paket-57.json",
+              "answerFile": "content/answers/latihan/tiu/deret-angka/paket-57.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-deret-angka-P58",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/deret-angka/paket-58.json",
+              "answerFile": "content/answers/latihan/tiu/deret-angka/paket-58.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-deret-angka-P59",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/deret-angka/paket-59.json",
+              "answerFile": "content/answers/latihan/tiu/deret-angka/paket-59.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-deret-angka-P60",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/deret-angka/paket-60.json",
+              "answerFile": "content/answers/latihan/tiu/deret-angka/paket-60.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-deret-angka-P61",
+              "difficulty": "Sulit",
+              "file": "content/latihan/tiu/deret-angka/paket-61.json",
+              "answerFile": "content/answers/latihan/tiu/deret-angka/paket-61.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-deret-angka-P62",
+              "difficulty": "Sulit",
+              "file": "content/latihan/tiu/deret-angka/paket-62.json",
+              "answerFile": "content/answers/latihan/tiu/deret-angka/paket-62.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-deret-angka-P63",
+              "difficulty": "Sulit",
+              "file": "content/latihan/tiu/deret-angka/paket-63.json",
+              "answerFile": "content/answers/latihan/tiu/deret-angka/paket-63.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-deret-angka-P64",
+              "difficulty": "Sulit",
+              "file": "content/latihan/tiu/deret-angka/paket-64.json",
+              "answerFile": "content/answers/latihan/tiu/deret-angka/paket-64.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-deret-angka-P65",
+              "difficulty": "Sulit",
+              "file": "content/latihan/tiu/deret-angka/paket-65.json",
+              "answerFile": "content/answers/latihan/tiu/deret-angka/paket-65.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-deret-angka-P66",
+              "difficulty": "HOTS",
+              "file": "content/latihan/tiu/deret-angka/paket-66.json",
+              "answerFile": "content/answers/latihan/tiu/deret-angka/paket-66.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-deret-angka-P67",
+              "difficulty": "HOTS",
+              "file": "content/latihan/tiu/deret-angka/paket-67.json",
+              "answerFile": "content/answers/latihan/tiu/deret-angka/paket-67.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-deret-angka-P68",
+              "difficulty": "HOTS",
+              "file": "content/latihan/tiu/deret-angka/paket-68.json",
+              "answerFile": "content/answers/latihan/tiu/deret-angka/paket-68.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-deret-angka-P69",
+              "difficulty": "HOTS",
+              "file": "content/latihan/tiu/deret-angka/paket-69.json",
+              "answerFile": "content/answers/latihan/tiu/deret-angka/paket-69.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-deret-angka-P70",
+              "difficulty": "HOTS",
+              "file": "content/latihan/tiu/deret-angka/paket-70.json",
+              "answerFile": "content/answers/latihan/tiu/deret-angka/paket-70.json",
+              "questionCount": 10
             }
           ]
         },
         "deret-tabel": {
           "name": "Deret Tabel",
-          "packets": 50,
-          "questions": 500,
+          "packets": 70,
+          "questions": 700,
           "items": [
             {
               "packageId": "LAT-TIU-DTBL-P01",
@@ -3886,13 +4179,153 @@
               "file": "content/latihan/tiu/deret-tabel/paket-50.json",
               "answerFile": "content/answers/latihan/tiu/deret-tabel/paket-50.json",
               "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-DTBL-P51",
+              "difficulty": "Mudah",
+              "file": "content/latihan/tiu/deret-tabel/paket-51.json",
+              "answerFile": "content/answers/latihan/tiu/deret-tabel/paket-51.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-DTBL-P52",
+              "difficulty": "Mudah",
+              "file": "content/latihan/tiu/deret-tabel/paket-52.json",
+              "answerFile": "content/answers/latihan/tiu/deret-tabel/paket-52.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-DTBL-P53",
+              "difficulty": "Mudah",
+              "file": "content/latihan/tiu/deret-tabel/paket-53.json",
+              "answerFile": "content/answers/latihan/tiu/deret-tabel/paket-53.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-DTBL-P54",
+              "difficulty": "Mudah",
+              "file": "content/latihan/tiu/deret-tabel/paket-54.json",
+              "answerFile": "content/answers/latihan/tiu/deret-tabel/paket-54.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-DTBL-P55",
+              "difficulty": "Mudah",
+              "file": "content/latihan/tiu/deret-tabel/paket-55.json",
+              "answerFile": "content/answers/latihan/tiu/deret-tabel/paket-55.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-DTBL-P56",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/deret-tabel/paket-56.json",
+              "answerFile": "content/answers/latihan/tiu/deret-tabel/paket-56.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-DTBL-P57",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/deret-tabel/paket-57.json",
+              "answerFile": "content/answers/latihan/tiu/deret-tabel/paket-57.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-DTBL-P58",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/deret-tabel/paket-58.json",
+              "answerFile": "content/answers/latihan/tiu/deret-tabel/paket-58.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-DTBL-P59",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/deret-tabel/paket-59.json",
+              "answerFile": "content/answers/latihan/tiu/deret-tabel/paket-59.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-DTBL-P60",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/deret-tabel/paket-60.json",
+              "answerFile": "content/answers/latihan/tiu/deret-tabel/paket-60.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-DTBL-P61",
+              "difficulty": "Sulit",
+              "file": "content/latihan/tiu/deret-tabel/paket-61.json",
+              "answerFile": "content/answers/latihan/tiu/deret-tabel/paket-61.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-DTBL-P62",
+              "difficulty": "Sulit",
+              "file": "content/latihan/tiu/deret-tabel/paket-62.json",
+              "answerFile": "content/answers/latihan/tiu/deret-tabel/paket-62.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-DTBL-P63",
+              "difficulty": "Sulit",
+              "file": "content/latihan/tiu/deret-tabel/paket-63.json",
+              "answerFile": "content/answers/latihan/tiu/deret-tabel/paket-63.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-DTBL-P64",
+              "difficulty": "Sulit",
+              "file": "content/latihan/tiu/deret-tabel/paket-64.json",
+              "answerFile": "content/answers/latihan/tiu/deret-tabel/paket-64.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-DTBL-P65",
+              "difficulty": "Sulit",
+              "file": "content/latihan/tiu/deret-tabel/paket-65.json",
+              "answerFile": "content/answers/latihan/tiu/deret-tabel/paket-65.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-DTBL-P66",
+              "difficulty": "HOTS",
+              "file": "content/latihan/tiu/deret-tabel/paket-66.json",
+              "answerFile": "content/answers/latihan/tiu/deret-tabel/paket-66.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-DTBL-P67",
+              "difficulty": "HOTS",
+              "file": "content/latihan/tiu/deret-tabel/paket-67.json",
+              "answerFile": "content/answers/latihan/tiu/deret-tabel/paket-67.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-DTBL-P68",
+              "difficulty": "HOTS",
+              "file": "content/latihan/tiu/deret-tabel/paket-68.json",
+              "answerFile": "content/answers/latihan/tiu/deret-tabel/paket-68.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-DTBL-P69",
+              "difficulty": "HOTS",
+              "file": "content/latihan/tiu/deret-tabel/paket-69.json",
+              "answerFile": "content/answers/latihan/tiu/deret-tabel/paket-69.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-DTBL-P70",
+              "difficulty": "HOTS",
+              "file": "content/latihan/tiu/deret-tabel/paket-70.json",
+              "answerFile": "content/answers/latihan/tiu/deret-tabel/paket-70.json",
+              "questionCount": 10
             }
           ]
         },
         "estimasi-operasi-hitung": {
           "name": "Estimasi Hasil Operasi Hitung",
-          "packets": 50,
-          "questions": 500,
+          "packets": 70,
+          "questions": 700,
           "items": [
             {
               "packageId": "LAT-TIU-EOHT-P01",
@@ -4242,6 +4675,146 @@
               "difficulty": "HOTS",
               "file": "content/latihan/tiu/estimasi-operasi-hitung/paket-50.json",
               "answerFile": "content/answers/latihan/tiu/estimasi-operasi-hitung/paket-50.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-EOHT-P51",
+              "difficulty": "Mudah",
+              "file": "content/latihan/tiu/estimasi-operasi-hitung/paket-51.json",
+              "answerFile": "content/answers/latihan/tiu/estimasi-operasi-hitung/paket-51.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-EOHT-P52",
+              "difficulty": "Mudah",
+              "file": "content/latihan/tiu/estimasi-operasi-hitung/paket-52.json",
+              "answerFile": "content/answers/latihan/tiu/estimasi-operasi-hitung/paket-52.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-EOHT-P53",
+              "difficulty": "Mudah",
+              "file": "content/latihan/tiu/estimasi-operasi-hitung/paket-53.json",
+              "answerFile": "content/answers/latihan/tiu/estimasi-operasi-hitung/paket-53.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-EOHT-P54",
+              "difficulty": "Mudah",
+              "file": "content/latihan/tiu/estimasi-operasi-hitung/paket-54.json",
+              "answerFile": "content/answers/latihan/tiu/estimasi-operasi-hitung/paket-54.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-EOHT-P55",
+              "difficulty": "Mudah",
+              "file": "content/latihan/tiu/estimasi-operasi-hitung/paket-55.json",
+              "answerFile": "content/answers/latihan/tiu/estimasi-operasi-hitung/paket-55.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-EOHT-P56",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/estimasi-operasi-hitung/paket-56.json",
+              "answerFile": "content/answers/latihan/tiu/estimasi-operasi-hitung/paket-56.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-EOHT-P57",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/estimasi-operasi-hitung/paket-57.json",
+              "answerFile": "content/answers/latihan/tiu/estimasi-operasi-hitung/paket-57.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-EOHT-P58",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/estimasi-operasi-hitung/paket-58.json",
+              "answerFile": "content/answers/latihan/tiu/estimasi-operasi-hitung/paket-58.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-EOHT-P59",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/estimasi-operasi-hitung/paket-59.json",
+              "answerFile": "content/answers/latihan/tiu/estimasi-operasi-hitung/paket-59.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-EOHT-P60",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/estimasi-operasi-hitung/paket-60.json",
+              "answerFile": "content/answers/latihan/tiu/estimasi-operasi-hitung/paket-60.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-EOHT-P61",
+              "difficulty": "Sulit",
+              "file": "content/latihan/tiu/estimasi-operasi-hitung/paket-61.json",
+              "answerFile": "content/answers/latihan/tiu/estimasi-operasi-hitung/paket-61.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-EOHT-P62",
+              "difficulty": "Sulit",
+              "file": "content/latihan/tiu/estimasi-operasi-hitung/paket-62.json",
+              "answerFile": "content/answers/latihan/tiu/estimasi-operasi-hitung/paket-62.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-EOHT-P63",
+              "difficulty": "Sulit",
+              "file": "content/latihan/tiu/estimasi-operasi-hitung/paket-63.json",
+              "answerFile": "content/answers/latihan/tiu/estimasi-operasi-hitung/paket-63.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-EOHT-P64",
+              "difficulty": "Sulit",
+              "file": "content/latihan/tiu/estimasi-operasi-hitung/paket-64.json",
+              "answerFile": "content/answers/latihan/tiu/estimasi-operasi-hitung/paket-64.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-EOHT-P65",
+              "difficulty": "Sulit",
+              "file": "content/latihan/tiu/estimasi-operasi-hitung/paket-65.json",
+              "answerFile": "content/answers/latihan/tiu/estimasi-operasi-hitung/paket-65.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-EOHT-P66",
+              "difficulty": "HOTS",
+              "file": "content/latihan/tiu/estimasi-operasi-hitung/paket-66.json",
+              "answerFile": "content/answers/latihan/tiu/estimasi-operasi-hitung/paket-66.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-EOHT-P67",
+              "difficulty": "HOTS",
+              "file": "content/latihan/tiu/estimasi-operasi-hitung/paket-67.json",
+              "answerFile": "content/answers/latihan/tiu/estimasi-operasi-hitung/paket-67.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-EOHT-P68",
+              "difficulty": "HOTS",
+              "file": "content/latihan/tiu/estimasi-operasi-hitung/paket-68.json",
+              "answerFile": "content/answers/latihan/tiu/estimasi-operasi-hitung/paket-68.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-EOHT-P69",
+              "difficulty": "HOTS",
+              "file": "content/latihan/tiu/estimasi-operasi-hitung/paket-69.json",
+              "answerFile": "content/answers/latihan/tiu/estimasi-operasi-hitung/paket-69.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-EOHT-P70",
+              "difficulty": "HOTS",
+              "file": "content/latihan/tiu/estimasi-operasi-hitung/paket-70.json",
+              "answerFile": "content/answers/latihan/tiu/estimasi-operasi-hitung/paket-70.json",
               "questionCount": 10
             }
           ]
@@ -6033,8 +6606,8 @@
         },
         "penalaran-analitis": {
           "name": "Penalaran Analitis",
-          "packets": 50,
-          "questions": 500,
+          "packets": 67,
+          "questions": 670,
           "items": [
             {
               "packageId": "LAT-TIU-penalaran-analitis-P01",
@@ -6385,13 +6958,132 @@
               "file": "content/latihan/tiu/penalaran-analitis/paket-50.json",
               "answerFile": "content/answers/latihan/tiu/penalaran-analitis/paket-50.json",
               "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-penalaran-analitis-P51",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/penalaran-analitis/paket-51.json",
+              "answerFile": "content/answers/latihan/tiu/penalaran-analitis/paket-51.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-penalaran-analitis-P52",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/penalaran-analitis/paket-52.json",
+              "answerFile": "content/answers/latihan/tiu/penalaran-analitis/paket-52.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-penalaran-analitis-P53",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/penalaran-analitis/paket-53.json",
+              "answerFile": "content/answers/latihan/tiu/penalaran-analitis/paket-53.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-penalaran-analitis-P54",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/penalaran-analitis/paket-54.json",
+              "answerFile": "content/answers/latihan/tiu/penalaran-analitis/paket-54.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-penalaran-analitis-P55",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/penalaran-analitis/paket-55.json",
+              "answerFile": "content/answers/latihan/tiu/penalaran-analitis/paket-55.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-penalaran-analitis-P56",
+              "difficulty": "Mudah",
+              "file": "content/latihan/tiu/penalaran-analitis/paket-56.json",
+              "answerFile": "content/answers/latihan/tiu/penalaran-analitis/paket-56.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-penalaran-analitis-P57",
+              "difficulty": "Mudah",
+              "file": "content/latihan/tiu/penalaran-analitis/paket-57.json",
+              "answerFile": "content/answers/latihan/tiu/penalaran-analitis/paket-57.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-penalaran-analitis-P58",
+              "difficulty": "Mudah",
+              "file": "content/latihan/tiu/penalaran-analitis/paket-58.json",
+              "answerFile": "content/answers/latihan/tiu/penalaran-analitis/paket-58.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-penalaran-analitis-P59",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/penalaran-analitis/paket-59.json",
+              "answerFile": "content/answers/latihan/tiu/penalaran-analitis/paket-59.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-penalaran-analitis-P60",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/penalaran-analitis/paket-60.json",
+              "answerFile": "content/answers/latihan/tiu/penalaran-analitis/paket-60.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-penalaran-analitis-P61",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/penalaran-analitis/paket-61.json",
+              "answerFile": "content/answers/latihan/tiu/penalaran-analitis/paket-61.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-penalaran-analitis-P62",
+              "difficulty": "Sulit",
+              "file": "content/latihan/tiu/penalaran-analitis/paket-62.json",
+              "answerFile": "content/answers/latihan/tiu/penalaran-analitis/paket-62.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-penalaran-analitis-P63",
+              "difficulty": "Sulit",
+              "file": "content/latihan/tiu/penalaran-analitis/paket-63.json",
+              "answerFile": "content/answers/latihan/tiu/penalaran-analitis/paket-63.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-penalaran-analitis-P64",
+              "difficulty": "Sulit",
+              "file": "content/latihan/tiu/penalaran-analitis/paket-64.json",
+              "answerFile": "content/answers/latihan/tiu/penalaran-analitis/paket-64.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-penalaran-analitis-P65",
+              "difficulty": "HOTS",
+              "file": "content/latihan/tiu/penalaran-analitis/paket-65.json",
+              "answerFile": "content/answers/latihan/tiu/penalaran-analitis/paket-65.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-penalaran-analitis-P66",
+              "difficulty": "HOTS",
+              "file": "content/latihan/tiu/penalaran-analitis/paket-66.json",
+              "answerFile": "content/answers/latihan/tiu/penalaran-analitis/paket-66.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-penalaran-analitis-P67",
+              "difficulty": "HOTS",
+              "file": "content/latihan/tiu/penalaran-analitis/paket-67.json",
+              "answerFile": "content/answers/latihan/tiu/penalaran-analitis/paket-67.json",
+              "questionCount": 10
             }
           ]
         },
         "penalaran-induktif": {
           "name": "Penalaran Induktif",
-          "packets": 50,
-          "questions": 500,
+          "packets": 53,
+          "questions": 530,
           "items": [
             {
               "packageId": "LAT-TIU-penalaran-induktif-P01",
@@ -6741,6 +7433,27 @@
               "difficulty": "HOTS",
               "file": "content/latihan/tiu/penalaran-induktif/paket-50.json",
               "answerFile": "content/answers/latihan/tiu/penalaran-induktif/paket-50.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-penalaran-induktif-P51",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/penalaran-induktif/paket-51.json",
+              "answerFile": "content/answers/latihan/tiu/penalaran-induktif/paket-51.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-penalaran-induktif-P52",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/penalaran-induktif/paket-52.json",
+              "answerFile": "content/answers/latihan/tiu/penalaran-induktif/paket-52.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-penalaran-induktif-P53",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/penalaran-induktif/paket-53.json",
+              "answerFile": "content/answers/latihan/tiu/penalaran-induktif/paket-53.json",
               "questionCount": 10
             }
           ]
@@ -7104,8 +7817,8 @@
         },
         "perbandingan-kuantitatif": {
           "name": "Perbandingan Kuantitatif",
-          "packets": 50,
-          "questions": 500,
+          "packets": 73,
+          "questions": 730,
           "items": [
             {
               "packageId": "LAT-TIU-perbandingan-kuantitatif-P01",
@@ -7456,13 +8169,174 @@
               "file": "content/latihan/tiu/perbandingan-kuantitatif/paket-50.json",
               "answerFile": "content/answers/latihan/tiu/perbandingan-kuantitatif/paket-50.json",
               "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-perbandingan-kuantitatif-P51",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/perbandingan-kuantitatif/paket-51.json",
+              "answerFile": "content/answers/latihan/tiu/perbandingan-kuantitatif/paket-51.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-perbandingan-kuantitatif-P52",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/perbandingan-kuantitatif/paket-52.json",
+              "answerFile": "content/answers/latihan/tiu/perbandingan-kuantitatif/paket-52.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-perbandingan-kuantitatif-P53",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/perbandingan-kuantitatif/paket-53.json",
+              "answerFile": "content/answers/latihan/tiu/perbandingan-kuantitatif/paket-53.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-perbandingan-kuantitatif-P54",
+              "difficulty": "Mudah",
+              "file": "content/latihan/tiu/perbandingan-kuantitatif/paket-54.json",
+              "answerFile": "content/answers/latihan/tiu/perbandingan-kuantitatif/paket-54.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-perbandingan-kuantitatif-P55",
+              "difficulty": "Mudah",
+              "file": "content/latihan/tiu/perbandingan-kuantitatif/paket-55.json",
+              "answerFile": "content/answers/latihan/tiu/perbandingan-kuantitatif/paket-55.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-perbandingan-kuantitatif-P56",
+              "difficulty": "Mudah",
+              "file": "content/latihan/tiu/perbandingan-kuantitatif/paket-56.json",
+              "answerFile": "content/answers/latihan/tiu/perbandingan-kuantitatif/paket-56.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-perbandingan-kuantitatif-P57",
+              "difficulty": "Mudah",
+              "file": "content/latihan/tiu/perbandingan-kuantitatif/paket-57.json",
+              "answerFile": "content/answers/latihan/tiu/perbandingan-kuantitatif/paket-57.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-perbandingan-kuantitatif-P58",
+              "difficulty": "Mudah",
+              "file": "content/latihan/tiu/perbandingan-kuantitatif/paket-58.json",
+              "answerFile": "content/answers/latihan/tiu/perbandingan-kuantitatif/paket-58.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-perbandingan-kuantitatif-P59",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/perbandingan-kuantitatif/paket-59.json",
+              "answerFile": "content/answers/latihan/tiu/perbandingan-kuantitatif/paket-59.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-perbandingan-kuantitatif-P60",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/perbandingan-kuantitatif/paket-60.json",
+              "answerFile": "content/answers/latihan/tiu/perbandingan-kuantitatif/paket-60.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-perbandingan-kuantitatif-P61",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/perbandingan-kuantitatif/paket-61.json",
+              "answerFile": "content/answers/latihan/tiu/perbandingan-kuantitatif/paket-61.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-perbandingan-kuantitatif-P62",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/perbandingan-kuantitatif/paket-62.json",
+              "answerFile": "content/answers/latihan/tiu/perbandingan-kuantitatif/paket-62.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-perbandingan-kuantitatif-P63",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/perbandingan-kuantitatif/paket-63.json",
+              "answerFile": "content/answers/latihan/tiu/perbandingan-kuantitatif/paket-63.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-perbandingan-kuantitatif-P64",
+              "difficulty": "Sulit",
+              "file": "content/latihan/tiu/perbandingan-kuantitatif/paket-64.json",
+              "answerFile": "content/answers/latihan/tiu/perbandingan-kuantitatif/paket-64.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-perbandingan-kuantitatif-P65",
+              "difficulty": "Sulit",
+              "file": "content/latihan/tiu/perbandingan-kuantitatif/paket-65.json",
+              "answerFile": "content/answers/latihan/tiu/perbandingan-kuantitatif/paket-65.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-perbandingan-kuantitatif-P66",
+              "difficulty": "Sulit",
+              "file": "content/latihan/tiu/perbandingan-kuantitatif/paket-66.json",
+              "answerFile": "content/answers/latihan/tiu/perbandingan-kuantitatif/paket-66.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-perbandingan-kuantitatif-P67",
+              "difficulty": "Sulit",
+              "file": "content/latihan/tiu/perbandingan-kuantitatif/paket-67.json",
+              "answerFile": "content/answers/latihan/tiu/perbandingan-kuantitatif/paket-67.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-perbandingan-kuantitatif-P68",
+              "difficulty": "Sulit",
+              "file": "content/latihan/tiu/perbandingan-kuantitatif/paket-68.json",
+              "answerFile": "content/answers/latihan/tiu/perbandingan-kuantitatif/paket-68.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-perbandingan-kuantitatif-P69",
+              "difficulty": "HOTS",
+              "file": "content/latihan/tiu/perbandingan-kuantitatif/paket-69.json",
+              "answerFile": "content/answers/latihan/tiu/perbandingan-kuantitatif/paket-69.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-perbandingan-kuantitatif-P70",
+              "difficulty": "HOTS",
+              "file": "content/latihan/tiu/perbandingan-kuantitatif/paket-70.json",
+              "answerFile": "content/answers/latihan/tiu/perbandingan-kuantitatif/paket-70.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-perbandingan-kuantitatif-P71",
+              "difficulty": "HOTS",
+              "file": "content/latihan/tiu/perbandingan-kuantitatif/paket-71.json",
+              "answerFile": "content/answers/latihan/tiu/perbandingan-kuantitatif/paket-71.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-perbandingan-kuantitatif-P72",
+              "difficulty": "HOTS",
+              "file": "content/latihan/tiu/perbandingan-kuantitatif/paket-72.json",
+              "answerFile": "content/answers/latihan/tiu/perbandingan-kuantitatif/paket-72.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-perbandingan-kuantitatif-P73",
+              "difficulty": "HOTS",
+              "file": "content/latihan/tiu/perbandingan-kuantitatif/paket-73.json",
+              "answerFile": "content/answers/latihan/tiu/perbandingan-kuantitatif/paket-73.json",
+              "questionCount": 10
             }
           ]
         },
         "perbandingan-operasi": {
           "name": "Perbandingan Operasi",
-          "packets": 50,
-          "questions": 500,
+          "packets": 70,
+          "questions": 700,
           "items": [
             {
               "packageId": "LAT-TIU-POPS-P01",
@@ -7813,13 +8687,153 @@
               "file": "content/latihan/tiu/perbandingan-operasi/paket-50.json",
               "answerFile": "content/answers/latihan/tiu/perbandingan-operasi/paket-50.json",
               "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-POPS-P51",
+              "difficulty": "Mudah",
+              "file": "content/latihan/tiu/perbandingan-operasi/paket-51.json",
+              "answerFile": "content/answers/latihan/tiu/perbandingan-operasi/paket-51.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-POPS-P52",
+              "difficulty": "Mudah",
+              "file": "content/latihan/tiu/perbandingan-operasi/paket-52.json",
+              "answerFile": "content/answers/latihan/tiu/perbandingan-operasi/paket-52.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-POPS-P53",
+              "difficulty": "Mudah",
+              "file": "content/latihan/tiu/perbandingan-operasi/paket-53.json",
+              "answerFile": "content/answers/latihan/tiu/perbandingan-operasi/paket-53.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-POPS-P54",
+              "difficulty": "Mudah",
+              "file": "content/latihan/tiu/perbandingan-operasi/paket-54.json",
+              "answerFile": "content/answers/latihan/tiu/perbandingan-operasi/paket-54.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-POPS-P55",
+              "difficulty": "Mudah",
+              "file": "content/latihan/tiu/perbandingan-operasi/paket-55.json",
+              "answerFile": "content/answers/latihan/tiu/perbandingan-operasi/paket-55.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-POPS-P56",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/perbandingan-operasi/paket-56.json",
+              "answerFile": "content/answers/latihan/tiu/perbandingan-operasi/paket-56.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-POPS-P57",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/perbandingan-operasi/paket-57.json",
+              "answerFile": "content/answers/latihan/tiu/perbandingan-operasi/paket-57.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-POPS-P58",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/perbandingan-operasi/paket-58.json",
+              "answerFile": "content/answers/latihan/tiu/perbandingan-operasi/paket-58.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-POPS-P59",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/perbandingan-operasi/paket-59.json",
+              "answerFile": "content/answers/latihan/tiu/perbandingan-operasi/paket-59.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-POPS-P60",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/perbandingan-operasi/paket-60.json",
+              "answerFile": "content/answers/latihan/tiu/perbandingan-operasi/paket-60.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-POPS-P61",
+              "difficulty": "Sulit",
+              "file": "content/latihan/tiu/perbandingan-operasi/paket-61.json",
+              "answerFile": "content/answers/latihan/tiu/perbandingan-operasi/paket-61.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-POPS-P62",
+              "difficulty": "Sulit",
+              "file": "content/latihan/tiu/perbandingan-operasi/paket-62.json",
+              "answerFile": "content/answers/latihan/tiu/perbandingan-operasi/paket-62.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-POPS-P63",
+              "difficulty": "Sulit",
+              "file": "content/latihan/tiu/perbandingan-operasi/paket-63.json",
+              "answerFile": "content/answers/latihan/tiu/perbandingan-operasi/paket-63.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-POPS-P64",
+              "difficulty": "Sulit",
+              "file": "content/latihan/tiu/perbandingan-operasi/paket-64.json",
+              "answerFile": "content/answers/latihan/tiu/perbandingan-operasi/paket-64.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-POPS-P65",
+              "difficulty": "Sulit",
+              "file": "content/latihan/tiu/perbandingan-operasi/paket-65.json",
+              "answerFile": "content/answers/latihan/tiu/perbandingan-operasi/paket-65.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-POPS-P66",
+              "difficulty": "HOTS",
+              "file": "content/latihan/tiu/perbandingan-operasi/paket-66.json",
+              "answerFile": "content/answers/latihan/tiu/perbandingan-operasi/paket-66.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-POPS-P67",
+              "difficulty": "HOTS",
+              "file": "content/latihan/tiu/perbandingan-operasi/paket-67.json",
+              "answerFile": "content/answers/latihan/tiu/perbandingan-operasi/paket-67.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-POPS-P68",
+              "difficulty": "HOTS",
+              "file": "content/latihan/tiu/perbandingan-operasi/paket-68.json",
+              "answerFile": "content/answers/latihan/tiu/perbandingan-operasi/paket-68.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-POPS-P69",
+              "difficulty": "HOTS",
+              "file": "content/latihan/tiu/perbandingan-operasi/paket-69.json",
+              "answerFile": "content/answers/latihan/tiu/perbandingan-operasi/paket-69.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-POPS-P70",
+              "difficulty": "HOTS",
+              "file": "content/latihan/tiu/perbandingan-operasi/paket-70.json",
+              "answerFile": "content/answers/latihan/tiu/perbandingan-operasi/paket-70.json",
+              "questionCount": 10
             }
           ]
         },
         "silogisme": {
           "name": "Silogisme",
-          "packets": 50,
-          "questions": 500,
+          "packets": 62,
+          "questions": 620,
           "items": [
             {
               "packageId": "LAT-TIU-silogisme-P01",
@@ -8170,13 +9184,97 @@
               "file": "content/latihan/tiu/silogisme/paket-50.json",
               "answerFile": "content/answers/latihan/tiu/silogisme/paket-50.json",
               "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-silogisme-P51",
+              "difficulty": "Mudah",
+              "file": "content/latihan/tiu/silogisme/paket-51.json",
+              "answerFile": "content/answers/latihan/tiu/silogisme/paket-51.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-silogisme-P52",
+              "difficulty": "Mudah",
+              "file": "content/latihan/tiu/silogisme/paket-52.json",
+              "answerFile": "content/answers/latihan/tiu/silogisme/paket-52.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-silogisme-P53",
+              "difficulty": "Mudah",
+              "file": "content/latihan/tiu/silogisme/paket-53.json",
+              "answerFile": "content/answers/latihan/tiu/silogisme/paket-53.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-silogisme-P54",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/silogisme/paket-54.json",
+              "answerFile": "content/answers/latihan/tiu/silogisme/paket-54.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-silogisme-P55",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/silogisme/paket-55.json",
+              "answerFile": "content/answers/latihan/tiu/silogisme/paket-55.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-silogisme-P56",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/silogisme/paket-56.json",
+              "answerFile": "content/answers/latihan/tiu/silogisme/paket-56.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-silogisme-P57",
+              "difficulty": "Sulit",
+              "file": "content/latihan/tiu/silogisme/paket-57.json",
+              "answerFile": "content/answers/latihan/tiu/silogisme/paket-57.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-silogisme-P58",
+              "difficulty": "Sulit",
+              "file": "content/latihan/tiu/silogisme/paket-58.json",
+              "answerFile": "content/answers/latihan/tiu/silogisme/paket-58.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-silogisme-P59",
+              "difficulty": "Sulit",
+              "file": "content/latihan/tiu/silogisme/paket-59.json",
+              "answerFile": "content/answers/latihan/tiu/silogisme/paket-59.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-silogisme-P60",
+              "difficulty": "HOTS",
+              "file": "content/latihan/tiu/silogisme/paket-60.json",
+              "answerFile": "content/answers/latihan/tiu/silogisme/paket-60.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-silogisme-P61",
+              "difficulty": "HOTS",
+              "file": "content/latihan/tiu/silogisme/paket-61.json",
+              "answerFile": "content/answers/latihan/tiu/silogisme/paket-61.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-silogisme-P62",
+              "difficulty": "HOTS",
+              "file": "content/latihan/tiu/silogisme/paket-62.json",
+              "answerFile": "content/answers/latihan/tiu/silogisme/paket-62.json",
+              "questionCount": 10
             }
           ]
         },
         "soal-cerita": {
           "name": "Soal Cerita",
-          "packets": 50,
-          "questions": 500,
+          "packets": 70,
+          "questions": 700,
           "items": [
             {
               "packageId": "LAT-TIU-soal-cerita-P01",
@@ -8526,6 +9624,146 @@
               "difficulty": "HOTS",
               "file": "content/latihan/tiu/soal-cerita/paket-50.json",
               "answerFile": "content/answers/latihan/tiu/soal-cerita/paket-50.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-soal-cerita-P51",
+              "difficulty": "Mudah",
+              "file": "content/latihan/tiu/soal-cerita/paket-51.json",
+              "answerFile": "content/answers/latihan/tiu/soal-cerita/paket-51.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-soal-cerita-P52",
+              "difficulty": "Mudah",
+              "file": "content/latihan/tiu/soal-cerita/paket-52.json",
+              "answerFile": "content/answers/latihan/tiu/soal-cerita/paket-52.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-soal-cerita-P53",
+              "difficulty": "Mudah",
+              "file": "content/latihan/tiu/soal-cerita/paket-53.json",
+              "answerFile": "content/answers/latihan/tiu/soal-cerita/paket-53.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-soal-cerita-P54",
+              "difficulty": "Mudah",
+              "file": "content/latihan/tiu/soal-cerita/paket-54.json",
+              "answerFile": "content/answers/latihan/tiu/soal-cerita/paket-54.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-soal-cerita-P55",
+              "difficulty": "Mudah",
+              "file": "content/latihan/tiu/soal-cerita/paket-55.json",
+              "answerFile": "content/answers/latihan/tiu/soal-cerita/paket-55.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-soal-cerita-P56",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/soal-cerita/paket-56.json",
+              "answerFile": "content/answers/latihan/tiu/soal-cerita/paket-56.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-soal-cerita-P57",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/soal-cerita/paket-57.json",
+              "answerFile": "content/answers/latihan/tiu/soal-cerita/paket-57.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-soal-cerita-P58",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/soal-cerita/paket-58.json",
+              "answerFile": "content/answers/latihan/tiu/soal-cerita/paket-58.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-soal-cerita-P59",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/soal-cerita/paket-59.json",
+              "answerFile": "content/answers/latihan/tiu/soal-cerita/paket-59.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-soal-cerita-P60",
+              "difficulty": "Menengah",
+              "file": "content/latihan/tiu/soal-cerita/paket-60.json",
+              "answerFile": "content/answers/latihan/tiu/soal-cerita/paket-60.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-soal-cerita-P61",
+              "difficulty": "Sulit",
+              "file": "content/latihan/tiu/soal-cerita/paket-61.json",
+              "answerFile": "content/answers/latihan/tiu/soal-cerita/paket-61.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-soal-cerita-P62",
+              "difficulty": "Sulit",
+              "file": "content/latihan/tiu/soal-cerita/paket-62.json",
+              "answerFile": "content/answers/latihan/tiu/soal-cerita/paket-62.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-soal-cerita-P63",
+              "difficulty": "Sulit",
+              "file": "content/latihan/tiu/soal-cerita/paket-63.json",
+              "answerFile": "content/answers/latihan/tiu/soal-cerita/paket-63.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-soal-cerita-P64",
+              "difficulty": "Sulit",
+              "file": "content/latihan/tiu/soal-cerita/paket-64.json",
+              "answerFile": "content/answers/latihan/tiu/soal-cerita/paket-64.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-soal-cerita-P65",
+              "difficulty": "Sulit",
+              "file": "content/latihan/tiu/soal-cerita/paket-65.json",
+              "answerFile": "content/answers/latihan/tiu/soal-cerita/paket-65.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-soal-cerita-P66",
+              "difficulty": "HOTS",
+              "file": "content/latihan/tiu/soal-cerita/paket-66.json",
+              "answerFile": "content/answers/latihan/tiu/soal-cerita/paket-66.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-soal-cerita-P67",
+              "difficulty": "HOTS",
+              "file": "content/latihan/tiu/soal-cerita/paket-67.json",
+              "answerFile": "content/answers/latihan/tiu/soal-cerita/paket-67.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-soal-cerita-P68",
+              "difficulty": "HOTS",
+              "file": "content/latihan/tiu/soal-cerita/paket-68.json",
+              "answerFile": "content/answers/latihan/tiu/soal-cerita/paket-68.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-soal-cerita-P69",
+              "difficulty": "HOTS",
+              "file": "content/latihan/tiu/soal-cerita/paket-69.json",
+              "answerFile": "content/answers/latihan/tiu/soal-cerita/paket-69.json",
+              "questionCount": 10
+            },
+            {
+              "packageId": "LAT-TIU-soal-cerita-P70",
+              "difficulty": "HOTS",
+              "file": "content/latihan/tiu/soal-cerita/paket-70.json",
+              "answerFile": "content/answers/latihan/tiu/soal-cerita/paket-70.json",
               "questionCount": 10
             }
           ]

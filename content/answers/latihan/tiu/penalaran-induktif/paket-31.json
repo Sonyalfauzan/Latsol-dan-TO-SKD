@@ -74,22 +74,19 @@
       "reviewTier": "curated"
     },
     {
-      "id": "LAT-TIU-PIND-P31-05",
-      "answerIndex": 4,
-      "answerLetter": "E",
-      "explanation": "Hubungan pada Koki : DAPUR adalah profesi dan ruang kerja utamanya. Pasangan dengan jenis hubungan yang sama persis adalah Astronaut : Pesawat Antariksa.",
+      "id": "LAT-TIU-PIND-P31-05-R",
+      "answerIndex": 3,
+      "answerLetter": "D",
+      "explanation": "Kenaikan rata-rata sekitar 36 per bulan, sehingga perkiraannya 473 + 36 = 509.",
       "optionExplanations": [
-        "Opsi A (Bulu : Burung) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi B (Hakim : Putusan) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi C (Lem : Lengket) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi D (Es : Dingin) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi E (Astronaut : Pesawat Antariksa) benar — cocok dengan pola induktif pada pembahasan."
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Benar. Kenaikan rata-rata sekitar 36 per bulan, sehingga perkiraannya 473 + 36 = 509.",
+        "Tidak sesuai dengan data atau syarat soal."
       ],
-      "tip": "Rumuskan pola hubungan dari seluruh contoh pengamatan sebelum memilih jawaban.",
-      "fastTrick": "Relasi: **profesi dan ruang kerja utamanya** → paling tepat **Astronaut : Pesawat Antariksa**. (kunci E).",
-      "deepExplanation": "Langkah induksi analogi:\n1. Tentukan jenis hubungan Koki : DAPUR: profesi dan ruang kerja utamanya.\n2. Uji opsi → hanya **Astronaut : Pesawat Antariksa** yang mempertahankan pola hubungan dan urutan yang sejajar.",
-      "commonTrap": "Hati-hati pada pasangan yang sama-sama berkaitan bidangnya tetapi berbeda jenis atau arah hubungannya.",
-      "reviewTier": "curated"
+      "tip": "Cari selisih rata-rata; abaikan fluktuasi kecil.",
+      "fastTrick": "Cari selisih rata-rata; abaikan fluktuasi kecil."
     },
     {
       "id": "LAT-TIU-PIND-P31-06",
@@ -164,22 +161,19 @@
       "reviewTier": "curated"
     },
     {
-      "id": "LAT-TIU-PIND-P31-10",
-      "answerIndex": 4,
-      "answerLetter": "E",
-      "explanation": "Hubungan pada BUAH : BIJI adalah bagian tumbuhan dan unsur penting di dalamnya. Pasangan dengan jenis hubungan yang sama persis adalah Bunga : Sari.",
+      "id": "LAT-TIU-PIND-P31-10-R",
+      "answerIndex": 0,
+      "answerLetter": "A",
+      "explanation": "Proporsi sampel 35/50 diterapkan ke 500: 350.",
       "optionExplanations": [
-        "Opsi A (Kapas : Lembut) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi B (Kabel : Arus) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi C (Garpu : Mi) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi D (Sabun : Bersih) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi E (Bunga : Sari) benar — cocok dengan pola induktif pada pembahasan."
+        "Benar. Proporsi sampel 35/50 diterapkan ke 500: 350.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal."
       ],
-      "tip": "Rumuskan pola hubungan dari seluruh contoh pengamatan sebelum memilih jawaban.",
-      "fastTrick": "Relasi: **bagian tumbuhan dan unsur penting di dalamnya** → paling tepat **Bunga : Sari**. (kunci E).",
-      "deepExplanation": "Langkah induksi analogi:\n1. Tentukan jenis hubungan BUAH : BIJI: bagian tumbuhan dan unsur penting di dalamnya.\n2. Uji opsi → hanya **Bunga : Sari** yang mempertahankan pola hubungan dan urutan yang sejajar.",
-      "commonTrap": "Hati-hati pada pasangan yang sama-sama berkaitan bidangnya tetapi berbeda jenis atau arah hubungannya.",
-      "reviewTier": "curated"
+      "tip": "Generalisasi proporsi sampel ke populasi.",
+      "fastTrick": "Generalisasi proporsi sampel ke populasi."
     }
   ]
 }

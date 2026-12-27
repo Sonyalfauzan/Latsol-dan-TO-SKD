@@ -20,22 +20,19 @@
       "reviewTier": "curated"
     },
     {
-      "id": "LAT-TIU-PIND-P44-02",
-      "answerIndex": 3,
-      "answerLetter": "D",
-      "explanation": "Hubungan pada KOREK : API adalah pemicu sederhana dan energi yang diaktifkan. Pasangan dengan jenis hubungan yang sama persis adalah Saklar : Listrik.",
+      "id": "LAT-TIU-PIND-P44-02-R",
+      "answerIndex": 1,
+      "answerLetter": "B",
+      "explanation": "Proporsi sampel 48/80 diterapkan ke 1840: 1104.",
       "optionExplanations": [
-        "Opsi A (Umbi : Singkong) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi B (Terowongan : Gunung) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi C (Angin : Ombak) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi D (Saklar : Listrik) benar — cocok dengan pola induktif pada pembahasan.",
-        "Opsi E (Bantal : Empuk) tidak cocok dengan pola atau bukti pengamatan soal."
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Benar. Proporsi sampel 48/80 diterapkan ke 1840: 1104.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal."
       ],
-      "tip": "Rumuskan pola hubungan dari seluruh contoh pengamatan sebelum memilih jawaban.",
-      "fastTrick": "Relasi: **pemicu sederhana dan energi yang diaktifkan** → paling tepat **Saklar : Listrik**. (kunci D).",
-      "deepExplanation": "Langkah induksi analogi:\n1. Tentukan jenis hubungan KOREK : API: pemicu sederhana dan energi yang diaktifkan.\n2. Uji opsi → hanya **Saklar : Listrik** yang mempertahankan pola hubungan dan urutan yang sejajar.",
-      "commonTrap": "Hati-hati pada pasangan yang sama-sama berkaitan bidangnya tetapi berbeda jenis atau arah hubungannya.",
-      "reviewTier": "curated"
+      "tip": "Generalisasi proporsi sampel ke populasi.",
+      "fastTrick": "Generalisasi proporsi sampel ke populasi."
     },
     {
       "id": "LAT-TIU-PIND-P44-03",
@@ -110,22 +107,19 @@
       "reviewTier": "curated"
     },
     {
-      "id": "LAT-TIU-PIND-P44-07",
-      "answerIndex": 0,
-      "answerLetter": "A",
-      "explanation": "Hubungan pada PETA : LOKASI adalah alat bantu cari dan informasi yang dituju. Pasangan dengan jenis hubungan yang sama persis adalah Indeks : Halaman.",
+      "id": "LAT-TIU-PIND-P44-07-R",
+      "answerIndex": 3,
+      "answerLetter": "D",
+      "explanation": "Kenaikan rata-rata sekitar 33 per bulan, sehingga perkiraannya 249 + 33 = 282.",
       "optionExplanations": [
-        "Opsi A (Indeks : Halaman) benar — cocok dengan pola induktif pada pembahasan.",
-        "Opsi B (Gelap : Lampu) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi C (Karet : Ban) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi D (Astronaut : Pesawat Antariksa) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi E (Gurun : Bukit Pasir) tidak cocok dengan pola atau bukti pengamatan soal."
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Benar. Kenaikan rata-rata sekitar 33 per bulan, sehingga perkiraannya 249 + 33 = 282.",
+        "Tidak sesuai dengan data atau syarat soal."
       ],
-      "tip": "Rumuskan pola hubungan dari seluruh contoh pengamatan sebelum memilih jawaban.",
-      "fastTrick": "Relasi: **alat bantu cari dan informasi yang dituju** → paling tepat **Indeks : Halaman**. (kunci A).",
-      "deepExplanation": "Langkah induksi analogi:\n1. Tentukan jenis hubungan PETA : LOKASI: alat bantu cari dan informasi yang dituju.\n2. Uji opsi → hanya **Indeks : Halaman** yang mempertahankan pola hubungan dan urutan yang sejajar.",
-      "commonTrap": "Hati-hati pada pasangan yang sama-sama berkaitan bidangnya tetapi berbeda jenis atau arah hubungannya.",
-      "reviewTier": "curated"
+      "tip": "Cari selisih rata-rata; abaikan fluktuasi kecil.",
+      "fastTrick": "Cari selisih rata-rata; abaikan fluktuasi kecil."
     },
     {
       "id": "LAT-TIU-PIND-P44-08",

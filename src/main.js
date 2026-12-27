@@ -211,7 +211,8 @@ async function openHistoricalSession(sessionId) {
       isTryout: rec.mode === 'tryout'
     });
     stopActiveTimer();
-    currentRoute = ROUTES.RESULT;
+    window.scrollTo(0, 0);
+        currentRoute = ROUTES.RESULT;
     renderNav(false);
     renderResultPage(pageRoot, {
       title: rec.title || rec.packageId,
@@ -231,6 +232,7 @@ async function openHistoricalSession(sessionId) {
 function navigate(route) {
   currentRoute = route;
   stopActiveTimer();
+  window.scrollTo(0, 0);
 
   if (route === ROUTES.LOGIN) {
     navbarRoot.innerHTML = '';
@@ -417,6 +419,7 @@ async function startSessionFromState(state) {
     }
 
     stopActiveTimer();
+    window.scrollTo(0, 0);
     currentRoute = ROUTES.EXAM;
     renderNav(true);
 
@@ -433,6 +436,7 @@ async function startSessionFromState(state) {
           enqueueSessionSync(sessionRecord.sessionId);
           triggerSync({ silent: true });
         }
+        window.scrollTo(0, 0);
         currentRoute = ROUTES.RESULT;
         renderNav(false);
         renderResultPage(pageRoot, {
@@ -524,7 +528,7 @@ async function bootstrap() {
     pageRoot.innerHTML = `
       <section class="info-card">
         <h3>Gagal memuat indeks bank soal</h3>
-        <p>${err.message}</p>
+        <p>${String(err.message).replace(/[<&]/g, ' ')}</p>
         <p>Pastikan aplikasi dijalankan melalui server lokal (<code>npm start</code>), bukan dibuka langsung lewat protokol <code>file://</code>.</p>
       </section>
     `;

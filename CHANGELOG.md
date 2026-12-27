@@ -1,3 +1,9 @@
+## 8.1.0 (27 Desember 2026)
+
+- Beranda dirancang ulang; perbaikan cakupan materi, streak, pemulihan cadangan, dan posisi gulir.
+- Tryout #51 dan latihan TIU tambahan bertingkat (Mudah–HOTS).
+- 80 soal analogi verbal diganti penalaran induktif (kisi-kisi KepmenPANRB 674/2026).
+
 ## [8.0.0] - 2026-12-27
 ### Pembaruan UI/UX Menyeluruh (Desktop & Mobile)
 - **Navbar modern + Bottom Nav seluler:** ikon SVG bersih menggantikan emoji mentah, indikator titik sinkronisasi cloud, header satu baris rapi, serta navigasi bawah khusus layar HP (`<= 780px`).

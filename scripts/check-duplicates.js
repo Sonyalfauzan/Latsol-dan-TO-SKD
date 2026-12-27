@@ -39,6 +39,7 @@ function main() {
     const rel = path.relative(ROOT, file);
     const data = JSON.parse(fs.readFileSync(file, 'utf8'));
     for (const q of data.questions || []) {
+      if (q.reusedFrom) continue; // salinan yang sengaja dan dinyatakan
       total += 1;
 
       if (seenIds.has(q.id)) {

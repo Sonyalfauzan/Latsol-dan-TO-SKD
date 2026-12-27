@@ -12,10 +12,17 @@ export const ALL_MATERIALS = {
     'Silogisme',
     'Penalaran Induktif',
     'Penalaran Analitis',
+    'Analitis Kombinasi dan Kehematan Tabel',
     'Berhitung',
+    'Estimasi Hasil Operasi Hitung',
     'Deret Angka',
+    'Deret Tabel',
     'Perbandingan Kuantitatif',
+    'Perbandingan Operasi',
     'Soal Cerita',
+    'Kecukupan Data — Aritmatika Sosial',
+    'Kecukupan Data — Jarak, Kecepatan, dan Waktu',
+    'Kecukupan Data — Perbandingan',
     'Figural Serial',
     'Figural Analogi',
     'Penalaran Matriks'
@@ -31,10 +38,11 @@ export const ALL_MATERIALS = {
 };
 
 export function normalizeMateriName(subtest, rawName) {
-  const s = String(rawName || '').trim();
+  const s = String(rawName || '').trim().replace(/^Kemampuan (Numerik|Verbal) — /, '');
   if (!s) return subtest || 'Umum';
   const low = s.toLowerCase();
-  if (low.includes('tik')) return 'Adaptasi terhadap Perkembangan TIK';
+  if (/^memper(kuat|lemah) argumen$/.test(low)) return 'Penalaran Analitis';
+  if (/\btik\b/.test(low)) return 'Adaptasi terhadap Perkembangan TIK';
   if (low.includes('konsensus') || low.includes('pilar')) return 'Empat Konsensus Kebangsaan';
   return s;
 }
@@ -312,7 +320,7 @@ export function computeDashboardMetrics(history = []) {
   const bestTryout = tryouts.length ? Math.max(...tryouts.map((s) => Number(s.total || 0))) : 0;
   const latestTryout = tryouts.length ? Number(tryouts[0].total || 0) : 0;
 
-  // Agregasi penguasaan per 21 materi (urutan kronologis untuk menghitung tren naik/turun)
+  // Agregasi penguasaan per materi (urutan kronologis untuk menghitung tren naik/turun)
   const chronological = [...history].sort((a, b) => new Date(a.completedAt || 0).getTime() - new Date(b.completedAt || 0).getTime());
   const matAgg = {};
   for (const [sub, names] of Object.entries(ALL_MATERIALS)) {
@@ -351,8 +359,10 @@ export function computeDashboardMetrics(history = []) {
     if (masteryBySubtest[m.subtest]) masteryBySubtest[m.subtest].push(row);
   }
 
-  const coveredCount = allMastery.filter((m) => m.count > 0).length;
-  const totalMaterialsCount = allMastery.length;
+  // Cakupan hanya dihitung dari materi latihan resmi; label khusus tryout tidak menambah penyebut.
+  const official = allMastery.filter((m) => ALL_MATERIALS[m.subtest]?.includes(m.materi));
+  const coveredCount = official.filter((m) => m.count > 0).length;
+  const totalMaterialsCount = official.length;
   const completionPct = totalMaterialsCount ? Math.round((coveredCount / totalMaterialsCount) * 100) : 0;
 
   const worked = allMastery.filter((m) => m.count > 0);
@@ -569,23 +579,17 @@ export function summarizeHistory(history = []) {
 }
 
 export function computeGamification(history = [], weeklyGoalSessions = 5) {
-  const uniqueDays = new Set(
-    history
-      .map((s) => (s.completedAt ? new Date(s.completedAt).toISOString().slice(0, 10) : null))
-      .filter(Boolean)
-  );
+  // Tanggal lokal: sesi sebelum pukul 07.00–09.00 WIB/WITA/WIT tidak boleh tercatat "kemarin".
+  const toDayKey = (d) => `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`;
+  const uniqueDays = new Set(history.filter((s) => s.completedAt).map((s) => toDayKey(new Date(s.completedAt))));
 
   // Hitung streak harian berturut-turut dari hari ini atau kemarin
   let streakDays = 0;
-  const today = new Date();
-  const toDayKey = (d) => d.toISOString().slice(0, 10);
-  const cursor = new Date(Date.UTC(today.getUTCFullYear(), today.getUTCMonth(), today.getUTCDate()));
-  if (!uniqueDays.has(toDayKey(cursor))) {
-    cursor.setUTCDate(cursor.getUTCDate() - 1);
-  }
+  const cursor = new Date();
+  if (!uniqueDays.has(toDayKey(cursor))) cursor.setDate(cursor.getDate() - 1);
   while (uniqueDays.has(toDayKey(cursor))) {
     streakDays += 1;
-    cursor.setUTCDate(cursor.getUTCDate() - 1);
+    cursor.setDate(cursor.getDate() - 1);
   }
 
   // Hitung progres sesi 7 hari terakhir
@@ -599,7 +603,8 @@ export function computeGamification(history = [], weeklyGoalSessions = 5) {
   const coveredMaterials = new Set();
   for (const s of history) {
     for (const t of s.topicStats || []) {
-      if (t.total > 0) coveredMaterials.add(`${t.subtest}::${normalizeMateriName(t.subtest, t.materi)}`);
+      const name = normalizeMateriName(t.subtest, t.materi);
+      if (t.total > 0 && ALL_MATERIALS[t.subtest]?.includes(name)) coveredMaterials.add(`${t.subtest}::${name}`);
     }
   }
 
@@ -611,7 +616,7 @@ export function computeGamification(history = [], weeklyGoalSessions = 5) {
     { id: 'pass-pg', icon: '🏆', title: 'Lolos Passing Grade', desc: 'Lewati ambang batas tryout', unlocked: passedCount >= 1 },
     { id: 'streak-3', icon: '⚡', title: 'Streak 3 Hari', desc: 'Belajar 3 hari beruntun', unlocked: streakDays >= 3 },
     { id: 'consistent-3', icon: '📈', title: 'Konsisten 3×', desc: '3× lolos PG tryout', unlocked: passedCount >= 3 },
-    { id: 'all-21', icon: '🌟', title: 'Penakluk 21 Materi', desc: 'Sentuh semua 21 materi', unlocked: coveredMaterials.size >= 21 }
+    { id: 'all-21', icon: '🌟', title: 'Penakluk Semua Materi', desc: `Sentuh semua ${Object.values(ALL_MATERIALS).flat().length} materi`, unlocked: coveredMaterials.size >= Object.values(ALL_MATERIALS).flat().length }
   ];
 
   return {

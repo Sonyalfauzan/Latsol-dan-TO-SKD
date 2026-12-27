@@ -38,22 +38,19 @@
       "reviewTier": "curated"
     },
     {
-      "id": "LAT-TIU-PIND-P36-03",
-      "answerIndex": 3,
-      "answerLetter": "D",
-      "explanation": "Hubungan pada SAWAH : PADI adalah lahan budidaya dan tanaman khasnya. Pasangan dengan jenis hubungan yang sama persis adalah Kebun : Sayur.",
+      "id": "LAT-TIU-PIND-P36-03-R",
+      "answerIndex": 0,
+      "answerLetter": "A",
+      "explanation": "Proporsi sampel 28/40 diterapkan ke 640: 448.",
       "optionExplanations": [
-        "Opsi A (Tubuh : Pikiran) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi B (Karet : Ban) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi C (Kayu : Tukang Kayu) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi D (Kebun : Sayur) benar — cocok dengan pola induktif pada pembahasan.",
-        "Opsi E (Taman : Kesejukan) tidak cocok dengan pola atau bukti pengamatan soal."
+        "Benar. Proporsi sampel 28/40 diterapkan ke 640: 448.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal."
       ],
-      "tip": "Rumuskan pola hubungan dari seluruh contoh pengamatan sebelum memilih jawaban.",
-      "fastTrick": "Relasi: **lahan budidaya dan tanaman khasnya** → paling tepat **Kebun : Sayur**. (kunci D).",
-      "deepExplanation": "Langkah induksi analogi:\n1. Tentukan jenis hubungan SAWAH : PADI: lahan budidaya dan tanaman khasnya.\n2. Uji opsi → hanya **Kebun : Sayur** yang mempertahankan pola hubungan dan urutan yang sejajar.",
-      "commonTrap": "Hati-hati pada pasangan yang sama-sama berkaitan bidangnya tetapi berbeda jenis atau arah hubungannya.",
-      "reviewTier": "curated"
+      "tip": "Generalisasi proporsi sampel ke populasi.",
+      "fastTrick": "Generalisasi proporsi sampel ke populasi."
     },
     {
       "id": "LAT-TIU-PIND-P36-04",
@@ -146,22 +143,19 @@
       "reviewTier": "curated"
     },
     {
-      "id": "LAT-TIU-PIND-P36-09",
-      "answerIndex": 2,
-      "answerLetter": "C",
-      "explanation": "Hubungan pada KAIN : PENJAHIT adalah bahan dasar dan pengrajinnya. Pasangan dengan jenis hubungan yang sama persis adalah Kayu : Tukang Kayu.",
+      "id": "LAT-TIU-PIND-P36-09-R",
+      "answerIndex": 4,
+      "answerLetter": "E",
+      "explanation": "Kenaikan rata-rata sekitar 30 per bulan, sehingga perkiraannya 270 + 30 = 300.",
       "optionExplanations": [
-        "Opsi A (Gram : Kilogram) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi B (Lem : Lengket) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi C (Kayu : Tukang Kayu) benar — cocok dengan pola induktif pada pembahasan.",
-        "Opsi D (Printer : Toner) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi E (Kayu : Meja) tidak cocok dengan pola atau bukti pengamatan soal."
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Benar. Kenaikan rata-rata sekitar 30 per bulan, sehingga perkiraannya 270 + 30 = 300."
       ],
-      "tip": "Rumuskan pola hubungan dari seluruh contoh pengamatan sebelum memilih jawaban.",
-      "fastTrick": "Relasi: **bahan dasar dan pengrajinnya** → paling tepat **Kayu : Tukang Kayu**. (kunci C).",
-      "deepExplanation": "Langkah induksi analogi:\n1. Tentukan jenis hubungan KAIN : PENJAHIT: bahan dasar dan pengrajinnya.\n2. Uji opsi → hanya **Kayu : Tukang Kayu** yang mempertahankan pola hubungan dan urutan yang sejajar.",
-      "commonTrap": "Hati-hati pada pasangan yang sama-sama berkaitan bidangnya tetapi berbeda jenis atau arah hubungannya.",
-      "reviewTier": "curated"
+      "tip": "Cari selisih rata-rata; abaikan fluktuasi kecil.",
+      "fastTrick": "Cari selisih rata-rata; abaikan fluktuasi kecil."
     },
     {
       "id": "LAT-TIU-PIND-P36-10",

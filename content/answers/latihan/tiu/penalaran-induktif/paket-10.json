@@ -20,22 +20,19 @@
       "reviewTier": "curated"
     },
     {
-      "id": "LAT-TIU-PIND-P10-02",
-      "answerIndex": 2,
-      "answerLetter": "C",
-      "explanation": "Hubungan pada NAHKODA : KAPAL adalah pengemudi dan moda transportasinya. Pasangan dengan jenis hubungan yang sama persis adalah Masinis : Kereta.",
+      "id": "LAT-TIU-PIND-P10-02-R",
+      "answerIndex": 0,
+      "answerLetter": "A",
+      "explanation": "Proporsi sampel 12/20 diterapkan ke 600: 360.",
       "optionExplanations": [
-        "Opsi A (Aspal : Jalan) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi B (Sel : Jaringan) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi C (Masinis : Kereta) benar — cocok dengan pola induktif pada pembahasan.",
-        "Opsi D (Karet : Ban) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi E (Sabuk : Pinggang) tidak cocok dengan pola atau bukti pengamatan soal."
+        "Benar. Proporsi sampel 12/20 diterapkan ke 600: 360.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal."
       ],
-      "tip": "Rumuskan pola hubungan dari seluruh contoh pengamatan sebelum memilih jawaban.",
-      "fastTrick": "Relasi: **pengemudi dan moda transportasinya** → paling tepat **Masinis : Kereta**. (kunci C).",
-      "deepExplanation": "Langkah induksi analogi:\n1. Tentukan jenis hubungan NAHKODA : KAPAL: pengemudi dan moda transportasinya.\n2. Uji opsi → hanya **Masinis : Kereta** yang mempertahankan pola hubungan dan urutan yang sejajar.",
-      "commonTrap": "Hati-hati pada pasangan yang sama-sama berkaitan bidangnya tetapi berbeda jenis atau arah hubungannya.",
-      "reviewTier": "curated"
+      "tip": "Generalisasi proporsi sampel ke populasi.",
+      "fastTrick": "Generalisasi proporsi sampel ke populasi."
     },
     {
       "id": "LAT-TIU-PIND-P10-03",
@@ -128,22 +125,19 @@
       "reviewTier": "curated"
     },
     {
-      "id": "LAT-TIU-PIND-P10-08",
-      "answerIndex": 2,
-      "answerLetter": "C",
-      "explanation": "Hubungan pada PUPUK : SUBUR adalah tindakan/sarana dan dampak positifnya. Pasangan dengan jenis hubungan yang sama persis adalah Olahraga : Bugar.",
+      "id": "LAT-TIU-PIND-P10-08-R",
+      "answerIndex": 4,
+      "answerLetter": "E",
+      "explanation": "Kenaikan rata-rata sekitar 12 per bulan, sehingga perkiraannya 206 + 12 = 218.",
       "optionExplanations": [
-        "Opsi A (Keramik : Lantai) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi B (Sarung Tangan : Tangan) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi C (Olahraga : Bugar) benar — cocok dengan pola induktif pada pembahasan.",
-        "Opsi D (Aspal : Jalan) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi E (Bulan : Malam) tidak cocok dengan pola atau bukti pengamatan soal."
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Benar. Kenaikan rata-rata sekitar 12 per bulan, sehingga perkiraannya 206 + 12 = 218."
       ],
-      "tip": "Rumuskan pola hubungan dari seluruh contoh pengamatan sebelum memilih jawaban.",
-      "fastTrick": "Relasi: **tindakan/sarana dan dampak positifnya** → paling tepat **Olahraga : Bugar**. (kunci C).",
-      "deepExplanation": "Langkah induksi analogi:\n1. Tentukan jenis hubungan PUPUK : SUBUR: tindakan/sarana dan dampak positifnya.\n2. Uji opsi → hanya **Olahraga : Bugar** yang mempertahankan pola hubungan dan urutan yang sejajar.",
-      "commonTrap": "Hati-hati pada pasangan yang sama-sama berkaitan bidangnya tetapi berbeda jenis atau arah hubungannya.",
-      "reviewTier": "curated"
+      "tip": "Cari selisih rata-rata; abaikan fluktuasi kecil.",
+      "fastTrick": "Cari selisih rata-rata; abaikan fluktuasi kecil."
     },
     {
       "id": "LAT-TIU-PIND-P10-09",

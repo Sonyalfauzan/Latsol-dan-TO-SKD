@@ -2,22 +2,19 @@
   "packageId": "LAT-TIU-PIND-P34",
   "answers": [
     {
-      "id": "LAT-TIU-PIND-P34-01",
+      "id": "LAT-TIU-PIND-P34-01-R",
       "answerIndex": 2,
       "answerLetter": "C",
-      "explanation": "Hubungan pada DOMPET : UANG adalah wadah khusus dan benda yang disimpan. Pasangan dengan jenis hubungan yang sama persis adalah Vas : Bunga.",
+      "explanation": "Proporsi sampel 24/40 diterapkan ke 1400: 840.",
       "optionExplanations": [
-        "Opsi A (Pedal Gas : Melaju) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi B (Gelap : Lampu) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi C (Vas : Bunga) benar — cocok dengan pola induktif pada pembahasan.",
-        "Opsi D (Olahraga : Bugar) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi E (Bata : Dinding) tidak cocok dengan pola atau bukti pengamatan soal."
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Benar. Proporsi sampel 24/40 diterapkan ke 1400: 840.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal."
       ],
-      "tip": "Rumuskan pola hubungan dari seluruh contoh pengamatan sebelum memilih jawaban.",
-      "fastTrick": "Relasi: **wadah khusus dan benda yang disimpan** → paling tepat **Vas : Bunga**. (kunci C).",
-      "deepExplanation": "Langkah induksi analogi:\n1. Tentukan jenis hubungan DOMPET : UANG: wadah khusus dan benda yang disimpan.\n2. Uji opsi → hanya **Vas : Bunga** yang mempertahankan pola hubungan dan urutan yang sejajar.",
-      "commonTrap": "Hati-hati pada pasangan yang sama-sama berkaitan bidangnya tetapi berbeda jenis atau arah hubungannya.",
-      "reviewTier": "curated"
+      "tip": "Generalisasi proporsi sampel ke populasi.",
+      "fastTrick": "Generalisasi proporsi sampel ke populasi."
     },
     {
       "id": "LAT-TIU-PIND-P34-02",
@@ -110,22 +107,19 @@
       "reviewTier": "curated"
     },
     {
-      "id": "LAT-TIU-PIND-P34-07",
-      "answerIndex": 3,
-      "answerLetter": "D",
-      "explanation": "Hubungan pada MATAHARI : SIANG adalah benda langit yang identik dengan waktunya. Pasangan dengan jenis hubungan yang sama persis adalah Bulan : Malam.",
+      "id": "LAT-TIU-PIND-P34-07-R",
+      "answerIndex": 2,
+      "answerLetter": "C",
+      "explanation": "Kenaikan rata-rata sekitar 27 per bulan, sehingga perkiraannya 356 + 27 = 383.",
       "optionExplanations": [
-        "Opsi A (Kalender : Bulan) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi B (Darah : Hemoglobin) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi C (Prestasi : Latihan) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi D (Bulan : Malam) benar — cocok dengan pola induktif pada pembahasan.",
-        "Opsi E (Aspal : Jalan) tidak cocok dengan pola atau bukti pengamatan soal."
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Benar. Kenaikan rata-rata sekitar 27 per bulan, sehingga perkiraannya 356 + 27 = 383.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal."
       ],
-      "tip": "Rumuskan pola hubungan dari seluruh contoh pengamatan sebelum memilih jawaban.",
-      "fastTrick": "Relasi: **benda langit yang identik dengan waktunya** → paling tepat **Bulan : Malam**. (kunci D).",
-      "deepExplanation": "Langkah induksi analogi:\n1. Tentukan jenis hubungan MATAHARI : SIANG: benda langit yang identik dengan waktunya.\n2. Uji opsi → hanya **Bulan : Malam** yang mempertahankan pola hubungan dan urutan yang sejajar.",
-      "commonTrap": "Hati-hati pada pasangan yang sama-sama berkaitan bidangnya tetapi berbeda jenis atau arah hubungannya.",
-      "reviewTier": "curated"
+      "tip": "Cari selisih rata-rata; abaikan fluktuasi kecil.",
+      "fastTrick": "Cari selisih rata-rata; abaikan fluktuasi kecil."
     },
     {
       "id": "LAT-TIU-PIND-P34-08",

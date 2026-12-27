@@ -56,22 +56,19 @@
       "reviewTier": "curated"
     },
     {
-      "id": "LAT-TIU-PIND-P49-04",
+      "id": "LAT-TIU-PIND-P49-04-R",
       "answerIndex": 2,
       "answerLetter": "C",
-      "explanation": "Hubungan pada SAPI : SUSU adalah hewan ternak dan hasil utamanya. Pasangan dengan jenis hubungan yang sama persis adalah Lebah : Madu.",
+      "explanation": "Proporsi sampel 36/40 diterapkan ke 440: 396.",
       "optionExplanations": [
-        "Opsi A (Es : Dingin) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi B (Olahraga : Bugar) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi C (Lebah : Madu) benar — cocok dengan pola induktif pada pembahasan.",
-        "Opsi D (Tubuh : Pikiran) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi E (Garpu : Mi) tidak cocok dengan pola atau bukti pengamatan soal."
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Benar. Proporsi sampel 36/40 diterapkan ke 440: 396.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal."
       ],
-      "tip": "Rumuskan pola hubungan dari seluruh contoh pengamatan sebelum memilih jawaban.",
-      "fastTrick": "Relasi: **hewan ternak dan hasil utamanya** → paling tepat **Lebah : Madu**. (kunci C).",
-      "deepExplanation": "Langkah induksi analogi:\n1. Tentukan jenis hubungan SAPI : SUSU: hewan ternak dan hasil utamanya.\n2. Uji opsi → hanya **Lebah : Madu** yang mempertahankan pola hubungan dan urutan yang sejajar.",
-      "commonTrap": "Hati-hati pada pasangan yang sama-sama berkaitan bidangnya tetapi berbeda jenis atau arah hubungannya.",
-      "reviewTier": "curated"
+      "tip": "Generalisasi proporsi sampel ke populasi.",
+      "fastTrick": "Generalisasi proporsi sampel ke populasi."
     },
     {
       "id": "LAT-TIU-PIND-P49-05",
@@ -164,22 +161,19 @@
       "reviewTier": "curated"
     },
     {
-      "id": "LAT-TIU-PIND-P49-10",
-      "answerIndex": 1,
-      "answerLetter": "B",
-      "explanation": "Hubungan pada KOMPUTER : PERANGKAT LUNAK adalah wadah fisik dan pengendalinya. Pasangan dengan jenis hubungan yang sama persis adalah Tubuh : Pikiran.",
+      "id": "LAT-TIU-PIND-P49-10-R",
+      "answerIndex": 4,
+      "answerLetter": "E",
+      "explanation": "Kenaikan rata-rata sekitar 39 per bulan, sehingga perkiraannya 327 + 39 = 366.",
       "optionExplanations": [
-        "Opsi A (Iuran : Kebersamaan) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi B (Tubuh : Pikiran) benar — cocok dengan pola induktif pada pembahasan.",
-        "Opsi C (Indeks : Halaman) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi D (Taman : Kesejukan) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi E (Kebun : Sayur) tidak cocok dengan pola atau bukti pengamatan soal."
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Benar. Kenaikan rata-rata sekitar 39 per bulan, sehingga perkiraannya 327 + 39 = 366."
       ],
-      "tip": "Rumuskan pola hubungan dari seluruh contoh pengamatan sebelum memilih jawaban.",
-      "fastTrick": "Relasi: **wadah fisik dan pengendalinya** → paling tepat **Tubuh : Pikiran**. (kunci B).",
-      "deepExplanation": "Langkah induksi analogi:\n1. Tentukan jenis hubungan KOMPUTER : PERANGKAT LUNAK: wadah fisik dan pengendalinya.\n2. Uji opsi → hanya **Tubuh : Pikiran** yang mempertahankan pola hubungan dan urutan yang sejajar.",
-      "commonTrap": "Hati-hati pada pasangan yang sama-sama berkaitan bidangnya tetapi berbeda jenis atau arah hubungannya.",
-      "reviewTier": "curated"
+      "tip": "Cari selisih rata-rata; abaikan fluktuasi kecil.",
+      "fastTrick": "Cari selisih rata-rata; abaikan fluktuasi kecil."
     }
   ]
 }

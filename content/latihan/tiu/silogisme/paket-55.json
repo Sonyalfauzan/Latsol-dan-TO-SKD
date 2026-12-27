@@ -1,0 +1,168 @@
+{
+  "packageId": "LAT-TIU-silogisme-P55",
+  "subtest": "TIU",
+  "materi": "Silogisme",
+  "difficulty": "Menengah",
+  "questions": [
+    {
+      "id": "LM-silogisme-55-01",
+      "number": 1,
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "TIU 2026 — Silogisme",
+      "difficulty": "Menengah",
+      "question": "Semua panitia seleksi adalah peneliti. Tidak ada peneliti yang juga anggota tim A. Kesimpulan yang pasti benar …",
+      "options": [
+        "Semua anggota tim A adalah panitia seleksi.",
+        "Semua peneliti adalah panitia seleksi.",
+        "Sebagian panitia seleksi adalah anggota tim A.",
+        "Sebagian anggota tim A adalah peneliti.",
+        "Tidak ada panitia seleksi yang juga anggota tim A."
+      ]
+    },
+    {
+      "id": "LM-silogisme-55-02",
+      "number": 2,
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "TIU 2026 — Silogisme",
+      "difficulty": "Menengah",
+      "question": "Semua perawat sigap. Sebagian anggota koperasi adalah perawat. Kesimpulan yang pasti benar …",
+      "options": [
+        "Sebagian anggota koperasi tidak sigap.",
+        "Sebagian anggota koperasi sigap.",
+        "Tidak ada anggota koperasi yang sigap.",
+        "Semua anggota koperasi sigap.",
+        "Semua yang sigap adalah perawat."
+      ]
+    },
+    {
+      "id": "LM-silogisme-55-03",
+      "number": 3,
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "TIU 2026 — Silogisme",
+      "difficulty": "Menengah",
+      "question": "Setiap guru sigap. Kirana tidak sigap. Kesimpulan yang pasti benar …",
+      "options": [
+        "Kirana adalah guru.",
+        "Kirana bukan bagian dari pembicara.",
+        "Kirana bukan guru.",
+        "Semua yang sigap adalah guru.",
+        "Kirana termasuk pembicara."
+      ]
+    },
+    {
+      "id": "LM-silogisme-55-04",
+      "number": 4,
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "TIU 2026 — Silogisme",
+      "difficulty": "Menengah",
+      "question": "Semua penulis adalah apoteker. Tidak ada apoteker yang juga mentor. Kesimpulan yang pasti benar …",
+      "options": [
+        "Semua mentor adalah penulis.",
+        "Sebagian penulis adalah mentor.",
+        "Sebagian mentor adalah apoteker.",
+        "Semua apoteker adalah penulis.",
+        "Tidak ada penulis yang juga mentor."
+      ]
+    },
+    {
+      "id": "LM-silogisme-55-05",
+      "number": 5,
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "TIU 2026 — Silogisme",
+      "difficulty": "Menengah",
+      "question": "Semua perawat terlatih. Sebagian relawan adalah perawat. Kesimpulan yang pasti benar …",
+      "options": [
+        "Sebagian relawan terlatih.",
+        "Tidak ada relawan yang terlatih.",
+        "Semua yang terlatih adalah perawat.",
+        "Sebagian relawan tidak terlatih.",
+        "Semua relawan terlatih."
+      ]
+    },
+    {
+      "id": "LM-silogisme-55-06",
+      "number": 6,
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "TIU 2026 — Silogisme",
+      "difficulty": "Menengah",
+      "question": "Setiap peneliti sigap. Intan tidak sigap. Kesimpulan yang pasti benar …",
+      "options": [
+        "Intan adalah peneliti.",
+        "Intan termasuk anggota tim A.",
+        "Semua yang sigap adalah peneliti.",
+        "Intan bukan bagian dari anggota tim A.",
+        "Intan bukan peneliti."
+      ]
+    },
+    {
+      "id": "LM-silogisme-55-07",
+      "number": 7,
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "TIU 2026 — Silogisme",
+      "difficulty": "Menengah",
+      "question": "Semua relawan adalah penyuluh. Tidak ada penyuluh yang juga penulis. Kesimpulan yang pasti benar …",
+      "options": [
+        "Sebagian penulis adalah penyuluh.",
+        "Tidak ada relawan yang juga penulis.",
+        "Sebagian relawan adalah penulis.",
+        "Semua penulis adalah relawan.",
+        "Semua penyuluh adalah relawan."
+      ]
+    },
+    {
+      "id": "LM-silogisme-55-08",
+      "number": 8,
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "TIU 2026 — Silogisme",
+      "difficulty": "Menengah",
+      "question": "Semua bidan disiplin. Sebagian peserta diklat adalah bidan. Kesimpulan yang pasti benar …",
+      "options": [
+        "Semua yang disiplin adalah bidan.",
+        "Tidak ada peserta diklat yang disiplin.",
+        "Sebagian peserta diklat tidak disiplin.",
+        "Sebagian peserta diklat disiplin.",
+        "Semua peserta diklat disiplin."
+      ]
+    },
+    {
+      "id": "LM-silogisme-55-09",
+      "number": 9,
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "TIU 2026 — Silogisme",
+      "difficulty": "Menengah",
+      "question": "Setiap guru komunikatif. Intan tidak komunikatif. Kesimpulan yang pasti benar …",
+      "options": [
+        "Intan bukan guru.",
+        "Semua yang komunikatif adalah guru.",
+        "Intan termasuk mentor.",
+        "Intan adalah guru.",
+        "Intan bukan bagian dari mentor."
+      ]
+    },
+    {
+      "id": "LM-silogisme-55-10",
+      "number": 10,
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "TIU 2026 — Silogisme",
+      "difficulty": "Menengah",
+      "question": "Semua relawan adalah auditor. Tidak ada auditor yang juga penulis. Kesimpulan yang pasti benar …",
+      "options": [
+        "Semua auditor adalah relawan.",
+        "Sebagian relawan adalah penulis.",
+        "Tidak ada relawan yang juga penulis.",
+        "Sebagian penulis adalah auditor.",
+        "Semua penulis adalah relawan."
+      ]
+    }
+  ]
+}

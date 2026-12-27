@@ -1,0 +1,168 @@
+{
+  "packageId": "LAT-TIU-silogisme-P56",
+  "subtest": "TIU",
+  "materi": "Silogisme",
+  "difficulty": "Menengah",
+  "questions": [
+    {
+      "id": "LM-silogisme-56-01",
+      "number": 1,
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "TIU 2026 — Silogisme",
+      "difficulty": "Menengah",
+      "question": "Semua surveyor teliti. Sebagian pembicara adalah surveyor. Kesimpulan yang pasti benar …",
+      "options": [
+        "Semua pembicara teliti.",
+        "Semua yang teliti adalah surveyor.",
+        "Tidak ada pembicara yang teliti.",
+        "Sebagian pembicara teliti.",
+        "Sebagian pembicara tidak teliti."
+      ]
+    },
+    {
+      "id": "LM-silogisme-56-02",
+      "number": 2,
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "TIU 2026 — Silogisme",
+      "difficulty": "Menengah",
+      "question": "Setiap penyuluh teliti. Citra tidak teliti. Kesimpulan yang pasti benar …",
+      "options": [
+        "Citra adalah penyuluh.",
+        "Citra bukan bagian dari anggota koperasi.",
+        "Citra termasuk anggota koperasi.",
+        "Semua yang teliti adalah penyuluh.",
+        "Citra bukan penyuluh."
+      ]
+    },
+    {
+      "id": "LM-silogisme-56-03",
+      "number": 3,
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "TIU 2026 — Silogisme",
+      "difficulty": "Menengah",
+      "question": "Semua relawan adalah guru. Tidak ada guru yang juga anggota tim A. Kesimpulan yang pasti benar …",
+      "options": [
+        "Sebagian anggota tim A adalah guru.",
+        "Tidak ada relawan yang juga anggota tim A.",
+        "Semua anggota tim A adalah relawan.",
+        "Sebagian relawan adalah anggota tim A.",
+        "Semua guru adalah relawan."
+      ]
+    },
+    {
+      "id": "LM-silogisme-56-04",
+      "number": 4,
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "TIU 2026 — Silogisme",
+      "difficulty": "Menengah",
+      "question": "Semua arsiparis disiplin. Sebagian anggota tim A adalah arsiparis. Kesimpulan yang pasti benar …",
+      "options": [
+        "Sebagian anggota tim A tidak disiplin.",
+        "Sebagian anggota tim A disiplin.",
+        "Semua yang disiplin adalah arsiparis.",
+        "Tidak ada anggota tim A yang disiplin.",
+        "Semua anggota tim A disiplin."
+      ]
+    },
+    {
+      "id": "LM-silogisme-56-05",
+      "number": 5,
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "TIU 2026 — Silogisme",
+      "difficulty": "Menengah",
+      "question": "Setiap surveyor komunikatif. Fajar tidak komunikatif. Kesimpulan yang pasti benar …",
+      "options": [
+        "Fajar bukan surveyor.",
+        "Fajar adalah surveyor.",
+        "Fajar bukan bagian dari pembicara.",
+        "Semua yang komunikatif adalah surveyor.",
+        "Fajar termasuk pembicara."
+      ]
+    },
+    {
+      "id": "LM-silogisme-56-06",
+      "number": 6,
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "TIU 2026 — Silogisme",
+      "difficulty": "Menengah",
+      "question": "Semua relawan adalah surveyor. Tidak ada surveyor yang juga pembicara. Kesimpulan yang pasti benar …",
+      "options": [
+        "Sebagian pembicara adalah surveyor.",
+        "Semua surveyor adalah relawan.",
+        "Tidak ada relawan yang juga pembicara.",
+        "Semua pembicara adalah relawan.",
+        "Sebagian relawan adalah pembicara."
+      ]
+    },
+    {
+      "id": "LM-silogisme-56-07",
+      "number": 7,
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "TIU 2026 — Silogisme",
+      "difficulty": "Menengah",
+      "question": "Semua surveyor teliti. Sebagian panitia seleksi adalah surveyor. Kesimpulan yang pasti benar …",
+      "options": [
+        "Semua panitia seleksi teliti.",
+        "Semua yang teliti adalah surveyor.",
+        "Sebagian panitia seleksi tidak teliti.",
+        "Tidak ada panitia seleksi yang teliti.",
+        "Sebagian panitia seleksi teliti."
+      ]
+    },
+    {
+      "id": "LM-silogisme-56-08",
+      "number": 8,
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "TIU 2026 — Silogisme",
+      "difficulty": "Menengah",
+      "question": "Setiap peneliti sigap. Lutfi tidak sigap. Kesimpulan yang pasti benar …",
+      "options": [
+        "Semua yang sigap adalah peneliti.",
+        "Lutfi termasuk mentor.",
+        "Lutfi bukan bagian dari mentor.",
+        "Lutfi adalah peneliti.",
+        "Lutfi bukan peneliti."
+      ]
+    },
+    {
+      "id": "LM-silogisme-56-09",
+      "number": 9,
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "TIU 2026 — Silogisme",
+      "difficulty": "Menengah",
+      "question": "Semua anggota tim A adalah surveyor. Tidak ada surveyor yang juga panitia seleksi. Kesimpulan yang pasti benar …",
+      "options": [
+        "Semua panitia seleksi adalah anggota tim A.",
+        "Tidak ada anggota tim A yang juga panitia seleksi.",
+        "Sebagian panitia seleksi adalah surveyor.",
+        "Semua surveyor adalah anggota tim A.",
+        "Sebagian anggota tim A adalah panitia seleksi."
+      ]
+    },
+    {
+      "id": "LM-silogisme-56-10",
+      "number": 10,
+      "subtest": "TIU",
+      "materi": "Silogisme",
+      "topic": "TIU 2026 — Silogisme",
+      "difficulty": "Menengah",
+      "question": "Semua peneliti disiplin. Sebagian anggota koperasi adalah peneliti. Kesimpulan yang pasti benar …",
+      "options": [
+        "Sebagian anggota koperasi disiplin.",
+        "Tidak ada anggota koperasi yang disiplin.",
+        "Semua yang disiplin adalah peneliti.",
+        "Semua anggota koperasi disiplin.",
+        "Sebagian anggota koperasi tidak disiplin."
+      ]
+    }
+  ]
+}

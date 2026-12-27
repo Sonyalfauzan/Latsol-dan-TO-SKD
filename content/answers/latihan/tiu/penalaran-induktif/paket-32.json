@@ -56,22 +56,19 @@
       "reviewTier": "curated"
     },
     {
-      "id": "LAT-TIU-PIND-P32-04",
+      "id": "LAT-TIU-PIND-P32-04-R",
       "answerIndex": 3,
       "answerLetter": "D",
-      "explanation": "Hubungan pada LISTRIK : LAMPU adalah sumber tenaga dan alat yang dijalankannya. Pasangan dengan jenis hubungan yang sama persis adalah Angin : Kincir.",
+      "explanation": "Kenaikan rata-rata sekitar 21 per bulan, sehingga perkiraannya 273 + 21 = 294.",
       "optionExplanations": [
-        "Opsi A (Gelap : Lampu) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi B (Tuts : Piano) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi C (Mendung : Hujan) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi D (Angin : Kincir) benar — cocok dengan pola induktif pada pembahasan.",
-        "Opsi E (Leher : Syal) tidak cocok dengan pola atau bukti pengamatan soal."
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Benar. Kenaikan rata-rata sekitar 21 per bulan, sehingga perkiraannya 273 + 21 = 294.",
+        "Tidak sesuai dengan data atau syarat soal."
       ],
-      "tip": "Rumuskan pola hubungan dari seluruh contoh pengamatan sebelum memilih jawaban.",
-      "fastTrick": "Relasi: **sumber tenaga dan alat yang dijalankannya** → paling tepat **Angin : Kincir**. (kunci D).",
-      "deepExplanation": "Langkah induksi analogi:\n1. Tentukan jenis hubungan LISTRIK : LAMPU: sumber tenaga dan alat yang dijalankannya.\n2. Uji opsi → hanya **Angin : Kincir** yang mempertahankan pola hubungan dan urutan yang sejajar.",
-      "commonTrap": "Hati-hati pada pasangan yang sama-sama berkaitan bidangnya tetapi berbeda jenis atau arah hubungannya.",
-      "reviewTier": "curated"
+      "tip": "Cari selisih rata-rata; abaikan fluktuasi kecil.",
+      "fastTrick": "Cari selisih rata-rata; abaikan fluktuasi kecil."
     },
     {
       "id": "LAT-TIU-PIND-P32-05",
@@ -164,22 +161,19 @@
       "reviewTier": "curated"
     },
     {
-      "id": "LAT-TIU-PIND-P32-10",
-      "answerIndex": 4,
-      "answerLetter": "E",
-      "explanation": "Hubungan pada JEMBATAN : SUNGAI adalah bangunan penghubung dan rintangan yang dilewati. Pasangan dengan jenis hubungan yang sama persis adalah Terowongan : Gunung.",
+      "id": "LAT-TIU-PIND-P32-10-R",
+      "answerIndex": 2,
+      "answerLetter": "C",
+      "explanation": "Proporsi sampel 72/80 diterapkan ke 1920: 1728.",
       "optionExplanations": [
-        "Opsi A (Bantal : Empuk) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi B (Pasar : Distribusi) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi C (Nada : Melodi) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi D (Dosen : Kampus) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi E (Terowongan : Gunung) benar — cocok dengan pola induktif pada pembahasan."
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Benar. Proporsi sampel 72/80 diterapkan ke 1920: 1728.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal."
       ],
-      "tip": "Rumuskan pola hubungan dari seluruh contoh pengamatan sebelum memilih jawaban.",
-      "fastTrick": "Relasi: **bangunan penghubung dan rintangan yang dilewati** → paling tepat **Terowongan : Gunung**. (kunci E).",
-      "deepExplanation": "Langkah induksi analogi:\n1. Tentukan jenis hubungan JEMBATAN : SUNGAI: bangunan penghubung dan rintangan yang dilewati.\n2. Uji opsi → hanya **Terowongan : Gunung** yang mempertahankan pola hubungan dan urutan yang sejajar.",
-      "commonTrap": "Hati-hati pada pasangan yang sama-sama berkaitan bidangnya tetapi berbeda jenis atau arah hubungannya.",
-      "reviewTier": "curated"
+      "tip": "Generalisasi proporsi sampel ke populasi.",
+      "fastTrick": "Generalisasi proporsi sampel ke populasi."
     }
   ]
 }

@@ -74,22 +74,19 @@
       "reviewTier": "curated"
     },
     {
-      "id": "LAT-TIU-PIND-P22-05",
-      "answerIndex": 2,
-      "answerLetter": "C",
-      "explanation": "Hubungan pada KACAMATA : RABUN adalah alat bantu dan keterbatasan yang dibantu. Pasangan dengan jenis hubungan yang sama persis adalah Tongkat : Pincang.",
+      "id": "LAT-TIU-PIND-P22-05-R",
+      "answerIndex": 3,
+      "answerLetter": "D",
+      "explanation": "Kenaikan rata-rata sekitar 15 per bulan, sehingga perkiraannya 415 + 15 = 430.",
       "optionExplanations": [
-        "Opsi A (Telur : Ayam) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi B (Nelayan : Jala) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi C (Tongkat : Pincang) benar — cocok dengan pola induktif pada pembahasan.",
-        "Opsi D (Sarung Tangan : Tangan) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi E (Pedal Gas : Melaju) tidak cocok dengan pola atau bukti pengamatan soal."
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Benar. Kenaikan rata-rata sekitar 15 per bulan, sehingga perkiraannya 415 + 15 = 430.",
+        "Tidak sesuai dengan data atau syarat soal."
       ],
-      "tip": "Rumuskan pola hubungan dari seluruh contoh pengamatan sebelum memilih jawaban.",
-      "fastTrick": "Relasi: **alat bantu dan keterbatasan yang dibantu** → paling tepat **Tongkat : Pincang**. (kunci C).",
-      "deepExplanation": "Langkah induksi analogi:\n1. Tentukan jenis hubungan KACAMATA : RABUN: alat bantu dan keterbatasan yang dibantu.\n2. Uji opsi → hanya **Tongkat : Pincang** yang mempertahankan pola hubungan dan urutan yang sejajar.",
-      "commonTrap": "Hati-hati pada pasangan yang sama-sama berkaitan bidangnya tetapi berbeda jenis atau arah hubungannya.",
-      "reviewTier": "curated"
+      "tip": "Cari selisih rata-rata; abaikan fluktuasi kecil.",
+      "fastTrick": "Cari selisih rata-rata; abaikan fluktuasi kecil."
     },
     {
       "id": "LAT-TIU-PIND-P22-06",
@@ -164,22 +161,19 @@
       "reviewTier": "curated"
     },
     {
-      "id": "LAT-TIU-PIND-P22-10",
-      "answerIndex": 4,
-      "answerLetter": "E",
-      "explanation": "Hubungan pada SENAR : GITAR adalah bagian pembuat bunyi pada alat musik. Pasangan dengan jenis hubungan yang sama persis adalah Tuts : Piano.",
+      "id": "LAT-TIU-PIND-P22-10-R",
+      "answerIndex": 3,
+      "answerLetter": "D",
+      "explanation": "Proporsi sampel 35/50 diterapkan ke 600: 420.",
       "optionExplanations": [
-        "Opsi A (Sel : Jaringan) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi B (Telinga : Mendengar) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi C (Darah : Hemoglobin) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi D (Kayu : Tukang Kayu) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi E (Tuts : Piano) benar — cocok dengan pola induktif pada pembahasan."
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Benar. Proporsi sampel 35/50 diterapkan ke 600: 420.",
+        "Tidak sesuai dengan data atau syarat soal."
       ],
-      "tip": "Rumuskan pola hubungan dari seluruh contoh pengamatan sebelum memilih jawaban.",
-      "fastTrick": "Relasi: **bagian pembuat bunyi pada alat musik** → paling tepat **Tuts : Piano**. (kunci E).",
-      "deepExplanation": "Langkah induksi analogi:\n1. Tentukan jenis hubungan SENAR : GITAR: bagian pembuat bunyi pada alat musik.\n2. Uji opsi → hanya **Tuts : Piano** yang mempertahankan pola hubungan dan urutan yang sejajar.",
-      "commonTrap": "Hati-hati pada pasangan yang sama-sama berkaitan bidangnya tetapi berbeda jenis atau arah hubungannya.",
-      "reviewTier": "curated"
+      "tip": "Generalisasi proporsi sampel ke populasi.",
+      "fastTrick": "Generalisasi proporsi sampel ke populasi."
     }
   ]
 }

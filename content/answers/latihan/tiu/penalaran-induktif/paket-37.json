@@ -56,22 +56,19 @@
       "reviewTier": "curated"
     },
     {
-      "id": "LAT-TIU-PIND-P37-04",
+      "id": "LAT-TIU-PIND-P37-04-R",
       "answerIndex": 0,
       "answerLetter": "A",
-      "explanation": "Hubungan pada RIMPANG : JAHE adalah bentuk penyimpanan cadangan makanan dan contohnya. Pasangan dengan jenis hubungan yang sama persis adalah Umbi : Singkong.",
+      "explanation": "Proporsi sampel 72/80 diterapkan ke 1200: 1080.",
       "optionExplanations": [
-        "Opsi A (Umbi : Singkong) benar — cocok dengan pola induktif pada pembahasan.",
-        "Opsi B (Audit : Temuan) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi C (Tubuh : Pikiran) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi D (Kabel : Arus) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi E (Kapas : Lembut) tidak cocok dengan pola atau bukti pengamatan soal."
+        "Benar. Proporsi sampel 72/80 diterapkan ke 1200: 1080.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal."
       ],
-      "tip": "Rumuskan pola hubungan dari seluruh contoh pengamatan sebelum memilih jawaban.",
-      "fastTrick": "Relasi: **bentuk penyimpanan cadangan makanan dan contohnya** → paling tepat **Umbi : Singkong**. (kunci A).",
-      "deepExplanation": "Langkah induksi analogi:\n1. Tentukan jenis hubungan RIMPANG : JAHE: bentuk penyimpanan cadangan makanan dan contohnya.\n2. Uji opsi → hanya **Umbi : Singkong** yang mempertahankan pola hubungan dan urutan yang sejajar.",
-      "commonTrap": "Hati-hati pada pasangan yang sama-sama berkaitan bidangnya tetapi berbeda jenis atau arah hubungannya.",
-      "reviewTier": "curated"
+      "tip": "Generalisasi proporsi sampel ke populasi.",
+      "fastTrick": "Generalisasi proporsi sampel ke populasi."
     },
     {
       "id": "LAT-TIU-PIND-P37-05",
@@ -164,22 +161,19 @@
       "reviewTier": "curated"
     },
     {
-      "id": "LAT-TIU-PIND-P37-10",
-      "answerIndex": 2,
-      "answerLetter": "C",
-      "explanation": "Hubungan pada BINTANG : GALAKSI adalah unit kecil dan kumpulan yang lebih besar. Pasangan dengan jenis hubungan yang sama persis adalah Sel : Jaringan.",
+      "id": "LAT-TIU-PIND-P37-10-R",
+      "answerIndex": 0,
+      "answerLetter": "A",
+      "explanation": "Kenaikan rata-rata sekitar 15 per bulan, sehingga perkiraannya 265 + 15 = 280.",
       "optionExplanations": [
-        "Opsi A (Saklar : Listrik) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi B (Garpu : Mi) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi C (Sel : Jaringan) benar — cocok dengan pola induktif pada pembahasan.",
-        "Opsi D (Oven : Memanggang) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi E (Gendang : Tabuh) tidak cocok dengan pola atau bukti pengamatan soal."
+        "Benar. Kenaikan rata-rata sekitar 15 per bulan, sehingga perkiraannya 265 + 15 = 280.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal."
       ],
-      "tip": "Rumuskan pola hubungan dari seluruh contoh pengamatan sebelum memilih jawaban.",
-      "fastTrick": "Relasi: **unit kecil dan kumpulan yang lebih besar** → paling tepat **Sel : Jaringan**. (kunci C).",
-      "deepExplanation": "Langkah induksi analogi:\n1. Tentukan jenis hubungan BINTANG : GALAKSI: unit kecil dan kumpulan yang lebih besar.\n2. Uji opsi → hanya **Sel : Jaringan** yang mempertahankan pola hubungan dan urutan yang sejajar.",
-      "commonTrap": "Hati-hati pada pasangan yang sama-sama berkaitan bidangnya tetapi berbeda jenis atau arah hubungannya.",
-      "reviewTier": "curated"
+      "tip": "Cari selisih rata-rata; abaikan fluktuasi kecil.",
+      "fastTrick": "Cari selisih rata-rata; abaikan fluktuasi kecil."
     }
   ]
 }

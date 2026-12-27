@@ -74,22 +74,19 @@
       "reviewTier": "curated"
     },
     {
-      "id": "LAT-TIU-PIND-P48-05",
-      "answerIndex": 1,
-      "answerLetter": "B",
-      "explanation": "Hubungan pada BIOLA : GESEK adalah alat musik dan cara memainkannya. Pasangan dengan jenis hubungan yang sama persis adalah Gendang : Tabuh.",
+      "id": "LAT-TIU-PIND-P48-05-R",
+      "answerIndex": 2,
+      "answerLetter": "C",
+      "explanation": "Proporsi sampel 12/20 diterapkan ke 740: 444.",
       "optionExplanations": [
-        "Opsi A (Jam : Waktu) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi B (Gendang : Tabuh) benar — cocok dengan pola induktif pada pembahasan.",
-        "Opsi C (Prestasi : Latihan) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi D (Sapu : Membersihkan) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi E (Gelap : Lampu) tidak cocok dengan pola atau bukti pengamatan soal."
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Benar. Proporsi sampel 12/20 diterapkan ke 740: 444.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal."
       ],
-      "tip": "Rumuskan pola hubungan dari seluruh contoh pengamatan sebelum memilih jawaban.",
-      "fastTrick": "Relasi: **alat musik dan cara memainkannya** → paling tepat **Gendang : Tabuh**. (kunci B).",
-      "deepExplanation": "Langkah induksi analogi:\n1. Tentukan jenis hubungan BIOLA : GESEK: alat musik dan cara memainkannya.\n2. Uji opsi → hanya **Gendang : Tabuh** yang mempertahankan pola hubungan dan urutan yang sejajar.",
-      "commonTrap": "Hati-hati pada pasangan yang sama-sama berkaitan bidangnya tetapi berbeda jenis atau arah hubungannya.",
-      "reviewTier": "curated"
+      "tip": "Generalisasi proporsi sampel ke populasi.",
+      "fastTrick": "Generalisasi proporsi sampel ke populasi."
     },
     {
       "id": "LAT-TIU-PIND-P48-06",
@@ -164,22 +161,19 @@
       "reviewTier": "curated"
     },
     {
-      "id": "LAT-TIU-PIND-P48-10",
-      "answerIndex": 4,
-      "answerLetter": "E",
-      "explanation": "Hubungan pada PABRIK : PRODUKSI adalah fasilitas ekonomi dan fungsi utamanya. Pasangan dengan jenis hubungan yang sama persis adalah Pasar : Distribusi.",
+      "id": "LAT-TIU-PIND-P48-10-R",
+      "answerIndex": 1,
+      "answerLetter": "B",
+      "explanation": "Kenaikan rata-rata sekitar 24 per bulan, sehingga perkiraannya 387 + 24 = 411.",
       "optionExplanations": [
-        "Opsi A (Nada : Melodi) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi B (Nelayan : Jala) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi C (Perpustakaan : Buku) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi D (Medis : Kesehatan) tidak cocok dengan pola atau bukti pengamatan soal.",
-        "Opsi E (Pasar : Distribusi) benar — cocok dengan pola induktif pada pembahasan."
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Benar. Kenaikan rata-rata sekitar 24 per bulan, sehingga perkiraannya 387 + 24 = 411.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal.",
+        "Tidak sesuai dengan data atau syarat soal."
       ],
-      "tip": "Rumuskan pola hubungan dari seluruh contoh pengamatan sebelum memilih jawaban.",
-      "fastTrick": "Relasi: **fasilitas ekonomi dan fungsi utamanya** → paling tepat **Pasar : Distribusi**. (kunci E).",
-      "deepExplanation": "Langkah induksi analogi:\n1. Tentukan jenis hubungan PABRIK : PRODUKSI: fasilitas ekonomi dan fungsi utamanya.\n2. Uji opsi → hanya **Pasar : Distribusi** yang mempertahankan pola hubungan dan urutan yang sejajar.",
-      "commonTrap": "Hati-hati pada pasangan yang sama-sama berkaitan bidangnya tetapi berbeda jenis atau arah hubungannya.",
-      "reviewTier": "curated"
+      "tip": "Cari selisih rata-rata; abaikan fluktuasi kecil.",
+      "fastTrick": "Cari selisih rata-rata; abaikan fluktuasi kecil."
     }
   ]
 }

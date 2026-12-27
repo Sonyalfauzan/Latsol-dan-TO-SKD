@@ -61,8 +61,14 @@ export function importHistoryBackup(jsonString) {
   const existing = getHistory();
   const byId = new Map(existing.map((s) => [s.sessionId || `${s.completedAt}-${s.packageId}`, s]));
   let added = 0;
-  for (const s of incoming) {
-    if (!s || typeof s !== 'object' || !s.mode) continue;
+  const num = (v) => Number(v) || 0;
+  for (const raw of incoming) {
+    if (!raw || typeof raw !== 'object' || !['tryout', 'latihan'].includes(raw.mode)) continue;
+    const s = { ...raw };
+    for (const f of ['total', 'maxTotal', 'totalQuestions', 'totalCorrect', 'totalWrong', 'totalBlank', 'totalDurationSec']) {
+      if (f in s) s[f] = num(s[f]);
+    }
+    if (s.scores) s.scores = Object.fromEntries(Object.entries(s.scores).map(([k, v]) => [k, num(v)]));
     const key = s.sessionId || `${s.completedAt}-${s.packageId}`;
     if (!byId.has(key)) {
       byId.set(key, s);
